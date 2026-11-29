@@ -16,6 +16,26 @@ LIGHTS=v64.LIGHTS;MASKS=v64.MASKS;REGS=v64.REGS;H=v64.H
 MODES=('polar_base','polar_turn_E','polar_both_E')
 RTOL=1e-7;ATOL=1e-10
 def sha(b):return hashlib.sha256(b).hexdigest()
+V64_PINS={
+    'Bright':('8ccf4d0804192254843b3c9ee51d0dc6d4f0c0d3510ab6b6e2547e5afa60a690','bd779ff38244041106aa0cf92218ec9d32729978c5b7196f17f2af99a28ee923'),
+    'Dark':('2e64703ff86f64dc41e96a7f9b78465f0745f9af2bc2fdd3f503b69be71b8d9f','5e1523a9b5ca8e2d86678e40bd772e28a05f3633f31a8657eaef5cf2d9c56896')}
+def reference_v64(path,light):
+    zp,jp=V64_PINS[light]
+    if sha(path.read_bytes())!=zp:raise ValueError('V64_ZIP_DIGEST_MISMATCH')
+    with zipfile.ZipFile(path) as z:
+        if z.namelist()!=[light+'.json']:raise ValueError('V64_MEMBER_MISMATCH')
+        raw=z.read(light+'.json')
+    if sha(raw)!=jp:raise ValueError('V64_JSON_DIGEST_MISMATCH')
+    j=json.loads(raw)
+    if j['status']!='V64_ORIGINAL_DIRECTION_MAGNITUDE_SCORED' or j['light']!=light:raise ValueError('V64_STATUS_MISMATCH')
+    # Speed-only failures are part of the authenticated receipt; never require zero total stops.
+    if j['safety_stops']!=(108 if light=='Bright' else 120):raise ValueError('V64_SAFETY_LEDGER_DRIFT')
+    for rows in j['source_safe_scores'].values():
+        for row in rows:
+            for mode in ('original_free','turn_only_free'):
+                if row['rollout']['3']['light_block_centered'][mode]['status']!='COMPLETE':
+                    raise ValueError('V64_PRESCRIBED_BASELINE_NOT_COMPLETE')
+    return j
 def wrap(a):return np.arctan2(np.sin(a),np.cos(a))
 def unit(v):
     r=np.linalg.norm(v,axis=-1,keepdims=True)
@@ -182,7 +202,7 @@ def summarize(rows,ids):
             out[h][reg]=g
     return out
 def run(a,out):
-    fixtures();old=v64.ref(a.v64,a.light);j55=v56.ref(a.v55);prior=v60.ref(a.v59);qc={}
+    fixtures();old=reference_v64(a.v64,a.light);j55=v56.ref(a.v55);prior=v60.ref(a.v59);qc={}
     data=v55.admit(a.source,v55.reference(a.diagnostic),qc);assert qc==j55['source_QC']
     ids={l:sorted(data['Triads-'+l]) for l in LIGHTS};assert ids==prior['trial_order'] and ids[a.light]==old['trial_order']
     allids=ids['Bright']+ids['Dark'];lights={i:l for l in LIGHTS for i in ids[l]};rec={};orig={};times={}
@@ -240,7 +260,7 @@ def run(a,out):
     p=s['150']['light_block_centered']['polar_turn_E']['3'];keys=('quantile_loss','circle_excursion')
     verdict='SECONDARY_BRIGHT' if a.light=='Bright' else ('PRIMARY_STOP' if any(k+'_improvement_vs_polar_base' not in p for k in keys) else ('POLAR_TURN_JOINT_SUPPORTED_DESCRIPTIVE' if all(p[k+'_improvement_vs_polar_base']['direction_gate_pass'] for k in keys) else 'POLAR_TURN_JOINT_NOT_SUPPORTED'))
     out.update(status='V65_ORIGINAL_POLAR_DYNAMICS_SCORED',scientific_status=verdict,light=a.light,prior_v64_scientific_status=old['scientific_status'],
-       prior_v64_zip_sha256=v64.PINS[a.light][0],prior_v64_json_sha256=v64.PINS[a.light][1],source_58_reauthenticated=True,trial_order=ids[a.light],
+       prior_v64_zip_sha256=V64_PINS[a.light][0],prior_v64_json_sha256=V64_PINS[a.light][1],source_58_reauthenticated=True,trial_order=ids[a.light],
        replay_checks=checks,max_v64_replay_abs=maxerr,safety_stops=stops,long_starts=old['long_starts'],summary=s,source_safe_scores=rows,
        physical_tank_calibrated=False,raw_positions_or_coefficients_exported=False)
 def main():
