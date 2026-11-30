@@ -18,24 +18,44 @@ def label(x):
     if isinstance(x,str): return x.strip()[:80]
     if num(x): return "<numeric>"
     return None
-# Retry transient transport only, with the exact successful v2 request headers.
-# Never retry auth / rate-limit denial and never relax the published-byte pins.
-last=None
-for attempt in range(2):
-    try:
-        req=urllib.request.Request(URL,headers={"User-Agent":"Boids research source audit/1.0 (public archive; no authentication)","Accept":"*/*"})
-        with urllib.request.urlopen(req,timeout=35) as f: raw=f.read(8*1024**2+1)
-        if len(raw)>8*1024**2: raise ValueError("source exceeds cap")
-        with zipfile.ZipFile(io.BytesIO(raw)) as z: b=z.read("ECE3-16-e73659-s001.zip")
-        break
-    except urllib.error.HTTPError as e:
-        if e.code not in {500,502,503,504}: raise
-        last=e
-    except (TimeoutError,urllib.error.URLError) as e:
-        last=e
-    print("Transient transport failure",attempt+1,type(last).__name__,str(last),flush=True)
-    if attempt==0: time.sleep(2)
-else: raise RuntimeError("SOURCE_TRANSPORT_FAILED") from last
+# Transport-only repair: read local pinned archive, or use the official PMC
+# Cloud Service (new 2026 structure). No change to model, inputs or gates.
+# https://pmc.ncbi.nlm.nih.gov/tools/pmcaws/
+import os
+import urllib.parse
+import xml.etree.ElementTree as ET
+cache=Path(os.environ.get("CARP_PINNED_ZIP",".carp_source/ECE3-16-e73659-s001.zip"))
+def get_bounded(url,cap):
+    req=urllib.request.Request(url,headers={"User-Agent":"Boids research source audit/1.0 (public archive; no authentication)","Accept":"*/*"})
+    with urllib.request.urlopen(req,timeout=25) as f:
+        raw=f.read(cap+1)
+    if len(raw)>cap: raise ValueError("transport cap exceeded")
+    return raw
+if cache.exists():
+    b=cache.read_bytes()
+    assert digest(b)==PIN,"cached supplement digest mismatch"
+    print("Pinned local source",len(b),digest(b),flush=True)
+else:
+    # Public anonymous listing; the source basename is published, and only
+    # matching bytes with the already frozen SHA256 are admitted.
+    origin="https://pmc-oa-opendata.s3.amazonaws.com/"
+    query=origin+"?"+urllib.parse.urlencode({"list-type":"2","prefix":"PMC13175714","max-keys":100})
+    listing=ET.fromstring(get_bounded(query,2*1024**2))
+    if listing.findtext("{*}IsTruncated")=="true":raise RuntimeError("S3 listing truncated")
+    keys=[x.text for x in listing.findall(".//{*}Contents/{*}Key") if x.text]
+    candidates=[k for k in keys if k.rsplit("/",1)[-1].lower().endswith(".zip")]
+    print("Official S3 published ZIP keys",candidates,flush=True)
+    if len(candidates)>8:raise RuntimeError("too many ZIP candidates")
+    b=None
+    for k in candidates:
+        raw=get_bounded(origin+urllib.parse.quote(k,safe="/"),8*1024**2)
+        print("S3 candidate",k,len(raw),digest(raw),flush=True)
+        if digest(raw)==PIN:
+            b=raw;break
+    if b is None:raise RuntimeError("NO_SHA_MATCH_IN_OFFICIAL_S3")
+    # Source local workspace only; no raw commit or artifact redistribution.
+    cache.parent.mkdir(parents=True,exist_ok=True)
+    cache.write_bytes(b)
 assert digest(b)==PIN,"supplement digest mismatch"
 
 import numpy as np
