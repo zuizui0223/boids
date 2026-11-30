@@ -1,0 +1,66 @@
+{
+  "run": 46451918182,
+  "job": 141964435445,
+  "source_transport": "official PMC Cloud S3, original 609457-byte ZIP SHA256 4480566a4a24ebbb39a1731b084fe206e88a1e6e396b1d046e3f1679b09e7e8f exact match",
+  "status": "NATIVE_POSITION_EXPLORATORY_NOT_SUPPORTED_OR_STOP",
+  "summary": {
+    "n": 30,
+    "positive": 20,
+    "ghost_positive": 30,
+    "B": 0.1323356341391407,
+    "BP": 0.13163722480637605,
+    "ghost": 0.14945561411457803,
+    "gain": 0.000698409332764647,
+    "ghost_gain": 0.017818389308201996,
+    "admitted_blocks": 175,
+    "stopped_blocks": 5,
+    "test_rows": 8381,
+    "stop_counts": {
+      "INSUFFICIENT_SUPPORT": 4,
+      "CLOCK_RESET": 1
+    },
+    "descriptive_interval": [
+      -0.0012102412578859814,
+      0.0024553657268655054
+    ]
+  },
+  "files": {
+    "3_1505Fish trajectory.xlsx": {
+      "n": 10,
+      "positive": 7,
+      "ghost_positive": 10,
+      "B": 0.10313333139377681,
+      "BP": 0.10179978275886244,
+      "ghost": 0.12443697608242812,
+      "gain": 0.001333548634914375,
+      "ghost_gain": 0.022637193323565674
+    },
+    "3_1605Fish trajectory.xlsx": {
+      "n": 10,
+      "positive": 7,
+      "ghost_positive": 10,
+      "B": 0.13797192459524849,
+      "BP": 0.13778853705529143,
+      "ghost": 0.15379628454923694,
+      "gain": 0.0001833875399570409,
+      "ghost_gain": 0.016007747493945533
+    },
+    "3_1705Fish trajectory.xlsx": {
+      "n": 10,
+      "positive": 6,
+      "ghost_positive": 10,
+      "B": 0.15590164642839685,
+      "BP": 0.15532335460497432,
+      "ghost": 0.1701335817120691,
+      "gain": 0.0005782918234225251,
+      "ghost_gain": 0.01481022710709477
+    }
+  },
+  "checks": {
+    "file_support": true,
+    "sheet_signs": true,
+    "file_signs": true,
+    "interval_positive": false
+  },
+  "claim_boundary": "No biological identity, treatment mapping, independent local flow, social effect, physical coordinates, or new source inferred."
+}
