@@ -1,0 +1,23 @@
+name: Silver carp native trajectory schema gate v3
+on:
+  push:
+    branches: [research/dual-gate-flow-source-v2-20261130]
+    paths: ['.github/workflows/silver-carp-native-schema-v3.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native-schema:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install openpyxl
+      - run: python validation_dual_gate_flow_v2/carp_native_schema.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: silver-carp-native-schema-v3-receipt
+          path: carp_schema_receipt.json
