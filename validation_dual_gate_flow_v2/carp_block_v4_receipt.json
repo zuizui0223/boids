@@ -1,0 +1,71 @@
+{
+  "run": 46442563408,
+  "job": 141931226447,
+  "summary": {
+    "11": {
+      "sheets": 27,
+      "blocks": 162,
+      "records": 7572,
+      "blocks_with_resets": 160,
+      "blocks_with_reused_time": 160,
+      "ordered_start_sheets": 21,
+      "adjacent_disjoint_time_pairs": 1,
+      "pair_rect_overlap_median": 0.5428725901611914,
+      "zero_rect_overlap_pairs": 4,
+      "pair_interval_overlap_median": 9,
+      "same_clock_n_blocks_total": {
+        "2": 603,
+        "3": 363,
+        "4": 237,
+        "5": 167,
+        "6": 123
+      },
+      "same_clock_n_blocks_median_sheet": {
+        "2": 20,
+        "3": 12,
+        "4": 8,
+        "5": 6,
+        "6": 4
+      },
+      "sheets_with_any_5_block_time": 27,
+      "native_02_self_triplets": 0,
+      "median_block_duration": 12
+    },
+    "native02": {
+      "sheets": 30,
+      "blocks": 180,
+      "records": 9813,
+      "blocks_with_resets": 1,
+      "blocks_with_reused_time": 1,
+      "ordered_start_sheets": 0,
+      "adjacent_disjoint_time_pairs": 6,
+      "pair_rect_overlap_median": 0.46532120205258715,
+      "zero_rect_overlap_pairs": 29,
+      "pair_interval_overlap_median": 3.5999999999999996,
+      "same_clock_n_blocks_total": {
+        "2": 2406,
+        "3": 1362,
+        "4": 921,
+        "5": 507,
+        "6": 237
+      },
+      "same_clock_n_blocks_median_sheet": {
+        "2": 69.5,
+        "3": 34,
+        "4": 27,
+        "5": 10.5,
+        "6": 0
+      },
+      "sheets_with_any_5_block_time": 24,
+      "native_02_self_triplets": 9440,
+      "median_block_duration": 6.800000000000001
+    }
+  },
+  "matches": {
+    "pairs": 27,
+    "any_coordinate_overlap": 0,
+    "same_block_overlap_total": 0,
+    "off_block_overlap_total": 0
+  },
+  "status": "STRUCTURAL_AUDIT_ONLY_NO_BIOLOGICAL_ID_OR_FLOW_FIT"
+}
