@@ -1,5 +1,5 @@
 """Native trajectory schema audit; no response models and no coordinates exported."""
-import io, json, re, math, hashlib, zipfile, urllib.request
+import io, json, re, math, hashlib, zipfile, urllib.request, urllib.error, time
 from collections import Counter
 from pathlib import Path
 from openpyxl import load_workbook
@@ -42,8 +42,24 @@ def audit_sheet(ws):
     out["pair_common_time_range"]=[min(vals),max(vals)] if (vals:=[len(a[1]&b[1]) for i,a in enumerate(tracks) for b in tracks[i+1:]]) else None
     out["status"]="STRUCTURAL_ONLY_IDS_AND_TREATMENT_UNVERIFIED"
     return out,tracks
-with urllib.request.urlopen(URL,timeout=40) as f: raw=f.read(8*1024**2)
-with zipfile.ZipFile(io.BytesIO(raw)) as z: b=z.read("ECE3-16-e73659-s001.zip")
+# Retry transient transport only, with the exact successful v2 request headers.
+# Never retry auth / rate-limit denial and never relax the published-byte pins.
+last=None
+for attempt in range(2):
+    try:
+        req=urllib.request.Request(URL,headers={"User-Agent":"Boids research source audit/1.0 (public archive; no authentication)","Accept":"*/*"})
+        with urllib.request.urlopen(req,timeout=35) as f: raw=f.read(8*1024**2+1)
+        if len(raw)>8*1024**2: raise ValueError("source exceeds cap")
+        with zipfile.ZipFile(io.BytesIO(raw)) as z: b=z.read("ECE3-16-e73659-s001.zip")
+        break
+    except urllib.error.HTTPError as e:
+        if e.code not in {500,502,503,504}: raise
+        last=e
+    except (TimeoutError,urllib.error.URLError) as e:
+        last=e
+    print("Transient transport failure",attempt+1,type(last).__name__,str(last),flush=True)
+    if attempt==0: time.sleep(2)
+else: raise RuntimeError("SOURCE_TRANSPORT_FAILED") from last
 assert digest(b)==PIN,"supplement digest mismatch"
 out={"status":"STRUCTURAL_ONLY_NO_MODEL","supplement_sha256":PIN,"sheets":[]}
 seen={}
