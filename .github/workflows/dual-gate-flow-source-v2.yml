@@ -1,0 +1,23 @@
+name: Dual gate original flow source gate v2
+on:
+  push:
+    branches: [research/dual-gate-flow-source-v2-20261130]
+    paths: ['.github/workflows/dual-gate-flow-source-v2.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source-only:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install openpyxl scipy
+      - run: python validation_dual_gate_flow_v2/source_gate.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dual-gate-flow-source-v2-receipt
+          path: flow_source_receipt.json
