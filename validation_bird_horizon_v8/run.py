@@ -149,14 +149,36 @@ def run_panel(train,test,has_tide):
     return dict(status="COMPLETED",support=qa,offsets=results,history_gate=all(x["bird"]["history_gate"] for x in results.values()),environment_gate=all(x["bird"].get("environment_gate",False) for x in results.values()) if has_tide else None)
 def compact(o):
     return {**{k:v for k,v in o.items() if k!="offsets"},"offsets":{i:{k:v for k,v in x.items() if not k.startswith("anonymous")} for i,x in o.get("offsets",{}).items()}}
+# Transport-only retry; same provider, years, source pins and estimand.
+from urllib.error import HTTPError, URLError
+def fetch_original(site,year,fp):
+    for attempt in range(3):
+        try:
+            mf=download_and_pin(year,fp) if site=="schiermonnikoog" else original_gps(year,fp)
+            require_original(mf,site,year)
+            return mf
+        except HTTPError as e:
+            if e.code not in (500,502,503,504):raise
+            error=e
+        except (TimeoutError,ConnectionError,URLError) as e:
+            error=e
+        fp.unlink(missing_ok=True)
+        print("GPS_TRANSIENT_TRANSPORT",year,attempt+1,type(error).__name__,str(error),flush=True)
+        if attempt<2:time.sleep(2**attempt)
+    raise RuntimeError("SOURCE_STOP_GPS_TRANSPORT_RETRY_EXHAUSTED") from error
 def main(site):
     out={"site":site,"status":"SOURCE_ONLY","source":{}}
     path=Path("bird_horizon_"+site+".json")
     with tempfile.TemporaryDirectory() as folder:
         rows={}
         for year in (2010,2011):
-            fp=Path(folder)/f"{year}.gz";mf=download_and_pin(year,fp) if site=="schiermonnikoog" else original_gps(year,fp)
-            require_original(mf,site,year)
+            fp=Path(folder)/f"{year}.gz"
+            try:mf=fetch_original(site,year,fp)
+            except (OSError,RuntimeError,ValueError) as e:
+                out["status"]="GPS_SOURCE_STOP";out["source_failure"]={"year":year,"type":type(e).__name__,"reason":str(e)[:300]}
+                path.write_text(json.dumps(out,indent=2))
+                print("V8_SUMMARY "+json.dumps(out,separators=(",",":")),flush=True)
+                return
             gr,qa=read_hourly(fp,site);rows[year],aa=anchors(gr,year)
             out["source"][str(year)]={"GPS_sha256":mf["original_sha256"],"provider_md5_verified":True,"GPS":qa,"anchor_exclusions":aa,"eligible_anchors":len(rows[year])}
         out["GPS_only"]=run_panel(rows[2010],rows[2011],False)
