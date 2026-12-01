@@ -31,3 +31,5 @@ jobs:
           name: bird-horizon-v8-${{ matrix.site }}
           path: bird_horizon_${{ matrix.site }}.json
           if-no-files-found: warn
+
+# Transport-only retry after original Zenodo HTTP 500; unchanged science gates.
