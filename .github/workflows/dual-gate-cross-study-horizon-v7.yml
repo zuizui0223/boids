@@ -1,0 +1,38 @@
+name: Dual gate cross study horizon v7
+on:
+  push:
+    branches: [research/dual-gate-flow-source-v2-20261130]
+    paths: ['.github/workflows/dual-gate-cross-study-horizon-v7.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  forecast:
+    strategy:
+      fail-fast: false
+      matrix:
+        study: [carp, triad]
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install openpyxl numpy pandas
+      - if: matrix.study == 'triad'
+        run: |
+          git clone --depth=1 --branch v1.0.0 https://github.com/swarmintelligencelab/IntermittentExploration.git external_intermit
+          test "$(git -C external_intermit rev-parse HEAD)" = 2eb7fdd4172fff870224b7cbc4d7bdb086b5fbf0
+          gh api /repos/zuizui0223/boids/actions/artifacts/15007229391/zip > v54-schema-diagnostic.zip
+      - run: python validation_dual_gate_flow_v2/cross_study_horizon_v7.py --study ${{ matrix.study }} --source external_intermit --diagnostic v54-schema-diagnostic.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dual-gate-horizon-v7-${{ matrix.study }}
+          path: horizon_v7_${{ matrix.study }}.json
+          if-no-files-found: error
