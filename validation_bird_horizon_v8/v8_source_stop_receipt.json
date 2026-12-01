@@ -1,0 +1,108 @@
+{
+  "run": 46649785477,
+  "initial_run": 46649573927,
+  "sites": {
+    "schiermonnikoog": {
+      "job": 142650558341,
+      "gps": {
+        "status": "STOP_SOURCE_SUPPORT",
+        "support": {
+          "train": 110,
+          "test": 34,
+          "train_birds": 7,
+          "test_birds": 2,
+          "shared_birds": 2,
+          "weeks": 18,
+          "admit": false
+        },
+        "offsets": {}
+      },
+      "summary": {
+        "site": "schiermonnikoog",
+        "status": "GPS_COMMON_SUPPORT_OR_MODEL_STOP",
+        "source": {
+          "2010": {
+            "GPS_sha256": "8d7d0ac9cef0935e7351bcf9a525c0f9eeb7605dc603d227f9b09744dadd532d",
+            "provider_md5_verified": true,
+            "GPS": {
+              "raw": 282920,
+              "birds": 21,
+              "hourly_fixes": 72596
+            },
+            "anchor_exclusions": {
+              "missing_endpoint": 7369,
+              "invalid_step": 65068
+            },
+            "eligible_anchors": 110
+          },
+          "2011": {
+            "GPS_sha256": "297938bade48ca5502a4325105a64f0d6e0124a268bbcf2caa49676449f7946f",
+            "provider_md5_verified": true,
+            "GPS": {
+              "raw": 200348,
+              "birds": 14,
+              "hourly_fixes": 47904
+            },
+            "anchor_exclusions": {
+              "missing_endpoint": 6469,
+              "invalid_step": 41359
+            },
+            "eligible_anchors": 34
+          }
+        },
+        "claim_limit": "Historical same-cohort directional forecasts, condition on observed moving steps; measured harbor gauge not local field, no social interaction, no direct ecological mechanism."
+      }
+    },
+    "ameland": {
+      "job": 142650558746,
+      "gps": {
+        "status": "STOP_SOURCE_SUPPORT",
+        "support": {
+          "train": 33,
+          "test": 97,
+          "train_birds": 2,
+          "test_birds": 5,
+          "shared_birds": 2,
+          "weeks": 36,
+          "admit": false
+        },
+        "offsets": {}
+      },
+      "summary": {
+        "site": "ameland",
+        "status": "GPS_COMMON_SUPPORT_OR_MODEL_STOP",
+        "source": {
+          "2010": {
+            "GPS_sha256": "c92f1a21ee95c41f59e0c3ef4567a0d953b86b134bb895186cab40bb2e6cb61c",
+            "provider_md5_verified": true,
+            "GPS": {
+              "raw": 119507,
+              "birds": 15,
+              "hourly_fixes": 31417
+            },
+            "anchor_exclusions": {
+              "missing_endpoint": 2199,
+              "invalid_step": 29157
+            },
+            "eligible_anchors": 33
+          },
+          "2011": {
+            "GPS_sha256": "f1fe4bc16eb8081ab0073326e3494af0ed4798a6044db3327b3fd0dcf9559875",
+            "provider_md5_verified": true,
+            "GPS": {
+              "raw": 81568,
+              "birds": 5,
+              "hourly_fixes": 32027
+            },
+            "anchor_exclusions": {
+              "missing_endpoint": 4606,
+              "invalid_step": 27324
+            },
+            "eligible_anchors": 97
+          }
+        },
+        "claim_limit": "Historical same-cohort directional forecasts, condition on observed moving steps; measured harbor gauge not local field, no social interaction, no direct ecological mechanism."
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+name: Bird two stage information horizon v9
+on:
+  push:
+    branches: [research/tidal-bird-information-horizon-v8-20261201]
+    paths: ['.github/workflows/bird-state-information-horizon-v9.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  study:
+    strategy:
+      fail-fast: false
+      matrix:
+        site: [schiermonnikoog, ameland]
+    runs-on: ubuntu-latest
+    timeout-minutes: 24
+    env:
+      PYTHONPATH: validation_v29:validation_v30:validation_v31:validation_v32:validation_v33:validation_v34:validation_v39:validation_v40:validation_v41:validation_v42:validation_v43:validation_v52:validation_v53:validation_v57
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy scikit-learn
+      - run: python validation_bird_horizon_v8/state_horizon_v9.py --site ${{ matrix.site }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bird-state-horizon-v9-${{ matrix.site }}
+          path: bird_state_horizon_${{ matrix.site }}.json
+          if-no-files-found: warn
