@@ -1,0 +1,345 @@
+{
+  "run": 46820318354,
+  "job": 143252120422,
+  "status": "COMPLETED_CONDITIONAL_CATALOGUE_ANALYSIS",
+  "source_rows": 301,
+  "source_labels": 80,
+  "monthly_codes": {
+    "0": 1023,
+    "1": 1537,
+    "2": 100,
+    "3": 952
+  },
+  "complete_binary_rows": 131,
+  "analysis_codes": {
+    "1": 217,
+    "2": 24,
+    "3": 12,
+    "4": 48
+  },
+  "source_join_exact": false,
+  "primary_seasonal_file_only": true,
+  "secondary_exact_matches": 270,
+  "primary_gate": true,
+  "primary": {
+    "n": 17,
+    "mean": 0.14625846018963146,
+    "interval": [
+      0.1142995158181328,
+      0.17933998111466815
+    ],
+    "positive": 17,
+    "negative": 0,
+    "loo_min": 0.13785291876299136
+  },
+  "secondary": {
+    "n": 8,
+    "mean": 0.3136355588018662,
+    "interval": [
+      0.06736720890419151,
+      0.5558421002561504
+    ],
+    "positive": 5,
+    "negative": 3,
+    "loo_min": 0.23916956407534848
+  },
+  "secondary_n_entries": 54,
+  "claim_limit": "Calendar-month catalogue patterns conditional on fixed margins and recorded effort; not daily records, species identities, direct competition, endogenous clocks, or unbiased event duration.",
+  "stop_counts": {
+    "LT3_COMPLETE_ROWS": 61,
+    "INSUFFICIENT_VARIABLE_MARGIN": 1,
+    "NO_NONTRIVIAL_SWITCH": 1
+  },
+  "secondary_stopped": 72,
+  "label_deltas": [
+    {
+      "label": "ABR",
+      "complete": 3,
+      "variable_rows": 3,
+      "variable_columns": 10,
+      "observed": 0.7851851851851851,
+      "null_mean": 0.57905,
+      "delta": 0.20613518518518514,
+      "null_sd": 0.06892417532654582,
+      "move_rates": [
+        0.8956451612903226,
+        0.9000645161290323,
+        0.897258064516129,
+        0.8969032258064517
+      ],
+      "chain_mean_range": 0.009174074074073557
+    },
+    {
+      "label": "BB",
+      "complete": 3,
+      "variable_rows": 2,
+      "variable_columns": 7,
+      "observed": 0.8712121212121212,
+      "null_mean": 0.811524621212121,
+      "delta": 0.059687500000000226,
+      "null_sd": 0.03756808056160617,
+      "move_rates": [
+        0.28877419354838707,
+        0.2847096774193548,
+        0.28480645161290324,
+        0.28761290322580646
+      ],
+      "chain_mean_range": 0.0019999999999998908
+    },
+    {
+      "label": "BG1",
+      "complete": 13,
+      "variable_rows": 12,
+      "variable_columns": 12,
+      "observed": 0.6604797979797981,
+      "null_mean": 0.41943188131313125,
+      "delta": 0.2410479166666668,
+      "null_sd": 0.038660178897518375,
+      "move_rates": [
+        0.5328387096774193,
+        0.5301935483870968,
+        0.5241290322580645,
+        0.5302903225806451
+      ],
+      "chain_mean_range": 0.005762500000000836
+    },
+    {
+      "label": "BG2",
+      "complete": 10,
+      "variable_rows": 10,
+      "variable_columns": 12,
+      "observed": 0.7597619047619047,
+      "null_mean": 0.47901478174603174,
+      "delta": 0.280747123015873,
+      "null_sd": 0.04271298985996388,
+      "move_rates": [
+        0.8300322580645161,
+        0.8314516129032258,
+        0.8311612903225807,
+        0.8293870967741935
+      ],
+      "chain_mean_range": 0.0022825396825395528
+    },
+    {
+      "label": "DH1",
+      "complete": 8,
+      "variable_rows": 7,
+      "variable_columns": 12,
+      "observed": 0.7210884353741497,
+      "null_mean": 0.543860827664399,
+      "delta": 0.17722760770975066,
+      "null_sd": 0.049785756391033886,
+      "move_rates": [
+        0.4114838709677419,
+        0.41003225806451615,
+        0.4085483870967742,
+        0.41251612903225804
+      ],
+      "chain_mean_range": 0.0033299319727886356
+    },
+    {
+      "label": "DH2",
+      "complete": 6,
+      "variable_rows": 5,
+      "variable_columns": 11,
+      "observed": 0.5806349206349207,
+      "null_mean": 0.5446469047619048,
+      "delta": 0.03598801587301592,
+      "null_sd": 0.034872661527901354,
+      "move_rates": [
+        0.18696774193548388,
+        0.18338709677419354,
+        0.18748387096774194,
+        0.18616129032258064
+      ],
+      "chain_mean_range": 0.002706190476189474
+    },
+    {
+      "label": "DH3",
+      "complete": 5,
+      "variable_rows": 4,
+      "variable_columns": 11,
+      "observed": 0.6583333333333333,
+      "null_mean": 0.5989749999999999,
+      "delta": 0.0593583333333334,
+      "null_sd": 0.043972151066832936,
+      "move_rates": [
+        0.3383548387096774,
+        0.34106451612903227,
+        0.3305483870967742,
+        0.338
+      ],
+      "chain_mean_range": 0.0021416666666670414
+    },
+    {
+      "label": "IMOSN",
+      "complete": 5,
+      "variable_rows": 3,
+      "variable_columns": 11,
+      "observed": 0.5444444444444444,
+      "null_mean": 0.43307638888888894,
+      "delta": 0.11136805555555546,
+      "null_sd": 0.07330473157246019,
+      "move_rates": [
+        0.09203225806451613,
+        0.08812903225806451,
+        0.08970967741935484,
+        0.09029032258064516
+      ],
+      "chain_mean_range": 0.004416666666667124
+    },
+    {
+      "label": "KI",
+      "complete": 3,
+      "variable_rows": 2,
+      "variable_columns": 8,
+      "observed": 0.8500000000000001,
+      "null_mean": 0.7433375,
+      "delta": 0.1066625000000001,
+      "null_sd": 0.056468894922336976,
+      "move_rates": [
+        0.2850967741935484,
+        0.28551612903225804,
+        0.2876774193548387,
+        0.291
+      ],
+      "chain_mean_range": 0.001400000000001289
+    },
+    {
+      "label": "MI",
+      "complete": 10,
+      "variable_rows": 9,
+      "variable_columns": 12,
+      "observed": 0.55,
+      "null_mean": 0.36333449074074076,
+      "delta": 0.1866655092592593,
+      "null_sd": 0.05280058188659474,
+      "move_rates": [
+        0.46048387096774196,
+        0.4619032258064516,
+        0.464,
+        0.46661290322580645
+      ],
+      "chain_mean_range": 0.00075185185185217
+    },
+    {
+      "label": "NW4",
+      "complete": 4,
+      "variable_rows": 3,
+      "variable_columns": 7,
+      "observed": 0.8169191919191919,
+      "null_mean": 0.7447791456228956,
+      "delta": 0.07214004629629633,
+      "null_sd": 0.03596740605346239,
+      "move_rates": [
+        0.36412903225806453,
+        0.36293548387096775,
+        0.363258064516129,
+        0.3659032258064516
+      ],
+      "chain_mean_range": 0.0023564814814820423
+    },
+    {
+      "label": "ON",
+      "complete": 6,
+      "variable_rows": 5,
+      "variable_columns": 12,
+      "observed": 0.6333333333333334,
+      "null_mean": 0.47784833333333343,
+      "delta": 0.15548499999999998,
+      "null_sd": 0.06199339837165411,
+      "move_rates": [
+        0.48938709677419356,
+        0.48474193548387096,
+        0.49051612903225805,
+        0.4849032258064516
+      ],
+      "chain_mean_range": 0.0016866666666668917
+    },
+    {
+      "label": "PH",
+      "complete": 8,
+      "variable_rows": 7,
+      "variable_columns": 12,
+      "observed": 0.5010204081632653,
+      "null_mean": 0.3766247448979592,
+      "delta": 0.1243956632653061,
+      "null_sd": 0.051996187996403445,
+      "move_rates": [
+        0.475,
+        0.4754193548387097,
+        0.47319354838709676,
+        0.4800645161290323
+      ],
+      "chain_mean_range": 0.00646122448979547
+    },
+    {
+      "label": "PSE",
+      "complete": 7,
+      "variable_rows": 6,
+      "variable_columns": 12,
+      "observed": 0.683862433862434,
+      "null_mean": 0.4416352513227513,
+      "delta": 0.24222718253968267,
+      "null_sd": 0.05124573934718828,
+      "move_rates": [
+        0.48612903225806453,
+        0.488,
+        0.4790322580645161,
+        0.4765483870967742
+      ],
+      "chain_mean_range": 0.0031626984126981728
+    },
+    {
+      "label": "PSW",
+      "complete": 9,
+      "variable_rows": 8,
+      "variable_columns": 12,
+      "observed": 0.4994047619047619,
+      "null_mean": 0.34689955357142854,
+      "delta": 0.15250520833333336,
+      "null_sd": 0.05118698137792625,
+      "move_rates": [
+        0.5058064516129033,
+        0.5123225806451613,
+        0.514483870967742,
+        0.5094193548387097
+      ],
+      "chain_mean_range": 0.0014321428571416606
+    },
+    {
+      "label": "TC1",
+      "complete": 3,
+      "variable_rows": 2,
+      "variable_columns": 9,
+      "observed": 0.8035714285714286,
+      "null_mean": 0.6867410714285717,
+      "delta": 0.11683035714285694,
+      "null_sd": 0.07641770982149503,
+      "move_rates": [
+        0.26648387096774195,
+        0.2680967741935484,
+        0.2665806451612903,
+        0.26270967741935486
+      ],
+      "chain_mean_range": 0.006696428571429824
+    },
+    {
+      "label": "TH1",
+      "complete": 5,
+      "variable_rows": 3,
+      "variable_columns": 9,
+      "observed": 0.8154761904761906,
+      "null_mean": 0.6575535714285715,
+      "delta": 0.15792261904761906,
+      "null_sd": 0.04982414476011733,
+      "move_rates": [
+        0.2721290322580645,
+        0.26283870967741935,
+        0.2655806451612903,
+        0.2635806451612903
+      ],
+      "chain_mean_range": 0.004178571428571254
+    }
+  ]
+}
