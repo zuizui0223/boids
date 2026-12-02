@@ -1,0 +1,459 @@
+{
+  "run": 46832692369,
+  "job": 143293432131,
+  "status": "COMPLETED_EXPLORATORY",
+  "v7b_observed_replay": true,
+  "complete_rows": 108,
+  "variable_rows": 91,
+  "labels": 17,
+  "alignment": {
+    "summary": {
+      "n": 17,
+      "mean": 0.016139658725443033,
+      "interval": [
+        0.0006937923527997023,
+        0.03344410933565345
+      ],
+      "positive": 11,
+      "negative": 6,
+      "loo_min": 0.010348618877264704,
+      "loo_max": 0.019752554062449888
+    },
+    "gate": false,
+    "direction": "POSITIVE"
+  },
+  "conditional": {
+    "summary": {
+      "n": 7,
+      "mean": 0.005780493350054731,
+      "interval": [
+        -0.006124122160801898,
+        0.017724049706287874
+      ],
+      "positive": 4,
+      "negative": 3,
+      "loo_min": 0.001924307314925329,
+      "loo_max": 0.009855843064775787
+    },
+    "gate": false,
+    "direction": "POSITIVE"
+  },
+  "conditional_status_counts": {
+    "EVALUATED": 7,
+    "CONDITIONAL_DEGENERATE_STOP": 8,
+    "DP_STATE_CAP": 2
+  },
+  "rows": [
+    {
+      "label": "ABR",
+      "complete": 3,
+      "variable": 3,
+      "alignment": {
+        "observed": 0.2777777777777778,
+        "null_mean": 0.2986111111111111,
+        "delta": -0.020833333333333315,
+        "mc_mean": 0.2976638888888889,
+        "null_sd": 0.06209179776998443,
+        "lower_tail": 0.5873,
+        "upper_tail": 0.6124
+      },
+      "conditional": {
+        "status": "EVALUATED",
+        "feasible_count": "2",
+        "states": 12,
+        "transitions": 68,
+        "observed": 0.03135802469135803,
+        "null_mean": 0.05002962962962964,
+        "delta": -0.018671604938271608,
+        "null_sd": 0.018765197529398127,
+        "draws": 4000,
+        "raw_overlap_invariant": true,
+        "lower_tail": 0.5025,
+        "upper_tail": 1
+      }
+    },
+    {
+      "label": "BB",
+      "complete": 3,
+      "variable": 2,
+      "alignment": {
+        "observed": 0.4166666666666667,
+        "null_mean": 0.4583333333333333,
+        "delta": -0.04166666666666663,
+        "mc_mean": 0.4579750000000001,
+        "null_sd": 0.04166512580484226,
+        "lower_tail": 0.5043,
+        "upper_tail": 1
+      },
+      "conditional": {
+        "status": "CONDITIONAL_DEGENERATE_STOP",
+        "reason": "INVARIANT_H",
+        "feasible_count": "2",
+        "states": 4,
+        "transitions": 16,
+        "observed": 0,
+        "null_mean": 0,
+        "delta": 0,
+        "null_sd": 0,
+        "draws": 4000,
+        "raw_overlap_invariant": true,
+        "lower_tail": 1,
+        "upper_tail": 1
+      }
+    },
+    {
+      "label": "BG1",
+      "complete": 13,
+      "variable": 12,
+      "alignment": {
+        "observed": 0.18181818181818182,
+        "null_mean": 0.18013468013468018,
+        "delta": 0.001683501683501648,
+        "mc_mean": 0.1801924242424243,
+        "null_sd": 0.010884738168529797,
+        "lower_tail": 0.6787,
+        "upper_tail": 0.3584
+      },
+      "conditional": {
+        "status": "DP_STATE_CAP",
+        "states": 150001,
+        "transitions": 1799968
+      }
+    },
+    {
+      "label": "BG2",
+      "complete": 10,
+      "variable": 10,
+      "alignment": {
+        "observed": 0.274074074074074,
+        "null_mean": 0.28132716049382717,
+        "delta": -0.007253086419753141,
+        "mc_mean": 0.28121759259259255,
+        "null_sd": 0.014495706018329073,
+        "lower_tail": 0.4118,
+        "upper_tail": 0.6568
+      },
+      "conditional": {
+        "status": "DP_STATE_CAP",
+        "states": 150001,
+        "transitions": 1799969
+      }
+    },
+    {
+      "label": "DH1",
+      "complete": 8,
+      "variable": 7,
+      "alignment": {
+        "observed": 0.2817460317460318,
+        "null_mean": 0.24140211640211642,
+        "delta": 0.040343915343915376,
+        "mc_mean": 0.2415888888888889,
+        "null_sd": 0.0180449977155665,
+        "lower_tail": 0.9673,
+        "upper_tail": 0.0412
+      },
+      "conditional": {
+        "status": "EVALUATED",
+        "feasible_count": "16",
+        "states": 44,
+        "transitions": 252,
+        "observed": 0.1161735879368964,
+        "null_mean": 0.12438709079835844,
+        "delta": -0.008213502861462038,
+        "null_sd": 0.009367976763955985,
+        "draws": 4000,
+        "raw_overlap_invariant": true,
+        "lower_tail": 0.25,
+        "upper_tail": 1
+      }
+    },
+    {
+      "label": "DH2",
+      "complete": 6,
+      "variable": 5,
+      "alignment": {
+        "observed": 0.29166666666666663,
+        "null_mean": 0.24791666666666665,
+        "delta": 0.04374999999999998,
+        "mc_mean": 0.24792666666666668,
+        "null_sd": 0.018397800593186856,
+        "lower_tail": 0.9885,
+        "upper_tail": 0.034
+      },
+      "conditional": {
+        "status": "CONDITIONAL_DEGENERATE_STOP",
+        "reason": "ONE_FEASIBLE_CONFIGURATION",
+        "feasible_count": "1",
+        "states": 8,
+        "transitions": 22
+      }
+    },
+    {
+      "label": "DH3",
+      "complete": 5,
+      "variable": 4,
+      "alignment": {
+        "observed": 0.2638888888888889,
+        "null_mean": 0.1550925925925926,
+        "delta": 0.10879629629629631,
+        "mc_mean": 0.15500833333333333,
+        "null_sd": 0.03770470782652944,
+        "lower_tail": 0.998,
+        "upper_tail": 0.0072
+      },
+      "conditional": {
+        "status": "CONDITIONAL_DEGENERATE_STOP",
+        "reason": "ONE_FEASIBLE_CONFIGURATION",
+        "feasible_count": "1",
+        "states": 6,
+        "transitions": 9
+      }
+    },
+    {
+      "label": "IMOSN",
+      "complete": 5,
+      "variable": 3,
+      "alignment": {
+        "observed": 0.2222222222222222,
+        "null_mean": 0.1898148148148148,
+        "delta": 0.03240740740740741,
+        "mc_mean": 0.19005833333333333,
+        "null_sd": 0.037426549363015316,
+        "lower_tail": 0.8822,
+        "upper_tail": 0.3032
+      },
+      "conditional": {
+        "status": "CONDITIONAL_DEGENERATE_STOP",
+        "reason": "ONE_FEASIBLE_CONFIGURATION",
+        "feasible_count": "1",
+        "states": 4,
+        "transitions": 8
+      }
+    },
+    {
+      "label": "KI",
+      "complete": 3,
+      "variable": 2,
+      "alignment": {
+        "observed": 0.3333333333333333,
+        "null_mean": 0.3472222222222222,
+        "delta": -0.013888888888888895,
+        "mc_mean": 0.3466083333333334,
+        "null_sd": 0.07510749287595155,
+        "lower_tail": 0.5015,
+        "upper_tail": 0.6608
+      },
+      "conditional": {
+        "status": "CONDITIONAL_DEGENERATE_STOP",
+        "reason": "ONE_FEASIBLE_CONFIGURATION",
+        "feasible_count": "1",
+        "states": 3,
+        "transitions": 4
+      }
+    },
+    {
+      "label": "MI",
+      "complete": 10,
+      "variable": 9,
+      "alignment": {
+        "observed": 0.15046296296296294,
+        "null_mean": 0.13078703703703706,
+        "delta": 0.019675925925925875,
+        "mc_mean": 0.1307608796296296,
+        "null_sd": 0.010235270453841889,
+        "lower_tail": 0.9616,
+        "upper_tail": 0.0558
+      },
+      "conditional": {
+        "status": "EVALUATED",
+        "feasible_count": "11",
+        "states": 230,
+        "transitions": 2101,
+        "observed": 0.14632716049382719,
+        "null_mean": 0.14907269721472047,
+        "delta": -0.0027455367208932824,
+        "null_sd": 0.009112316957496262,
+        "draws": 4000,
+        "raw_overlap_invariant": true,
+        "lower_tail": 0.4605,
+        "upper_tail": 0.7165
+      }
+    },
+    {
+      "label": "NW4",
+      "complete": 4,
+      "variable": 3,
+      "alignment": {
+        "observed": 0.5833333333333334,
+        "null_mean": 0.5995370370370371,
+        "delta": -0.01620370370370372,
+        "mc_mean": 0.5992333333333333,
+        "null_sd": 0.024154822129313334,
+        "lower_tail": 0.5081,
+        "upper_tail": 0.9263
+      },
+      "conditional": {
+        "status": "CONDITIONAL_DEGENERATE_STOP",
+        "reason": "ONE_FEASIBLE_CONFIGURATION",
+        "feasible_count": "1",
+        "states": 5,
+        "transitions": 15
+      }
+    },
+    {
+      "label": "ON",
+      "complete": 6,
+      "variable": 5,
+      "alignment": {
+        "observed": 0.2,
+        "null_mean": 0.15625,
+        "delta": 0.04375000000000001,
+        "mc_mean": 0.15652833333333332,
+        "null_sd": 0.029837388504655997,
+        "lower_tail": 0.9186,
+        "upper_tail": 0.1091
+      },
+      "conditional": {
+        "status": "EVALUATED",
+        "feasible_count": "4",
+        "states": 17,
+        "transitions": 62,
+        "observed": 0.11506666666666669,
+        "null_mean": 0.08885291666666666,
+        "delta": 0.026213750000000036,
+        "null_sd": 0.026083007289628892,
+        "draws": 4000,
+        "raw_overlap_invariant": true,
+        "lower_tail": 1,
+        "upper_tail": 0.4975
+      }
+    },
+    {
+      "label": "PH",
+      "complete": 8,
+      "variable": 7,
+      "alignment": {
+        "observed": 0.1468253968253968,
+        "null_mean": 0.12996031746031744,
+        "delta": 0.01686507936507936,
+        "mc_mean": 0.12996547619047621,
+        "null_sd": 0.013718597934766968,
+        "lower_tail": 0.9012,
+        "upper_tail": 0.1414
+      },
+      "conditional": {
+        "status": "EVALUATED",
+        "feasible_count": "4",
+        "states": 54,
+        "transitions": 425,
+        "observed": 0.14447475588875008,
+        "null_mean": 0.14092042765745755,
+        "delta": 0.003554328231292536,
+        "null_sd": 0.016384125679200584,
+        "draws": 4000,
+        "raw_overlap_invariant": true,
+        "lower_tail": 0.754,
+        "upper_tail": 0.50125
+      }
+    },
+    {
+      "label": "PSE",
+      "complete": 7,
+      "variable": 6,
+      "alignment": {
+        "observed": 0.19444444444444445,
+        "null_mean": 0.20000000000000004,
+        "delta": -0.005555555555555591,
+        "mc_mean": 0.2000166666666667,
+        "null_sd": 0.024979121528702315,
+        "lower_tail": 0.5592,
+        "upper_tail": 0.5359
+      },
+      "conditional": {
+        "status": "EVALUATED",
+        "feasible_count": "38",
+        "states": 283,
+        "transitions": 3324,
+        "observed": 0.15416981607457794,
+        "null_mean": 0.1427614058956916,
+        "delta": 0.01140841017888633,
+        "null_sd": 0.020529857339361805,
+        "draws": 4000,
+        "raw_overlap_invariant": true,
+        "lower_tail": 0.7555,
+        "upper_tail": 0.2995
+      }
+    },
+    {
+      "label": "PSW",
+      "complete": 9,
+      "variable": 8,
+      "alignment": {
+        "observed": 0.15773809523809526,
+        "null_mean": 0.15699404761904762,
+        "delta": 0.0007440476190476442,
+        "mc_mean": 0.15687142857142858,
+        "null_sd": 0.01230085215417293,
+        "lower_tail": 0.6473,
+        "upper_tail": 0.4492
+      },
+      "conditional": {
+        "status": "EVALUATED",
+        "feasible_count": "13",
+        "states": 847,
+        "transitions": 10128,
+        "observed": 0.15889429751492434,
+        "null_mean": 0.1299766879540932,
+        "delta": 0.028917609560831142,
+        "null_sd": 0.029018860793555725,
+        "draws": 4000,
+        "raw_overlap_invariant": true,
+        "lower_tail": 0.844,
+        "upper_tail": 0.30675
+      }
+    },
+    {
+      "label": "TC1",
+      "complete": 3,
+      "variable": 2,
+      "alignment": {
+        "observed": 0.25,
+        "null_mean": 0.19444444444444445,
+        "delta": 0.05555555555555555,
+        "mc_mean": 0.1949,
+        "null_sd": 0.12451613460824174,
+        "lower_tail": 0.6641,
+        "upper_tail": 0.5021
+      },
+      "conditional": {
+        "status": "CONDITIONAL_DEGENERATE_STOP",
+        "reason": "ONE_FEASIBLE_CONFIGURATION",
+        "feasible_count": "1",
+        "states": 3,
+        "transitions": 4
+      }
+    },
+    {
+      "label": "TH1",
+      "complete": 5,
+      "variable": 3,
+      "alignment": {
+        "observed": 0.38888888888888884,
+        "null_mean": 0.3726851851851852,
+        "delta": 0.016203703703703665,
+        "mc_mean": 0.3730638888888888,
+        "null_sd": 0.060087011946257,
+        "lower_tail": 0.7549,
+        "upper_tail": 0.3878
+      },
+      "conditional": {
+        "status": "CONDITIONAL_DEGENERATE_STOP",
+        "reason": "ONE_FEASIBLE_CONFIGURATION",
+        "feasible_count": "1",
+        "states": 4,
+        "transitions": 9
+      }
+    }
+  ],
+  "claim_limit": "Annual catalogue window alignment, exact conditional pair heterogeneity; no within-month activity, species identities, direct competition, or endogenous clocks."
+}
