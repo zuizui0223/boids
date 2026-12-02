@@ -1,0 +1,28 @@
+name: Original fish chorus solar-relative phase v5
+on:
+  push:
+    branches: [research/chorus-rhythm-horizon-v1-20261201]
+    paths: ['.github/workflows/chorus-solar-phase-v5.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  original-acoustic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install xlrd==2.0.2 astral==3.2 numpy==2.1.3 scikit-learn==1.5.2 scipy==1.14.1
+      - run: python validation_chorus_rhythm_v1/solar_phase_v5.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original-chorus-solar-phase-v5
+          path: chorus_solar_phase_v5.json
+          if-no-files-found: warn
