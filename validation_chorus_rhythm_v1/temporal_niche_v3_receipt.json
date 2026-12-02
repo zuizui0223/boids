@@ -1,0 +1,966 @@
+{
+  "run": 46789560778,
+  "job": 143148226560,
+  "status": "COMPLETED_EXPLORATORY",
+  "source_anchors": 133832,
+  "v2_admissions_replayed": true,
+  "pairs": {
+    "Bocaccio vs Midshipman": {
+      "v2_sites": 4,
+      "v2_siteyears": 6,
+      "sites": 4,
+      "siteyears": 6,
+      "months": 16,
+      "status": "STOP_MATCHED_SITE_SUPPORT",
+      "sign_p": 1,
+      "primary_gate": false,
+      "site_summary": [
+        {
+          "site": "CI01",
+          "years": 2,
+          "months": 6,
+          "train_overlap": 0.5424522079322032,
+          "test_overlap": 0.4587388896948967,
+          "A_assignment": 0.6855746325498335,
+          "B_assignment": 0.961818011864661,
+          "assignment": 0.8236963222072473,
+          "A_train_R": 0.6314686759826278,
+          "B_train_R": 0.7098908544377569,
+          "A_test_R": 0.5213333216107352,
+          "B_test_R": 0.7075775725244704
+        },
+        {
+          "site": "CI03",
+          "years": 1,
+          "months": 3,
+          "train_overlap": 0.29291946599882895,
+          "test_overlap": 0.36426297341681907,
+          "A_assignment": 1.6045488802904224,
+          "B_assignment": 1.52257006134116,
+          "assignment": 1.5635594708157912,
+          "A_train_R": 0.8169211890055141,
+          "B_train_R": 0.707866543961916,
+          "A_test_R": 0.7044206204796342,
+          "B_test_R": 0.672258293120465
+        },
+        {
+          "site": "MB01",
+          "years": 2,
+          "months": 5,
+          "train_overlap": 0.7820955024467104,
+          "test_overlap": 0.7711198880178977,
+          "A_assignment": 0.08744915030381861,
+          "B_assignment": 0.16205436584809346,
+          "assignment": 0.12475175807595604,
+          "A_train_R": 0.6930064664709691,
+          "B_train_R": 0.7129827764787198,
+          "A_test_R": 0.6866195579632319,
+          "B_test_R": 0.7030436982559186
+        },
+        {
+          "site": "MB02",
+          "years": 1,
+          "months": 2,
+          "train_overlap": 0.7045694133887459,
+          "test_overlap": 0.6311005354650892,
+          "A_assignment": 0.584071810434964,
+          "B_assignment": 0.19234032696538228,
+          "assignment": 0.38820606870017316,
+          "A_train_R": 0.6450646121258725,
+          "B_train_R": 0.7078785133966281,
+          "A_test_R": 0.6584468396743245,
+          "B_test_R": 0.7492178350403105
+        }
+      ],
+      "metrics": {
+        "train_overlap": {
+          "mean": 0.5805091474416222,
+          "interval": [
+            0.3958319528463082,
+            0.7433324579177282
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "test_overlap": {
+          "mean": 0.5563055716486757,
+          "interval": [
+            0.4115009315558579,
+            0.7011102117414933
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "A_assignment": {
+          "mean": 0.7404111183947597,
+          "interval": [
+            0.23698052086532234,
+            1.3494296128265577
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "B_assignment": {
+          "mean": 0.7096956915048243,
+          "interval": [
+            0.17719734640673787,
+            1.2421940366029105
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "assignment": {
+          "mean": 0.7250534049497919,
+          "interval": [
+            0.2564789133880646,
+            1.2697211202868868
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "A_train_R": {
+          "mean": 0.6966152358962459,
+          "interval": [
+            0.6382666440542502,
+            0.7739570447856037
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "B_train_R": {
+          "mean": 0.7096546720687551,
+          "interval": [
+            0.707872528679272,
+            0.7117067107081969
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "A_test_R": {
+          "mean": 0.6427050849319814,
+          "interval": [
+            0.5626548806988594,
+            0.695520089221433
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "B_test_R": {
+          "mean": 0.7080243497352912,
+          "interval": [
+            0.6810881129714663,
+            0.7376743008442125
+          ],
+          "positive": 4,
+          "n": 4
+        }
+      },
+      "holm_sign_p": 1
+    },
+    "Bocaccio vs White Seabass": {
+      "v2_sites": 7,
+      "v2_siteyears": 11,
+      "sites": 6,
+      "siteyears": 9,
+      "months": 13,
+      "status": "EVALUATED_EXPLORATORY",
+      "sign_p": 0.21875,
+      "primary_gate": true,
+      "site_summary": [
+        {
+          "site": "CI01",
+          "years": 2,
+          "months": 3,
+          "train_overlap": 0.33980575004187086,
+          "test_overlap": 0.35860142920961424,
+          "A_assignment": 0.8127167257114783,
+          "B_assignment": 1.4081637258415465,
+          "assignment": 1.1104402257765122,
+          "A_train_R": 0.7418667766263813,
+          "B_train_R": 0.46521157033342747,
+          "A_test_R": 0.6117396268214859,
+          "B_test_R": 0.47855449814018525
+        },
+        {
+          "site": "CI02",
+          "years": 1,
+          "months": 1,
+          "train_overlap": 0.5027882112615729,
+          "test_overlap": 0.5816105370249701,
+          "A_assignment": 0.009041618684906716,
+          "B_assignment": -0.09137559148053587,
+          "assignment": -0.041166986397814576,
+          "A_train_R": 0.39203691871311414,
+          "B_train_R": 0.6622900670492774,
+          "A_test_R": 0.6392631301455742,
+          "B_test_R": 0.3742356834296531
+        },
+        {
+          "site": "CI04",
+          "years": 2,
+          "months": 3,
+          "train_overlap": 0.3279906032687441,
+          "test_overlap": 0.48616117787748114,
+          "A_assignment": 0.7006175427591212,
+          "B_assignment": 1.3605407576707866,
+          "assignment": 1.030579150214954,
+          "A_train_R": 0.5766932801940894,
+          "B_train_R": 0.5898909673302593,
+          "A_test_R": 0.4706885084061736,
+          "B_test_R": 0.4803951190567199
+        },
+        {
+          "site": "CI05",
+          "years": 1,
+          "months": 1,
+          "train_overlap": 0.6268080611084024,
+          "test_overlap": 0.7067078593773864,
+          "A_assignment": 0.3683142116789173,
+          "B_assignment": 0.15405333490007544,
+          "assignment": 0.2611837732894964,
+          "A_train_R": 0.6408781907559794,
+          "B_train_R": 0.5166650487230972,
+          "A_test_R": 0.691948764895563,
+          "B_test_R": 0.6699157977332847
+        },
+        {
+          "site": "MB01",
+          "years": 2,
+          "months": 3,
+          "train_overlap": 0.6893602013716545,
+          "test_overlap": 0.6983668520089269,
+          "A_assignment": 0.3790013792760485,
+          "B_assignment": 0.5414907252804413,
+          "assignment": 0.4602460522782449,
+          "A_train_R": 0.6695190365293777,
+          "B_train_R": 0.5546819936443212,
+          "A_test_R": 0.6421243618519359,
+          "B_test_R": 0.5096879683472894
+        },
+        {
+          "site": "MB02",
+          "years": 1,
+          "months": 2,
+          "train_overlap": 0.7298438858228811,
+          "test_overlap": 0.6900862849957129,
+          "A_assignment": 0.2691247256964351,
+          "B_assignment": 0.15585753310818595,
+          "assignment": 0.21249112940231052,
+          "A_train_R": 0.6450646121258725,
+          "B_train_R": 0.6469365907296138,
+          "A_test_R": 0.6584468396743245,
+          "B_test_R": 0.7017994768760376
+        }
+      ],
+      "metrics": {
+        "train_overlap": {
+          "mean": 0.5360994521458543,
+          "interval": [
+            0.4088956387030131,
+            0.6580841312400285
+          ],
+          "positive": 6,
+          "n": 6
+        },
+        "test_overlap": {
+          "mean": 0.5869223567490153,
+          "interval": [
+            0.4754577147040218,
+            0.6803077074655516
+          ],
+          "positive": 6,
+          "n": 6
+        },
+        "A_assignment": {
+          "mean": 0.42313603396781785,
+          "interval": [
+            0.21549351868675304,
+            0.6311489708110066
+          ],
+          "positive": 6,
+          "n": 6
+        },
+        "B_assignment": {
+          "mean": 0.5881217475534166,
+          "interval": [
+            0.1371172908712844,
+            1.0470633655973423
+          ],
+          "positive": 5,
+          "n": 6
+        },
+        "assignment": {
+          "mean": 0.5056288907606173,
+          "interval": [
+            0.17833021741682065,
+            0.8472216088520387
+          ],
+          "positive": 5,
+          "n": 6
+        },
+        "A_train_R": {
+          "mean": 0.6110098024908024,
+          "interval": [
+            0.5118940155256504,
+            0.6854484728930984
+          ],
+          "positive": 6,
+          "n": 6
+        },
+        "B_train_R": {
+          "mean": 0.572612706301666,
+          "interval": [
+            0.518054366514605,
+            0.6271710460887271
+          ],
+          "positive": 6,
+          "n": 6
+        },
+        "A_test_R": {
+          "mean": 0.6190352052991762,
+          "interval": [
+            0.5554526912269342,
+            0.6642159818880122
+          ],
+          "positive": 6,
+          "n": 6
+        },
+        "B_test_R": {
+          "mean": 0.5357647572638616,
+          "interval": [
+            0.44927724175728095,
+            0.6271344143188706
+          ],
+          "positive": 6,
+          "n": 6
+        }
+      },
+      "holm_sign_p": 1
+    },
+    "Bocaccio vs UF310": {
+      "v2_sites": 2,
+      "v2_siteyears": 3,
+      "sites": 0,
+      "siteyears": 0,
+      "months": 0,
+      "status": "STOP_MATCHED_SITE_SUPPORT",
+      "sign_p": 1,
+      "primary_gate": false,
+      "holm_sign_p": 1
+    },
+    "Bocaccio vs UF440": {
+      "v2_sites": 6,
+      "v2_siteyears": 9,
+      "sites": 4,
+      "siteyears": 5,
+      "months": 12,
+      "status": "STOP_MATCHED_SITE_SUPPORT",
+      "sign_p": 1,
+      "primary_gate": false,
+      "site_summary": [
+        {
+          "site": "CI01",
+          "years": 2,
+          "months": 6,
+          "train_overlap": 0.868352193016084,
+          "test_overlap": 0.7656617396562388,
+          "A_assignment": 0.04993735657925652,
+          "B_assignment": 0.02029415063206569,
+          "assignment": 0.035115753605661104,
+          "A_train_R": 0.6314686759826278,
+          "B_train_R": 0.6473799483340396,
+          "A_test_R": 0.5213333216107352,
+          "B_test_R": 0.5363502457156517
+        },
+        {
+          "site": "CI05",
+          "years": 1,
+          "months": 2,
+          "train_overlap": 0.6065051652565798,
+          "test_overlap": 0.5522607494485487,
+          "A_assignment": 0.6057949824248392,
+          "B_assignment": 0.4589017683378285,
+          "assignment": 0.5323483753813338,
+          "A_train_R": 0.6327012675928174,
+          "B_train_R": 0.5993953720309443,
+          "A_test_R": 0.7478866545381659,
+          "B_test_R": 0.6191747018366984
+        },
+        {
+          "site": "MB01",
+          "years": 1,
+          "months": 2,
+          "train_overlap": 0.5509645390598301,
+          "test_overlap": 0.366316152123818,
+          "A_assignment": 0.6419751645427758,
+          "B_assignment": 0.7794844921590757,
+          "assignment": 0.7107298283509257,
+          "A_train_R": 0.6890284045295971,
+          "B_train_R": 0.6459069228337688,
+          "A_test_R": 0.6799843043878173,
+          "B_test_R": 0.7077046366939155
+        },
+        {
+          "site": "MB02",
+          "years": 1,
+          "months": 2,
+          "train_overlap": 0.8498219324189562,
+          "test_overlap": 0.7747186193409306,
+          "A_assignment": 0.15265250725418622,
+          "B_assignment": 0.014807750812354525,
+          "assignment": 0.08373012903327037,
+          "A_train_R": 0.6450646121258725,
+          "B_train_R": 0.6601273461678016,
+          "A_test_R": 0.6584468396743245,
+          "B_test_R": 0.6580786874893632
+        }
+      ],
+      "metrics": {
+        "train_overlap": {
+          "mean": 0.7189109574378626,
+          "interval": [
+            0.578734852158205,
+            0.8590870627175201
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "test_overlap": {
+          "mean": 0.6147393151423841,
+          "interval": [
+            0.4592884507861834,
+            0.7701901794985848
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "A_assignment": {
+          "mean": 0.3625900027002644,
+          "interval": [
+            0.10129493191672137,
+            0.6238850734838075
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "B_assignment": {
+          "mean": 0.3183720404853311,
+          "interval": [
+            0.017550950722210107,
+            0.6191931302484521
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "assignment": {
+          "mean": 0.34048102159279775,
+          "interval": [
+            0.05942294131946574,
+            0.6215391018661298
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "A_train_R": {
+          "mean": 0.6495657400577287,
+          "interval": [
+            0.6320849717877226,
+            0.6749466202954022
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "B_train_R": {
+          "mean": 0.6382023973416385,
+          "interval": [
+            0.611391516106718,
+            0.6565722403342934
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "A_test_R": {
+          "mean": 0.6519127800527608,
+          "interval": [
+            0.5609960673050057,
+            0.7255267008222057
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "B_test_R": {
+          "mean": 0.6303270679339072,
+          "interval": [
+            0.5667823561590796,
+            0.6855721529796112
+          ],
+          "positive": 4,
+          "n": 4
+        }
+      },
+      "holm_sign_p": 1
+    },
+    "Midshipman vs White Seabass": {
+      "v2_sites": 4,
+      "v2_siteyears": 6,
+      "sites": 4,
+      "siteyears": 5,
+      "months": 15,
+      "status": "STOP_MATCHED_SITE_SUPPORT",
+      "sign_p": 1,
+      "primary_gate": false,
+      "site_summary": [
+        {
+          "site": "CI01",
+          "years": 2,
+          "months": 7,
+          "train_overlap": 0.3901256140025532,
+          "test_overlap": 0.3408276609495676,
+          "A_assignment": 1.032941889392878,
+          "B_assignment": 2.0280023706338994,
+          "assignment": 1.5304721300133886,
+          "A_train_R": 0.7208328158052584,
+          "B_train_R": 0.3547140535504494,
+          "A_test_R": 0.7223219994016243,
+          "B_test_R": 0.4015362090822314
+        },
+        {
+          "site": "CI03",
+          "years": 1,
+          "months": 3,
+          "train_overlap": 0.4931021546155132,
+          "test_overlap": 0.5077672817809674,
+          "A_assignment": 0.8553331658401192,
+          "B_assignment": 1.0535809881059213,
+          "assignment": 0.9544570769730202,
+          "A_train_R": 0.7565566957814434,
+          "B_train_R": 0.5382855459269282,
+          "A_test_R": 0.7559347941948594,
+          "B_test_R": 0.4306946722586813
+        },
+        {
+          "site": "MB01",
+          "years": 1,
+          "months": 2,
+          "train_overlap": 0.7892516381109391,
+          "test_overlap": 0.7263740538137585,
+          "A_assignment": 0.19678719384969146,
+          "B_assignment": 0.40486631350765645,
+          "assignment": 0.30082675367867395,
+          "A_train_R": 0.7009192952660512,
+          "B_train_R": 0.5657824688400406,
+          "A_test_R": 0.7178159710053462,
+          "B_test_R": 0.5225210771193012
+        },
+        {
+          "site": "MB02",
+          "years": 1,
+          "months": 3,
+          "train_overlap": 0.7907262698891587,
+          "test_overlap": 0.8371825114876256,
+          "A_assignment": 0.11633076743422821,
+          "B_assignment": 0.15128989425087255,
+          "assignment": 0.13381033084255037,
+          "A_train_R": 0.7094828213502482,
+          "B_train_R": 0.6338829378602059,
+          "A_test_R": 0.7217453915866073,
+          "B_test_R": 0.6656295385176073
+        }
+      ],
+      "metrics": {
+        "train_overlap": {
+          "mean": 0.6158014191545411,
+          "interval": [
+            0.44161388430903314,
+            0.789988954000049
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "test_overlap": {
+          "mean": 0.6030378770079797,
+          "interval": [
+            0.4242974713652675,
+            0.781778282650692
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "A_assignment": {
+          "mean": 0.5503482541292292,
+          "interval": [
+            0.15655898064195983,
+            0.9441375276164985
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "B_assignment": {
+          "mean": 0.9094348916245875,
+          "interval": [
+            0.2780781038792645,
+            1.6222183563523387
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "assignment": {
+          "mean": 0.7298915728769082,
+          "interval": [
+            0.21731854226061215,
+            1.2424646034932045
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "A_train_R": {
+          "mean": 0.7219479070507503,
+          "interval": [
+            0.7052010583081497,
+            0.7447882271736446
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "B_train_R": {
+          "mean": 0.523166251544406,
+          "interval": [
+            0.4074811573728472,
+            0.6099835898768865
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "A_test_R": {
+          "mean": 0.7294545390471093,
+          "interval": [
+            0.7189424781044158,
+            0.7473874435427964
+          ],
+          "positive": 4,
+          "n": 4
+        },
+        "B_test_R": {
+          "mean": 0.5050953742444553,
+          "interval": [
+            0.41611544067045636,
+            0.6068958219528758
+          ],
+          "positive": 4,
+          "n": 4
+        }
+      },
+      "holm_sign_p": 1
+    },
+    "Midshipman vs UF310": {
+      "v2_sites": 2,
+      "v2_siteyears": 3,
+      "sites": 0,
+      "siteyears": 0,
+      "months": 0,
+      "status": "STOP_MATCHED_SITE_SUPPORT",
+      "sign_p": 1,
+      "primary_gate": false,
+      "holm_sign_p": 1
+    },
+    "Midshipman vs UF440": {
+      "v2_sites": 4,
+      "v2_siteyears": 6,
+      "sites": 3,
+      "siteyears": 4,
+      "months": 11,
+      "status": "STOP_MATCHED_SITE_SUPPORT",
+      "sign_p": 1,
+      "primary_gate": false,
+      "site_summary": [
+        {
+          "site": "CI01",
+          "years": 2,
+          "months": 6,
+          "train_overlap": 0.6164856030127446,
+          "test_overlap": 0.5990857637963023,
+          "A_assignment": 0.624164859354565,
+          "B_assignment": 0.4227546594873356,
+          "assignment": 0.5234597594209502,
+          "A_train_R": 0.7098908544377569,
+          "B_train_R": 0.6473799483340396,
+          "A_test_R": 0.7075775725244704,
+          "B_test_R": 0.5363502457156517
+        },
+        {
+          "site": "MB01",
+          "years": 1,
+          "months": 2,
+          "train_overlap": 0.504754923867083,
+          "test_overlap": 0.37970222756829697,
+          "A_assignment": 0.7059635520091412,
+          "B_assignment": 1.1204089135255035,
+          "assignment": 0.9131862327673225,
+          "A_train_R": 0.7027580617449328,
+          "B_train_R": 0.6459069228337688,
+          "A_test_R": 0.6970990723986094,
+          "B_test_R": 0.7077046366939155
+        },
+        {
+          "site": "MB02",
+          "years": 1,
+          "months": 3,
+          "train_overlap": 0.7514753743100414,
+          "test_overlap": 0.688511887599244,
+          "A_assignment": 0.1127173689983545,
+          "B_assignment": 0.3656398898678274,
+          "assignment": 0.23917862943309096,
+          "A_train_R": 0.7094828213502482,
+          "B_train_R": 0.6458320044414488,
+          "A_test_R": 0.7217453915866073,
+          "B_test_R": 0.6453882822075787
+        }
+      ],
+      "metrics": {
+        "train_overlap": {
+          "mean": 0.6242386337299562,
+          "interval": [
+            0.504754923867083,
+            0.7514753743100414
+          ],
+          "positive": 3,
+          "n": 3
+        },
+        "test_overlap": {
+          "mean": 0.5557666263212812,
+          "interval": [
+            0.3797022275682969,
+            0.688511887599244
+          ],
+          "positive": 3,
+          "n": 3
+        },
+        "A_assignment": {
+          "mean": 0.48094859345402025,
+          "interval": [
+            0.1127173689983545,
+            0.7059635520091412
+          ],
+          "positive": 3,
+          "n": 3
+        },
+        "B_assignment": {
+          "mean": 0.6362678209602223,
+          "interval": [
+            0.3656398898678274,
+            1.1204089135255035
+          ],
+          "positive": 3,
+          "n": 3
+        },
+        "assignment": {
+          "mean": 0.5586082072071212,
+          "interval": [
+            0.23917862943309096,
+            0.9131862327673225
+          ],
+          "positive": 3,
+          "n": 3
+        },
+        "A_train_R": {
+          "mean": 0.7073772458443126,
+          "interval": [
+            0.7027580617449328,
+            0.709890854437757
+          ],
+          "positive": 3,
+          "n": 3
+        },
+        "B_train_R": {
+          "mean": 0.6463729585364191,
+          "interval": [
+            0.6458320044414488,
+            0.6473799483340396
+          ],
+          "positive": 3,
+          "n": 3
+        },
+        "A_test_R": {
+          "mean": 0.708807345503229,
+          "interval": [
+            0.6970990723986094,
+            0.7217453915866073
+          ],
+          "positive": 3,
+          "n": 3
+        },
+        "B_test_R": {
+          "mean": 0.6298143882057153,
+          "interval": [
+            0.5363502457156517,
+            0.7077046366939155
+          ],
+          "positive": 3,
+          "n": 3
+        }
+      },
+      "holm_sign_p": 1
+    },
+    "White Seabass vs UF310": {
+      "v2_sites": 2,
+      "v2_siteyears": 3,
+      "sites": 0,
+      "siteyears": 0,
+      "months": 0,
+      "status": "STOP_MATCHED_SITE_SUPPORT",
+      "sign_p": 1,
+      "primary_gate": false,
+      "holm_sign_p": 1
+    },
+    "White Seabass vs UF440": {
+      "v2_sites": 5,
+      "v2_siteyears": 8,
+      "sites": 3,
+      "siteyears": 4,
+      "months": 8,
+      "status": "STOP_MATCHED_SITE_SUPPORT",
+      "sign_p": 1,
+      "primary_gate": false,
+      "site_summary": [
+        {
+          "site": "CI01",
+          "years": 2,
+          "months": 3,
+          "train_overlap": 0.39268582154501724,
+          "test_overlap": 0.34217627702823944,
+          "A_assignment": 1.4398945719532446,
+          "B_assignment": 0.6765598926800883,
+          "assignment": 1.0582272323166664,
+          "A_train_R": 0.46521157033342747,
+          "B_train_R": 0.7258773345878432,
+          "A_test_R": 0.47855449814018525,
+          "B_test_R": 0.5898530676076394
+        },
+        {
+          "site": "CI05",
+          "years": 1,
+          "months": 2,
+          "train_overlap": 0.7312764887857588,
+          "test_overlap": 0.7078278098615989,
+          "A_assignment": 0.13508736414855282,
+          "B_assignment": 0.2099584041331506,
+          "assignment": 0.1725228841408517,
+          "A_train_R": 0.6364008399400369,
+          "B_train_R": 0.6461232195322546,
+          "A_test_R": 0.7132474371887133,
+          "B_test_R": 0.6770031458731887
+        },
+        {
+          "site": "MB02",
+          "years": 1,
+          "months": 3,
+          "train_overlap": 0.7571588162853056,
+          "test_overlap": 0.6919841513741071,
+          "A_assignment": 0.17734041595332753,
+          "B_assignment": 0.162760801223398,
+          "assignment": 0.17005060858836277,
+          "A_train_R": 0.6338829378602059,
+          "B_train_R": 0.6458320044414488,
+          "A_test_R": 0.6656295385176073,
+          "B_test_R": 0.6453882822075787
+        }
+      ],
+      "metrics": {
+        "train_overlap": {
+          "mean": 0.6270403755386939,
+          "interval": [
+            0.39268582154501724,
+            0.7571588162853056
+          ],
+          "positive": 3,
+          "n": 3
+        },
+        "test_overlap": {
+          "mean": 0.5806627460879819,
+          "interval": [
+            0.34217627702823944,
+            0.7078278098615988
+          ],
+          "positive": 3,
+          "n": 3
+        },
+        "A_assignment": {
+          "mean": 0.5841074506850417,
+          "interval": [
+            0.13508736414855282,
+            1.4398945719532446
+          ],
+          "positive": 3,
+          "n": 3
+        },
+        "B_assignment": {
+          "mean": 0.3497596993455456,
+          "interval": [
+            0.162760801223398,
+            0.6765598926800883
+          ],
+          "positive": 3,
+          "n": 3
+        },
+        "assignment": {
+          "mean": 0.46693357501529364,
+          "interval": [
+            0.17005060858836277,
+            1.0582272323166664
+          ],
+          "positive": 3,
+          "n": 3
+        },
+        "A_train_R": {
+          "mean": 0.5784984493778901,
+          "interval": [
+            0.46521157033342747,
+            0.6364008399400369
+          ],
+          "positive": 3,
+          "n": 3
+        },
+        "B_train_R": {
+          "mean": 0.6726108528538489,
+          "interval": [
+            0.6458320044414488,
+            0.7258773345878432
+          ],
+          "positive": 3,
+          "n": 3
+        },
+        "A_test_R": {
+          "mean": 0.619143824615502,
+          "interval": [
+            0.47855449814018525,
+            0.7132474371887133
+          ],
+          "positive": 3,
+          "n": 3
+        },
+        "B_test_R": {
+          "mean": 0.6374148318961356,
+          "interval": [
+            0.5898530676076394,
+            0.6770031458731887
+          ],
+          "positive": 3,
+          "n": 3
+        }
+      },
+      "holm_sign_p": 1
+    },
+    "UF310 vs UF440": {
+      "v2_sites": 2,
+      "v2_siteyears": 3,
+      "sites": 0,
+      "siteyears": 0,
+      "months": 0,
+      "status": "STOP_MATCHED_SITE_SUPPORT",
+      "sign_p": 1,
+      "primary_gate": false,
+      "holm_sign_p": 1
+    }
+  },
+  "claim_limit": "Observed annotation profiles, not detectability-corrected activity or causal competition; exploratory same original study."
+}
