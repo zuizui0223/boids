@@ -1,0 +1,48 @@
+{
+  "run": 46820451509,
+  "job": 143252561745,
+  "status": "COMPLETED_PARTIAL_CALENDAR_SENSITIVITY",
+  "source_rows": 301,
+  "source_labels": 80,
+  "monthly_codes": {
+    "0": 1023,
+    "1": 1537,
+    "2": 100,
+    "3": 952
+  },
+  "excluded_rows": {
+    "COMPLETE_CALENDAR": 131,
+    "LT6_VALID_MONTHS": 93
+  },
+  "mask_groups": 28,
+  "eligible_partial_rows": 77,
+  "admitted_rows": 28,
+  "admitted_strata": 5,
+  "admitted_labels": 5,
+  "label_deltas": {
+    "BR": 0.1080625,
+    "BRO": 0.18356000000000006,
+    "GABI": 0.2491220238095238,
+    "LIO": 0.050041666666666665,
+    "MO": 0.1591162698412698
+  },
+  "summary": {
+    "n": 5,
+    "mean": 0.14998049206349207,
+    "interval": [
+      0.08834950000000001,
+      0.20779771428571428
+    ],
+    "positive": 5,
+    "negative": 0,
+    "loo_min": 0.12519510912698412
+  },
+  "gate": false,
+  "claim_limit": "Partial observed-month coherence only, not missing-month absence or unbiased annual activity; same original catalogue.",
+  "stop_counts": {
+    "MASK_SUPPORT_STOP": 18,
+    "NO_NONTRIVIAL_SWITCH": 2,
+    "VARIABLE_MARGIN_STOP": 2,
+    "NULL_DIAGNOSTIC_STOP": 1
+  }
+}
