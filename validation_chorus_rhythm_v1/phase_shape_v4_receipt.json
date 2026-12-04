@@ -1,0 +1,1780 @@
+{
+  "run": 46811857278,
+  "job": 143223799255,
+  "status": "COMPLETED_EXPLORATORY",
+  "source_anchors": 133832,
+  "v3_exact_site_replay": true,
+  "claim_limit": "Annotation-relative profiles, no causal niche partition or endogenous oscillator inference; same coastline and original study.",
+  "pairs": {
+    "Bocaccio vs Midshipman": {
+      "local": {
+        "sites": 4,
+        "siteyears": 6,
+        "months": 16,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "holm_sign_p": 1,
+        "metrics": {
+          "C": {
+            "mean": 2.576956020248565,
+            "interval": [
+              2.5644479972234056,
+              2.5912329545260437
+            ],
+            "positive": 4,
+            "n": 4
+          },
+          "P": {
+            "mean": 2.5684187070576767,
+            "interval": [
+              2.553553825339283,
+              2.580394787355888
+            ],
+            "positive": 4,
+            "n": 4
+          },
+          "S": {
+            "mean": 2.4640237847642927,
+            "interval": [
+              2.4122413548129953,
+              2.515927858662998
+            ],
+            "positive": 4,
+            "n": 4
+          },
+          "phase_gain": {
+            "mean": 0.008537313190888341,
+            "interval": [
+              -0.010762637189170653,
+              0.027791456963036122
+            ],
+            "positive": 2,
+            "n": 4
+          },
+          "shape_gain": {
+            "mean": 0.10439492229338439,
+            "interval": [
+              0.040636412043875664,
+              0.1681534325428931
+            ],
+            "positive": 4,
+            "n": 4
+          },
+          "full_gain": {
+            "mean": 0.11293223548427274,
+            "interval": [
+              0.050021234524231725,
+              0.18193678884431952
+            ],
+            "positive": 4,
+            "n": 4
+          },
+          "test_overlap": {
+            "mean": 0.5563055716486757,
+            "interval": [
+              0.4115009315558579,
+              0.7011102117414933
+            ],
+            "positive": 4,
+            "n": 4
+          },
+          "shift_abs": {
+            "mean": 0.9895833333333334,
+            "interval": [
+              0.25,
+              1.90625
+            ],
+            "positive": 3,
+            "n": 4
+          }
+        }
+      },
+      "transfer": {
+        "sites": 2,
+        "siteyears": 2,
+        "months": 2,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "holm_sign_p": 1,
+        "metrics": {
+          "C": {
+            "mean": 2.6646779898078723,
+            "interval": [
+              2.589456387437771,
+              2.739899592177974
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "P": {
+            "mean": 2.6352249857592795,
+            "interval": [
+              2.563747400143513,
+              2.7067025713750463
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "S": {
+            "mean": 2.5515380832851156,
+            "interval": [
+              2.443845239568211,
+              2.65923092700202
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "phase_gain": {
+            "mean": 0.029453004048592746,
+            "interval": [
+              0.025708987294257746,
+              0.033197020802927746
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "shape_gain": {
+            "mean": 0.08368690247416422,
+            "interval": [
+              0.04747164437302631,
+              0.11990216057530212
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "full_gain": {
+            "mean": 0.11313990652275696,
+            "interval": [
+              0.08066866517595406,
+              0.14561114786955986
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "test_overlap": {
+            "mean": 0.4412634678863802,
+            "interval": [
+              0.41188434337490876,
+              0.47064259239785167
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "shift_abs": {
+            "mean": 1,
+            "interval": [
+              1,
+              1
+            ],
+            "positive": 2,
+            "n": 2
+          }
+        }
+      },
+      "local_on_transfer_support": {
+        "sites": 2,
+        "siteyears": 2,
+        "months": 2,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "metrics": {
+          "C": {
+            "mean": 2.623327925951034,
+            "interval": [
+              2.582394931312647,
+              2.6642609205894203
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "P": {
+            "mean": 2.6459596587214786,
+            "interval": [
+              2.582394931312647,
+              2.709524386130311
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "S": {
+            "mean": 2.4791094120438033,
+            "interval": [
+              2.441451318345072,
+              2.5167675057425347
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "phase_gain": {
+            "mean": -0.02263173277044528,
+            "interval": [
+              -0.04526346554089056,
+              0
+            ],
+            "positive": 0,
+            "n": 2
+          },
+          "shape_gain": {
+            "mean": 0.16685024667767556,
+            "interval": [
+              0.14094361296757496,
+              0.19275688038777616
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "full_gain": {
+            "mean": 0.14421851390723028,
+            "interval": [
+              0.14094361296757496,
+              0.1474934148468856
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "test_overlap": {
+            "mean": 0.4412634678863802,
+            "interval": [
+              0.41188434337490876,
+              0.47064259239785167
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "shift_abs": {
+            "mean": 2,
+            "interval": [
+              0,
+              4
+            ],
+            "positive": 1,
+            "n": 2
+          }
+        }
+      },
+      "donor_counts": {
+        "3": 2
+      }
+    },
+    "Bocaccio vs White Seabass": {
+      "local": {
+        "sites": 6,
+        "siteyears": 9,
+        "months": 13,
+        "status": "EVALUATED_EXPLORATORY",
+        "sign_p": 0.21875,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": true,
+          "shape_gain": false
+        },
+        "holm_sign_p": 1,
+        "metrics": {
+          "C": {
+            "mean": 2.8046859533201425,
+            "interval": [
+              2.7213376193179553,
+              2.875959553684746
+            ],
+            "positive": 6,
+            "n": 6
+          },
+          "P": {
+            "mean": 2.784708620378856,
+            "interval": [
+              2.704187658655231,
+              2.8645992746951734
+            ],
+            "positive": 6,
+            "n": 6
+          },
+          "S": {
+            "mean": 2.7724903769109512,
+            "interval": [
+              2.6651928309492776,
+              2.896457861638428
+            ],
+            "positive": 6,
+            "n": 6
+          },
+          "phase_gain": {
+            "mean": 0.019977332941286452,
+            "interval": [
+              0.00637853509367801,
+              0.03448280144178961
+            ],
+            "positive": 5,
+            "n": 6
+          },
+          "shape_gain": {
+            "mean": 0.01221824346790501,
+            "interval": [
+              -0.06974005379373754,
+              0.07881361556183086
+            ],
+            "positive": 4,
+            "n": 6
+          },
+          "full_gain": {
+            "mean": 0.03219557640919146,
+            "interval": [
+              -0.06286328663469735,
+              0.10575618961553292
+            ],
+            "positive": 5,
+            "n": 6
+          },
+          "test_overlap": {
+            "mean": 0.5869223567490153,
+            "interval": [
+              0.4754577147040218,
+              0.6803077074655516
+            ],
+            "positive": 6,
+            "n": 6
+          },
+          "shift_abs": {
+            "mean": 1.7083333333333333,
+            "interval": [
+              0.75,
+              2.6666666666666665
+            ],
+            "positive": 5,
+            "n": 6
+          }
+        }
+      },
+      "transfer": {
+        "sites": 5,
+        "siteyears": 8,
+        "months": 8,
+        "status": "EVALUATED_EXPLORATORY",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "holm_sign_p": 1,
+        "metrics": {
+          "C": {
+            "mean": 2.9047138695577353,
+            "interval": [
+              2.8231317324429104,
+              2.9885965852186014
+            ],
+            "positive": 5,
+            "n": 5
+          },
+          "P": {
+            "mean": 2.897496561352137,
+            "interval": [
+              2.832648998827714,
+              2.974870476919618
+            ],
+            "positive": 5,
+            "n": 5
+          },
+          "S": {
+            "mean": 2.8547266192797784,
+            "interval": [
+              2.802113078903049,
+              2.903961544866413
+            ],
+            "positive": 5,
+            "n": 5
+          },
+          "phase_gain": {
+            "mean": 0.007217308205597783,
+            "interval": [
+              -0.012687360916423085,
+              0.0251435851456153
+            ],
+            "positive": 4,
+            "n": 5
+          },
+          "shape_gain": {
+            "mean": 0.042769942072358846,
+            "interval": [
+              -0.008467600487037163,
+              0.09726072930492542
+            ],
+            "positive": 4,
+            "n": 5
+          },
+          "full_gain": {
+            "mean": 0.04998725027795663,
+            "interval": [
+              0.0009539192641712102,
+              0.10484451380270551
+            ],
+            "positive": 3,
+            "n": 5
+          },
+          "test_overlap": {
+            "mean": 0.5761836492951498,
+            "interval": [
+              0.46464068412969545,
+              0.6791943164453838
+            ],
+            "positive": 5,
+            "n": 5
+          },
+          "shift_abs": {
+            "mean": 1.2,
+            "interval": [
+              1,
+              1.6
+            ],
+            "positive": 5,
+            "n": 5
+          }
+        }
+      },
+      "local_on_transfer_support": {
+        "sites": 5,
+        "siteyears": 8,
+        "months": 8,
+        "status": "EVALUATED_EXPLORATORY",
+        "sign_p": 0.375,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "metrics": {
+          "C": {
+            "mean": 2.819329420003658,
+            "interval": [
+              2.7445472085948515,
+              2.896472208342962
+            ],
+            "positive": 5,
+            "n": 5
+          },
+          "P": {
+            "mean": 2.794243239050476,
+            "interval": [
+              2.6995032142164925,
+              2.895578179284505
+            ],
+            "positive": 5,
+            "n": 5
+          },
+          "S": {
+            "mean": 2.7956489072724096,
+            "interval": [
+              2.648922831640962,
+              2.9559597452961697
+            ],
+            "positive": 5,
+            "n": 5
+          },
+          "phase_gain": {
+            "mean": 0.02508618095318176,
+            "interval": [
+              -0.0010496018583969757,
+              0.05122196376476049
+            ],
+            "positive": 3,
+            "n": 5
+          },
+          "shape_gain": {
+            "mean": -0.0014056682219334427,
+            "interval": [
+              -0.09332922132753421,
+              0.07504264609998587
+            ],
+            "positive": 3,
+            "n": 5
+          },
+          "full_gain": {
+            "mean": 0.023680512731248316,
+            "interval": [
+              -0.08808443057836604,
+              0.11754911538527009
+            ],
+            "positive": 4,
+            "n": 5
+          },
+          "test_overlap": {
+            "mean": 0.5761836492951498,
+            "interval": [
+              0.46464068412969545,
+              0.6791943164453838
+            ],
+            "positive": 5,
+            "n": 5
+          },
+          "shift_abs": {
+            "mean": 2,
+            "interval": [
+              0.9,
+              3.2
+            ],
+            "positive": 4,
+            "n": 5
+          }
+        }
+      },
+      "donor_counts": {
+        "3": 4,
+        "4": 2,
+        "5": 2
+      }
+    },
+    "Bocaccio vs UF310": {
+      "local": {
+        "sites": 0,
+        "siteyears": 0,
+        "months": 0,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "holm_sign_p": 1,
+        "metrics": {}
+      },
+      "transfer": {
+        "sites": 0,
+        "siteyears": 0,
+        "months": 0,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "holm_sign_p": 1,
+        "metrics": {}
+      },
+      "local_on_transfer_support": {
+        "sites": 0,
+        "siteyears": 0,
+        "months": 0,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "metrics": {}
+      },
+      "donor_counts": {}
+    },
+    "Bocaccio vs UF440": {
+      "local": {
+        "sites": 4,
+        "siteyears": 5,
+        "months": 12,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "holm_sign_p": 1,
+        "metrics": {
+          "C": {
+            "mean": 2.5611516770703844,
+            "interval": [
+              2.5011043558995536,
+              2.6211989982412147
+            ],
+            "positive": 4,
+            "n": 4
+          },
+          "P": {
+            "mean": 2.5480491723026164,
+            "interval": [
+              2.496720644297307,
+              2.596914988231922
+            ],
+            "positive": 4,
+            "n": 4
+          },
+          "S": {
+            "mean": 2.4833692206503954,
+            "interval": [
+              2.386118940198558,
+              2.573934198762556
+            ],
+            "positive": 4,
+            "n": 4
+          },
+          "phase_gain": {
+            "mean": 0.013102504767767309,
+            "interval": [
+              0,
+              0.03930751430330193
+            ],
+            "positive": 1,
+            "n": 4
+          },
+          "shape_gain": {
+            "mean": 0.06467995165222118,
+            "interval": [
+              0.002074599839211211,
+              0.139585275007641
+            ],
+            "positive": 3,
+            "n": 4
+          },
+          "full_gain": {
+            "mean": 0.07778245641998849,
+            "interval": [
+              0.002074599839211211,
+              0.15349031300076577
+            ],
+            "positive": 3,
+            "n": 4
+          },
+          "test_overlap": {
+            "mean": 0.6147393151423841,
+            "interval": [
+              0.4592884507861834,
+              0.7701901794985848
+            ],
+            "positive": 4,
+            "n": 4
+          },
+          "shift_abs": {
+            "mean": 0.25,
+            "interval": [
+              0,
+              0.75
+            ],
+            "positive": 1,
+            "n": 4
+          }
+        }
+      },
+      "transfer": {
+        "sites": 4,
+        "siteyears": 5,
+        "months": 7,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "holm_sign_p": 1,
+        "metrics": {
+          "C": {
+            "mean": 2.6357635328159374,
+            "interval": [
+              2.5925881356597245,
+              2.6765168366433034
+            ],
+            "positive": 4,
+            "n": 4
+          },
+          "P": {
+            "mean": 2.6357635328159374,
+            "interval": [
+              2.5925881356597245,
+              2.6765168366433034
+            ],
+            "positive": 4,
+            "n": 4
+          },
+          "S": {
+            "mean": 2.678452888574092,
+            "interval": [
+              2.608389937885194,
+              2.744396394477115
+            ],
+            "positive": 4,
+            "n": 4
+          },
+          "phase_gain": {
+            "mean": 0,
+            "interval": [
+              0,
+              0
+            ],
+            "positive": 0,
+            "n": 4
+          },
+          "shape_gain": {
+            "mean": -0.04268935575815455,
+            "interval": [
+              -0.10676264515013822,
+              -0.004881214012477375
+            ],
+            "positive": 0,
+            "n": 4
+          },
+          "full_gain": {
+            "mean": -0.04268935575815455,
+            "interval": [
+              -0.10676264515013822,
+              -0.004881214012477375
+            ],
+            "positive": 0,
+            "n": 4
+          },
+          "test_overlap": {
+            "mean": 0.6351666060306334,
+            "interval": [
+              0.4515218622654926,
+              0.835910498200646
+            ],
+            "positive": 4,
+            "n": 4
+          },
+          "shift_abs": {
+            "mean": 0,
+            "interval": [
+              0,
+              0
+            ],
+            "positive": 0,
+            "n": 4
+          }
+        }
+      },
+      "local_on_transfer_support": {
+        "sites": 4,
+        "siteyears": 5,
+        "months": 7,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "metrics": {
+          "C": {
+            "mean": 2.6133586453008886,
+            "interval": [
+              2.5739251061042507,
+              2.643258017754572
+            ],
+            "positive": 4,
+            "n": 4
+          },
+          "P": {
+            "mean": 2.600256140533121,
+            "interval": [
+              2.564159046562958,
+              2.636353234503284
+            ],
+            "positive": 4,
+            "n": 4
+          },
+          "S": {
+            "mean": 2.5545012988835887,
+            "interval": [
+              2.495845242178194,
+              2.6239070887086857
+            ],
+            "positive": 4,
+            "n": 4
+          },
+          "phase_gain": {
+            "mean": 0.013102504767767309,
+            "interval": [
+              0,
+              0.03930751430330193
+            ],
+            "positive": 1,
+            "n": 4
+          },
+          "shape_gain": {
+            "mean": 0.045754841649532474,
+            "interval": [
+              -0.009332877031049347,
+              0.1008425603301143
+            ],
+            "positive": 2,
+            "n": 4
+          },
+          "full_gain": {
+            "mean": 0.05885734641729978,
+            "interval": [
+              -0.009332877031049347,
+              0.1270475698656489
+            ],
+            "positive": 2,
+            "n": 4
+          },
+          "test_overlap": {
+            "mean": 0.6351666060306334,
+            "interval": [
+              0.4515218622654926,
+              0.835910498200646
+            ],
+            "positive": 4,
+            "n": 4
+          },
+          "shift_abs": {
+            "mean": 0.25,
+            "interval": [
+              0,
+              0.75
+            ],
+            "positive": 1,
+            "n": 4
+          }
+        }
+      },
+      "donor_counts": {
+        "3": 4,
+        "4": 3
+      }
+    },
+    "Midshipman vs White Seabass": {
+      "local": {
+        "sites": 4,
+        "siteyears": 5,
+        "months": 15,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "holm_sign_p": 1,
+        "metrics": {
+          "C": {
+            "mean": 2.8405323177253274,
+            "interval": [
+              2.688737349649762,
+              2.9948718273573096
+            ],
+            "positive": 4,
+            "n": 4
+          },
+          "P": {
+            "mean": 2.7835869308227164,
+            "interval": [
+              2.6763955216643818,
+              2.8722572153190575
+            ],
+            "positive": 4,
+            "n": 4
+          },
+          "S": {
+            "mean": 2.71784574849572,
+            "interval": [
+              2.6509460895838686,
+              2.7722933820072795
+            ],
+            "positive": 4,
+            "n": 4
+          },
+          "phase_gain": {
+            "mean": 0.056945386902611375,
+            "interval": [
+              -0.0037377761546552035,
+              0.12261461203825208
+            ],
+            "positive": 2,
+            "n": 4
+          },
+          "shape_gain": {
+            "mean": 0.06574118232699583,
+            "interval": [
+              0.025449432080513052,
+              0.0999638333117771
+            ],
+            "positive": 4,
+            "n": 4
+          },
+          "full_gain": {
+            "mean": 0.1226865692296072,
+            "interval": [
+              0.03078311067043123,
+              0.22257844535002919
+            ],
+            "positive": 3,
+            "n": 4
+          },
+          "test_overlap": {
+            "mean": 0.6030378770079797,
+            "interval": [
+              0.4242974713652675,
+              0.781778282650692
+            ],
+            "positive": 4,
+            "n": 4
+          },
+          "shift_abs": {
+            "mean": 3.5520833333333335,
+            "interval": [
+              1.3333333333333335,
+              5.770833333333334
+            ],
+            "positive": 4,
+            "n": 4
+          }
+        }
+      },
+      "transfer": {
+        "sites": 2,
+        "siteyears": 2,
+        "months": 5,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "holm_sign_p": 1,
+        "metrics": {
+          "C": {
+            "mean": 3.0084972891801844,
+            "interval": [
+              2.8997304320410913,
+              3.1172641463192776
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "P": {
+            "mean": 2.9282699068458817,
+            "interval": [
+              2.843011673765678,
+              3.0135281399260854
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "S": {
+            "mean": 2.8271213526490104,
+            "interval": [
+              2.756887370985494,
+              2.897355334312527
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "phase_gain": {
+            "mean": 0.08022738233430293,
+            "interval": [
+              0.05671875827541362,
+              0.10373600639319225
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "shape_gain": {
+            "mean": 0.1011485541968711,
+            "interval": [
+              0.08612430278018375,
+              0.11617280561355847
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "full_gain": {
+            "mean": 0.18137593653117406,
+            "interval": [
+              0.14284306105559738,
+              0.21990881200675072
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "test_overlap": {
+            "mean": 0.4364386900969114,
+            "interval": [
+              0.36511009841285536,
+              0.5077672817809674
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "shift_abs": {
+            "mean": 2.166666666666667,
+            "interval": [
+              2,
+              2.3333333333333335
+            ],
+            "positive": 2,
+            "n": 2
+          }
+        }
+      },
+      "local_on_transfer_support": {
+        "sites": 2,
+        "siteyears": 2,
+        "months": 5,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "metrics": {
+          "C": {
+            "mean": 2.9388399821076066,
+            "interval": [
+              2.8879426728297517,
+              2.9897372913854614
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "P": {
+            "mean": 2.8051079891899953,
+            "interval": [
+              2.7940413787939047,
+              2.8161745995860863
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "S": {
+            "mean": 2.723085974181453,
+            "interval": [
+              2.7113808730027493,
+              2.7347910753601568
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "phase_gain": {
+            "mean": 0.13373199291761131,
+            "interval": [
+              0.0717680732436657,
+              0.19569591259155694
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "shape_gain": {
+            "mean": 0.08202201500854225,
+            "interval": [
+              0.08138352422592939,
+              0.08266050579115514
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "full_gain": {
+            "mean": 0.21575400792615357,
+            "interval": [
+              0.15315159746959509,
+              0.2783564183827121
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "test_overlap": {
+            "mean": 0.4364386900969114,
+            "interval": [
+              0.36511009841285536,
+              0.5077672817809674
+            ],
+            "positive": 2,
+            "n": 2
+          },
+          "shift_abs": {
+            "mean": 5.583333333333334,
+            "interval": [
+              4.666666666666667,
+              6.5
+            ],
+            "positive": 2,
+            "n": 2
+          }
+        }
+      },
+      "donor_counts": {
+        "3": 5
+      }
+    },
+    "Midshipman vs UF310": {
+      "local": {
+        "sites": 0,
+        "siteyears": 0,
+        "months": 0,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "holm_sign_p": 1,
+        "metrics": {}
+      },
+      "transfer": {
+        "sites": 0,
+        "siteyears": 0,
+        "months": 0,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "holm_sign_p": 1,
+        "metrics": {}
+      },
+      "local_on_transfer_support": {
+        "sites": 0,
+        "siteyears": 0,
+        "months": 0,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "metrics": {}
+      },
+      "donor_counts": {}
+    },
+    "Midshipman vs UF440": {
+      "local": {
+        "sites": 3,
+        "siteyears": 4,
+        "months": 11,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "holm_sign_p": 1,
+        "metrics": {
+          "C": {
+            "mean": 2.599705517289149,
+            "interval": [
+              2.572090498764136,
+              2.6166407367115516
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "P": {
+            "mean": 2.5950283010216775,
+            "interval": [
+              2.5833482475855414,
+              2.60890995920986
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "S": {
+            "mean": 2.4886969776451067,
+            "interval": [
+              2.402153990760892,
+              2.5526233205637605
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "phase_gain": {
+            "mean": 0.004677216267471776,
+            "interval": [
+              -0.020736197505493825,
+              0.03329248912601046
+            ],
+            "positive": 2,
+            "n": 3
+          },
+          "shape_gain": {
+            "mean": 0.10633132337657052,
+            "interval": [
+              0.05628663864609992,
+              0.18119425682464896
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "full_gain": {
+            "mean": 0.1110085396440423,
+            "interval": [
+              0.057761995827998604,
+              0.21448674595065942
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "test_overlap": {
+            "mean": 0.5557666263212812,
+            "interval": [
+              0.3797022275682969,
+              0.688511887599244
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "shift_abs": {
+            "mean": 0.5972222222222222,
+            "interval": [
+              0.5,
+              0.6666666666666666
+            ],
+            "positive": 3,
+            "n": 3
+          }
+        }
+      },
+      "transfer": {
+        "sites": 1,
+        "siteyears": 1,
+        "months": 1,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "holm_sign_p": 1,
+        "metrics": {
+          "C": {
+            "mean": 2.661825483856013,
+            "interval": [
+              2.661825483856013,
+              2.661825483856013
+            ],
+            "positive": 1,
+            "n": 1
+          },
+          "P": {
+            "mean": 2.684262465526865,
+            "interval": [
+              2.684262465526865,
+              2.684262465526865
+            ],
+            "positive": 1,
+            "n": 1
+          },
+          "S": {
+            "mean": 2.560867512836392,
+            "interval": [
+              2.560867512836392,
+              2.560867512836392
+            ],
+            "positive": 1,
+            "n": 1
+          },
+          "phase_gain": {
+            "mean": -0.022436981670852063,
+            "interval": [
+              -0.022436981670852063,
+              -0.022436981670852063
+            ],
+            "positive": 0,
+            "n": 1
+          },
+          "shape_gain": {
+            "mean": 0.12339495269047296,
+            "interval": [
+              0.12339495269047296,
+              0.12339495269047296
+            ],
+            "positive": 1,
+            "n": 1
+          },
+          "full_gain": {
+            "mean": 0.1009579710196209,
+            "interval": [
+              0.1009579710196209,
+              0.1009579710196209
+            ],
+            "positive": 1,
+            "n": 1
+          },
+          "test_overlap": {
+            "mean": 0.5192297113320381,
+            "interval": [
+              0.5192297113320381,
+              0.5192297113320381
+            ],
+            "positive": 1,
+            "n": 1
+          },
+          "shift_abs": {
+            "mean": 1,
+            "interval": [
+              1,
+              1
+            ],
+            "positive": 1,
+            "n": 1
+          }
+        }
+      },
+      "local_on_transfer_support": {
+        "sites": 1,
+        "siteyears": 1,
+        "months": 1,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "metrics": {
+          "C": {
+            "mean": 2.63203698361847,
+            "interval": [
+              2.63203698361847,
+              2.63203698361847
+            ],
+            "positive": 1,
+            "n": 1
+          },
+          "P": {
+            "mean": 2.63203698361847,
+            "interval": [
+              2.63203698361847,
+              2.63203698361847
+            ],
+            "positive": 1,
+            "n": 1
+          },
+          "S": {
+            "mean": 2.5541463010673304,
+            "interval": [
+              2.5541463010673304,
+              2.5541463010673304
+            ],
+            "positive": 1,
+            "n": 1
+          },
+          "phase_gain": {
+            "mean": 0,
+            "interval": [
+              0,
+              0
+            ],
+            "positive": 0,
+            "n": 1
+          },
+          "shape_gain": {
+            "mean": 0.07789068255113962,
+            "interval": [
+              0.07789068255113962,
+              0.07789068255113962
+            ],
+            "positive": 1,
+            "n": 1
+          },
+          "full_gain": {
+            "mean": 0.07789068255113962,
+            "interval": [
+              0.07789068255113962,
+              0.07789068255113962
+            ],
+            "positive": 1,
+            "n": 1
+          },
+          "test_overlap": {
+            "mean": 0.5192297113320381,
+            "interval": [
+              0.5192297113320381,
+              0.5192297113320381
+            ],
+            "positive": 1,
+            "n": 1
+          },
+          "shift_abs": {
+            "mean": 0,
+            "interval": [
+              0,
+              0
+            ],
+            "positive": 0,
+            "n": 1
+          }
+        }
+      },
+      "donor_counts": {
+        "3": 1
+      }
+    },
+    "White Seabass vs UF310": {
+      "local": {
+        "sites": 0,
+        "siteyears": 0,
+        "months": 0,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "holm_sign_p": 1,
+        "metrics": {}
+      },
+      "transfer": {
+        "sites": 0,
+        "siteyears": 0,
+        "months": 0,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "holm_sign_p": 1,
+        "metrics": {}
+      },
+      "local_on_transfer_support": {
+        "sites": 0,
+        "siteyears": 0,
+        "months": 0,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "metrics": {}
+      },
+      "donor_counts": {}
+    },
+    "White Seabass vs UF440": {
+      "local": {
+        "sites": 3,
+        "siteyears": 4,
+        "months": 8,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "holm_sign_p": 1,
+        "metrics": {
+          "C": {
+            "mean": 2.728114789344407,
+            "interval": [
+              2.61394815583106,
+              2.8993559400871
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "P": {
+            "mean": 2.7115878767875015,
+            "interval": [
+              2.619542408677238,
+              2.847780760333318
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "S": {
+            "mean": 2.667806549016236,
+            "interval": [
+              2.590336787494269,
+              2.76150551703668
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "phase_gain": {
+            "mean": 0.016526912556905145,
+            "interval": [
+              -0.005594252846177872,
+              0.05157517975378223
+            ],
+            "positive": 2,
+            "n": 3
+          },
+          "shape_gain": {
+            "mean": 0.04378132777126543,
+            "interval": [
+              0.015863118834189265,
+              0.08627524329663805
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "full_gain": {
+            "mean": 0.06030824032817058,
+            "interval": [
+              0.019462929597300338,
+              0.13785042305042028
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "test_overlap": {
+            "mean": 0.5806627460879819,
+            "interval": [
+              0.34217627702823944,
+              0.7078278098615988
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "shift_abs": {
+            "mean": 1.3055555555555556,
+            "interval": [
+              0.5,
+              2.75
+            ],
+            "positive": 3,
+            "n": 3
+          }
+        }
+      },
+      "transfer": {
+        "sites": 3,
+        "siteyears": 4,
+        "months": 5,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "holm_sign_p": 1,
+        "metrics": {
+          "C": {
+            "mean": 2.9224034512246386,
+            "interval": [
+              2.745277815671322,
+              3.251521163699563
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "P": {
+            "mean": 2.936853247390856,
+            "interval": [
+              2.7666788516505982,
+              3.251521163699563
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "S": {
+            "mean": 2.845882448904993,
+            "interval": [
+              2.645136968448428,
+              3.1265539745437168
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "phase_gain": {
+            "mean": -0.014449796166217629,
+            "interval": [
+              -0.02194835251937599,
+              0
+            ],
+            "positive": 0,
+            "n": 3
+          },
+          "shape_gain": {
+            "mean": 0.09097079848586247,
+            "interval": [
+              0.026403323099570386,
+              0.12496718915584637
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "full_gain": {
+            "mean": 0.07652100231964483,
+            "interval": [
+              0.004454970580194395,
+              0.12496718915584637
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "test_overlap": {
+            "mean": 0.4903149032546091,
+            "interval": [
+              0.3533419770297084,
+              0.7078278098615988
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "shift_abs": {
+            "mean": 0.8333333333333334,
+            "interval": [
+              0,
+              1.5
+            ],
+            "positive": 2,
+            "n": 3
+          }
+        }
+      },
+      "local_on_transfer_support": {
+        "sites": 3,
+        "siteyears": 4,
+        "months": 5,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "metrics": {
+          "C": {
+            "mean": 2.710078965829567,
+            "interval": [
+              2.61394815583106,
+              2.772236650549138
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "P": {
+            "mean": 2.6863764421027976,
+            "interval": [
+              2.619542408677238,
+              2.7440520911085033
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "S": {
+            "mean": 2.5993653820423073,
+            "interval": [
+              2.5560843122238888,
+              2.651675046408765
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "phase_gain": {
+            "mean": 0.023702523726769915,
+            "interval": [
+              -0.005594252846177872,
+              0.07670182402648762
+            ],
+            "positive": 1,
+            "n": 3
+          },
+          "shape_gain": {
+            "mean": 0.08701106006048971,
+            "interval": [
+              0.029205621182968988,
+              0.13945051429876165
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "full_gain": {
+            "mean": 0.11071358378725964,
+            "interval": [
+              0.023611368336791116,
+              0.21615233832524927
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "test_overlap": {
+            "mean": 0.4903149032546091,
+            "interval": [
+              0.3533419770297084,
+              0.7078278098615988
+            ],
+            "positive": 3,
+            "n": 3
+          },
+          "shift_abs": {
+            "mean": 1.1666666666666667,
+            "interval": [
+              0,
+              3
+            ],
+            "positive": 2,
+            "n": 3
+          }
+        }
+      },
+      "donor_counts": {
+        "3": 4,
+        "4": 1
+      }
+    },
+    "UF310 vs UF440": {
+      "local": {
+        "sites": 0,
+        "siteyears": 0,
+        "months": 0,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "holm_sign_p": 1,
+        "metrics": {}
+      },
+      "transfer": {
+        "sites": 0,
+        "siteyears": 0,
+        "months": 0,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "holm_sign_p": 1,
+        "metrics": {}
+      },
+      "local_on_transfer_support": {
+        "sites": 0,
+        "siteyears": 0,
+        "months": 0,
+        "status": "STOP_MATCHED_SITE_SUPPORT",
+        "sign_p": 1,
+        "gates": {
+          "full_gain": false,
+          "phase_gain": false,
+          "shape_gain": false
+        },
+        "metrics": {}
+      },
+      "donor_counts": {}
+    }
+  }
+}
