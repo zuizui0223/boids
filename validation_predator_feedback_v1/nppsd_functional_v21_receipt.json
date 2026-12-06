@@ -1,0 +1,2170 @@
+{
+  "run": 47640002179,
+  "job": 146051976795,
+  "status": "COMPLETED_EXPLORATORY",
+  "admission": {
+    "base_locations": 417568,
+    "invalid_location_context": 1664,
+    "invalid_ON_count_locations": 8,
+    "admitted_locations": 415896,
+    "survey_ids": 801,
+    "years": [
+      1974,
+      2021
+    ],
+    "mammal_locations": 23908,
+    "mammal_rows": 26411,
+    "mammal_taxa": 51,
+    "trait_bird_records": 316320,
+    "trait_bird_location_species": 265771,
+    "trait_bird_locations": 164248,
+    "trait_bird_species": 55,
+    "trait_bird_species_by_M": {
+      "0": 54,
+      "1": 49
+    },
+    "feeding_location_species": 1782,
+    "holding_or_feeding_location_species": 2374
+  },
+  "trait_admission": {
+    "codes": 63,
+    "species": 63,
+    "high_surface": 22,
+    "high_underwater": 33,
+    "stops": {
+      "NOT_BINOMIAL": 55,
+      "LT50_FISH_DIET": 133,
+      "NO_EXACT_UNIQUE_ELTON": 58
+    }
+  },
+  "primary": {
+    "positive_bird_composition": {
+      "support": {
+        "input_rows": 164248,
+        "total_strata": 34024,
+        "matched_strata": 2024,
+        "matched_rows": 29587,
+        "M0": 22475,
+        "M1": 7112,
+        "surveys": 412,
+        "dates": 1497
+      },
+      "summary": {
+        "S": {
+          "n": 412,
+          "mean": 0.006875519299000659,
+          "median": 0,
+          "interval": [
+            -0.007573325249677602,
+            0.020947944507001815
+          ],
+          "positive": 204,
+          "negative": 177,
+          "zero": 31
+        },
+        "Sweighted": {
+          "n": 412,
+          "mean": 0.005684941712632337,
+          "median": 0,
+          "interval": [
+            -0.007993473045308614,
+            0.01909237633032758
+          ],
+          "positive": 202,
+          "negative": 183,
+          "zero": 27
+        },
+        "richness": {
+          "n": 412,
+          "mean": 0.030268472172851373,
+          "median": 0,
+          "interval": [
+            -0.003658642632534473,
+            0.06442599706943017
+          ],
+          "positive": 187,
+          "negative": 178,
+          "zero": 47
+        },
+        "logdensity": {
+          "n": 412,
+          "mean": 0.0274909257131608,
+          "median": 0.018893379448180606,
+          "interval": [
+            -0.015638837714011096,
+            0.07134960883729985
+          ],
+          "positive": 216,
+          "negative": 196,
+          "zero": 0
+        }
+      },
+      "positive_gate": {
+        "S": false,
+        "Sweighted": false,
+        "richness": false,
+        "logdensity": false
+      },
+      "negative_gate": {
+        "S": false,
+        "Sweighted": false,
+        "richness": false,
+        "logdensity": false
+      },
+      "region": [
+        {
+          "group": "30N_140E360",
+          "surveys": 6,
+          "strata": 7,
+          "rows": 94,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": -0.036496913580246926,
+            "Sweighted": 0.017279090583820867,
+            "richness": 0.13088624338624336,
+            "logdensity": -0.022750625168979743
+          }
+        },
+        {
+          "group": "30N_160E360",
+          "surveys": 1,
+          "strata": 2,
+          "rows": 17,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "S": -0.11309523809523814,
+            "Sweighted": -0.11309523809523814,
+            "richness": 0,
+            "logdensity": 0.12120356302089397
+          }
+        },
+        {
+          "group": "30N_220E360",
+          "surveys": 67,
+          "strata": 342,
+          "rows": 5725,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.0025364678349229283,
+            "Sweighted": 0.00011661481549253664,
+            "richness": 0.05615703983335965,
+            "logdensity": 0.12079824445854366
+          }
+        },
+        {
+          "group": "30N_240E360",
+          "surveys": 76,
+          "strata": 131,
+          "rows": 1726,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.0019317941897254692,
+            "Sweighted": 0.014233452705965292,
+            "richness": 0.023276491243853833,
+            "logdensity": 0.1099182127123743
+          }
+        },
+        {
+          "group": "40N_140E360",
+          "surveys": 12,
+          "strata": 30,
+          "rows": 741,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.02190474444771209,
+            "Sweighted": 0.04480802757542734,
+            "richness": 0.057532012989443826,
+            "logdensity": -0.22971783114487396
+          }
+        },
+        {
+          "group": "40N_160E360",
+          "surveys": 5,
+          "strata": 6,
+          "rows": 71,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.036293706293706304,
+            "Sweighted": 0.06010630341880342,
+            "richness": -0.054195804195804186,
+            "logdensity": -0.15419871331227306
+          }
+        },
+        {
+          "group": "40N_180E360",
+          "surveys": 2,
+          "strata": 2,
+          "rows": 11,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "S": 0.17000000000000004,
+            "Sweighted": 0.17000000000000004,
+            "richness": 0,
+            "logdensity": -0.0991249608394002
+          }
+        },
+        {
+          "group": "40N_200E360",
+          "surveys": 3,
+          "strata": 5,
+          "rows": 76,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "S": 0.047354497354497344,
+            "Sweighted": 0.04755731922398588,
+            "richness": -0.14462081128747792,
+            "logdensity": -0.3007417490610956
+          }
+        },
+        {
+          "group": "40N_220E360",
+          "surveys": 25,
+          "strata": 55,
+          "rows": 860,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.07136996366002044,
+            "Sweighted": 0.07639772799627964,
+            "richness": -0.06600523660415301,
+            "logdensity": -0.20955793727900496
+          }
+        },
+        {
+          "group": "50N_160E360",
+          "surveys": 14,
+          "strata": 41,
+          "rows": 877,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.022820976768977357,
+            "Sweighted": 0.015987984334558367,
+            "richness": -0.17441748067333523,
+            "logdensity": 0.08191815010957744
+          }
+        },
+        {
+          "group": "50N_180E360",
+          "surveys": 118,
+          "strata": 642,
+          "rows": 10724,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": -0.008815027680787686,
+            "Sweighted": -0.005528923842871306,
+            "richness": -0.036848032325038846,
+            "logdensity": 0.030499019282556075
+          }
+        },
+        {
+          "group": "50N_200E360",
+          "surveys": 126,
+          "strata": 557,
+          "rows": 6635,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.007539523431063217,
+            "Sweighted": 0.006133465124347403,
+            "richness": 0.06484795590110513,
+            "logdensity": 0.0580347083986874
+          }
+        },
+        {
+          "group": "50N_220E360",
+          "surveys": 21,
+          "strata": 35,
+          "rows": 474,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.028025142533896024,
+            "Sweighted": -0.003725503230177449,
+            "richness": -0.13368427165388194,
+            "logdensity": 0.002280795817955473
+          }
+        },
+        {
+          "group": "60N_180E360",
+          "surveys": 37,
+          "strata": 79,
+          "rows": 918,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.009373447328050923,
+            "Sweighted": 0.014274473494407875,
+            "richness": 0.06609215377757578,
+            "logdensity": 0.0759586567132425
+          }
+        },
+        {
+          "group": "60N_200E360",
+          "surveys": 37,
+          "strata": 69,
+          "rows": 484,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.008975644475644478,
+            "Sweighted": -0.01782532133428461,
+            "richness": 0.14878115128115127,
+            "logdensity": -0.09022617709761321
+          }
+        },
+        {
+          "group": "70N_180E360",
+          "surveys": 10,
+          "strata": 13,
+          "rows": 92,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": -0.11875925925925927,
+            "Sweighted": -0.1124025604025604,
+            "richness": -0.06833333333333333,
+            "logdensity": 0.004243439002349136
+          }
+        },
+        {
+          "group": "70N_200E360",
+          "surveys": 3,
+          "strata": 8,
+          "rows": 62,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "S": 0.012067901234567911,
+            "Sweighted": 0.005394873243353711,
+            "richness": -0.06265432098765433,
+            "logdensity": 0.07091895889947235
+          }
+        }
+      ],
+      "decade": [
+        {
+          "group": "1970",
+          "surveys": 24,
+          "strata": 62,
+          "rows": 508,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": -0.021415737074744413,
+            "Sweighted": -0.053037467726942344,
+            "richness": 0.10479991110582414,
+            "logdensity": 0.1215827522453906
+          }
+        },
+        {
+          "group": "1980",
+          "surveys": 58,
+          "strata": 400,
+          "rows": 5336,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.006451747536587377,
+            "Sweighted": 0.002133785583228437,
+            "richness": 0.0053116414951517345,
+            "logdensity": -0.019299492720999147
+          }
+        },
+        {
+          "group": "1990",
+          "surveys": 72,
+          "strata": 410,
+          "rows": 6432,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.011751990675927472,
+            "Sweighted": 0.02106732981001302,
+            "richness": -0.011770322390487174,
+            "logdensity": 0.02365683935768896
+          }
+        },
+        {
+          "group": "2000",
+          "surveys": 107,
+          "strata": 649,
+          "rows": 10880,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.00028472498975387357,
+            "Sweighted": -0.007138276767765536,
+            "richness": 0.009711690223049206,
+            "logdensity": 0.023846004561577355
+          }
+        },
+        {
+          "group": "2010",
+          "surveys": 140,
+          "strata": 444,
+          "rows": 5673,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.014257901798689616,
+            "Sweighted": 0.01806271523344992,
+            "richness": 0.05779898158772664,
+            "logdensity": 0.031209185535027936
+          }
+        },
+        {
+          "group": "2020",
+          "surveys": 13,
+          "strata": 59,
+          "rows": 758,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.008541474168350084,
+            "Sweighted": 0.015201105681189151,
+            "richness": 0.10956722906760477,
+            "logdensity": 0.07768043361969558
+          }
+        }
+      ]
+    },
+    "unconditional_detection": {
+      "support": {
+        "input_rows": 415896,
+        "total_strata": 56132,
+        "matched_strata": 4042,
+        "matched_rows": 90624,
+        "M0": 74935,
+        "M1": 15689,
+        "surveys": 520,
+        "dates": 2669
+      },
+      "summary": {
+        "bird": {
+          "n": 520,
+          "mean": -0.0003609775245465324,
+          "median": 0,
+          "interval": [
+            -0.01266380082420417,
+            0.011956800789664256
+          ],
+          "positive": 246,
+          "negative": 199,
+          "zero": 75
+        },
+        "surface": {
+          "n": 520,
+          "mean": -0.003563355021178339,
+          "median": 0,
+          "interval": [
+            -0.015986267978591453,
+            0.008765189747515462
+          ],
+          "positive": 207,
+          "negative": 223,
+          "zero": 90
+        },
+        "underwater": {
+          "n": 520,
+          "mean": 0.008138894620951041,
+          "median": 0,
+          "interval": [
+            -0.004816648925634173,
+            0.021144354554845188
+          ],
+          "positive": 236,
+          "negative": 224,
+          "zero": 60
+        },
+        "surface_minus_underwater": {
+          "n": 520,
+          "mean": -0.01170224964212938,
+          "median": 0,
+          "interval": [
+            -0.030247344339199008,
+            0.006418282924486874
+          ],
+          "positive": 242,
+          "negative": 251,
+          "zero": 27
+        },
+        "logdensity": {
+          "n": 520,
+          "mean": 0.01868593254173136,
+          "median": 0.007028569701052597,
+          "interval": [
+            -0.015244810777876839,
+            0.052728893373970534
+          ],
+          "positive": 266,
+          "negative": 251,
+          "zero": 3
+        }
+      },
+      "positive_gate": {
+        "bird": false,
+        "surface": false,
+        "underwater": false,
+        "surface_minus_underwater": false,
+        "logdensity": false
+      },
+      "negative_gate": {
+        "bird": false,
+        "surface": false,
+        "underwater": false,
+        "surface_minus_underwater": false,
+        "logdensity": false
+      },
+      "region": [
+        {
+          "group": "30N_140E360",
+          "surveys": 8,
+          "strata": 16,
+          "rows": 332,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.07730436124196834,
+            "surface": 0.048752591788105294,
+            "underwater": 0.06211921288891732,
+            "surface_minus_underwater": -0.013366621100812038,
+            "logdensity": 0.09198181821929972
+          }
+        },
+        {
+          "group": "30N_160E360",
+          "surveys": 3,
+          "strata": 9,
+          "rows": 120,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "bird": -0.11264210935263569,
+            "surface": -0.00714840714840715,
+            "underwater": 0,
+            "surface_minus_underwater": -0.00714840714840715,
+            "logdensity": -0.12784510349487335
+          }
+        },
+        {
+          "group": "30N_180E360",
+          "surveys": 2,
+          "strata": 2,
+          "rows": 22,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "bird": -0.19285714285714284,
+            "surface": -0.05,
+            "underwater": 0,
+            "surface_minus_underwater": -0.05,
+            "logdensity": -0.20210794956427286
+          }
+        },
+        {
+          "group": "30N_220E360",
+          "surveys": 127,
+          "strata": 868,
+          "rows": 28833,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.020319597870053017,
+            "surface": 0.017304215526078318,
+            "underwater": 0.01419874799571928,
+            "surface_minus_underwater": 0.003105467530359038,
+            "logdensity": 0.05763456448615258
+          }
+        },
+        {
+          "group": "30N_240E360",
+          "surveys": 115,
+          "strata": 484,
+          "rows": 15491,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.017506662283799983,
+            "surface": 0.006731091115556862,
+            "underwater": -0.005126880199867256,
+            "surface_minus_underwater": 0.011857971315424118,
+            "logdensity": 0.07199518562791908
+          }
+        },
+        {
+          "group": "40N_140E360",
+          "surveys": 14,
+          "strata": 44,
+          "rows": 1276,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.009180700607001432,
+            "surface": 0.056381834119706854,
+            "underwater": 0.026348757413758188,
+            "surface_minus_underwater": 0.03003307670594865,
+            "logdensity": -0.17114323623248828
+          }
+        },
+        {
+          "group": "40N_160E360",
+          "surveys": 8,
+          "strata": 17,
+          "rows": 334,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.03605082751776346,
+            "surface": -0.06206956862202245,
+            "underwater": 0.01643852768150187,
+            "surface_minus_underwater": -0.07850809630352432,
+            "logdensity": -0.11021001286013311
+          }
+        },
+        {
+          "group": "40N_180E360",
+          "surveys": 6,
+          "strata": 11,
+          "rows": 138,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.06058934937611407,
+            "surface": 0.005788798619680967,
+            "underwater": 0.039555052790346906,
+            "surface_minus_underwater": -0.03376625417066595,
+            "logdensity": 0.00838759312966207
+          }
+        },
+        {
+          "group": "40N_200E360",
+          "surveys": 14,
+          "strata": 39,
+          "rows": 1055,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": -0.02708417701074154,
+            "surface": -0.0011518874510931536,
+            "underwater": 0.013527942992228707,
+            "surface_minus_underwater": -0.014679830443321861,
+            "logdensity": -0.048010332229098764
+          }
+        },
+        {
+          "group": "40N_220E360",
+          "surveys": 35,
+          "strata": 214,
+          "rows": 5648,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": -0.04007826981220132,
+            "surface": -0.024098411086227747,
+            "underwater": -0.022341508759180125,
+            "surface_minus_underwater": -0.0017569023270476182,
+            "logdensity": -0.11665368403151732
+          }
+        },
+        {
+          "group": "50N_160E360",
+          "surveys": 16,
+          "strata": 49,
+          "rows": 1282,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.07592451689339684,
+            "surface": 0.0607038060680816,
+            "underwater": 0.03813464579704923,
+            "surface_minus_underwater": 0.022569160271032368,
+            "logdensity": 0.17225248650601035
+          }
+        },
+        {
+          "group": "50N_180E360",
+          "surveys": 137,
+          "strata": 782,
+          "rows": 14244,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.0004383553628821389,
+            "surface": -0.013230617100722725,
+            "underwater": 0.019056953745763636,
+            "surface_minus_underwater": -0.032287570846486355,
+            "logdensity": 0.05643797255612408
+          }
+        },
+        {
+          "group": "50N_200E360",
+          "surveys": 154,
+          "strata": 697,
+          "rows": 9813,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": -0.013671828185768233,
+            "surface": -0.0040406687128135685,
+            "underwater": -0.019212207896497708,
+            "surface_minus_underwater": 0.015171539183684135,
+            "logdensity": 0.005860839138366956
+          }
+        },
+        {
+          "group": "50N_220E360",
+          "surveys": 35,
+          "strata": 163,
+          "rows": 4126,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.0003234309724781226,
+            "surface": -0.004591231155190872,
+            "underwater": -0.007973387536154055,
+            "surface_minus_underwater": 0.0033821563809631867,
+            "logdensity": -0.014330096885107122
+          }
+        },
+        {
+          "group": "60N_160E360",
+          "surveys": 1,
+          "strata": 4,
+          "rows": 42,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "bird": -0.19642857142857142,
+            "surface": -0.02500000000000001,
+            "underwater": -0.2869047619047619,
+            "surface_minus_underwater": 0.2619047619047619,
+            "logdensity": -0.24463203742454814
+          }
+        },
+        {
+          "group": "60N_180E360",
+          "surveys": 56,
+          "strata": 240,
+          "rows": 3439,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": -0.04150353454866761,
+            "surface": -0.013714590572688251,
+            "underwater": -0.022145299014230794,
+            "surface_minus_underwater": 0.008430708441542551,
+            "logdensity": -0.013188425328750808
+          }
+        },
+        {
+          "group": "60N_200E360",
+          "surveys": 74,
+          "strata": 173,
+          "rows": 1511,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": -0.012015576301290588,
+            "surface": 0.0032879088236231124,
+            "underwater": 0.01208565404993977,
+            "surface_minus_underwater": -0.008797745226316657,
+            "logdensity": -0.016164034459157716
+          }
+        },
+        {
+          "group": "60N_220E360",
+          "surveys": 2,
+          "strata": 7,
+          "rows": 82,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "bird": -0.20170940170940171,
+            "surface": -0.18782051282051282,
+            "underwater": 0,
+            "surface_minus_underwater": -0.18782051282051282,
+            "logdensity": -0.23317646826859562
+          }
+        },
+        {
+          "group": "60N_240E360",
+          "surveys": 1,
+          "strata": 2,
+          "rows": 29,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "bird": 0,
+            "surface": 0,
+            "underwater": 0,
+            "surface_minus_underwater": 0,
+            "logdensity": 0
+          }
+        },
+        {
+          "group": "70N_180E360",
+          "surveys": 29,
+          "strata": 117,
+          "rows": 1474,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.045988878628094726,
+            "surface": -0.014787982908431616,
+            "underwater": 0.0604500347179454,
+            "surface_minus_underwater": -0.075238017626377,
+            "logdensity": 0.0708704032171901
+          }
+        },
+        {
+          "group": "70N_200E360",
+          "surveys": 28,
+          "strata": 94,
+          "rows": 1136,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.016490292146070763,
+            "surface": -0.025501076273869088,
+            "underwater": 0.019097187298717917,
+            "surface_minus_underwater": -0.044598263572587,
+            "logdensity": 0.039429322435867324
+          }
+        },
+        {
+          "group": "70N_220E360",
+          "surveys": 4,
+          "strata": 10,
+          "rows": 197,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "bird": 0.03007807727487361,
+            "surface": 0.03007807727487361,
+            "underwater": 0,
+            "surface_minus_underwater": 0.03007807727487361,
+            "logdensity": 0.013893224977351088
+          }
+        }
+      ],
+      "decade": [
+        {
+          "group": "1970",
+          "surveys": 33,
+          "strata": 92,
+          "rows": 783,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": -0.045772044751026295,
+            "surface": -0.026490775614793044,
+            "underwater": 0.05566012103008002,
+            "surface_minus_underwater": -0.08215089664487307,
+            "logdensity": 0.04824508954617618
+          }
+        },
+        {
+          "group": "1980",
+          "surveys": 75,
+          "strata": 552,
+          "rows": 9950,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": -0.010237969164836274,
+            "surface": -0.014670969794102309,
+            "underwater": 0.002156623061705231,
+            "surface_minus_underwater": -0.01682759285580754,
+            "logdensity": -0.026598736651387907
+          }
+        },
+        {
+          "group": "1990",
+          "surveys": 85,
+          "strata": 756,
+          "rows": 20550,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.0096976698349186,
+            "surface": 0.0036091421854122317,
+            "underwater": 0.0059917905107644874,
+            "surface_minus_underwater": -0.0023826483253522527,
+            "logdensity": 0.05944743488824835
+          }
+        },
+        {
+          "group": "2000",
+          "surveys": 126,
+          "strata": 1475,
+          "rows": 40123,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.009992963268294184,
+            "surface": 0.008285812413656979,
+            "underwater": 0.00042885551240946323,
+            "surface_minus_underwater": 0.007856956901247509,
+            "logdensity": 0.01319038445210738
+          }
+        },
+        {
+          "group": "2010",
+          "surveys": 188,
+          "strata": 1061,
+          "rows": 17537,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": -0.0007964237500758502,
+            "surface": -0.005693118012430421,
+            "underwater": 0.004713938970508268,
+            "surface_minus_underwater": -0.010407056982938699,
+            "logdensity": 0.00475516553189502
+          }
+        },
+        {
+          "group": "2020",
+          "surveys": 15,
+          "strata": 106,
+          "rows": 1681,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.013191186121488422,
+            "surface": -0.00654053379845276,
+            "underwater": 0.05269801164330087,
+            "surface_minus_underwater": -0.059238545441753596,
+            "logdensity": 0.18175485717769416
+          }
+        }
+      ]
+    },
+    "recorded_feeding": {
+      "support": {
+        "input_rows": 60046,
+        "total_strata": 13919,
+        "matched_strata": 953,
+        "matched_rows": 13631,
+        "M0": 9977,
+        "M1": 3654,
+        "active_annotation_surveys": 40,
+        "active_location_species": 60046,
+        "surveys": 33,
+        "dates": 302
+      },
+      "summary": {
+        "F": {
+          "n": 33,
+          "mean": -0.010503034693641528,
+          "median": 0,
+          "interval": [
+            -0.05186135292187644,
+            0.030628726642665256
+          ],
+          "positive": 13,
+          "negative": 16,
+          "zero": 4
+        },
+        "FH": {
+          "n": 33,
+          "mean": -0.010492714276769687,
+          "median": 0,
+          "interval": [
+            -0.05185159445935782,
+            0.03064311377755888
+          ],
+          "positive": 13,
+          "negative": 16,
+          "zero": 4
+        }
+      },
+      "positive_gate": {
+        "F": false,
+        "FH": false
+      },
+      "negative_gate": {
+        "F": false,
+        "FH": false
+      },
+      "region": [
+        {
+          "group": "30N_220E360",
+          "surveys": 2,
+          "strata": 39,
+          "rows": 443,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "F": -0.01773726851851852,
+            "FH": -0.01773726851851852
+          }
+        },
+        {
+          "group": "40N_220E360",
+          "surveys": 1,
+          "strata": 3,
+          "rows": 31,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "F": 0,
+            "FH": 0
+          }
+        },
+        {
+          "group": "50N_160E360",
+          "surveys": 1,
+          "strata": 12,
+          "rows": 361,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "F": 0,
+            "FH": 0
+          }
+        },
+        {
+          "group": "50N_180E360",
+          "surveys": 16,
+          "strata": 762,
+          "rows": 11449,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "F": 0.008237033484842528,
+            "FH": 0.008259114506069943
+          }
+        },
+        {
+          "group": "50N_200E360",
+          "surveys": 16,
+          "strata": 84,
+          "rows": 963,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "F": -0.0028102048414548417,
+            "FH": -0.0028102048414548417
+          }
+        },
+        {
+          "group": "60N_180E360",
+          "surveys": 9,
+          "strata": 25,
+          "rows": 204,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "F": 0.04423076923076923,
+            "FH": 0.04423076923076923
+          }
+        },
+        {
+          "group": "60N_200E360",
+          "surveys": 7,
+          "strata": 27,
+          "rows": 175,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "F": -0.03075396825396825,
+            "FH": -0.03075396825396825
+          }
+        },
+        {
+          "group": "70N_200E360",
+          "surveys": 1,
+          "strata": 1,
+          "rows": 5,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "F": 0,
+            "FH": 0
+          }
+        }
+      ],
+      "decade": [
+        {
+          "group": "1980",
+          "surveys": 1,
+          "strata": 358,
+          "rows": 6005,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "F": 0.0010636309439485422,
+            "FH": 0.002774694963655651
+          }
+        },
+        {
+          "group": "1990",
+          "surveys": 8,
+          "strata": 322,
+          "rows": 4428,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "F": 0.008950436585941881,
+            "FH": 0.008965370875069715
+          }
+        },
+        {
+          "group": "2000",
+          "surveys": 7,
+          "strata": 125,
+          "rows": 1505,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "F": -0.034604397314481346,
+            "FH": -0.035276666222044374
+          }
+        },
+        {
+          "group": "2010",
+          "surveys": 15,
+          "strata": 116,
+          "rows": 1359,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "F": -0.015527737694404369,
+            "FH": -0.015527737694404369
+          }
+        },
+        {
+          "group": "2020",
+          "surveys": 4,
+          "strata": 32,
+          "rows": 334,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "F": 0.014498857623857626,
+            "FH": 0.014498857623857626
+          }
+        }
+      ]
+    }
+  },
+  "shifted": {
+    "positive_bird_composition": {
+      "support": {
+        "input_rows": 164248,
+        "total_strata": 34033,
+        "matched_strata": 2025,
+        "matched_rows": 29505,
+        "M0": 22338,
+        "M1": 7167,
+        "surveys": 408,
+        "dates": 1499
+      },
+      "summary": {
+        "S": {
+          "n": 408,
+          "mean": 0.010952753307525091,
+          "median": 0,
+          "interval": [
+            -0.002008131161585356,
+            0.02452448851448929
+          ],
+          "positive": 199,
+          "negative": 180,
+          "zero": 29
+        },
+        "Sweighted": {
+          "n": 408,
+          "mean": 0.008102060883812245,
+          "median": 0,
+          "interval": [
+            -0.00449027854668178,
+            0.02081922167789016
+          ],
+          "positive": 196,
+          "negative": 187,
+          "zero": 25
+        },
+        "richness": {
+          "n": 408,
+          "mean": 0.03681222108015303,
+          "median": 0,
+          "interval": [
+            0.0014868898372681454,
+            0.07202339393250112
+          ],
+          "positive": 198,
+          "negative": 176,
+          "zero": 34
+        },
+        "logdensity": {
+          "n": 408,
+          "mean": 0.05839702829911436,
+          "median": 0.02362412829325487,
+          "interval": [
+            0.01656890673281622,
+            0.10325568839225595
+          ],
+          "positive": 219,
+          "negative": 188,
+          "zero": 1
+        }
+      },
+      "positive_gate": {
+        "S": false,
+        "Sweighted": false,
+        "richness": false,
+        "logdensity": false
+      },
+      "negative_gate": {
+        "S": false,
+        "Sweighted": false,
+        "richness": false,
+        "logdensity": false
+      },
+      "region": [
+        {
+          "group": "30N_140E360",
+          "surveys": 6,
+          "strata": 7,
+          "rows": 101,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": -0.02727746654217242,
+            "Sweighted": 0.01417572016097259,
+            "richness": 0.19666199813258634,
+            "logdensity": -0.033870336196467586
+          }
+        },
+        {
+          "group": "30N_220E360",
+          "surveys": 62,
+          "strata": 303,
+          "rows": 5356,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": -0.0053550776097499525,
+            "Sweighted": -0.01027615687384864,
+            "richness": 0.05149625175391341,
+            "logdensity": 0.1263290986473925
+          }
+        },
+        {
+          "group": "30N_240E360",
+          "surveys": 75,
+          "strata": 138,
+          "rows": 1843,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.0006800030190670396,
+            "Sweighted": 0.009289848945087739,
+            "richness": 0.04182916574928173,
+            "logdensity": 0.1404376132878672
+          }
+        },
+        {
+          "group": "40N_140E360",
+          "surveys": 11,
+          "strata": 37,
+          "rows": 851,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.011915823347752359,
+            "Sweighted": 0.024332312863562775,
+            "richness": 0.0000907098171438621,
+            "logdensity": -0.18540732876271376
+          }
+        },
+        {
+          "group": "40N_160E360",
+          "surveys": 5,
+          "strata": 5,
+          "rows": 58,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": -0.017601809954751114,
+            "Sweighted": -0.012824660633484152,
+            "richness": -0.12760180995475112,
+            "logdensity": -0.10215327504661453
+          }
+        },
+        {
+          "group": "40N_180E360",
+          "surveys": 1,
+          "strata": 1,
+          "rows": 11,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "S": 0.12083333333333324,
+            "Sweighted": 0.11666666666666659,
+            "richness": -0.125,
+            "logdensity": -0.19536972797498964
+          }
+        },
+        {
+          "group": "40N_200E360",
+          "surveys": 2,
+          "strata": 3,
+          "rows": 57,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "S": 0.09182633053221292,
+            "Sweighted": 0.0941279178338002,
+            "richness": -0.05380952380952386,
+            "logdensity": -0.3325764060975453
+          }
+        },
+        {
+          "group": "40N_220E360",
+          "surveys": 25,
+          "strata": 60,
+          "rows": 988,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.061117784477634114,
+            "Sweighted": 0.07116127865134918,
+            "richness": -0.05774728101377709,
+            "logdensity": -0.09651094579377037
+          }
+        },
+        {
+          "group": "50N_160E360",
+          "surveys": 12,
+          "strata": 35,
+          "rows": 856,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": -0.046720759612740935,
+            "Sweighted": -0.05493156132742618,
+            "richness": 0.018878646428026266,
+            "logdensity": 0.12255273350120527
+          }
+        },
+        {
+          "group": "50N_180E360",
+          "surveys": 115,
+          "strata": 613,
+          "rows": 10388,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.008894618983023133,
+            "Sweighted": 0.006267029405314249,
+            "richness": -0.04674348015275914,
+            "logdensity": -0.007516321796565589
+          }
+        },
+        {
+          "group": "50N_200E360",
+          "surveys": 110,
+          "strata": 553,
+          "rows": 6117,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.010388292794029403,
+            "Sweighted": 0.008837514885387743,
+            "richness": 0.027491062254748552,
+            "logdensity": 0.043102077980581306
+          }
+        },
+        {
+          "group": "50N_220E360",
+          "surveys": 22,
+          "strata": 42,
+          "rows": 607,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.060023751669480624,
+            "Sweighted": 0.026146528563019876,
+            "richness": -0.04128826365325384,
+            "logdensity": -0.13112008935650207
+          }
+        },
+        {
+          "group": "60N_160E360",
+          "surveys": 1,
+          "strata": 1,
+          "rows": 7,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "S": 0.29999999999999993,
+            "Sweighted": 0.33999999999999997,
+            "richness": -0.19999999999999996,
+            "logdensity": -0.33233794188154
+          }
+        },
+        {
+          "group": "60N_180E360",
+          "surveys": 44,
+          "strata": 95,
+          "rows": 1161,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": -0.04450808474528801,
+            "Sweighted": -0.04324055576859308,
+            "richness": 0.16527459170453687,
+            "logdensity": 0.10723285013864055
+          }
+        },
+        {
+          "group": "60N_200E360",
+          "surveys": 60,
+          "strata": 112,
+          "rows": 966,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.01064165045194457,
+            "Sweighted": -0.005486062338046376,
+            "richness": 0.05798334100539984,
+            "logdensity": 0.05022221175666529
+          }
+        },
+        {
+          "group": "70N_180E360",
+          "surveys": 9,
+          "strata": 13,
+          "rows": 85,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": -0.02897266313932981,
+            "Sweighted": -0.02495398634287524,
+            "richness": 0.1058862433862434,
+            "logdensity": -0.0841556989862733
+          }
+        },
+        {
+          "group": "70N_200E360",
+          "surveys": 5,
+          "strata": 7,
+          "rows": 53,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.04866666666666669,
+            "Sweighted": 0.054752419621047085,
+            "richness": -0.172996632996633,
+            "logdensity": 0.2888247108130616
+          }
+        }
+      ],
+      "decade": [
+        {
+          "group": "1970",
+          "surveys": 27,
+          "strata": 61,
+          "rows": 516,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": -0.021294473647787485,
+            "Sweighted": -0.05665535569720462,
+            "richness": 0.0061616357254759,
+            "logdensity": -0.0019132727162322555
+          }
+        },
+        {
+          "group": "1980",
+          "surveys": 58,
+          "strata": 400,
+          "rows": 5360,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.010393354722233997,
+            "Sweighted": 0.004937069760089509,
+            "richness": 0.04636288518315113,
+            "logdensity": 0.014197071236009747
+          }
+        },
+        {
+          "group": "1990",
+          "surveys": 73,
+          "strata": 435,
+          "rows": 6529,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.01456014892308847,
+            "Sweighted": 0.022582473803266376,
+            "richness": 0.04595519090704234,
+            "logdensity": 0.09459163265935737
+          }
+        },
+        {
+          "group": "2000",
+          "surveys": 104,
+          "strata": 621,
+          "rows": 10433,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.006216388852107578,
+            "Sweighted": -0.002353924954131265,
+            "richness": 0.010579049226062112,
+            "logdensity": -0.008799274415717024
+          }
+        },
+        {
+          "group": "2010",
+          "surveys": 135,
+          "strata": 449,
+          "rows": 5884,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.01900981342454011,
+            "Sweighted": 0.02170464975230767,
+            "richness": 0.04053173639672678,
+            "logdensity": 0.1037885923473977
+          }
+        },
+        {
+          "group": "2020",
+          "surveys": 13,
+          "strata": 59,
+          "rows": 783,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "S": 0.013183267536896111,
+            "Sweighted": 0.01686673877247497,
+            "richness": 0.17895656116924138,
+            "logdensity": 0.24479182144885434
+          }
+        }
+      ]
+    },
+    "unconditional_detection": {
+      "support": {
+        "input_rows": 415896,
+        "total_strata": 55954,
+        "matched_strata": 4089,
+        "matched_rows": 91600,
+        "M0": 75758,
+        "M1": 15842,
+        "surveys": 524,
+        "dates": 2706
+      },
+      "summary": {
+        "bird": {
+          "n": 524,
+          "mean": -0.0001631372926806734,
+          "median": 0,
+          "interval": [
+            -0.014041431337230466,
+            0.01369001580090764
+          ],
+          "positive": 240,
+          "negative": 201,
+          "zero": 83
+        },
+        "surface": {
+          "n": 524,
+          "mean": -0.0005916606636139361,
+          "median": 0,
+          "interval": [
+            -0.012445020033670451,
+            0.011708908370853467
+          ],
+          "positive": 197,
+          "negative": 239,
+          "zero": 88
+        },
+        "underwater": {
+          "n": 524,
+          "mean": -0.0010090802333964342,
+          "median": 0,
+          "interval": [
+            -0.014548677623620653,
+            0.012423077713487461
+          ],
+          "positive": 237,
+          "negative": 226,
+          "zero": 61
+        },
+        "surface_minus_underwater": {
+          "n": 524,
+          "mean": 0.0004174195697825005,
+          "median": 0,
+          "interval": [
+            -0.017175539866755327,
+            0.018215499957984563
+          ],
+          "positive": 232,
+          "negative": 257,
+          "zero": 35
+        },
+        "logdensity": {
+          "n": 524,
+          "mean": 0.028179939084201373,
+          "median": 0.01404230156851799,
+          "interval": [
+            -0.004373107436415197,
+            0.061192726895627284
+          ],
+          "positive": 273,
+          "negative": 240,
+          "zero": 11
+        }
+      },
+      "positive_gate": {
+        "bird": false,
+        "surface": false,
+        "underwater": false,
+        "surface_minus_underwater": false,
+        "logdensity": false
+      },
+      "negative_gate": {
+        "bird": false,
+        "surface": false,
+        "underwater": false,
+        "surface_minus_underwater": false,
+        "logdensity": false
+      },
+      "region": [
+        {
+          "group": "30N_140E360",
+          "surveys": 6,
+          "strata": 10,
+          "rows": 286,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": -0.0358991140724887,
+            "surface": -0.021885135275228156,
+            "underwater": 0.04327329017731494,
+            "surface_minus_underwater": -0.0651584254525431,
+            "logdensity": -0.060753216507563934
+          }
+        },
+        {
+          "group": "30N_160E360",
+          "surveys": 1,
+          "strata": 1,
+          "rows": 16,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "bird": -0.08333333333333331,
+            "surface": -0.08333333333333331,
+            "underwater": 0,
+            "surface_minus_underwater": -0.08333333333333331,
+            "logdensity": -0.145264377065749
+          }
+        },
+        {
+          "group": "30N_180E360",
+          "surveys": 1,
+          "strata": 1,
+          "rows": 17,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "bird": -0.07692307692307693,
+            "surface": -0.07692307692307693,
+            "underwater": 0,
+            "surface_minus_underwater": -0.07692307692307693,
+            "logdensity": -0.052820068111165464
+          }
+        },
+        {
+          "group": "30N_220E360",
+          "surveys": 123,
+          "strata": 778,
+          "rows": 26002,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.023234679636307473,
+            "surface": 0.014215764832763244,
+            "underwater": 0.013895844631529323,
+            "surface_minus_underwater": 0.0003199202012339222,
+            "logdensity": 0.05963958922038792
+          }
+        },
+        {
+          "group": "30N_240E360",
+          "surveys": 117,
+          "strata": 565,
+          "rows": 18625,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.02164059672639398,
+            "surface": 0.009758022890758822,
+            "underwater": 0.01189000034313307,
+            "surface_minus_underwater": -0.002131977452374247,
+            "logdensity": 0.08486635530303177
+          }
+        },
+        {
+          "group": "40N_140E360",
+          "surveys": 12,
+          "strata": 53,
+          "rows": 1475,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": -0.01593211773356373,
+            "surface": -0.00917219278126457,
+            "underwater": 0.023520830747210036,
+            "surface_minus_underwater": -0.03269302352847462,
+            "logdensity": -0.14236001967942638
+          }
+        },
+        {
+          "group": "40N_160E360",
+          "surveys": 10,
+          "strata": 24,
+          "rows": 406,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": -0.012791221199558217,
+            "surface": -0.03699368926812536,
+            "underwater": -0.005941273638642058,
+            "surface_minus_underwater": -0.0310524156294833,
+            "logdensity": -0.11597632649885203
+          }
+        },
+        {
+          "group": "40N_180E360",
+          "surveys": 6,
+          "strata": 11,
+          "rows": 169,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.08428685070519436,
+            "surface": 0.0626671611627107,
+            "underwater": 0.015287990196078433,
+            "surface_minus_underwater": 0.04737917096663225,
+            "logdensity": 0.02600003488057795
+          }
+        },
+        {
+          "group": "40N_200E360",
+          "surveys": 6,
+          "strata": 15,
+          "rows": 345,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.046298266450146876,
+            "surface": 0.1140519588361922,
+            "underwater": -0.00984866168689698,
+            "surface_minus_underwater": 0.12390062052308919,
+            "logdensity": -0.004301752938195985
+          }
+        },
+        {
+          "group": "40N_220E360",
+          "surveys": 38,
+          "strata": 211,
+          "rows": 5682,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": -0.0811280377286748,
+            "surface": -0.05588070836130397,
+            "underwater": -0.031230004127458827,
+            "surface_minus_underwater": -0.02465070423384512,
+            "logdensity": -0.12928207232797864
+          }
+        },
+        {
+          "group": "50N_160E360",
+          "surveys": 14,
+          "strata": 46,
+          "rows": 1169,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.08953397801685033,
+            "surface": 0.05387185016568612,
+            "underwater": 0.06509379301200256,
+            "surface_minus_underwater": -0.011221942846316448,
+            "logdensity": 0.20587603119961803
+          }
+        },
+        {
+          "group": "50N_180E360",
+          "surveys": 136,
+          "strata": 724,
+          "rows": 13253,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": -0.009005279308471581,
+            "surface": -0.022782379325131514,
+            "underwater": -0.017769076490125588,
+            "surface_minus_underwater": -0.005013302835005931,
+            "logdensity": 0.003495406798639091
+          }
+        },
+        {
+          "group": "50N_200E360",
+          "surveys": 133,
+          "strata": 673,
+          "rows": 9173,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": -0.013840469541386558,
+            "surface": 0.00035848504391357316,
+            "underwater": -0.016137816626063218,
+            "surface_minus_underwater": 0.016496301669976794,
+            "logdensity": 0.007761540459627078
+          }
+        },
+        {
+          "group": "50N_220E360",
+          "surveys": 39,
+          "strata": 208,
+          "rows": 5253,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.011497894964432404,
+            "surface": 0.03887670557704826,
+            "underwater": -0.029450091640597132,
+            "surface_minus_underwater": 0.06832679721764541,
+            "logdensity": 0.003585805718810278
+          }
+        },
+        {
+          "group": "60N_160E360",
+          "surveys": 1,
+          "strata": 3,
+          "rows": 37,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "bird": -0.20595238095238097,
+            "surface": -0.033333333333333326,
+            "underwater": -0.225,
+            "surface_minus_underwater": 0.19166666666666665,
+            "logdensity": -0.26231857335164893
+          }
+        },
+        {
+          "group": "60N_180E360",
+          "surveys": 62,
+          "strata": 285,
+          "rows": 4167,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": -0.04009280641376548,
+            "surface": -0.02333225478609919,
+            "underwater": 0.011064945252558689,
+            "surface_minus_underwater": -0.03439720003865789,
+            "logdensity": 0.03272965437278026
+          }
+        },
+        {
+          "group": "60N_200E360",
+          "surveys": 98,
+          "strata": 257,
+          "rows": 2775,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.006095704808832506,
+            "surface": 0.006105439839578231,
+            "underwater": 0.008415690473011111,
+            "surface_minus_underwater": -0.0023102506334328784,
+            "logdensity": 0.04040420184908631
+          }
+        },
+        {
+          "group": "60N_220E360",
+          "surveys": 1,
+          "strata": 2,
+          "rows": 23,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "bird": -0.08333333333333333,
+            "surface": 0,
+            "underwater": 0,
+            "surface_minus_underwater": 0,
+            "logdensity": -0.15778047826252112
+          }
+        },
+        {
+          "group": "60N_240E360",
+          "surveys": 2,
+          "strata": 3,
+          "rows": 60,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "bird": 0,
+            "surface": 0,
+            "underwater": 0,
+            "surface_minus_underwater": 0,
+            "logdensity": 0
+          }
+        },
+        {
+          "group": "70N_180E360",
+          "surveys": 28,
+          "strata": 101,
+          "rows": 1285,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.018626494476260518,
+            "surface": -0.010646494293839598,
+            "underwater": 0.03001436379718942,
+            "surface_minus_underwater": -0.040660858091029026,
+            "logdensity": 0.03585607176929752
+          }
+        },
+        {
+          "group": "70N_200E360",
+          "surveys": 31,
+          "strata": 101,
+          "rows": 1118,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": -0.03100291466398532,
+            "surface": -0.0382286179755006,
+            "underwater": -0.017791924563255443,
+            "surface_minus_underwater": -0.02043669341224515,
+            "logdensity": -0.06452935203772905
+          }
+        },
+        {
+          "group": "70N_220E360",
+          "surveys": 5,
+          "strata": 17,
+          "rows": 264,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.007127272727272727,
+            "surface": 0.007127272727272727,
+            "underwater": 0,
+            "surface_minus_underwater": 0.007127272727272727,
+            "logdensity": -0.01466883281303973
+          }
+        }
+      ],
+      "decade": [
+        {
+          "group": "1970",
+          "surveys": 35,
+          "strata": 90,
+          "rows": 735,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": -0.026068982208267925,
+            "surface": -0.06962656468427146,
+            "underwater": 0.05719527759208209,
+            "surface_minus_underwater": -0.12682184227635354,
+            "logdensity": -0.037184388100386115
+          }
+        },
+        {
+          "group": "1980",
+          "surveys": 77,
+          "strata": 549,
+          "rows": 10016,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": -0.012550624009264287,
+            "surface": -0.0016695057749492172,
+            "underwater": -0.018793408276267676,
+            "surface_minus_underwater": 0.017123902501318455,
+            "logdensity": -0.004885577857917803
+          }
+        },
+        {
+          "group": "1990",
+          "surveys": 85,
+          "strata": 771,
+          "rows": 20839,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.021596913378327927,
+            "surface": 0.010814802240880392,
+            "underwater": 0.015581479064301075,
+            "surface_minus_underwater": -0.004766676823420682,
+            "logdensity": 0.09967156213240738
+          }
+        },
+        {
+          "group": "2000",
+          "surveys": 123,
+          "strata": 1488,
+          "rows": 40031,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": -0.004338668556540045,
+            "surface": 0.005863796913890945,
+            "underwater": -0.012811393148928893,
+            "surface_minus_underwater": 0.018675190062819844,
+            "logdensity": -0.013792102160603233
+          }
+        },
+        {
+          "group": "2010",
+          "surveys": 191,
+          "strata": 1082,
+          "rows": 18214,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.001508025275175703,
+            "surface": 0.0017966162556522266,
+            "underwater": -0.006641661989071423,
+            "surface_minus_underwater": 0.008438278244723652,
+            "logdensity": 0.03895308306221555
+          }
+        },
+        {
+          "group": "2020",
+          "surveys": 15,
+          "strata": 109,
+          "rows": 1765,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "bird": 0.016794310253771212,
+            "surface": 0.021072502687400796,
+            "underwater": 0.03204861609368846,
+            "surface_minus_underwater": -0.01097611340628767,
+            "logdensity": 0.16525141569727878
+          }
+        }
+      ]
+    },
+    "recorded_feeding": {
+      "support": {
+        "input_rows": 60046,
+        "total_strata": 13934,
+        "matched_strata": 958,
+        "matched_rows": 14171,
+        "M0": 10388,
+        "M1": 3783,
+        "active_annotation_surveys": 40,
+        "active_location_species": 60046,
+        "surveys": 33,
+        "dates": 306
+      },
+      "summary": {
+        "F": {
+          "n": 33,
+          "mean": -0.033046084521235204,
+          "median": 0,
+          "interval": [
+            -0.07592670000643142,
+            0.004792454100489905
+          ],
+          "positive": 12,
+          "negative": 16,
+          "zero": 5
+        },
+        "FH": {
+          "n": 33,
+          "mean": -0.03298232463404921,
+          "median": 0,
+          "interval": [
+            -0.07586400734248648,
+            0.004856467905744783
+          ],
+          "positive": 12,
+          "negative": 16,
+          "zero": 5
+        }
+      },
+      "positive_gate": {
+        "F": false,
+        "FH": false
+      },
+      "negative_gate": {
+        "F": false,
+        "FH": false
+      },
+      "region": [
+        {
+          "group": "30N_220E360",
+          "surveys": 2,
+          "strata": 35,
+          "rows": 425,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "F": -0.04149300534991325,
+            "FH": -0.04149300534991325
+          }
+        },
+        {
+          "group": "30N_240E360",
+          "surveys": 1,
+          "strata": 1,
+          "rows": 4,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "F": -0.5,
+            "FH": -0.5
+          }
+        },
+        {
+          "group": "40N_220E360",
+          "surveys": 1,
+          "strata": 8,
+          "rows": 102,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "F": -0.03869047619047619,
+            "FH": -0.03869047619047619
+          }
+        },
+        {
+          "group": "50N_160E360",
+          "surveys": 1,
+          "strata": 15,
+          "rows": 387,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "F": -0.002898550724637681,
+            "FH": -0.002898550724637681
+          }
+        },
+        {
+          "group": "50N_180E360",
+          "surveys": 16,
+          "strata": 751,
+          "rows": 11721,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "F": -0.0036014650074269496,
+            "FH": -0.003464592698582538
+          }
+        },
+        {
+          "group": "50N_200E360",
+          "surveys": 12,
+          "strata": 73,
+          "rows": 876,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "F": -0.015794601022584457,
+            "FH": -0.015794601022584457
+          }
+        },
+        {
+          "group": "60N_180E360",
+          "surveys": 8,
+          "strata": 23,
+          "rows": 233,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "F": -0.07777777777777778,
+            "FH": -0.07777777777777778
+          }
+        },
+        {
+          "group": "60N_200E360",
+          "surveys": 15,
+          "strata": 51,
+          "rows": 419,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "F": -0.03758142730550757,
+            "FH": -0.03758142730550757
+          }
+        },
+        {
+          "group": "70N_200E360",
+          "surveys": 1,
+          "strata": 1,
+          "rows": 4,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "F": 0,
+            "FH": 0
+          }
+        }
+      ],
+      "decade": [
+        {
+          "group": "1980",
+          "surveys": 1,
+          "strata": 346,
+          "rows": 6375,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "F": -0.00007092783996898246,
+            "FH": 0.003617671197808669
+          }
+        },
+        {
+          "group": "1990",
+          "surveys": 8,
+          "strata": 336,
+          "rows": 4424,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "F": 0.016478332032358274,
+            "FH": 0.016597186392284066
+          }
+        },
+        {
+          "group": "2000",
+          "surveys": 7,
+          "strata": 129,
+          "rows": 1709,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "F": -0.08660022029063977,
+            "FH": -0.08666544524425758
+          }
+        },
+        {
+          "group": "2010",
+          "surveys": 15,
+          "strata": 118,
+          "rows": 1390,
+          "status": "DESCRIPTIVE",
+          "mean": {
+            "F": -0.03254388446218511,
+            "FH": -0.03254388446218511
+          }
+        },
+        {
+          "group": "2020",
+          "surveys": 4,
+          "strata": 29,
+          "rows": 273,
+          "status": "LT5_SURVEYS",
+          "mean": {
+            "F": -0.030712256493506493,
+            "FH": -0.030712256493506493
+          }
+        }
+      ]
+    }
+  },
+  "primary_positive_gate": false,
+  "primary_negative_gate": false,
+  "claim_limit": "Recorded co-detection within standardized survey strata; species-average trait, no fish abundance or actual capture; blank feeding code ambiguous; survey IDs are not independent cruises; no causation."
+}
