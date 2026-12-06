@@ -1,0 +1,25 @@
+name: Bird fish attack event schema v2
+on:
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-prey-schema-v2.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install openpyxl==3.1.5
+      - run: python validation_predator_feedback_v1/schema_v2.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: predator-prey-schema-v2
+          path: predator_schema_v2.json
+          if-no-files-found: warn
