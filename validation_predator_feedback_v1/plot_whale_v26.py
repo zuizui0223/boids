@@ -199,7 +199,7 @@ def render(directory: Path, output_directory: Path | None = None) -> list[Path]:
     limits = gain_limits(contrasts)
     plot_gains(axes[1], contrasts, "D", "B   Added prey-index information", counts, limits)
     plot_gains(axes[2], contrasts, "P", "C   Added realized-depth information", counts, limits)
-    fig.text(0.678, 0.175, "Positive gain favors the added predictor",
+    fig.text(0.678, 0.151, "Positive gain favors the added predictor",
              ha="center", fontsize=10, color="#46525D")
     legend = [Line2D([0], [0], linestyle="none", marker=marker, markersize=6.5,
                      markerfacecolor=color if penalty == PRIMARY_LAMBDA else "white",

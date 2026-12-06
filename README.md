@@ -1,6 +1,40 @@
 # boids — 3D movement rules → ecological patterns → prediction
 
-## Latest predator–prey result: pike target choice and conditional capture (2026-12-06 JST)
+## Latest supporting result: observed prey and whale feeding dives (2026-12-06 JST)
+
+[日本語要約・English Results/Discussion](validation_predator_feedback_v1/V26_WHALE_PREY_FEEDING_RESULT.md) · [figure](validation_predator_feedback_v1/whale_v26_results/whale_v26_overview.png) · [vector PDF](validation_predator_feedback_v1/whale_v26_results/whale_v26_overview.pdf) · [complete numerical receipt](validation_predator_feedback_v1/whale_v26_results/whale_v26_summary.json)
+
+The frozen v26 reanalysis adds **zero-lunge as well as lunge-positive dives** from
+the published Akiyama et al. source: four humpback whales, 578 observed dive
+records, 251 with lunges and 327 without. The prey is **krill**, depth is the
+whale's **realized maximum dive depth**, and IPD is a camera-derived prey index
+within the same dive. This is a supporting contemporaneous classification task
+with an entire whale held out, not a prospective feeding or macroecological test.
+
+- **Primary added-prey comparison:** D (depth) minus DP (depth + IPD) log loss is
+  **+0.003304**, with **3/4 whales** positive at λ = 0.01. The equal-whale mean
+  becomes **−0.001169** at λ = 0.001 and **+0.035673** at λ = 0.1. Brier score
+  slightly worsens at the primary penalty. A stable positive IPD increment beyond
+  realized depth is not established; the larger sensitivity contrast cannot
+  replace the frozen primary result.
+- **Secondary added-depth comparison:** P minus DP is **+0.075357**, positive for
+  **all four whales at every penalty**. This describes information from realized
+  whale behavior, not a causal effect of independently measured prey-layer depth.
+- **Conditional interpretation:** P alone improves on the prevalence benchmark
+  (log loss **0.434952 vs 0.705105**). The weak incremental result therefore does
+  not imply that prey observations lack information. Primary D and DP losses are
+  **0.362899 and 0.359595**; every individual result and sensitivity is retained.
+- **Verification and limits:** 11 synthetic tests passed; all 36 fits converged;
+  an independent saved-output audit reconstructed all 6,936 prediction records
+  without fitting. Four whales in one bay support signed individual comparisons,
+  with no population confidence interval or p-value. No fish-school mechanism,
+  tide/light effect or cross-site generality follows from these observations.
+
+The [source eligibility update](validation_predator_feedback_v1/V26_SOURCE_ELIGIBILITY_UPDATE.md)
+records why the additional fin-whale and penguin candidates were not admitted.
+The completed pike v25 and earlier results retain their original scope.
+
+## Pike target choice and conditional capture (2026-12-06 JST)
 
 [日本語要約・English Results/Discussion](validation_predator_feedback_v1/V25_PIKE_TARGET_CAPTURE_RESULT.md) · [four-panel figure](validation_predator_feedback_v1/pike_v25_results/pike_v25_overview.png) · [vector PDF](validation_predator_feedback_v1/pike_v25_results/pike_v25_overview.pdf) · [complete numerical receipt](validation_predator_feedback_v1/pike_v25_results/pike_v25_summary.json)
 
