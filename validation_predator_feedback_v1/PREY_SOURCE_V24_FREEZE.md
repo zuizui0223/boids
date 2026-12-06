@@ -1,0 +1,11 @@
+# v24 direct prey/predator data admission — 2026-12-06
+
+Continue after completed v23 (commit 65535cd60612a64479aa23414d26a4781ec31b4a). Target a new empirical test of prey configuration/accessibility with directly observed predator behavior, without treating NPPSD mammal co-detection as that mechanism.
+
+This step is source/schema admission only, before new ecological effect estimation. Inspect the exact public, CC BY 4.0 Mendeley dataset landing page https://data.mendeley.com/datasets/bszk9ztryp/1 (Jolles & Sosna; doi:10.17632/bszk9ztryp.1; published paper doi:10.7554/eLife.76344). Admit only file URLs explicitly advertised in that page's data metadata and the six listed small files. Do not retry the unverified public-api URL that returned 403 locally, invent asset IDs, supply credentials, solve anti-bot challenges, or bypass a provider denial. Any provider 401/403 stops that route. Files bounded at 3 MiB each, overall 12 MiB, no videos or raw large tracking archives. Preserve source bytes, publisher checksum if advertised, SHA256, header/row/group schema and README. No model scores or predictor/outcome association yet.
+
+Also close the existing Cook Inlet source-inventory uncertainty: retrieve the pinned public hydroacoustic CSV and XML from v18 receipt child66216789d34e7eb9eb7f95de (doi:10.5066/P961LWWE), verify original size/MD5, inspect units and exact date/time/space/transect fields. Do not assume at-sea birds can be joined from colony annual responses, or use proximity alone as proof of simultaneous survey identity. No outcome analysis and no NPPSD reanalysis at this source step.
+
+Do not retry previously denied Dryad downloads. Savoca2021 public author repository has measured feeding behavior but numeric prey density is supplied at seven species-by-region cells; hundreds of deployments cannot be treated as independent matched density observations. Keep that source outside the core prey-configuration test. v17c (Licht2024 tern/sailfish geometry), v19 (McInnes2019), and all v21–23 outcomes remain complete and are not rerun.
+
+Once schema and independent unit IDs are verified, freeze a separate narrow estimand before running new outcome models. Distinguish attack-target choice, capture conditional on targeting, and actual feeding rate; never multiply or pool them into one unnamed endpoint.
