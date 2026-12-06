@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "model_refits": 0,
+  "candidate_probabilities": 17948,
+  "attack_score_rows": 2808,
+  "pike_score_rows": 312,
+  "fold_records": 312,
+  "converged_fitted_models": 234,
+  "audited_contrasts": 9,
+  "bootstrap_resamples": 20000,
+  "bootstrap_seed": 20261206,
+  "summary_sha256": "7ac791d01cc539d51946dc78521cf7f0bf2fe0d1d99628adb23ac3f3db319910",
+  "audit_code_sha256": "c1239f25e121041c7bbc2d1c1c7e2cfc1498de82f8b0349991eb4c86c7541b04",
+  "checks": [
+    "saved-file/source/code/contract hashes",
+    "identical complete held-out supports",
+    "single-target capture denominator",
+    "candidate normalization and target log loss",
+    "choice top-one fractional ties",
+    "capture log loss and Brier score",
+    "pike means and equal-pike versus attack-weighted summaries",
+    "all paired gains and fixed-seed descriptive intervals",
+    "fold identities, equal training-pike weights and convergence"
+  ]
+}

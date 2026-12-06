@@ -1,6 +1,42 @@
 # boids — 3D movement rules → ecological patterns → prediction
 
-## Latest: v133 — original tidal × diel effects (2026-11-14 JST)
+## Latest predator–prey result: pike target choice and conditional capture (2026-12-06 JST)
+
+[日本語要約・English Results/Discussion](validation_predator_feedback_v1/V25_PIKE_TARGET_CAPTURE_RESULT.md) · [four-panel figure](validation_predator_feedback_v1/pike_v25_results/pike_v25_overview.png) · [vector PDF](validation_predator_feedback_v1/pike_v25_results/pike_v25_overview.pdf) · [complete numerical receipt](validation_predator_feedback_v1/pike_v25_results/pike_v25_summary.json)
+
+The frozen predator-feedback v25 analysis is complete. This is a **retrospective,
+attack-aligned reanalysis of the published Jolles et al. dataset**, with one entire
+pike held out at a time: 13 pikes, 117 main-school attacks, 4,487 candidate fish
+rows, and 83 captures / 34 escapes among the selected targets. It is not an
+independent new experiment or an early-warning forecast.
+
+- **Target identification:** predator-relative geometry plus within-school
+  distance rank (G) gives 72.37% equal-pike top-one accuracy, compared with 2.68%
+  for uniform choice and 7.43% for the three configuration descriptors alone.
+  G has smaller held-out loss than both benchmarks for all 13 pikes. Geometry at
+  the observed attack may already reflect the predator's realized approach.
+- **Primary added-configuration result:** G minus GC log loss is **+0.00960**,
+  descriptive bootstrap interval **[−0.03161, +0.05023]**, 7/13 positive. An
+  additional transferable configuration gain is not established. GC's secondary
+  75.24% accuracy does not replace the frozen log-loss comparison.
+- **Conditional capture:** adding pre-strike acceleration gives **+0.02056**
+  **[−0.04550, +0.07757]**, 10/13 positive: promising direction, uncertain mean.
+  Further adding configuration gives **−0.03297** **[−0.05794, −0.01199]**, 3/13
+  positive; negative mean and interval persist at all three fixed penalties.
+  This is poorer model transfer, **not a claim that configuration reduces survival**.
+- **Scope and verification:** G already contains collective information through
+  distance rank, and geometry can mediate effects of organization. Thirteen
+  pikes in one arena system do not establish macroecological generality. All
+  234 fits converged under frozen tolerances; 17 synthetic tests and a separate
+  saved-output audit passed. All penalties, per-pike/attack scores, candidate
+  probabilities, scalers and coefficients are retained. Intervals are descriptive
+  conditional on shared-training cross-validation predictions, not population CIs.
+
+The earlier fish-school accessibility, NPPSD, and tidal/rhythm findings retain
+their own observation scales and inference limits; this result does not supply
+a new tide × predator effect or a global pooled estimate.
+
+## Tidal × diel evidence: v133 (2026-11-14 JST)
 
 [日本語の研究結果](docs/V133_FULLTEXT_AND_QUANTITATIVE_TIDE_DIEL_RESULT_JA.md) · [17研究の出典索引](validation_v133/source_evidence_index.json) · [定量図](validation_v133/figures/spoonbill_tide_diel_effects.png)
 

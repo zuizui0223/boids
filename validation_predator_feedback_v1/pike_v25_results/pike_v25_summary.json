@@ -1,0 +1,1128 @@
+{
+  "status": "COMPLETED_FROZEN_PREDICTIVE_REANALYSIS",
+  "primary_lambda": 0.01,
+  "fixed_lambdas": [
+    0.01,
+    0.001,
+    0.1
+  ],
+  "estimator": "equal pikes, equal held-out attacks within pike",
+  "loss_unit": "natural-log units per attack",
+  "pike_order": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13"
+  ],
+  "bootstrap": {
+    "seed": 20261206,
+    "resamples": 20000,
+    "unit": "held-out pike mean loss",
+    "same_draws_across_contrasts_and_lambdas": true,
+    "draw_indices_sha256_little_endian_int64": "c0845ee3a00b286da4c554b14c368f583648a6b5281ca13bb385c0e3d89f0750",
+    "interval": "2.5 and 97.5 percentiles of resampled equal-pike mean gain",
+    "interpretation": "descriptive stability conditional on fitted CV predictions; not a formal population confidence interval"
+  },
+  "models": [
+    {
+      "endpoint": "capture",
+      "lambda": 0.001,
+      "model": "G",
+      "equal_pike_log_loss": 0.5900134658370294,
+      "attack_weighted_log_loss": 0.6438394406260317,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_brier_score": 0.19633854919399496,
+      "attack_weighted_brier_score": 0.21673879851487177
+    },
+    {
+      "endpoint": "capture",
+      "lambda": 0.001,
+      "model": "GA",
+      "equal_pike_log_loss": 0.5737998675306477,
+      "attack_weighted_log_loss": 0.6183506899371662,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_brier_score": 0.19033100326539415,
+      "attack_weighted_brier_score": 0.20338117795877594
+    },
+    {
+      "endpoint": "capture",
+      "lambda": 0.001,
+      "model": "GAC",
+      "equal_pike_log_loss": 0.6132259350306388,
+      "attack_weighted_log_loss": 0.6543146672044536,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_brier_score": 0.20409689704412898,
+      "attack_weighted_brier_score": 0.21438446913874565
+    },
+    {
+      "endpoint": "capture",
+      "lambda": 0.001,
+      "model": "U",
+      "equal_pike_log_loss": 0.5765046325829221,
+      "attack_weighted_log_loss": 0.6177371761844185,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_brier_score": 0.19303548817437705,
+      "attack_weighted_brier_score": 0.21185398485229
+    },
+    {
+      "endpoint": "capture",
+      "lambda": 0.01,
+      "model": "G",
+      "equal_pike_log_loss": 0.5864476844683405,
+      "attack_weighted_log_loss": 0.6396019035855148,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_brier_score": 0.19536380123945843,
+      "attack_weighted_brier_score": 0.21569442289558363
+    },
+    {
+      "endpoint": "capture",
+      "lambda": 0.01,
+      "model": "GA",
+      "equal_pike_log_loss": 0.5658889992180622,
+      "attack_weighted_log_loss": 0.611735999878526,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_brier_score": 0.18799568109431763,
+      "attack_weighted_brier_score": 0.20233808731250946
+    },
+    {
+      "endpoint": "capture",
+      "lambda": 0.01,
+      "model": "GAC",
+      "equal_pike_log_loss": 0.5988627718357672,
+      "attack_weighted_log_loss": 0.6424716236619205,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_brier_score": 0.1997448542904715,
+      "attack_weighted_brier_score": 0.21189882457388123
+    },
+    {
+      "endpoint": "capture",
+      "lambda": 0.01,
+      "model": "U",
+      "equal_pike_log_loss": 0.5765046325829221,
+      "attack_weighted_log_loss": 0.6177371761844185,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_brier_score": 0.19303548817437705,
+      "attack_weighted_brier_score": 0.21185398485229
+    },
+    {
+      "endpoint": "capture",
+      "lambda": 0.1,
+      "model": "G",
+      "equal_pike_log_loss": 0.5744351997216194,
+      "attack_weighted_log_loss": 0.6238966779129798,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_brier_score": 0.19153976536991524,
+      "attack_weighted_brier_score": 0.2115502575805776
+    },
+    {
+      "endpoint": "capture",
+      "lambda": 0.1,
+      "model": "GA",
+      "equal_pike_log_loss": 0.5524660349002898,
+      "attack_weighted_log_loss": 0.5999670893240736,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_brier_score": 0.18344359445744535,
+      "attack_weighted_brier_score": 0.20174246567822093
+    },
+    {
+      "endpoint": "capture",
+      "lambda": 0.1,
+      "model": "GAC",
+      "equal_pike_log_loss": 0.567027661321951,
+      "attack_weighted_log_loss": 0.6155746682761348,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_brier_score": 0.18857518892555358,
+      "attack_weighted_brier_score": 0.20660146202367247
+    },
+    {
+      "endpoint": "capture",
+      "lambda": 0.1,
+      "model": "U",
+      "equal_pike_log_loss": 0.5765046325829221,
+      "attack_weighted_log_loss": 0.6177371761844185,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_brier_score": 0.19303548817437705,
+      "attack_weighted_brier_score": 0.21185398485229
+    },
+    {
+      "endpoint": "choice",
+      "lambda": 0.001,
+      "model": "C",
+      "equal_pike_log_loss": 3.541311349887338,
+      "attack_weighted_log_loss": 3.5201642735209258,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_top_one_accuracy": 0.07432844932844931,
+      "attack_weighted_top_one_accuracy": 0.07692307692307693
+    },
+    {
+      "endpoint": "choice",
+      "lambda": 0.001,
+      "model": "G",
+      "equal_pike_log_loss": 0.7969514074341306,
+      "attack_weighted_log_loss": 0.8397756007512162,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_top_one_accuracy": 0.7103479853479853,
+      "attack_weighted_top_one_accuracy": 0.7094017094017094
+    },
+    {
+      "endpoint": "choice",
+      "lambda": 0.001,
+      "model": "GC",
+      "equal_pike_log_loss": 0.7876644643861925,
+      "attack_weighted_log_loss": 0.8192809318987546,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_top_one_accuracy": 0.7157661782661783,
+      "attack_weighted_top_one_accuracy": 0.7094017094017094
+    },
+    {
+      "endpoint": "choice",
+      "lambda": 0.001,
+      "model": "U",
+      "equal_pike_log_loss": 3.6340564508847333,
+      "attack_weighted_log_loss": 3.6380853510066804,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_top_one_accuracy": 0.02679183485993788,
+      "attack_weighted_top_one_accuracy": 0.026641896551214662
+    },
+    {
+      "endpoint": "choice",
+      "lambda": 0.01,
+      "model": "C",
+      "equal_pike_log_loss": 3.5406483303007983,
+      "attack_weighted_log_loss": 3.5196131175971703,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_top_one_accuracy": 0.07432844932844931,
+      "attack_weighted_top_one_accuracy": 0.07692307692307693
+    },
+    {
+      "endpoint": "choice",
+      "lambda": 0.01,
+      "model": "G",
+      "equal_pike_log_loss": 0.7861873853275954,
+      "attack_weighted_log_loss": 0.8287565211046705,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_top_one_accuracy": 0.7237026862026862,
+      "attack_weighted_top_one_accuracy": 0.7264957264957265
+    },
+    {
+      "endpoint": "choice",
+      "lambda": 0.01,
+      "model": "GC",
+      "equal_pike_log_loss": 0.7765827598309667,
+      "attack_weighted_log_loss": 0.8110626935350418,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_top_one_accuracy": 0.7523962148962148,
+      "attack_weighted_top_one_accuracy": 0.7350427350427351
+    },
+    {
+      "endpoint": "choice",
+      "lambda": 0.01,
+      "model": "U",
+      "equal_pike_log_loss": 3.6340564508847333,
+      "attack_weighted_log_loss": 3.6380853510066804,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_top_one_accuracy": 0.02679183485993788,
+      "attack_weighted_top_one_accuracy": 0.026641896551214662
+    },
+    {
+      "endpoint": "choice",
+      "lambda": 0.1,
+      "model": "C",
+      "equal_pike_log_loss": 3.539180830422035,
+      "attack_weighted_log_loss": 3.5193944783058124,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_top_one_accuracy": 0.08751526251526251,
+      "attack_weighted_top_one_accuracy": 0.09401709401709402
+    },
+    {
+      "endpoint": "choice",
+      "lambda": 0.1,
+      "model": "G",
+      "equal_pike_log_loss": 0.89096789093063,
+      "attack_weighted_log_loss": 0.9393263799404631,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_top_one_accuracy": 0.7523962148962148,
+      "attack_weighted_top_one_accuracy": 0.7350427350427351
+    },
+    {
+      "endpoint": "choice",
+      "lambda": 0.1,
+      "model": "GC",
+      "equal_pike_log_loss": 0.8909870139660723,
+      "attack_weighted_log_loss": 0.9352047488196691,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_top_one_accuracy": 0.7523962148962148,
+      "attack_weighted_top_one_accuracy": 0.7350427350427351
+    },
+    {
+      "endpoint": "choice",
+      "lambda": 0.1,
+      "model": "U",
+      "equal_pike_log_loss": 3.6340564508847333,
+      "attack_weighted_log_loss": 3.6380853510066804,
+      "attacks": 117,
+      "pikes": 13,
+      "equal_pike_top_one_accuracy": 0.02679183485993788,
+      "attack_weighted_top_one_accuracy": 0.026641896551214662
+    }
+  ],
+  "contrasts": [
+    {
+      "endpoint": "choice",
+      "lambda": 0.01,
+      "baseline": "G",
+      "augmented": "GC",
+      "label": "additional configuration in target choice",
+      "primary": true,
+      "gain_definition": "G log loss minus GC log loss; positive favours augmented model",
+      "equal_pike_mean_gain": 0.00960462549662842,
+      "descriptive_bootstrap_95_percentile": [
+        -0.03161045300402743,
+        0.05022966733795234
+      ],
+      "positive_pikes": 7,
+      "zero_gain_pikes": 0,
+      "pikes": 13,
+      "per_pike": [
+        {
+          "pike": "1",
+          "gain": 0.04986659167566032
+        },
+        {
+          "pike": "2",
+          "gain": -0.11818459989460672
+        },
+        {
+          "pike": "3",
+          "gain": 0.12282444254298563
+        },
+        {
+          "pike": "4",
+          "gain": -0.031076599193850862
+        },
+        {
+          "pike": "5",
+          "gain": 0.00580231590965119
+        },
+        {
+          "pike": "6",
+          "gain": -0.006999652557047931
+        },
+        {
+          "pike": "7",
+          "gain": 0.0027490763451215317
+        },
+        {
+          "pike": "8",
+          "gain": -0.05921903267243078
+        },
+        {
+          "pike": "9",
+          "gain": 0.12262383589878056
+        },
+        {
+          "pike": "10",
+          "gain": -0.0059853069080770815
+        },
+        {
+          "pike": "11",
+          "gain": -0.10773547804041028
+        },
+        {
+          "pike": "12",
+          "gain": 0.07484624727928613
+        },
+        {
+          "pike": "13",
+          "gain": 0.07534829107110774
+        }
+      ]
+    },
+    {
+      "endpoint": "choice",
+      "lambda": 0.001,
+      "baseline": "G",
+      "augmented": "GC",
+      "label": "additional configuration in target choice",
+      "primary": false,
+      "gain_definition": "G log loss minus GC log loss; positive favours augmented model",
+      "equal_pike_mean_gain": 0.009286943047938064,
+      "descriptive_bootstrap_95_percentile": [
+        -0.04187391960810776,
+        0.06037578563595386
+      ],
+      "positive_pikes": 8,
+      "zero_gain_pikes": 0,
+      "pikes": 13,
+      "per_pike": [
+        {
+          "pike": "1",
+          "gain": 0.055978467724002834
+        },
+        {
+          "pike": "2",
+          "gain": -0.13275018129392246
+        },
+        {
+          "pike": "3",
+          "gain": 0.14666347385285983
+        },
+        {
+          "pike": "4",
+          "gain": -0.05039581780093805
+        },
+        {
+          "pike": "5",
+          "gain": 0.011600109676514259
+        },
+        {
+          "pike": "6",
+          "gain": -0.0467134030346234
+        },
+        {
+          "pike": "7",
+          "gain": 0.00582705017563967
+        },
+        {
+          "pike": "8",
+          "gain": -0.052195887064275415
+        },
+        {
+          "pike": "9",
+          "gain": 0.16874348921339588
+        },
+        {
+          "pike": "10",
+          "gain": 0.011694675868438198
+        },
+        {
+          "pike": "11",
+          "gain": -0.15653197979453348
+        },
+        {
+          "pike": "12",
+          "gain": 0.07475981468074355
+        },
+        {
+          "pike": "13",
+          "gain": 0.08405044741989343
+        }
+      ]
+    },
+    {
+      "endpoint": "choice",
+      "lambda": 0.1,
+      "baseline": "G",
+      "augmented": "GC",
+      "label": "additional configuration in target choice",
+      "primary": false,
+      "gain_definition": "G log loss minus GC log loss; positive favours augmented model",
+      "equal_pike_mean_gain": -1.9123035442047964e-05,
+      "descriptive_bootstrap_95_percentile": [
+        -0.02873156977444842,
+        0.02529077789435992
+      ],
+      "positive_pikes": 7,
+      "zero_gain_pikes": 0,
+      "pikes": 13,
+      "per_pike": [
+        {
+          "pike": "1",
+          "gain": 0.03526643814938413
+        },
+        {
+          "pike": "2",
+          "gain": -0.10278927051568476
+        },
+        {
+          "pike": "3",
+          "gain": 0.059616685724866114
+        },
+        {
+          "pike": "4",
+          "gain": 0.033498109821935795
+        },
+        {
+          "pike": "5",
+          "gain": -0.010867848414105374
+        },
+        {
+          "pike": "6",
+          "gain": 0.022552822780714576
+        },
+        {
+          "pike": "7",
+          "gain": -0.011889553589677249
+        },
+        {
+          "pike": "8",
+          "gain": -0.028142833285867863
+        },
+        {
+          "pike": "9",
+          "gain": 0.0387977691106004
+        },
+        {
+          "pike": "10",
+          "gain": -0.006210793726133201
+        },
+        {
+          "pike": "11",
+          "gain": -0.10173014268164604
+        },
+        {
+          "pike": "12",
+          "gain": 0.031197216433054287
+        },
+        {
+          "pike": "13",
+          "gain": 0.040452800731812566
+        }
+      ]
+    },
+    {
+      "endpoint": "capture",
+      "lambda": 0.01,
+      "baseline": "G",
+      "augmented": "GA",
+      "label": "pre-strike acceleration in conditional capture",
+      "primary": false,
+      "gain_definition": "G log loss minus GA log loss; positive favours augmented model",
+      "equal_pike_mean_gain": 0.020558685250278437,
+      "descriptive_bootstrap_95_percentile": [
+        -0.04549764143938392,
+        0.07756836932188088
+      ],
+      "positive_pikes": 10,
+      "zero_gain_pikes": 0,
+      "pikes": 13,
+      "per_pike": [
+        {
+          "pike": "1",
+          "gain": 0.14511249814734473
+        },
+        {
+          "pike": "2",
+          "gain": -0.11087914266703791
+        },
+        {
+          "pike": "3",
+          "gain": 0.042549187294259605
+        },
+        {
+          "pike": "4",
+          "gain": 0.14117334529831227
+        },
+        {
+          "pike": "5",
+          "gain": 0.04398627925546794
+        },
+        {
+          "pike": "6",
+          "gain": -0.11305832892135248
+        },
+        {
+          "pike": "7",
+          "gain": 0.034038021694142884
+        },
+        {
+          "pike": "8",
+          "gain": 0.01952982981219853
+        },
+        {
+          "pike": "9",
+          "gain": 0.059461284556566574
+        },
+        {
+          "pike": "10",
+          "gain": 0.06168144012757282
+        },
+        {
+          "pike": "11",
+          "gain": -0.26281809719211385
+        },
+        {
+          "pike": "12",
+          "gain": 0.055880294606333036
+        },
+        {
+          "pike": "13",
+          "gain": 0.15060629624192556
+        }
+      ]
+    },
+    {
+      "endpoint": "capture",
+      "lambda": 0.001,
+      "baseline": "G",
+      "augmented": "GA",
+      "label": "pre-strike acceleration in conditional capture",
+      "primary": false,
+      "gain_definition": "G log loss minus GA log loss; positive favours augmented model",
+      "equal_pike_mean_gain": 0.01621359830638163,
+      "descriptive_bootstrap_95_percentile": [
+        -0.059698297955396426,
+        0.08086592544366158
+      ],
+      "positive_pikes": 10,
+      "zero_gain_pikes": 0,
+      "pikes": 13,
+      "per_pike": [
+        {
+          "pike": "1",
+          "gain": 0.15216706310482708
+        },
+        {
+          "pike": "2",
+          "gain": -0.12252865303002214
+        },
+        {
+          "pike": "3",
+          "gain": 0.03887518797586442
+        },
+        {
+          "pike": "4",
+          "gain": 0.15465282328332575
+        },
+        {
+          "pike": "5",
+          "gain": 0.04767408652135008
+        },
+        {
+          "pike": "6",
+          "gain": -0.13926991795434673
+        },
+        {
+          "pike": "7",
+          "gain": 0.021171706579564797
+        },
+        {
+          "pike": "8",
+          "gain": 0.02256426092901112
+        },
+        {
+          "pike": "9",
+          "gain": 0.06780926079080574
+        },
+        {
+          "pike": "10",
+          "gain": 0.06579973268184502
+        },
+        {
+          "pike": "11",
+          "gain": -0.313763022708293
+        },
+        {
+          "pike": "12",
+          "gain": 0.05373657417513589
+        },
+        {
+          "pike": "13",
+          "gain": 0.16188767563389317
+        }
+      ]
+    },
+    {
+      "endpoint": "capture",
+      "lambda": 0.1,
+      "baseline": "G",
+      "augmented": "GA",
+      "label": "pre-strike acceleration in conditional capture",
+      "primary": false,
+      "gain_definition": "G log loss minus GA log loss; positive favours augmented model",
+      "equal_pike_mean_gain": 0.021969164821329688,
+      "descriptive_bootstrap_95_percentile": [
+        -0.012248256586532886,
+        0.0527433208217601
+      ],
+      "positive_pikes": 10,
+      "zero_gain_pikes": 0,
+      "pikes": 13,
+      "per_pike": [
+        {
+          "pike": "1",
+          "gain": 0.09539524917417408
+        },
+        {
+          "pike": "2",
+          "gain": -0.06472423926633364
+        },
+        {
+          "pike": "3",
+          "gain": 0.04071089318593912
+        },
+        {
+          "pike": "4",
+          "gain": 0.08002091176528503
+        },
+        {
+          "pike": "5",
+          "gain": 0.020710992943884787
+        },
+        {
+          "pike": "6",
+          "gain": -0.041596604230593415
+        },
+        {
+          "pike": "7",
+          "gain": 0.04997888650345744
+        },
+        {
+          "pike": "8",
+          "gain": 0.011846271141350118
+        },
+        {
+          "pike": "9",
+          "gain": 0.027512530612463004
+        },
+        {
+          "pike": "10",
+          "gain": 0.035312147838205354
+        },
+        {
+          "pike": "11",
+          "gain": -0.11404554675653228
+        },
+        {
+          "pike": "12",
+          "gain": 0.04463923337536113
+        },
+        {
+          "pike": "13",
+          "gain": 0.09983841639062518
+        }
+      ]
+    },
+    {
+      "endpoint": "capture",
+      "lambda": 0.01,
+      "baseline": "GA",
+      "augmented": "GAC",
+      "label": "additional configuration in conditional capture",
+      "primary": false,
+      "gain_definition": "GA log loss minus GAC log loss; positive favours augmented model",
+      "equal_pike_mean_gain": -0.03297377261770498,
+      "descriptive_bootstrap_95_percentile": [
+        -0.057943158568433795,
+        -0.011986986587163203
+      ],
+      "positive_pikes": 3,
+      "zero_gain_pikes": 0,
+      "pikes": 13,
+      "per_pike": [
+        {
+          "pike": "1",
+          "gain": -0.024677909156149536
+        },
+        {
+          "pike": "2",
+          "gain": -0.12156437689643829
+        },
+        {
+          "pike": "3",
+          "gain": -0.013693729998012882
+        },
+        {
+          "pike": "4",
+          "gain": -0.01808688694788274
+        },
+        {
+          "pike": "5",
+          "gain": 0.0008062584074008949
+        },
+        {
+          "pike": "6",
+          "gain": 0.00269772387199807
+        },
+        {
+          "pike": "7",
+          "gain": -0.055348559464599045
+        },
+        {
+          "pike": "8",
+          "gain": -0.0071622536290184
+        },
+        {
+          "pike": "9",
+          "gain": -0.058061819023814965
+        },
+        {
+          "pike": "10",
+          "gain": -0.008358402472629312
+        },
+        {
+          "pike": "11",
+          "gain": -0.1242080995818573
+        },
+        {
+          "pike": "12",
+          "gain": 0.001817631241253559
+        },
+        {
+          "pike": "13",
+          "gain": -0.0028186203804148047
+        }
+      ]
+    },
+    {
+      "endpoint": "capture",
+      "lambda": 0.001,
+      "baseline": "GA",
+      "augmented": "GAC",
+      "label": "additional configuration in conditional capture",
+      "primary": false,
+      "gain_definition": "GA log loss minus GAC log loss; positive favours augmented model",
+      "equal_pike_mean_gain": -0.03942606749999103,
+      "descriptive_bootstrap_95_percentile": [
+        -0.06923566080645706,
+        -0.014499316987056173
+      ],
+      "positive_pikes": 1,
+      "zero_gain_pikes": 0,
+      "pikes": 13,
+      "per_pike": [
+        {
+          "pike": "1",
+          "gain": -0.028349938432881694
+        },
+        {
+          "pike": "2",
+          "gain": -0.13662549428341075
+        },
+        {
+          "pike": "3",
+          "gain": -0.013430231718279284
+        },
+        {
+          "pike": "4",
+          "gain": -0.016885638825183347
+        },
+        {
+          "pike": "5",
+          "gain": -0.00201288466755678
+        },
+        {
+          "pike": "6",
+          "gain": -0.0015550992766437677
+        },
+        {
+          "pike": "7",
+          "gain": -0.064571770509816
+        },
+        {
+          "pike": "8",
+          "gain": -0.008265994756536305
+        },
+        {
+          "pike": "9",
+          "gain": -0.06828446258235255
+        },
+        {
+          "pike": "10",
+          "gain": -0.013626863840173475
+        },
+        {
+          "pike": "11",
+          "gain": -0.15837307711750614
+        },
+        {
+          "pike": "12",
+          "gain": 0.002963524899140424
+        },
+        {
+          "pike": "13",
+          "gain": -0.0035209463886835546
+        }
+      ]
+    },
+    {
+      "endpoint": "capture",
+      "lambda": 0.1,
+      "baseline": "GA",
+      "augmented": "GAC",
+      "label": "additional configuration in conditional capture",
+      "primary": false,
+      "gain_definition": "GA log loss minus GAC log loss; positive favours augmented model",
+      "equal_pike_mean_gain": -0.014561626421661256,
+      "descriptive_bootstrap_95_percentile": [
+        -0.027250406299633018,
+        -0.004617635322800813
+      ],
+      "positive_pikes": 3,
+      "zero_gain_pikes": 0,
+      "pikes": 13,
+      "per_pike": [
+        {
+          "pike": "1",
+          "gain": -0.01527938123560002
+        },
+        {
+          "pike": "2",
+          "gain": -0.07440939553788328
+        },
+        {
+          "pike": "3",
+          "gain": -0.011775709684585633
+        },
+        {
+          "pike": "4",
+          "gain": -0.014559033757612139
+        },
+        {
+          "pike": "5",
+          "gain": 0.0043783004795791
+        },
+        {
+          "pike": "6",
+          "gain": 0.004608650961172023
+        },
+        {
+          "pike": "7",
+          "gain": -0.0288789558153133
+        },
+        {
+          "pike": "8",
+          "gain": -0.0013049018911783783
+        },
+        {
+          "pike": "9",
+          "gain": -0.017579508104188568
+        },
+        {
+          "pike": "10",
+          "gain": -0.0042048604324887995
+        },
+        {
+          "pike": "11",
+          "gain": -0.034412339659049274
+        },
+        {
+          "pike": "12",
+          "gain": -0.0004429773267391468
+        },
+        {
+          "pike": "13",
+          "gain": 0.004558968522291096
+        }
+      ]
+    }
+  ],
+  "source": {
+    "dataset_doi": "10.17632/bszk9ztryp.1",
+    "license": "CC BY 4.0",
+    "paper_doi": "10.7554/eLife.76344",
+    "archive_sha256": "e8bed6e1c922477c3b41c59a623e84efaae307e44a439cefa925484a7297df54",
+    "archive_bytes": 547181,
+    "main_csv_sha256": "c4a63140e9b8634ede916bb2ec94f524e90b5ef15fa78b151d2b5225b4107e66",
+    "verified_source_files": [
+      {
+        "file": "data README.txt",
+        "bytes": 7885,
+        "sha256": "0f9068dc81e47e3d97e3418113b2ade26fd7103d7ffe95881de54d63b80db3a1"
+      },
+      {
+        "file": "final_fig1dat.csv",
+        "bytes": 30190,
+        "sha256": "5eea370c31110f7214928fb83454890b39e33fbb4e1a7d72154123993e2b4ae4"
+      },
+      {
+        "file": "final_fig3dat.csv",
+        "bytes": 3942,
+        "sha256": "90f8fd509aa809935f3374993da21bd3aa15f6aee259db0b6381e638baab3295"
+      },
+      {
+        "file": "final_movedat.csv",
+        "bytes": 1822452,
+        "sha256": "c4a63140e9b8634ede916bb2ec94f524e90b5ef15fa78b151d2b5225b4107e66"
+      },
+      {
+        "file": "final_reltoselfdat.csv",
+        "bytes": 24102,
+        "sha256": "8ff1a8e0ef9ceb99fd163f562ff4c4e0d80bdf0a1e2480ba87db6fdea69dda5f"
+      },
+      {
+        "file": "final_sizedat.csv",
+        "bytes": 158574,
+        "sha256": "b98769164e2259b6e55dc8563ce800a81485fbe4cd32536b43cc69dbf4a72fef"
+      }
+    ]
+  },
+  "source_denominators": {
+    "source_rows": 5201,
+    "PIKE_rows": 125,
+    "cnt_rows": 125,
+    "full_attacks": 125,
+    "full_trials": 68,
+    "full_pikes": 13,
+    "full_target_captures": 88,
+    "candidate_rows": 4487,
+    "attacks": 117,
+    "trials": 67,
+    "pikes": 13,
+    "captures": 83,
+    "escapes": 34,
+    "minimum_risk_set": 16,
+    "maximum_risk_set": 41,
+    "risk_sets_with_41_candidates": 6,
+    "excluded_attacks": 8,
+    "per_pike": [
+      {
+        "pike": "1",
+        "attacks": 12,
+        "captures": 7
+      },
+      {
+        "pike": "2",
+        "attacks": 14,
+        "captures": 7
+      },
+      {
+        "pike": "3",
+        "attacks": 16,
+        "captures": 10
+      },
+      {
+        "pike": "4",
+        "attacks": 7,
+        "captures": 5
+      },
+      {
+        "pike": "5",
+        "attacks": 14,
+        "captures": 11
+      },
+      {
+        "pike": "6",
+        "attacks": 10,
+        "captures": 7
+      },
+      {
+        "pike": "7",
+        "attacks": 5,
+        "captures": 4
+      },
+      {
+        "pike": "8",
+        "attacks": 6,
+        "captures": 6
+      },
+      {
+        "pike": "9",
+        "attacks": 9,
+        "captures": 7
+      },
+      {
+        "pike": "10",
+        "attacks": 8,
+        "captures": 8
+      },
+      {
+        "pike": "11",
+        "attacks": 3,
+        "captures": 3
+      },
+      {
+        "pike": "12",
+        "attacks": 6,
+        "captures": 4
+      },
+      {
+        "pike": "13",
+        "attacks": 7,
+        "captures": 4
+      }
+    ]
+  },
+  "optimizer": {
+    "method": "L-BFGS-B",
+    "initial_coefficients": "all zero",
+    "analytic_gradient": true,
+    "options": {
+      "maxiter": 10000,
+      "maxls": 50,
+      "gtol": 1e-09,
+      "ftol": 1e-13
+    },
+    "maximum_permitted_absolute_gradient": 1e-06,
+    "fitted_model_count": 234,
+    "largest_observed_absolute_gradient": 2.5012410918563537e-07
+  },
+  "software": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3"
+  },
+  "interpretation_limits": [
+    "Published hypothesis-informed feature block; not independent confirmation of feature selection.",
+    "Conditioned on observed main-school attacks, then on selected targets for capture.",
+    "Retrospective attack-aligned discrimination; coordinate filter causality incompletely documented.",
+    "Thirteen predators in one shallow-arena system; pike holdout does not establish independent reused prey.",
+    "Distance rank in G already includes competing prey; added C does not test all collective effects.",
+    "No causal alignment/spacing intervention, attack hazard, overall mortality, group-size dilution or macroecological abundance effect.",
+    "Six complete supplied risk sets have 41 candidates despite nominal initial group size 40.",
+    "README field/unit typo for target_maxaccel_bef is unresolved; exact frozen field and transform retained."
+  ],
+  "output_files": [
+    {
+      "file": "pike_v25_attack_scores.csv",
+      "bytes": 239193,
+      "sha256": "acf727b651eb04ec154b4c7e883d1a97ad766abb67dc8a255d3691a631fa6926"
+    },
+    {
+      "file": "pike_v25_candidate_probabilities.csv",
+      "bytes": 1007230,
+      "sha256": "eeb2c977f5c3544c48f3b32ef01228da2ac16e234372238727be07957c6fe6eb"
+    },
+    {
+      "file": "pike_v25_fold_fits.json",
+      "bytes": 583724,
+      "sha256": "3c14f88f47c68ca6c3b9db9ee9e3545faa9a8ce57e2dd5690d5dc02d8b82b447"
+    },
+    {
+      "file": "pike_v25_pike_scores.csv",
+      "bytes": 19100,
+      "sha256": "3ce609be189303098f926c741be3405949b089a6b11b6e0f4e4d79c0b2e5c8ee"
+    },
+    {
+      "file": "pike_v25_source_audit.json",
+      "bytes": 2807,
+      "sha256": "853bffe768f9ad0408dd106c4d24e9aa35e7d63b28958a6b9052562254dd5797"
+    }
+  ],
+  "analysis_code_sha256": "461fdcea4eab44d59516b990f73079fe2ed2a72e91438fcade996c127224d260",
+  "frozen_protocol_sha256": "51e7eea42e0664767a08a68bf26b7d3fd16f2818d2b8a745a413bffec126dc55",
+  "execution_settings_sha256": "5a3a09a9e8d305265f4aea26b620f2430a1fb9e13570041fe89ad5b6e4eebf0a"
+}
