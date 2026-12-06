@@ -8,6 +8,8 @@ sample, variables, estimands, comparisons, penalties, or interpretation limits.
 ## Deterministic optimization
 
 - Analytic-gradient L-BFGS-B minimization, with all parameters initialized to zero.
+- Run the biological fit with `OPENBLAS_NUM_THREADS=1`, `OMP_NUM_THREADS=1`, and
+  `MKL_NUM_THREADS=1` to keep numerical linear algebra single threaded.
 - `maxiter=10000`, `maxls=50`, `gtol=1e-9`, `ftol=1e-13`.
 - Accept a fit only if the optimizer reports success, all objective/parameter/
   gradient values are finite, and the maximum absolute component of the full
