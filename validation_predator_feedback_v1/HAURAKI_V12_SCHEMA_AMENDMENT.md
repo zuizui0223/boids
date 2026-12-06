@@ -1,0 +1,1 @@
+Before any ecological scoring: v11 exact Behaviours header lacks PELMAR although MASTER contains it. Remove PELMAR from the common panel, leaving 15 preidentified bird taxa. Do not infer PELMAR zero or substitute unidentified petrels. No other change to v12 endpoints, gates or source checks. Header mismatch discovered by reading stored source schema, not outcomes.
