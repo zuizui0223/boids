@@ -1,0 +1,682 @@
+{
+  "run": 47608801112,
+  "job": 145953474573,
+  "status": "COMPLETED_EXPLORATORY",
+  "source_rows": 817,
+  "valid_event_rows": 816,
+  "event_stops": {
+    "BAD_ID_INDEX_LAST": 1
+  },
+  "complete_event_rows": 531,
+  "seq_keys": 317,
+  "pairs": 281,
+  "pair_stops": {
+    "UNCLASSIFIED_OR_OUTSIDE": 171,
+    "MISSING_PREVIOUS_CONTEXT": 42,
+    "GAP_OR_VIDEO_OR_CLOCK": 5
+  },
+  "clock_vs_cap_interval": {
+    "n": 126,
+    "within_1s": 98,
+    "median_abs_difference": 4.263256414560601e-14
+  },
+  "tradeoff_gate": false,
+  "next_location": {
+    "summary": {
+      "n": 7,
+      "mean": 0.004874652655271491,
+      "interval": [
+        -0.004898129178698201,
+        0.014440763228092133
+      ],
+      "positive": 4,
+      "negative": 3
+    },
+    "gate": false,
+    "heldout": [
+      {
+        "date": "2023-01-31",
+        "train": 266,
+        "test": 15,
+        "train_positive": 149,
+        "test_positive": 5,
+        "B": 0.9751165789017765,
+        "W": 0.9526021409630652,
+        "gain": 0.02251443793871133,
+        "wave_coef": -0.0777622240892039
+      },
+      {
+        "date": "2023-02-02",
+        "train": 238,
+        "test": 43,
+        "train_positive": 121,
+        "test_positive": 33,
+        "B": 0.6668768232841339,
+        "W": 0.6634859642918457,
+        "gain": 0.0033908589922881927,
+        "wave_coef": -0.31983495886854896
+      },
+      {
+        "date": "2023-05-22",
+        "train": 247,
+        "test": 34,
+        "train_positive": 139,
+        "test_positive": 15,
+        "B": 0.7580726284429502,
+        "W": 0.7670735173224505,
+        "gain": -0.009000888879500346,
+        "wave_coef": -0.34194319111389854
+      },
+      {
+        "date": "2023-05-23",
+        "train": 248,
+        "test": 33,
+        "train_positive": 133,
+        "test_positive": 21,
+        "B": 0.613505915436292,
+        "W": 0.5980053262733825,
+        "gain": 0.015500589162909417,
+        "wave_coef": -0.27477222514043154
+      },
+      {
+        "date": "2023-05-25",
+        "train": 244,
+        "test": 37,
+        "train_positive": 132,
+        "test_positive": 22,
+        "B": 0.5830107726726343,
+        "W": 0.595189513380696,
+        "gain": -0.012178740708061686,
+        "wave_coef": -0.35294028093831825
+      },
+      {
+        "date": "2023-05-26",
+        "train": 217,
+        "test": 64,
+        "train_positive": 116,
+        "test_positive": 38,
+        "B": 0.5801874519491241,
+        "W": 0.5608028041259339,
+        "gain": 0.01938464782319027,
+        "wave_coef": -0.23877909602930686
+      },
+      {
+        "date": "2024-02-21",
+        "train": 238,
+        "test": 43,
+        "train_positive": 141,
+        "test_positive": 13,
+        "B": 0.6470337237134143,
+        "W": 0.652522059456051,
+        "gain": -0.005488335742636741,
+        "wave_coef": -0.3386850846207116
+      }
+    ],
+    "stops": [
+      {
+        "date": "2023-01-30",
+        "train": 275,
+        "test": 6,
+        "train_positive": 149,
+        "test_positive": 5,
+        "status": "SOURCE_SUPPORT_STOP"
+      },
+      {
+        "date": "2023-02-01",
+        "train": 275,
+        "test": 6,
+        "train_positive": 152,
+        "test_positive": 2,
+        "status": "SOURCE_SUPPORT_STOP"
+      }
+    ]
+  },
+  "claim_limit": "Same published sample, known repeat inside events only; no full observation exposure, no causal effect or observed quitting; original paper already reports centrality and priming effects.",
+  "matched": {
+    "strata": 17,
+    "stopped": 2,
+    "centre": 270,
+    "periphery": 240,
+    "summary": {
+      "capture": {
+        "n": 9,
+        "mean": -0.013577188796722841,
+        "interval": [
+          -0.09541086960878628,
+          0.06828177794172416
+        ],
+        "positive": 5,
+        "negative": 4
+      },
+      "wave": {
+        "n": 9,
+        "mean": 9.509588541353772,
+        "interval": [
+          5.678305164237063,
+          13.205023148728344
+        ],
+        "positive": 8,
+        "negative": 1
+      },
+      "repeat": {
+        "n": 9,
+        "mean": -0.0456621772661199,
+        "interval": [
+          -0.1815344361800455,
+          0.08767155940094999
+        ],
+        "positive": 4,
+        "negative": 5
+      }
+    },
+    "date_scores": [
+      {
+        "date": "2023-01-30",
+        "delta": {
+          "capture": -0.25,
+          "wave": 16.333333333333332,
+          "repeat": -0.41666666666666663
+        }
+      },
+      {
+        "date": "2023-01-31",
+        "delta": {
+          "capture": 0.022382478632478664,
+          "wave": 5.390491452991451,
+          "repeat": -0.1860042735042735
+        }
+      },
+      {
+        "date": "2023-02-01",
+        "delta": {
+          "capture": -0.09999999999999998,
+          "wave": -0.26666666666666927,
+          "repeat": 0.30000000000000004
+        }
+      },
+      {
+        "date": "2023-02-02",
+        "delta": {
+          "capture": 0.18473715651135011,
+          "wave": 14.821535244922343,
+          "repeat": -0.015083632019115889
+        }
+      },
+      {
+        "date": "2023-05-22",
+        "delta": {
+          "capture": 0.013636363636363613,
+          "wave": 16.020454545454545,
+          "repeat": 0.11590909090909085
+        }
+      },
+      {
+        "date": "2023-05-23",
+        "delta": {
+          "capture": -0.08269841269841273,
+          "wave": 9.08253968253968,
+          "repeat": 0.0863492063492064
+        }
+      },
+      {
+        "date": "2023-05-25",
+        "delta": {
+          "capture": -0.08928571428571427,
+          "wave": 14.235714285714284,
+          "repeat": 0.07380952380952385
+        }
+      },
+      {
+        "date": "2023-05-26",
+        "delta": {
+          "capture": 0.014346764346764365,
+          "wave": 7.106257631257633,
+          "repeat": -0.10375457875457872
+        }
+      },
+      {
+        "date": "2024-02-21",
+        "delta": {
+          "capture": 0.16468666468666465,
+          "wave": 2.8626373626373622,
+          "repeat": -0.2655182655182655
+        }
+      }
+    ],
+    "species": {
+      "ak": {
+        "strata": 2,
+        "dates": 2,
+        "delta": {
+          "capture": {
+            "n": 2,
+            "mean": -0.14636752136752135,
+            "interval": [
+              -0.25,
+              -0.042735042735042694
+            ],
+            "positive": 0,
+            "negative": 2
+          },
+          "wave": {
+            "n": 2,
+            "mean": 15.119658119658117,
+            "interval": [
+              13.905982905982903,
+              16.333333333333332
+            ],
+            "positive": 2,
+            "negative": 0
+          },
+          "repeat": {
+            "n": 2,
+            "mean": -0.48183760683760685,
+            "interval": [
+              -0.5470085470085471,
+              -0.41666666666666663
+            ],
+            "positive": 0,
+            "negative": 2
+          }
+        }
+      },
+      "gk": {
+        "strata": 8,
+        "dates": 7,
+        "delta": {
+          "capture": {
+            "n": 7,
+            "mean": 0.009570775642204201,
+            "interval": [
+              -0.08614800043371476,
+              0.12200318450318452
+            ],
+            "positive": 3,
+            "negative": 3
+          },
+          "wave": {
+            "n": 7,
+            "mean": 16.523227367870224,
+            "interval": [
+              8.298580586080588,
+              24.018605006105002
+            ],
+            "positive": 6,
+            "negative": 1
+          },
+          "repeat": {
+            "n": 7,
+            "mean": 0.03471456150027579,
+            "interval": [
+              -0.11136521136521138,
+              0.18062036526322214
+            ],
+            "positive": 4,
+            "negative": 3
+          }
+        }
+      },
+      "kk": {
+        "strata": 7,
+        "dates": 7,
+        "delta": {
+          "capture": {
+            "n": 7,
+            "mean": 0.03106803718554872,
+            "interval": [
+              -0.06467532467532466,
+              0.13576191473656912
+            ],
+            "positive": 4,
+            "negative": 3
+          },
+          "wave": {
+            "n": 7,
+            "mean": 0.2070236599038442,
+            "interval": [
+              -1.078061224489796,
+              1.2374768089053805
+            ],
+            "positive": 5,
+            "negative": 2
+          },
+          "repeat": {
+            "n": 7,
+            "mean": 0.022865621321842538,
+            "interval": [
+              -0.11513605442176866,
+              0.14973168152891653
+            ],
+            "positive": 4,
+            "negative": 3
+          }
+        }
+      }
+    }
+  },
+  "within_sequence": {
+    "strata": 71,
+    "stopped": 177,
+    "centre": 140,
+    "periphery": 136,
+    "summary": {
+      "capture": {
+        "n": 9,
+        "mean": 0.048121632923220234,
+        "interval": [
+          -0.059704863809030465,
+          0.1768860324713499
+        ],
+        "positive": 5,
+        "negative": 3
+      },
+      "wave": {
+        "n": 9,
+        "mean": 7.746404295293183,
+        "interval": [
+          4.682321361765806,
+          10.770252031918698
+        ],
+        "positive": 9,
+        "negative": 0
+      },
+      "repeat": {
+        "n": 9,
+        "mean": 0.10239023762833287,
+        "interval": [
+          -0.07712444411849174,
+          0.28539814550528814
+        ],
+        "positive": 6,
+        "negative": 2
+      }
+    },
+    "date_scores": [
+      {
+        "date": "2023-01-30",
+        "delta": {
+          "capture": 0,
+          "wave": 7,
+          "repeat": 0
+        }
+      },
+      {
+        "date": "2023-01-31",
+        "delta": {
+          "capture": -0.0625,
+          "wave": 14.125,
+          "repeat": -0.25
+        }
+      },
+      {
+        "date": "2023-02-01",
+        "delta": {
+          "capture": 0.125,
+          "wave": 3.5,
+          "repeat": 0.375
+        }
+      },
+      {
+        "date": "2023-02-02",
+        "delta": {
+          "capture": 0.46938775510204084,
+          "wave": 6.952380952380953,
+          "repeat": 0.07482993197278912
+        }
+      },
+      {
+        "date": "2023-05-22",
+        "delta": {
+          "capture": -0.22888888888888886,
+          "wave": 12.25949494949495,
+          "repeat": 0.6218181818181818
+        }
+      },
+      {
+        "date": "2023-05-23",
+        "delta": {
+          "capture": -0.08333333333333334,
+          "wave": 10.541666666666666,
+          "repeat": 0.25
+        }
+      },
+      {
+        "date": "2023-05-25",
+        "delta": {
+          "capture": 0.030769230769230764,
+          "wave": 12.669230769230769,
+          "repeat": 0.07435897435897433
+        }
+      },
+      {
+        "date": "2023-05-26",
+        "delta": {
+          "capture": 0.11296296296296296,
+          "wave": 1.3703703703703705,
+          "repeat": 0.0861111111111111
+        }
+      },
+      {
+        "date": "2024-02-21",
+        "delta": {
+          "capture": 0.06969696969696969,
+          "wave": 1.2994949494949495,
+          "repeat": -0.3106060606060606
+        }
+      }
+    ],
+    "species": {
+      "ak": {
+        "strata": 3,
+        "dates": 2,
+        "delta": {
+          "capture": {
+            "n": 2,
+            "mean": 0,
+            "interval": [
+              0,
+              0
+            ],
+            "positive": 0,
+            "negative": 0
+          },
+          "wave": {
+            "n": 2,
+            "mean": 17.125,
+            "interval": [
+              7,
+              27.25
+            ],
+            "positive": 2,
+            "negative": 0
+          },
+          "repeat": {
+            "n": 2,
+            "mean": -0.5,
+            "interval": [
+              -1,
+              0
+            ],
+            "positive": 0,
+            "negative": 1
+          }
+        }
+      },
+      "gk": {
+        "strata": 40,
+        "dates": 7,
+        "delta": {
+          "capture": {
+            "n": 7,
+            "mean": -0.01117810760667903,
+            "interval": [
+              -0.18027210884353737,
+              0.14907235621521336
+            ],
+            "positive": 4,
+            "negative": 3
+          },
+          "wave": {
+            "n": 7,
+            "mean": 11.419583591012161,
+            "interval": [
+              5.1182962275819435,
+              17.382653061224488
+            ],
+            "positive": 7,
+            "negative": 0
+          },
+          "repeat": {
+            "n": 7,
+            "mean": 0.2576530612244898,
+            "interval": [
+              0,
+              0.5442176870748299
+            ],
+            "positive": 6,
+            "negative": 1
+          }
+        }
+      },
+      "kk": {
+        "strata": 28,
+        "dates": 7,
+        "delta": {
+          "capture": {
+            "n": 7,
+            "mean": 0.1600340136054422,
+            "interval": [
+              -0.01031746031746032,
+              0.3551020408163265
+            ],
+            "positive": 4,
+            "negative": 3
+          },
+          "wave": {
+            "n": 7,
+            "mean": 0.48590239125953405,
+            "interval": [
+              -1.1543470418470423,
+              1.6795712224283652
+            ],
+            "positive": 6,
+            "negative": 1
+          },
+          "repeat": {
+            "n": 7,
+            "mean": 0.04911873840445269,
+            "interval": [
+              -0.1253401360544218,
+              0.2318027210884354
+            ],
+            "positive": 4,
+            "negative": 3
+          }
+        }
+      }
+    }
+  },
+  "waiting_conditional": {
+    "strata": 13,
+    "stopped": 5,
+    "centre": 146,
+    "periphery": 104,
+    "summary": {
+      "log_gap": {
+        "n": 7,
+        "mean": -0.0891921046338591,
+        "interval": [
+          -0.4977885332911766,
+          0.24692055087777015
+        ],
+        "positive": 4,
+        "negative": 3
+      }
+    },
+    "date_scores": [
+      {
+        "date": "2023-02-01",
+        "delta": {
+          "log_gap": -1.147451427536145
+        }
+      },
+      {
+        "date": "2023-02-02",
+        "delta": {
+          "log_gap": -0.3769026168877061
+        }
+      },
+      {
+        "date": "2023-05-22",
+        "delta": {
+          "log_gap": 0.2642316842712762
+        }
+      },
+      {
+        "date": "2023-05-23",
+        "delta": {
+          "log_gap": -0.23395747456713556
+        }
+      },
+      {
+        "date": "2023-05-25",
+        "delta": {
+          "log_gap": 0.17212409740902013
+        }
+      },
+      {
+        "date": "2023-05-26",
+        "delta": {
+          "log_gap": 0.250202905799342
+        }
+      },
+      {
+        "date": "2024-02-21",
+        "delta": {
+          "log_gap": 0.44740809907433454
+        }
+      }
+    ],
+    "species": {
+      "ak": {
+        "strata": 0,
+        "dates": 0,
+        "delta": {
+          "log_gap": null
+        }
+      },
+      "gk": {
+        "strata": 7,
+        "dates": 7,
+        "delta": {
+          "log_gap": {
+            "n": 7,
+            "mean": -0.026060234374693878,
+            "interval": [
+              -0.4629973494351382,
+              0.3310210362786729
+            ],
+            "positive": 4,
+            "negative": 3
+          }
+        }
+      },
+      "kk": {
+        "strata": 6,
+        "dates": 6,
+        "delta": {
+          "log_gap": {
+            "n": 6,
+            "mean": 0.013530600547495775,
+            "interval": [
+              -0.2966515539176782,
+              0.3177463047416073
+            ],
+            "positive": 3,
+            "negative": 3
+          }
+        }
+      }
+    }
+  }
+}
