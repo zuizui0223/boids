@@ -1,0 +1,1386 @@
+{
+  "status": "COMPLETE",
+  "source_archive_sha256": "21ffc88c7a61d6f354dcba368d0535f5c5f4aaa265f093b3e45bf927f24ddf28",
+  "source_member_sha256": "0c33c71bf1535ddad0dc29561761005092e62b2f7f2cf3db989b2e6bd290288f",
+  "source_rows": 136,
+  "complete_rows": 136,
+  "missing": [],
+  "regions": [
+    "AK",
+    "BF",
+    "LB",
+    "LL",
+    "LY",
+    "ME"
+  ],
+  "region_n": {
+    "AK": 39,
+    "BF": 18,
+    "LB": 15,
+    "LL": 26,
+    "LY": 15,
+    "ME": 23
+  },
+  "present_counts": {
+    "Penguin": 51,
+    "Dolphin": 75
+  },
+  "zero_pattern": {
+    "area_positive_track_positive": 114,
+    "area_zero_track_zero": 21,
+    "area_zero_track_positive": 1
+  },
+  "raw_index_corr": 0.8049764876525783,
+  "sqrt_index_corr": 0.8593610855092128,
+  "contrasts": [
+    {
+      "species": "Penguin",
+      "lam": 0.001,
+      "contrast": "BA-BAH",
+      "mean": 0.005883893047608983,
+      "positive": 4,
+      "by_region": {
+        "AK": 0.02412243779674017,
+        "BF": 0.00889498533457922,
+        "LB": -0.010648183026317426,
+        "LL": 0.024700420451276628,
+        "LY": 0.009849972002322072,
+        "ME": -0.021616274272946767
+      },
+      "brier_mean": 0.0030981413181376907
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.001,
+      "contrast": "BH-BAH",
+      "mean": -0.03128770477527119,
+      "positive": 3,
+      "by_region": {
+        "AK": 0.0009027099011122974,
+        "BF": -0.0049621053338838594,
+        "LB": 0.0020260656805080046,
+        "LL": -0.18602425791514443,
+        "LY": 0.0026454299658360547,
+        "ME": -0.0023140709500552026
+      },
+      "brier_mean": -0.0044058941462800745
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.001,
+      "contrast": "B-BA",
+      "mean": -0.005185004661709587,
+      "positive": 4,
+      "by_region": {
+        "AK": 0.12827794857482022,
+        "BF": 0.07926338659598009,
+        "LB": 0.023989794815043153,
+        "LL": -0.33743594709679214,
+        "LY": 0.12482458366507765,
+        "ME": -0.050029794524386495
+      },
+      "brier_mean": 0.013274706379377573
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.001,
+      "contrast": "B-BH",
+      "mean": 0.031986593161170584,
+      "positive": 4,
+      "by_region": {
+        "AK": 0.1514976764704481,
+        "BF": 0.09312047726444317,
+        "LB": 0.011315546108217722,
+        "LL": -0.12671126873037108,
+        "LY": 0.13202912570156367,
+        "ME": -0.06933199784727806
+      },
+      "brier_mean": 0.02077874184379534
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.001,
+      "contrast": "B-BAH",
+      "mean": 0.0006988883858993952,
+      "positive": 4,
+      "by_region": {
+        "AK": 0.1524003863715604,
+        "BF": 0.08815837193055931,
+        "LB": 0.013341611788725727,
+        "LL": -0.3127355266455155,
+        "LY": 0.13467455566739972,
+        "ME": -0.07164606879733326
+      },
+      "brier_mean": 0.016372847697515264
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.001,
+      "contrast": "BA-BH",
+      "mean": 0.037171597822880174,
+      "positive": 4,
+      "by_region": {
+        "AK": 0.023219727895627873,
+        "BF": 0.013857090668463079,
+        "LB": -0.01267424870682543,
+        "LL": 0.21072467836642106,
+        "LY": 0.007204542036486017,
+        "ME": -0.019302203322891565
+      },
+      "brier_mean": 0.007504035464417765
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "contrast": "BA-BAH",
+      "mean": 0.00849436770353316,
+      "positive": 4,
+      "by_region": {
+        "AK": 0.025477839079104503,
+        "BF": 0.015526689422363127,
+        "LB": -0.0069332748380072085,
+        "LL": 0.026462038417853107,
+        "LY": 0.014453551689443622,
+        "ME": -0.024020637549558188
+      },
+      "brier_mean": 0.003838725649716365
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "contrast": "BH-BAH",
+      "mean": -0.024267167717109645,
+      "positive": 4,
+      "by_region": {
+        "AK": 0.0028805179979549678,
+        "BF": 0.0008451324490637013,
+        "LB": 0.0031085083961081006,
+        "LL": -0.1524829780394612,
+        "LY": 0.005673000525195704,
+        "ME": -0.005627187631519148
+      },
+      "brier_mean": -0.0035302602679795577
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "contrast": "B-BA",
+      "mean": 0.0016468586791947015,
+      "positive": 4,
+      "by_region": {
+        "AK": 0.1251014825648975,
+        "BF": 0.07515437370076383,
+        "LB": 0.022680070307375177,
+        "LL": -0.29029337415039186,
+        "LY": 0.11539080850803884,
+        "ME": -0.03815220885551529
+      },
+      "brier_mean": 0.013485063036342787
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "contrast": "B-BH",
+      "mean": 0.03440839409983751,
+      "positive": 4,
+      "by_region": {
+        "AK": 0.14769880364604704,
+        "BF": 0.08983593067406326,
+        "LB": 0.012638287073259868,
+        "LL": -0.11134835769307755,
+        "LY": 0.12417135967228676,
+        "ME": -0.05654565877355433
+      },
+      "brier_mean": 0.02085404895403871
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "contrast": "B-BAH",
+      "mean": 0.010141226382727861,
+      "positive": 4,
+      "by_region": {
+        "AK": 0.150579321644002,
+        "BF": 0.09068106312312696,
+        "LB": 0.01574679546936797,
+        "LL": -0.26383133573253875,
+        "LY": 0.12984436019748247,
+        "ME": -0.06217284640507348
+      },
+      "brier_mean": 0.01732378868605915
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "contrast": "BA-BH",
+      "mean": 0.03276153542064281,
+      "positive": 4,
+      "by_region": {
+        "AK": 0.022597321081149535,
+        "BF": 0.014681556973299426,
+        "LB": -0.010041783234115309,
+        "LL": 0.1789450164573143,
+        "LY": 0.008780551164247918,
+        "ME": -0.01839344991803904
+      },
+      "brier_mean": 0.007368985917695923
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.1,
+      "contrast": "BA-BAH",
+      "mean": 0.011154836273407631,
+      "positive": 4,
+      "by_region": {
+        "AK": 0.03319672928742623,
+        "BF": 0.02749707397910317,
+        "LB": 0.003664595189876163,
+        "LL": -0.0049494964087827276,
+        "LY": 0.02463995290898824,
+        "ME": -0.017119837316165287
+      },
+      "brier_mean": 0.005920521769617271
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.1,
+      "contrast": "BH-BAH",
+      "mean": -0.00832502582754363,
+      "positive": 4,
+      "by_region": {
+        "AK": 0.016139892857073512,
+        "BF": 0.009804933807761929,
+        "LB": 0.004646812965158786,
+        "LL": -0.08458032856586828,
+        "LY": 0.013673504113128065,
+        "ME": -0.009634970142515797
+      },
+      "brier_mean": -0.0010395819208285546
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.1,
+      "contrast": "B-BA",
+      "mean": 0.018371725047456506,
+      "positive": 4,
+      "by_region": {
+        "AK": 0.10338230330502418,
+        "BF": 0.055424591247096644,
+        "LB": 0.01818856911372957,
+        "LL": -0.12961522311246065,
+        "LY": 0.07036969727519748,
+        "ME": -0.007519587543848183
+      },
+      "brier_mean": 0.012488206513562125
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.1,
+      "contrast": "B-BH",
+      "mean": 0.03785158714840777,
+      "positive": 4,
+      "by_region": {
+        "AK": 0.1204391397353769,
+        "BF": 0.07311673141843789,
+        "LB": 0.017206351338446946,
+        "LL": -0.0499843909553751,
+        "LY": 0.08133614607105766,
+        "ME": -0.015004454717497673
+      },
+      "brier_mean": 0.01944831020400795
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.1,
+      "contrast": "B-BAH",
+      "mean": 0.029526561320864137,
+      "positive": 4,
+      "by_region": {
+        "AK": 0.1365790325924504,
+        "BF": 0.08292166522619981,
+        "LB": 0.021853164303605732,
+        "LL": -0.13456471952124338,
+        "LY": 0.09500965018418572,
+        "ME": -0.02463942486001347
+      },
+      "brier_mean": 0.018408728283179396
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.1,
+      "contrast": "BA-BH",
+      "mean": 0.019479862100951262,
+      "positive": 4,
+      "by_region": {
+        "AK": 0.017056836430352718,
+        "BF": 0.017692140171341242,
+        "LB": -0.0009822177752826233,
+        "LL": 0.07963083215708555,
+        "LY": 0.010966448795860173,
+        "ME": -0.00748486717364949
+      },
+      "brier_mean": 0.006960103690445825
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.001,
+      "contrast": "BA-BAH",
+      "mean": 0.005906755986944012,
+      "positive": 4,
+      "by_region": {
+        "AK": -0.049102714360083066,
+        "BF": 0.047524904280213054,
+        "LB": 0.020637574010871185,
+        "LL": -0.007553031206066763,
+        "LY": 0.020471689144173966,
+        "ME": 0.003462114052555698
+      },
+      "brier_mean": 0.005119336974727509
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.001,
+      "contrast": "BH-BAH",
+      "mean": -0.0025918298821773858,
+      "positive": 1,
+      "by_region": {
+        "AK": -0.005391992673264845,
+        "BF": -0.0030065932735309775,
+        "LB": -0.0024200049591506234,
+        "LL": -0.0023712592943502253,
+        "LY": -0.0028650840015338463,
+        "ME": 0.0005039549087662021
+      },
+      "brier_mean": -0.000030643676838947496
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.001,
+      "contrast": "B-BA",
+      "mean": 0.0663481352843004,
+      "positive": 5,
+      "by_region": {
+        "AK": -0.0038606760657774464,
+        "BF": 0.10353165693024924,
+        "LB": 0.07013842824202532,
+        "LL": 0.0013073215021137674,
+        "LY": 0.11459253956699078,
+        "ME": 0.1123795415302008
+      },
+      "brier_mean": 0.027782719481616768
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.001,
+      "contrast": "B-BH",
+      "mean": 0.07484672115342181,
+      "positive": 4,
+      "by_region": {
+        "AK": -0.04757139775259567,
+        "BF": 0.15406315448399327,
+        "LB": 0.09319600721204713,
+        "LL": -0.00387445040960277,
+        "LY": 0.1379293127126986,
+        "ME": 0.1153377006739903
+      },
+      "brier_mean": 0.032932700133183224
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.001,
+      "contrast": "B-BAH",
+      "mean": 0.07225489127124442,
+      "positive": 4,
+      "by_region": {
+        "AK": -0.05296339042586051,
+        "BF": 0.1510565612104623,
+        "LB": 0.0907760022528965,
+        "LL": -0.006245709703952995,
+        "LY": 0.13506422871116475,
+        "ME": 0.1158416555827565
+      },
+      "brier_mean": 0.032902056456344274
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.001,
+      "contrast": "BA-BH",
+      "mean": 0.008498585869121398,
+      "positive": 4,
+      "by_region": {
+        "AK": -0.04371072168681822,
+        "BF": 0.05053149755374403,
+        "LB": 0.023057578970021808,
+        "LL": -0.005181771911716537,
+        "LY": 0.023336773145707812,
+        "ME": 0.002958159143789496
+      },
+      "brier_mean": 0.005149980651566456
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "contrast": "BA-BAH",
+      "mean": 0.010068965569858701,
+      "positive": 4,
+      "by_region": {
+        "AK": -0.027650328964780924,
+        "BF": 0.053592412659596356,
+        "LB": 0.0215280142616604,
+        "LL": -0.014315703000671975,
+        "LY": 0.02072862707718237,
+        "ME": 0.006530771386165979
+      },
+      "brier_mean": 0.005249612418749383
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "contrast": "BH-BAH",
+      "mean": 0.00021848732517082414,
+      "positive": 2,
+      "by_region": {
+        "AK": 0.0057993311743052,
+        "BF": -0.002415006049943935,
+        "LB": -0.00047360973649679394,
+        "LL": -0.002810235496846336,
+        "LY": -0.00029648506206492176,
+        "ME": 0.0015069291220717318
+      },
+      "brier_mean": -0.0002457376997521965
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "contrast": "B-BA",
+      "mean": 0.06671044299599731,
+      "positive": 6,
+      "by_region": {
+        "AK": 0.01308378787577924,
+        "BF": 0.09235006508470506,
+        "LB": 0.06445857268621114,
+        "LL": 0.01277331682238303,
+        "LY": 0.109798714437781,
+        "ME": 0.10779820106912441
+      },
+      "brier_mean": 0.027182060840367662
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "contrast": "B-BH",
+      "mean": 0.07656092124068518,
+      "positive": 5,
+      "by_region": {
+        "AK": -0.020365872263306883,
+        "BF": 0.14835748379424535,
+        "LB": 0.08646019668436833,
+        "LL": 0.0012678493185573902,
+        "LY": 0.1308238265770283,
+        "ME": 0.11282204333321866
+      },
+      "brier_mean": 0.032677410958869245
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "contrast": "B-BAH",
+      "mean": 0.07677940856585601,
+      "positive": 4,
+      "by_region": {
+        "AK": -0.014566541089001683,
+        "BF": 0.1459424777443014,
+        "LB": 0.08598658694787154,
+        "LL": -0.0015423861782889459,
+        "LY": 0.13052734151496337,
+        "ME": 0.11432897245529039
+      },
+      "brier_mean": 0.03243167325911705
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "contrast": "BA-BH",
+      "mean": 0.009850478244687877,
+      "positive": 4,
+      "by_region": {
+        "AK": -0.033449660139086124,
+        "BF": 0.05600741870954029,
+        "LB": 0.022001623998157194,
+        "LL": -0.01150546750382564,
+        "LY": 0.021025112139247293,
+        "ME": 0.005023842264094247
+      },
+      "brier_mean": 0.00549535011850158
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.1,
+      "contrast": "BA-BAH",
+      "mean": 0.022754906766996985,
+      "positive": 5,
+      "by_region": {
+        "AK": 0.0004107001013502476,
+        "BF": 0.067591982444976,
+        "LB": 0.02549230708947603,
+        "LL": -0.012296289502894298,
+        "LY": 0.030500033127199844,
+        "ME": 0.024830707341874092
+      },
+      "brier_mean": 0.009827474140713574
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.1,
+      "contrast": "BH-BAH",
+      "mean": 0.005312383921094029,
+      "positive": 6,
+      "by_region": {
+        "AK": 0.0008307864680553445,
+        "BF": 0.0021479660653778154,
+        "LB": 0.0069702882858502235,
+        "LL": 0.0025310996395606633,
+        "LY": 0.010184085919947572,
+        "ME": 0.009210077147772555
+      },
+      "brier_mean": 0.0018671172036592344
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.1,
+      "contrast": "B-BA",
+      "mean": 0.052231020055097555,
+      "positive": 6,
+      "by_region": {
+        "AK": 0.056808841239865515,
+        "BF": 0.05212063233035358,
+        "LB": 0.03883769108023105,
+        "LL": 0.02540348701084405,
+        "LY": 0.06974791085355436,
+        "ME": 0.07046755781573677
+      },
+      "brier_mean": 0.021525802491776925
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.1,
+      "contrast": "B-BH",
+      "mean": 0.06967354290100052,
+      "positive": 6,
+      "by_region": {
+        "AK": 0.05638875487316042,
+        "BF": 0.11756464870995176,
+        "LB": 0.05735970988385686,
+        "LL": 0.01057609786838909,
+        "LY": 0.09006385806080663,
+        "ME": 0.0860881880098383
+      },
+      "brier_mean": 0.029486159428831264
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.1,
+      "contrast": "B-BAH",
+      "mean": 0.07498592682209454,
+      "positive": 6,
+      "by_region": {
+        "AK": 0.05721954134121576,
+        "BF": 0.11971261477532957,
+        "LB": 0.06432999816970708,
+        "LL": 0.013107197507949753,
+        "LY": 0.1002479439807542,
+        "ME": 0.09529826515761086
+      },
+      "brier_mean": 0.0313532766324905
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.1,
+      "contrast": "BA-BH",
+      "mean": 0.017442522845902957,
+      "positive": 4,
+      "by_region": {
+        "AK": -0.0004200863667050969,
+        "BF": 0.06544401637959818,
+        "LB": 0.018522018803625806,
+        "LL": -0.014827389142454961,
+        "LY": 0.020315947207252272,
+        "ME": 0.015620630194101537
+      },
+      "brier_mean": 0.007960356937054339
+    }
+  ],
+  "consistent_positive_gate": {
+    "Penguin BA-BAH": false,
+    "Penguin BH-BAH": false,
+    "Penguin B-BA": false,
+    "Penguin B-BH": false,
+    "Penguin B-BAH": false,
+    "Penguin BA-BH": false,
+    "Dolphin BA-BAH": false,
+    "Dolphin BH-BAH": false,
+    "Dolphin B-BA": true,
+    "Dolphin B-BH": true,
+    "Dolphin B-BAH": false,
+    "Dolphin BA-BH": false
+  },
+  "region_season": [
+    {
+      "region": "AK",
+      "season": "summer",
+      "n": 19,
+      "km": 81.067383958,
+      "mean_area": 486.36842105263156,
+      "mean_track": 0.2872088849473684,
+      "penguin_present": 9,
+      "dolphin_present": 17,
+      "penguin_total": 32,
+      "dolphin_total": 229
+    },
+    {
+      "region": "AK",
+      "season": "winter",
+      "n": 20,
+      "km": 99.287116,
+      "mean_area": 59.5,
+      "mean_track": 0.047664367299999996,
+      "penguin_present": 12,
+      "dolphin_present": 1,
+      "penguin_total": 60,
+      "dolphin_total": 2
+    },
+    {
+      "region": "BF",
+      "season": "summer",
+      "n": 10,
+      "km": 39.45,
+      "mean_area": 116.3,
+      "mean_track": 0.2010896157,
+      "penguin_present": 6,
+      "dolphin_present": 10,
+      "penguin_total": 12,
+      "dolphin_total": 182
+    },
+    {
+      "region": "BF",
+      "season": "winter",
+      "n": 8,
+      "km": 42.03116,
+      "mean_area": 62.75,
+      "mean_track": 0.013128411874999999,
+      "penguin_present": 2,
+      "dolphin_present": 4,
+      "penguin_total": 2,
+      "dolphin_total": 13
+    },
+    {
+      "region": "LB",
+      "season": "summer",
+      "n": 9,
+      "km": 39.62,
+      "mean_area": 97.33333333333333,
+      "mean_track": 0.0667363148888889,
+      "penguin_present": 5,
+      "dolphin_present": 6,
+      "penguin_total": 8,
+      "dolphin_total": 41
+    },
+    {
+      "region": "LB",
+      "season": "winter",
+      "n": 6,
+      "km": 27.18204,
+      "mean_area": 51.333333333333336,
+      "mean_track": 0.020105089166666666,
+      "penguin_present": 2,
+      "dolphin_present": 2,
+      "penguin_total": 3,
+      "dolphin_total": 3
+    },
+    {
+      "region": "LL",
+      "season": "summer",
+      "n": 12,
+      "km": 40.18132,
+      "mean_area": 263.75,
+      "mean_track": 0.090891085,
+      "penguin_present": 3,
+      "dolphin_present": 11,
+      "penguin_total": 5,
+      "dolphin_total": 85
+    },
+    {
+      "region": "LL",
+      "season": "winter",
+      "n": 14,
+      "km": 51.80844,
+      "mean_area": 46.92857142857143,
+      "mean_track": 0.032515513571428574,
+      "penguin_present": 1,
+      "dolphin_present": 10,
+      "penguin_total": 1,
+      "dolphin_total": 81
+    },
+    {
+      "region": "LY",
+      "season": "summer",
+      "n": 7,
+      "km": 30.76098,
+      "mean_area": 34.857142857142854,
+      "mean_track": 0.029679733999999996,
+      "penguin_present": 0,
+      "dolphin_present": 3,
+      "penguin_total": 0,
+      "dolphin_total": 5
+    },
+    {
+      "region": "LY",
+      "season": "winter",
+      "n": 8,
+      "km": 36.51988,
+      "mean_area": 28.75,
+      "mean_track": 0.014662049625,
+      "penguin_present": 1,
+      "dolphin_present": 3,
+      "penguin_total": 1,
+      "dolphin_total": 8
+    },
+    {
+      "region": "ME",
+      "season": "summer",
+      "n": 10,
+      "km": 38.82123,
+      "mean_area": 94.4,
+      "mean_track": 0.0663167284,
+      "penguin_present": 6,
+      "dolphin_present": 3,
+      "penguin_total": 8,
+      "dolphin_total": 17
+    },
+    {
+      "region": "ME",
+      "season": "winter",
+      "n": 13,
+      "km": 52.52024,
+      "mean_area": 44.30769230769231,
+      "mean_track": 0.02990687246153846,
+      "penguin_present": 4,
+      "dolphin_present": 5,
+      "penguin_total": 5,
+      "dolphin_total": 25
+    }
+  ],
+  "audit": {
+    "fits": 144,
+    "predictions": 3264,
+    "fold_scores": 144,
+    "max_score_error": 3.3306690738754696e-16,
+    "synthetic_checks": "PASS"
+  },
+  "primary_folds": [
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "AK",
+      "model": "B",
+      "n": 39,
+      "positive": 21,
+      "logloss": 0.7929810788263203,
+      "brier": 0.29562770116933723
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "AK",
+      "model": "BA",
+      "n": 39,
+      "positive": 21,
+      "logloss": 0.6678795962614228,
+      "brier": 0.23973020904897757
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "AK",
+      "model": "BH",
+      "n": 39,
+      "positive": 21,
+      "logloss": 0.6452822751802733,
+      "brier": 0.2290666179551988
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "AK",
+      "model": "BAH",
+      "n": 39,
+      "positive": 21,
+      "logloss": 0.6424017571823183,
+      "brier": 0.228204209424002
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "BF",
+      "model": "B",
+      "n": 18,
+      "positive": 8,
+      "logloss": 0.6500940257687048,
+      "brier": 0.231209044353048
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "BF",
+      "model": "BA",
+      "n": 18,
+      "positive": 8,
+      "logloss": 0.574939652067941,
+      "brier": 0.19646245501320359
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "BF",
+      "model": "BH",
+      "n": 18,
+      "positive": 8,
+      "logloss": 0.5602580950946415,
+      "brier": 0.18907658568847355
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "BF",
+      "model": "BAH",
+      "n": 18,
+      "positive": 8,
+      "logloss": 0.5594129626455778,
+      "brier": 0.18866877692947417
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "LB",
+      "model": "B",
+      "n": 15,
+      "positive": 7,
+      "logloss": 0.640443067485874,
+      "brier": 0.22500494935359872
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "LB",
+      "model": "BA",
+      "n": 15,
+      "positive": 7,
+      "logloss": 0.6177629971784988,
+      "brier": 0.21539825869208234
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "LB",
+      "model": "BH",
+      "n": 15,
+      "positive": 7,
+      "logloss": 0.6278047804126141,
+      "brier": 0.22059422882001473
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "LB",
+      "model": "BAH",
+      "n": 15,
+      "positive": 7,
+      "logloss": 0.624696272016506,
+      "brier": 0.2190094959279847
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "LL",
+      "model": "B",
+      "n": 26,
+      "positive": 4,
+      "logloss": 0.4866936755917844,
+      "brier": 0.15340191264161646
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "LL",
+      "model": "BA",
+      "n": 26,
+      "positive": 4,
+      "logloss": 0.7769870497421763,
+      "brier": 0.22166287580757874
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "LL",
+      "model": "BH",
+      "n": 26,
+      "positive": 4,
+      "logloss": 0.5980420332848619,
+      "brier": 0.19774143500357688
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "LL",
+      "model": "BAH",
+      "n": 26,
+      "positive": 4,
+      "logloss": 0.7505250113243231,
+      "brier": 0.22216613634154878
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "LY",
+      "model": "B",
+      "n": 15,
+      "positive": 1,
+      "logloss": 0.7412090630516072,
+      "brier": 0.26937131924171065
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "LY",
+      "model": "BA",
+      "n": 15,
+      "positive": 1,
+      "logloss": 0.6258182545435683,
+      "brier": 0.21157384696260212
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "LY",
+      "model": "BH",
+      "n": 15,
+      "positive": 1,
+      "logloss": 0.6170377033793204,
+      "brier": 0.20583629364001768
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "LY",
+      "model": "BAH",
+      "n": 15,
+      "positive": 1,
+      "logloss": 0.6113647028541247,
+      "brier": 0.20320028540603446
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "ME",
+      "model": "B",
+      "n": 23,
+      "positive": 10,
+      "logloss": 0.8720752475031605,
+      "brier": 0.29659169138912295
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "ME",
+      "model": "BA",
+      "n": 23,
+      "positive": 10,
+      "logloss": 0.9102274563586757,
+      "brier": 0.30546859440593294
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "ME",
+      "model": "BH",
+      "n": 23,
+      "positive": 10,
+      "logloss": 0.9286209062767148,
+      "brier": 0.3037671633169201
+    },
+    {
+      "species": "Penguin",
+      "lam": 0.01,
+      "region": "ME",
+      "model": "BAH",
+      "n": 23,
+      "positive": 10,
+      "logloss": 0.9342480939082339,
+      "brier": 0.306014982003035
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "AK",
+      "model": "B",
+      "n": 39,
+      "positive": 18,
+      "logloss": 0.5884764898046069,
+      "brier": 0.19960512199280728
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "AK",
+      "model": "BA",
+      "n": 39,
+      "positive": 18,
+      "logloss": 0.5753927019288276,
+      "brier": 0.20287172917611423
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "AK",
+      "model": "BH",
+      "n": 39,
+      "positive": 18,
+      "logloss": 0.6088423620679138,
+      "brier": 0.2090071032905238
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "AK",
+      "model": "BAH",
+      "n": 39,
+      "positive": 18,
+      "logloss": 0.6030430308936086,
+      "brier": 0.21193238244413865
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "BF",
+      "model": "B",
+      "n": 18,
+      "positive": 14,
+      "logloss": 0.5699926019477629,
+      "brier": 0.18977614944774981
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "BF",
+      "model": "BA",
+      "n": 18,
+      "positive": 14,
+      "logloss": 0.47764253686305785,
+      "brier": 0.14944218892950625
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "BF",
+      "model": "BH",
+      "n": 18,
+      "positive": 14,
+      "logloss": 0.42163511815351756,
+      "brier": 0.1337385575538116
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "BF",
+      "model": "BAH",
+      "n": 18,
+      "positive": 14,
+      "logloss": 0.4240501242034615,
+      "brier": 0.13198598107476997
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "LB",
+      "model": "B",
+      "n": 15,
+      "positive": 8,
+      "logloss": 0.6470151503314704,
+      "brier": 0.22699041041736093
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "LB",
+      "model": "BA",
+      "n": 15,
+      "positive": 8,
+      "logloss": 0.5825565776452593,
+      "brier": 0.19778911675510055
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "LB",
+      "model": "BH",
+      "n": 15,
+      "positive": 8,
+      "logloss": 0.5605549536471021,
+      "brier": 0.18703339853054424
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "LB",
+      "model": "BAH",
+      "n": 15,
+      "positive": 8,
+      "logloss": 0.5610285633835989,
+      "brier": 0.18747593645791447
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "LL",
+      "model": "B",
+      "n": 26,
+      "positive": 21,
+      "logloss": 0.7317843571942346,
+      "brier": 0.26649400067571405
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "LL",
+      "model": "BA",
+      "n": 26,
+      "positive": 21,
+      "logloss": 0.7190110403718516,
+      "brier": 0.26195563022536394
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "LL",
+      "model": "BH",
+      "n": 26,
+      "positive": 21,
+      "logloss": 0.7305165078756772,
+      "brier": 0.26727152613385996
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "LL",
+      "model": "BAH",
+      "n": 26,
+      "positive": 21,
+      "logloss": 0.7333267433725236,
+      "brier": 0.26872543903608404
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "LY",
+      "model": "B",
+      "n": 15,
+      "positive": 6,
+      "logloss": 0.7989381209780357,
+      "brier": 0.29483235227975835
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "LY",
+      "model": "BA",
+      "n": 15,
+      "positive": 6,
+      "logloss": 0.6891394065402547,
+      "brier": 0.24303098743284718
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "LY",
+      "model": "BH",
+      "n": 15,
+      "positive": 6,
+      "logloss": 0.6681142944010074,
+      "brier": 0.23385895399396628
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "LY",
+      "model": "BAH",
+      "n": 15,
+      "positive": 6,
+      "logloss": 0.6684107794630724,
+      "brier": 0.2329064085941875
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "ME",
+      "model": "B",
+      "n": 23,
+      "positive": 8,
+      "logloss": 0.9072734286266207,
+      "brier": 0.3395401231855841
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "ME",
+      "model": "BA",
+      "n": 23,
+      "positive": 8,
+      "logloss": 0.7994752275574963,
+      "brier": 0.29905614043783635
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "ME",
+      "model": "BH",
+      "n": 23,
+      "positive": 8,
+      "logloss": 0.7944513852934021,
+      "brier": 0.29026415274305317
+    },
+    {
+      "species": "Dolphin",
+      "lam": 0.01,
+      "region": "ME",
+      "model": "BAH",
+      "n": 23,
+      "positive": 8,
+      "logloss": 0.7929444561713304,
+      "brier": 0.2896219708371776
+    }
+  ],
+  "primary_model_means": [
+    {
+      "species": "Penguin",
+      "model": "B",
+      "logloss": 0.6972493597045752,
+      "brier": 0.245201103024739
+    },
+    {
+      "species": "Penguin",
+      "model": "BA",
+      "logloss": 0.6956025010253805,
+      "brier": 0.2317160399883962
+    },
+    {
+      "species": "Penguin",
+      "model": "BH",
+      "logloss": 0.6628409656047377,
+      "brier": 0.2243470540707003
+    },
+    {
+      "species": "Penguin",
+      "model": "BAH",
+      "logloss": 0.6871081333218473,
+      "brier": 0.22787731433867986
+    },
+    {
+      "species": "Dolphin",
+      "model": "B",
+      "logloss": 0.7072466914804553,
+      "brier": 0.2528730263331624
+    },
+    {
+      "species": "Dolphin",
+      "model": "BA",
+      "logloss": 0.6405362484844579,
+      "brier": 0.22569096549279477
+    },
+    {
+      "species": "Dolphin",
+      "model": "BH",
+      "logloss": 0.63068577023977,
+      "brier": 0.2201956153742932
+    },
+    {
+      "species": "Dolphin",
+      "model": "BAH",
+      "logloss": 0.6304672829145992,
+      "brier": 0.22044135307404536
+    }
+  ],
+  "posthoc_seasonal_description": {
+    "label": "Exploratory descriptive contrast from saved region-season aggregates, not frozen primary or causal",
+    "regions": [
+      {
+        "region": "AK",
+        "area_summer": 486.36842105263156,
+        "area_winter": 59.5,
+        "track_summer": 0.2872088849473684,
+        "track_winter": 0.047664367299999996,
+        "penguin_delta": -0.12631578947368421,
+        "dolphin_delta": 0.8447368421052631
+      },
+      {
+        "region": "BF",
+        "area_summer": 116.3,
+        "area_winter": 62.75,
+        "track_summer": 0.2010896157,
+        "track_winter": 0.013128411874999999,
+        "penguin_delta": 0.35,
+        "dolphin_delta": 0.5
+      },
+      {
+        "region": "LB",
+        "area_summer": 97.33333333333333,
+        "area_winter": 51.333333333333336,
+        "track_summer": 0.0667363148888889,
+        "track_winter": 0.020105089166666666,
+        "penguin_delta": 0.22222222222222227,
+        "dolphin_delta": 0.3333333333333333
+      },
+      {
+        "region": "LL",
+        "area_summer": 263.75,
+        "area_winter": 46.92857142857143,
+        "track_summer": 0.090891085,
+        "track_winter": 0.032515513571428574,
+        "penguin_delta": 0.17857142857142858,
+        "dolphin_delta": 0.20238095238095233
+      },
+      {
+        "region": "LY",
+        "area_summer": 34.857142857142854,
+        "area_winter": 28.75,
+        "track_summer": 0.029679733999999996,
+        "track_winter": 0.014662049625,
+        "penguin_delta": -0.125,
+        "dolphin_delta": 0.05357142857142855
+      },
+      {
+        "region": "ME",
+        "area_summer": 94.4,
+        "area_winter": 44.30769230769231,
+        "track_summer": 0.0663167284,
+        "track_winter": 0.02990687246153846,
+        "penguin_delta": 0.29230769230769227,
+        "dolphin_delta": -0.08461538461538465
+      }
+    ],
+    "equal_region_penguin_occurrence_difference": 0.13196425893794314,
+    "equal_region_dolphin_occurrence_difference": 0.3082345286292654,
+    "positive_penguin": 4,
+    "positive_dolphin": 5,
+    "positive_area": 6,
+    "positive_track": 6
+  },
+  "execution": {
+    "freeze_commit": "79b0e976cc2532ceefe7f61541baf669e5adf4c7",
+    "failed_run": 47659671407,
+    "solver_amendment_commit": "cf8d94f432b05382d68decc6d72707f6467f5dc0",
+    "successful_run": 47659800442,
+    "job": 146114481550,
+    "artifacts_url": "https://github.com/zuizui0223/boids/actions/runs/47659800442",
+    "source_admission_commit": "e15b7727a8cd868c436e1228cd897f9b605b5aa5"
+  }
+}
