@@ -1,0 +1,883 @@
+{
+  "run": 47629863904,
+  "job": 146019678397,
+  "status": "SOURCE_ONLY",
+  "penguin_prey": {
+    "id": 8040728,
+    "title": "Targeted prey fields determine foraging effort thresholds of a marine diver: important cues for the sustainable management of fisheries",
+    "doi": "10.6084/m9.figshare.8040728.v1",
+    "files": [
+      {
+        "id": 14985374,
+        "name": "FSSData.csv",
+        "size": 89844,
+        "downloadUrl": null,
+        "download_url": "https://ndownloader.figshare.com/files/14985374",
+        "computed_md5": "0766e825a5f20ad3a1e34c3057404b2a"
+      },
+      {
+        "id": 14985383,
+        "name": "FRmodelData_TripDuration.csv",
+        "size": 29073,
+        "downloadUrl": null,
+        "download_url": "https://ndownloader.figshare.com/files/14985383",
+        "computed_md5": "00fcbdc3e653498c11ec4903577c2ba4"
+      },
+      {
+        "id": 14985386,
+        "name": "FRmodelData_dives.csv",
+        "size": 8239,
+        "downloadUrl": null,
+        "download_url": "https://ndownloader.figshare.com/files/14985386",
+        "computed_md5": "62bd7c39caf923d1fb8ba53cdf161431"
+      },
+      {
+        "id": 14985389,
+        "name": "FRmodelData_PathLength.csv",
+        "size": 17735,
+        "downloadUrl": null,
+        "download_url": "https://ndownloader.figshare.com/files/14985389",
+        "computed_md5": "616ae0b043d0f29dc8069c6f60f98881"
+      },
+      {
+        "id": 14985392,
+        "name": "FRmodelData_PDB.csv",
+        "size": 25186,
+        "downloadUrl": null,
+        "download_url": "https://ndownloader.figshare.com/files/14985392",
+        "computed_md5": "24ff198215a8d8420fb9a49b470b9478"
+      }
+    ],
+    "downloaded": [
+      {
+        "name": "FSSData.csv",
+        "id": 14985374,
+        "bytes": 89844,
+        "sha256": "a0359a38d6036b0027526a0437540223d8948ba0188fefea29f47bac63a385b5",
+        "status": "VERIFIED",
+        "header": "\"\",\"Survey\",\"x\",\"y\",\"TVA\",\"AWDI\",\"Island\",\"year\",\"count_5095\",\"count_50all\",\"count_6995\",\"count_69all\"",
+        "lines": 812,
+        "delimiter_counts": {
+          ",": 11,
+          ";": 0,
+          "\t": 0
+        }
+      },
+      {
+        "name": "FRmodelData_TripDuration.csv",
+        "id": 14985383,
+        "bytes": 29073,
+        "sha256": "7b16f0518a976c49ecf341a595d3dc265cd951f9b494b5e8fa8ec8cfbba7dd0f",
+        "status": "VERIFIED",
+        "header": "\"\",\"Survey\",\"Date\",\"Year\",\"Island\",\"ID\",\"Sex\",\"BroodMass\",\"TripDuration\",\"SA\",\"SA5095d\",\"SA50alld\",\"SA6995d\",\"SA69alld\",\"SA5095\",\"SA50all\",\"SA6995\",\"SA69all\"",
+        "lines": 121,
+        "delimiter_counts": {
+          ",": 17,
+          ";": 0,
+          "\t": 0
+        }
+      },
+      {
+        "name": "FRmodelData_dives.csv",
+        "id": 14985386,
+        "bytes": 8239,
+        "sha256": "3b2d86116510e44bc836ae60101e05df3b41ae15e480f1b59daa4bbd24aa4537",
+        "status": "VERIFIED",
+        "header": "\"\",\"Survey\",\"Date\",\"Year\",\"Island\",\"ID\",\"Sex\",\"BroodMass\",\"DiveTime\",\"VDT\",\"SA\",\"SA5095d\",\"SA50alld\",\"SA6995d\",\"SA69alld\",\"SA5095\",\"SA50all\",\"SA6995\",\"SA69all\"",
+        "lines": 33,
+        "delimiter_counts": {
+          ",": 18,
+          ";": 0,
+          "\t": 0
+        }
+      },
+      {
+        "name": "FRmodelData_PathLength.csv",
+        "id": 14985389,
+        "bytes": 17735,
+        "sha256": "2550d7032f577417f53966a40dc78d16454ef6bd8b8e6c36409b1e4532cf1ce6",
+        "status": "VERIFIED",
+        "header": "\"\",\"Survey\",\"Date\",\"Year\",\"Island\",\"ID\",\"Sex\",\"BroodMass\",\"PathLength\",\"SA\",\"SA5095d\",\"SA50alld\",\"SA6995d\",\"SA69alld\",\"SA5095\",\"SA50all\",\"SA6995\",\"SA69all\"",
+        "lines": 74,
+        "delimiter_counts": {
+          ",": 17,
+          ";": 0,
+          "\t": 0
+        }
+      },
+      {
+        "name": "FRmodelData_PDB.csv",
+        "id": 14985392,
+        "bytes": 25186,
+        "sha256": "110c19c56174565730e1e6c1a9458adf423759b72c3326c2b4d809f2532cd45f",
+        "status": "VERIFIED",
+        "header": "\"\",\"Survey\",\"Date\",\"Year\",\"Island\",\"ID\",\"Sex\",\"BroodMass\",\"PDB\",\"SA\",\"SA5095d\",\"SA50alld\",\"SA6995d\",\"SA69alld\",\"SA5095\",\"SA50all\",\"SA6995\",\"SA69all\"",
+        "lines": 103,
+        "delimiter_counts": {
+          ",": 17,
+          ";": 0,
+          "\t": 0
+        }
+      }
+    ]
+  },
+  "penguin_herding": {
+    "collection": 4516280,
+    "articles": [
+      {
+        "id": 8181017,
+        "title": "Appendix S1 from Up for grabs: prey herding by penguins facilitates shallow foraging by volant seabirds",
+        "doi": "10.6084/m9.figshare.8181017.v1",
+        "files": [
+          {
+            "id": 15249242,
+            "name": "rsos190333_si_001.docx",
+            "size": 114465,
+            "downloadUrl": null,
+            "download_url": "https://ndownloader.figshare.com/files/15249242",
+            "computed_md5": "fea83bc3b5ce0d385673e96728bde7e1"
+          }
+        ],
+        "downloaded": []
+      },
+      {
+        "id": 8181014,
+        "title": "Movie S1 from Up for grabs: prey herding by penguins facilitates shallow foraging by volant seabirds",
+        "doi": "10.6084/m9.figshare.8181014.v1",
+        "files": [
+          {
+            "id": 15249239,
+            "name": "rsos190333_si_002.mov",
+            "size": 147562915,
+            "downloadUrl": null,
+            "download_url": "https://ndownloader.figshare.com/files/15249239",
+            "computed_md5": "9bb2f4248470091c1f2fe6a94fcf5956"
+          }
+        ],
+        "downloaded": []
+      }
+    ]
+  },
+  "nppsd": {
+    "bytes": 69151,
+    "sha256": "288311ec01e40ea25e5defd3c6419ac556fef42e6818a8c219de7741334d9f8f",
+    "urls": [
+      "https://doi.org/10.3133/ofr20151123",
+      "https://doi.org/10.3389/fmars.2023.1078042",
+      "https://doi.org/10.5066/F7KH0KBK",
+      "https://doi.org/10.5066/F7WQ01T3",
+      "https://www.birds.cornell.edu/clementschecklist/download/",
+      "https://www.fisheries.noaa.gov/find-species"
+    ],
+    "entities": [
+      {
+        "label": "Locations_NPPSDv4.1.csv",
+        "fields": [
+          "location_id",
+          "master_key",
+          "survey_id",
+          "modified_platform_type",
+          "modified_survey_type",
+          "local_date_time",
+          "survey_target",
+          "fly_bird_method",
+          "loc_method",
+          "latitude",
+          "longitude",
+          "transect_width",
+          "sea_state",
+          "weather",
+          "sample_area",
+          "source",
+          "pi",
+          "organization",
+          "doi"
+        ]
+      },
+      {
+        "label": "Observations_NPPSDv4.1.csv",
+        "fields": [
+          "obs_id",
+          "location_id",
+          "master_key",
+          "species_code",
+          "primary_behavior",
+          "secondary_behavior",
+          "number",
+          "density",
+          "on_off_tx",
+          "obs_comments"
+        ]
+      },
+      {
+        "label": "SpeciesTaxonomy_NPPSDv4.1.csv",
+        "fields": [
+          "species_id",
+          "scientific_name",
+          "common_name",
+          "species_code",
+          "itis_tsn",
+          "species_comments",
+          "is_valid",
+          "species_alt_label",
+          "taxa"
+        ]
+      },
+      {
+        "label": "Dataset_Contributor_Information_NPPSDv4.1.csv",
+        "fields": [
+          "survey_id",
+          "dataset_title",
+          "survey_loc",
+          "survey_year",
+          "source",
+          "pi",
+          "organization",
+          "NPPSD_ver",
+          "survey_data_format",
+          "comments"
+        ]
+      },
+      {
+        "label": "NPPSDv4.1_Identifier_Updates.csv",
+        "fields": [
+          "Column",
+          "OriginalValue",
+          "ChangedTo",
+          "Description"
+        ]
+      }
+    ]
+  },
+  "cook_inlet": {
+    "parent": {
+      "id": "61a1a21ad34eb622f69743c4",
+      "title": "Assessing the Status and Trends of Seabirds and Forage Fish in Lower Cook Inlet, Alaska (ver. 3.0, January 2024)",
+      "summary": "This data package includes 7 child items with data about the seabird abundance, productivity, predator disturbance, morphology of forage fish, and hydroacoustic characteristics at Lower Cook Inlet seabird colonies.  Child Item 1: \"Predation of Common Murre Eggs at Two Seabird Colonies in Lower Cook Inlet, Alaska\". Child Item 2: \"Forage Fish Morphology Data from Lower Cook Inlet, Alaska\". Child Item 3: \"Hydroacoustic Survey Data from Lower Cook Inlet, Alaska\". Child Item 4: \"Nesting Productivity of Black-Legged Kittiwakes and Common Murres at Two Seabird Colonies in Lower Cook Inlet, Alaska\". Child Item 5: \"Population Counts at Two Seabird Colonies in Lower Cook Inlet, Alaska\". Child Item 6: \"Population Plots at Two Seabird Colonies [...]",
+      "files": [
+        {
+          "name": "versionHistory.txt",
+          "size": 2076,
+          "url": "https://www.sciencebase.gov/catalog/file/get/61a1a21ad34eb622f69743c4?f=__disk__3e%2F7c%2F6c%2F3e7c6c37d0aa905d5092d5ceb8014bc3de21757f",
+          "downloadUri": "https://www.sciencebase.gov/catalog/file/get/61a1a21ad34eb622f69743c4?f=__disk__3e%2F7c%2F6c%2F3e7c6c37d0aa905d5092d5ceb8014bc3de21757f",
+          "contentType": "text/plain",
+          "checksum": {
+            "value": "45a848e9fcd8afd82110ad5d28b1123a",
+            "type": "MD5"
+          }
+        },
+        {
+          "name": "seabirdColony_lowerCookInlet_OVERVIEW_metadata.html",
+          "size": 42507,
+          "url": "https://www.sciencebase.gov/catalog/file/get/61a1a21ad34eb622f69743c4?f=__disk__d7%2Fe3%2Ff9%2Fd7e3f9eca85274b4a4b7167f1548edb8b2198958",
+          "downloadUri": "https://www.sciencebase.gov/catalog/file/get/61a1a21ad34eb622f69743c4?f=__disk__d7%2Fe3%2Ff9%2Fd7e3f9eca85274b4a4b7167f1548edb8b2198958",
+          "contentType": "text/html",
+          "checksum": {
+            "value": "51500fe45e00c1c41347647beeb34eee",
+            "type": "MD5"
+          }
+        },
+        {
+          "name": "seabirdColony_lowerCookInlet_OVERVIEW_metadata.xml",
+          "size": 17815,
+          "url": "https://www.sciencebase.gov/catalog/file/get/61a1a21ad34eb622f69743c4?f=__disk__2a%2F1f%2Ffd%2F2a1ffdfe32b9796c411c726711b34b4cc203a9e1",
+          "downloadUri": "https://www.sciencebase.gov/catalog/file/get/61a1a21ad34eb622f69743c4?f=__disk__2a%2F1f%2Ffd%2F2a1ffdfe32b9796c411c726711b34b4cc203a9e1",
+          "contentType": "application/fgdc+xml",
+          "checksum": {
+            "value": "9eaaf6ca02fe8a88c16845b74a8cb3ee",
+            "type": "MD5"
+          }
+        }
+      ],
+      "webLinks": [
+        {
+          "type": "Related_Primary_Publication",
+          "typeLabel": "Related Primary Publication",
+          "uri": "http://marineornithology.org/article?rn=1572",
+          "title": "Marsteller, C.E., Arimitsu, M.L., Schoen, S.K., Stark, S.B., Piatt, J.F., 2024. Predator disturbance contributed to Common Murre, Uria aalge, breeding failures in Cook Inlet, Alaska following the 2014-2016 Pacific marine heatwave. Marine Ornithology 52:129-139.",
+          "hidden": false
+        },
+        {
+          "type": "Related_Primary_Publication",
+          "typeLabel": "Related Primary Publication",
+          "uri": "https://www.boem.gov/sites/default/files/documents/regions/alaska-ocs-region/BOEM_2021-031.pdf",
+          "title": "Arimitsu, M.L., Schoen, S.K., Piatt, J.F., Marsteller, C.E., Drew, G.S. 2021. Monitoring the recovery of seabirds and forage fish following a major ecosystem disruption in Lower Cook Inlet. Anchorage, Alaska: U.S. Department of the Interior, Bureau of Ocean Energy Management. OCS Study BOEM 2021-031. 50 p.",
+          "hidden": false
+        },
+        {
+          "type": "Related_Primary_Publication",
+          "typeLabel": "Related Primary Publication",
+          "uri": "https://doi.org/10.3354/meps14177",
+          "title": "Schoen, S.K., Arimitsu, M.L., Marsteller, C.E., Piatt, J.F., 2022. Lingering impacts of the 2014-2016 northeast Pacific marine heatwave on seabird demography in Cook Inlet, Alaska (USA). Marine Ecology Progress Series: HEATav1. https://doi.org/10.3354/meps14177",
+          "hidden": false
+        },
+        {
+          "type": "Related_Primary_Publication",
+          "typeLabel": "Related Primary Publication",
+          "uri": "https://apps-afsc.fisheries.noaa.gov/REFM/docs/2020/GOAecosys.pdf",
+          "title": "Ferriss, B., Zador, S., 2020. Ecosystem Status Report 2020: Gulf of Alaska. North Pacific Fishery Management Council, Anchorage, Alaska",
+          "hidden": false
+        },
+        {
+          "type": "Related_Primary_Publication",
+          "typeLabel": "Related Primary Publication",
+          "uri": "https://cdn.coastalscience.noaa.gov/projects-attachments/369/2020_StateofKachemakBay_HighRes_Finalv8.pdf",
+          "title": "NOAA/NCCOS Kasitsna Bay Laboratory, 2020. State of Kachemak Bay. National Centers for Coastal Ocean Science, NCCOS Project: Kachemak Bay Ecological Assessment. Seldovia, Alaska",
+          "hidden": false
+        }
+      ]
+    },
+    "children": [
+      {
+        "id": "66216959d34e7eb9eb7f95f2",
+        "title": "Child Item 6: Population Plots at Two Seabird Colonies in Lower Cook Inlet, Alaska (ver. 3.0, January 2024)",
+        "summary": "This is a child item of the USGS Data Release: https://doi.org/10.5066/P961LWWE  This dataset consists of one table with annual counts from population plots of Black-legged Kittiwakes and Common Murres at two seabird nesting colonies on Gull and Chisik Islands in lower Cook Inlet, Alaska.  Version History: First release: May 2021 Revised: June 2021 (ver. 1.1) Revised: June 2022 (ver. 2.0) Revised: January 2024 (ver. 3.0)",
+        "files": [
+          {
+            "name": "seabirdColony_populationPlotCount_lowerCookInlet.csv",
+            "size": 75845,
+            "url": "https://www.sciencebase.gov/catalog/file/get/66216959d34e7eb9eb7f95f2?f=__disk__fe%2F06%2F7a%2Ffe067aaece2b5dd196338a591076ef4ef37952c6",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/66216959d34e7eb9eb7f95f2?f=__disk__fe%2F06%2F7a%2Ffe067aaece2b5dd196338a591076ef4ef37952c6",
+            "contentType": "text/csv",
+            "checksum": {
+              "value": "77b954a9d2646393ccc2302ecdd4cdc2",
+              "type": "MD5"
+            }
+          },
+          {
+            "name": "seabirdColony_populationPlotCount_lowerCookInlet_metadata.html",
+            "size": 57264,
+            "url": "https://www.sciencebase.gov/catalog/file/get/66216959d34e7eb9eb7f95f2?f=__disk__1d%2Fa2%2F89%2F1da289c28d13b398f2f570cc9e13bb07e2629398",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/66216959d34e7eb9eb7f95f2?f=__disk__1d%2Fa2%2F89%2F1da289c28d13b398f2f570cc9e13bb07e2629398",
+            "contentType": "text/html",
+            "checksum": {
+              "value": "fd75dd98cb5d13be238331e0748973b5",
+              "type": "MD5"
+            }
+          },
+          {
+            "name": "seabirdColony_populationPlotCount_lowerCookInlet_metadata.xml",
+            "size": 24848,
+            "url": "https://www.sciencebase.gov/catalog/file/get/66216959d34e7eb9eb7f95f2?f=__disk__53%2F1e%2F2d%2F531e2d77a95d782efa5014409475a8ebeb7d4c3b",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/66216959d34e7eb9eb7f95f2?f=__disk__53%2F1e%2F2d%2F531e2d77a95d782efa5014409475a8ebeb7d4c3b",
+            "contentType": "application/fgdc+xml",
+            "checksum": {
+              "value": "e8391d8261b0ac91037bae4162303dc7",
+              "type": "MD5"
+            }
+          }
+        ],
+        "webLinks": [
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "http://marineornithology.org/article?rn=1572",
+            "title": "Marsteller, C.E., Arimitsu, M.L., Schoen, S.K., Stark, S.B., Piatt, J.F., 2024. Predator disturbance contributed to Common Murre, Uria aalge, breeding failures in Cook Inlet, Alaska following the 2014-2016 Pacific marine heatwave. Marine Ornithology 52:129-139.",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://www.boem.gov/sites/default/files/documents/regions/alaska-ocs-region/BOEM_2021-031.pdf",
+            "title": "Arimitsu, M.L., Schoen, S.K., Piatt, J.F., Marsteller, C.E., Drew, G.S. 2021. Monitoring the recovery of seabirds and forage fish following a major ecosystem disruption in Lower Cook Inlet. Anchorage, Alaska: U.S. Department of the Interior, Bureau of Ocean Energy Management. OCS Study BOEM 2021-031. 50 p.",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://doi.org/10.3354/meps14177",
+            "title": "Schoen, S.K., Arimitsu, M.L., Marsteller, C.E., Piatt, J.F. 2022. Lingering impacts of the 2014-2016 northeast Pacific marine heatwave on seabird demography in Cook Inlet, Alaska (USA). Marine Ecology Progress Series: HEATav1. https://doi.org/10.3354/meps14177",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://apps-afsc.fisheries.noaa.gov/REFM/docs/2020/GOAecosys.pdf",
+            "title": "Ferriss, B., Zador, S. 2020. Ecosystem Status Report 2020: Gulf of Alaska. North Pacific Fishery Management Council, Anchorage, Alaska",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://cdn.coastalscience.noaa.gov/projects-attachments/369/2020_StateofKachemakBay_HighRes_Finalv8.pdf",
+            "title": "NOAA/NCCOS Kasitsna Bay Laboratory. 2020. State of Kachemak Bay. National Centers for Coastal Ocean Science, NCCOS Project: Kachemak Bay Ecological Assessment. Seldovia, Alaska",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "662169d6d34e7eb9eb7f95f8",
+        "title": "Child Item 1: Predation of Common Murre Eggs at Two Seabird Colonies in Lower Cook Inlet, Alaska (ver. 3.0, January 2024)",
+        "summary": "This is a child item of the USGS Data Release: https://doi.org/10.5066/P961LWWE    This dataset consists of one table with egg predation data from Common Murres at two seabird nesting colonies on Gull and Chisik Islands in lower Cook Inlet, Alaska.  Version History: First release: May 2021 Revised: June 2021 (ver. 1.1) Revised: June 2022 (ver. 2.0) Revised: January 2024 (ver. 3.0)",
+        "files": [
+          {
+            "name": "seabirdColony_eggPredation_lowerCookInlet.csv",
+            "size": 24678,
+            "url": "https://www.sciencebase.gov/catalog/file/get/662169d6d34e7eb9eb7f95f8?f=__disk__5d%2F05%2F99%2F5d0599062060891c1d60c663a126de7e8d41b671",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/662169d6d34e7eb9eb7f95f8?f=__disk__5d%2F05%2F99%2F5d0599062060891c1d60c663a126de7e8d41b671",
+            "contentType": "text/csv",
+            "checksum": {
+              "value": "1d78356e2d205ea3c56fd9a1224d66da",
+              "type": "MD5"
+            }
+          },
+          {
+            "name": "seabirdColony_eggPredation_lowerCookInlet_metadata.html",
+            "size": 70870,
+            "url": "https://www.sciencebase.gov/catalog/file/get/662169d6d34e7eb9eb7f95f8?f=__disk__4e%2F39%2F01%2F4e39015712f4b5aebe54abe0d05565f52faa8598",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/662169d6d34e7eb9eb7f95f8?f=__disk__4e%2F39%2F01%2F4e39015712f4b5aebe54abe0d05565f52faa8598",
+            "contentType": "text/html",
+            "checksum": {
+              "value": "ade2a9c52b64ae404a2f267f4fd8fff8",
+              "type": "MD5"
+            }
+          },
+          {
+            "name": "seabirdColony_eggPredation_lowerCookInlet_metadata.xml",
+            "size": 30331,
+            "url": "https://www.sciencebase.gov/catalog/file/get/662169d6d34e7eb9eb7f95f8?f=__disk__d5%2F03%2F9d%2Fd5039d79006108f0809792709b9796dc2614d7b9",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/662169d6d34e7eb9eb7f95f8?f=__disk__d5%2F03%2F9d%2Fd5039d79006108f0809792709b9796dc2614d7b9",
+            "contentType": "application/fgdc+xml",
+            "checksum": {
+              "value": "862ec224f5bb46e253aea7472f48fa65",
+              "type": "MD5"
+            }
+          }
+        ],
+        "webLinks": [
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "http://marineornithology.org/article?rn=1572",
+            "title": "Marsteller, C.E., Arimitsu, M.L., Schoen, S.K., Stark, S.B., Piatt, J.F., 2024. Predator disturbance contributed to Common Murre, Uria aalge, breeding failures in Cook Inlet, Alaska following the 2014-2016 Pacific marine heatwave. Marine Ornithology 52:129-139.",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://www.boem.gov/sites/default/files/documents/regions/alaska-ocs-region/BOEM_2021-031.pdf",
+            "title": "Arimitsu, M.L., Schoen, S.K., Piatt, J.F., Marsteller, C.E., Drew, G.S. 2021. Monitoring the recovery of seabirds and forage fish following a major ecosystem disruption in Lower Cook Inlet. Anchorage, Alaska: U.S. Department of the Interior, Bureau of Ocean Energy Management. OCS Study BOEM 2021-031. 50 p.",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://doi.org/10.3354/meps14177",
+            "title": "Schoen, S.K., Arimitsu, M.L., Marsteller, C.E., Piatt, J.F., 2022. Lingering impacts of the 2014-2016 northeast Pacific marine heatwave on seabird demography in Cook Inlet, Alaska (USA). Marine Ecology Progress Series: HEATav1. https://doi.org/10.3354/meps14177",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://apps-afsc.fisheries.noaa.gov/REFM/docs/2020/GOAecosys.pdf",
+            "title": "Ferriss, B., Zador, S. 2020. Ecosystem Status Report 2020: Gulf of Alaska. North Pacific Fishery Management Council, Anchorage, Alaska",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://cdn.coastalscience.noaa.gov/projects-attachments/369/2020_StateofKachemakBay_HighRes_Finalv8.pdf",
+            "title": "NOAA/NCCOS Kasitsna Bay Laboratory, 2020. State of Kachemak Bay. National Centers for Coastal Ocean Science, NCCOS Project: Kachemak Bay Ecological Assessment. Seldovia, Alaska",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "66216874d34e7eb9eb7f95e8",
+        "title": "Child Item 4: Nesting Productivity of Black-Legged Kittiwakes and Common Murres at Two Seabird Colonies in Lower Cook Inlet, Alaska (ver. 3.0, January 2024)",
+        "summary": "This is a child item of the USGS Data Release: https://doi.org/10.5066/P961LWWE  This dataset consists of one table with annual nesting productivity estimates for Black-legged Kittiwakes and Common Murres at two seabird nesting colonies on Gull and Chisik Islands in lower Cook Inlet, Alaska.  Version History: First release: May 2021 Revised: June 2021 (ver. 1.1) Revised: June 2022 (ver. 2.0) Revised: January 2024 (ver. 3.0)",
+        "files": [
+          {
+            "name": "seabirdColony_nestProductivity_lowerCookInlet.csv",
+            "size": 1610,
+            "url": "https://www.sciencebase.gov/catalog/file/get/66216874d34e7eb9eb7f95e8?f=__disk__44%2F08%2F9e%2F44089e51bf6c325353c060d460f223b58b82e1cc",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/66216874d34e7eb9eb7f95e8?f=__disk__44%2F08%2F9e%2F44089e51bf6c325353c060d460f223b58b82e1cc",
+            "contentType": "text/csv",
+            "checksum": {
+              "value": "ac279331620c80eeeb8c59330dd934df",
+              "type": "MD5"
+            }
+          },
+          {
+            "name": "seabirdColony_nestProductivity_lowerCookInlet_metadata.html",
+            "size": 55744,
+            "url": "https://www.sciencebase.gov/catalog/file/get/66216874d34e7eb9eb7f95e8?f=__disk__0d%2F42%2F62%2F0d42621f33e44a5c85296d286305f14ce1abf5dc",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/66216874d34e7eb9eb7f95e8?f=__disk__0d%2F42%2F62%2F0d42621f33e44a5c85296d286305f14ce1abf5dc",
+            "contentType": "text/html",
+            "checksum": {
+              "value": "8ee3f2f193b7739cbc149f485086ba04",
+              "type": "MD5"
+            }
+          },
+          {
+            "name": "seabirdColony_nestProductivity_lowerCookInlet_metadata.xml",
+            "size": 24257,
+            "url": "https://www.sciencebase.gov/catalog/file/get/66216874d34e7eb9eb7f95e8?f=__disk__94%2Fff%2Fdf%2F94ffdf6c1a70994283eff9f479ac70bbd8fbb6ae",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/66216874d34e7eb9eb7f95e8?f=__disk__94%2Fff%2Fdf%2F94ffdf6c1a70994283eff9f479ac70bbd8fbb6ae",
+            "contentType": "application/fgdc+xml",
+            "checksum": {
+              "value": "3d10992d1f1baeb812dbd9d9ddbc1f92",
+              "type": "MD5"
+            }
+          }
+        ],
+        "webLinks": [
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "http://marineornithology.org/article?rn=1572",
+            "title": "Marsteller, C.E., Arimitsu, M.L., Schoen, S.K., Stark, S.B., Piatt, J.F., 2024. Predator disturbance contributed to Common Murre, Uria aalge, breeding failures in Cook Inlet, Alaska following the 2014-2016 Pacific marine heatwave. Marine Ornithology 52:129-139.",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://www.boem.gov/sites/default/files/documents/regions/alaska-ocs-region/BOEM_2021-031.pdf",
+            "title": "Arimitsu, M.L., Schoen, S.K., Piatt, J.F., Marsteller, C.E., Drew, G.S. 2021. Monitoring the recovery of seabirds and forage fish following a major ecosystem disruption in Lower Cook Inlet. Anchorage, Alaska: U.S. Department of the Interior, Bureau of Ocean Energy Management. OCS Study BOEM 2021-031. 50 p.",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://doi.org/10.3354/meps14177",
+            "title": "Schoen, S.K., Arimitsu, M.L., Marsteller, C.E., Piatt, J.F. 2022. Lingering impacts of the 2014-2016 northeast Pacific marine heatwave on seabird demography in Cook Inlet, Alaska (USA). Marine Ecology Progress Series: HEATav1. https://doi.org/10.3354/meps14177",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://apps-afsc.fisheries.noaa.gov/REFM/docs/2020/GOAecosys.pdf",
+            "title": "Ferriss, B., Zador, S. 2020. Ecosystem Status Report 2020: Gulf of Alaska. North Pacific Fishery Management Council, Anchorage, Alaska",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://cdn.coastalscience.noaa.gov/projects-attachments/369/2020_StateofKachemakBay_HighRes_Finalv8.pdf",
+            "title": "NOAA/NCCOS Kasitsna Bay Laboratory. 2020. State of Kachemak Bay. National Centers for Coastal Ocean Science, NCCOS Project: Kachemak Bay Ecological Assessment. Seldovia, Alaska",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "66216789d34e7eb9eb7f95de",
+        "title": "Child Item 3: Hydroacoustic Survey Data from Lower Cook Inlet, Alaska (ver. 3.0, January 2024)",
+        "summary": "This is a child item of the USGS Data Release: https://doi.org/10.5066/P961LWWE  This dataset consists of one table with Area Backscattering Coefficient (ABC) data from hydroacoustic transect surveys collected around two seabird nesting colonies on Gull and Chisik Islands in lower Cook Inlet, Alaska.  Version History: First release: May 2021 Revised: June 2021 (ver. 1.1) Revised: June 2022 (ver. 2.0) Revised: January 2024 (ver. 3.0)",
+        "files": [
+          {
+            "name": "seabirdColony_hydroacousticSurvey_lowerCookInlet.csv",
+            "size": 469215,
+            "url": "https://www.sciencebase.gov/catalog/file/get/66216789d34e7eb9eb7f95de?f=__disk__05%2F89%2F47%2F0589476937414ed22ad6fb4b6db7e3d7418d3044",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/66216789d34e7eb9eb7f95de?f=__disk__05%2F89%2F47%2F0589476937414ed22ad6fb4b6db7e3d7418d3044",
+            "contentType": "text/csv",
+            "checksum": {
+              "value": "381d9383c794fcdf57ca86daaf358546",
+              "type": "MD5"
+            }
+          },
+          {
+            "name": "seabirdColony_hydroacousticSurvey_lowerCookInlet_metadata.html",
+            "size": 48405,
+            "url": "https://www.sciencebase.gov/catalog/file/get/66216789d34e7eb9eb7f95de?f=__disk__6b%2Fe2%2Fe5%2F6be2e552a3aa800dd17dd5b58c7e8606936669b9",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/66216789d34e7eb9eb7f95de?f=__disk__6b%2Fe2%2Fe5%2F6be2e552a3aa800dd17dd5b58c7e8606936669b9",
+            "contentType": "text/html",
+            "checksum": {
+              "value": "dfc464e243ca36631f72135d7b6b132b",
+              "type": "MD5"
+            }
+          },
+          {
+            "name": "seabirdColony_hydroacousticSurvey_lowerCookInlet_metadata.xml",
+            "size": 20999,
+            "url": "https://www.sciencebase.gov/catalog/file/get/66216789d34e7eb9eb7f95de?f=__disk__7a%2F5e%2F79%2F7a5e79e1f469aa8070ccfc2bc89440f9ee65ecd3",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/66216789d34e7eb9eb7f95de?f=__disk__7a%2F5e%2F79%2F7a5e79e1f469aa8070ccfc2bc89440f9ee65ecd3",
+            "contentType": "application/fgdc+xml",
+            "checksum": {
+              "value": "aa4c2ed651475f16e9e8dc719d097822",
+              "type": "MD5"
+            }
+          }
+        ],
+        "webLinks": [
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "http://marineornithology.org/article?rn=1572",
+            "title": "Marsteller, C.E., Arimitsu, M.L., Schoen, S.K., Stark, S.B., Piatt, J.F., 2024. Predator disturbance contributed to Common Murre, Uria aalge, breeding failures in Cook Inlet, Alaska following the 2014-2016 Pacific marine heatwave. Marine Ornithology 52:129-139.",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://www.boem.gov/sites/default/files/documents/regions/alaska-ocs-region/BOEM_2021-031.pdf",
+            "title": "Arimitsu, M.L., Schoen, S.K., Piatt, J.F., Marsteller, C.E., Drew, G.S. 2021. Monitoring the recovery of seabirds and forage fish following a major ecosystem disruption in Lower Cook Inlet. Anchorage, Alaska: U.S. Department of the Interior, Bureau of Ocean Energy Management. OCS Study BOEM 2021-031. 50 p.",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://doi.org/10.3354/meps14177",
+            "title": "Schoen, S.K., Arimitsu, M.L., Marsteller, C.E., Piatt, J.F. 2022. Lingering impacts of the 2014-2016 northeast Pacific marine heatwave on seabird demography in Cook Inlet, Alaska (USA). Marine Ecology Progress Series: HEATav1. https://doi.org/10.3354/meps14177",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://apps-afsc.fisheries.noaa.gov/REFM/docs/2020/GOAecosys.pdf",
+            "title": "Ferriss, B., Zador, S. 2020. Ecosystem Status Report 2020: Gulf of Alaska. North Pacific Fishery Management Council, Anchorage, Alaska",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://cdn.coastalscience.noaa.gov/projects-attachments/369/2020_StateofKachemakBay_HighRes_Finalv8.pdf",
+            "title": "NOAA/NCCOS Kasitsna Bay Laboratory, 2020. State of Kachemak Bay. National Centers for Coastal Ocean Science, NCCOS Project: Kachemak Bay Ecological Assessment. Seldovia, Alaska",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "6621657ad34e7eb9eb7f95c5",
+        "title": "Child Item 7: Common Murre Disturbance Data on Gull Island, Kachemak Bay, Alaska (ver. 3.0, January 2024)",
+        "summary": "This is a child item of the USGS Data Release: https://doi.org/10.5066/P961LWWE  This dataset consists of one table with predator disturbance information from the Common Murre breeding season (June-August) from 2016-2020 on Gull Island, Kachemak Bay, Alaska.  Version History: First release: May 2021 Revised: June 2021 (ver. 1.1) Revised: June 2022 (ver. 2.0) Revised: January 2024 (ver. 3.0)",
+        "files": [
+          {
+            "name": "seabirdColony_predatorDisturbance_lowerCookInlet.csv",
+            "size": 39395,
+            "url": "https://www.sciencebase.gov/catalog/file/get/6621657ad34e7eb9eb7f95c5?f=__disk__72%2Fa3%2F38%2F72a3383481f00593fd073075bfafa44b77e6d0ca",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/6621657ad34e7eb9eb7f95c5?f=__disk__72%2Fa3%2F38%2F72a3383481f00593fd073075bfafa44b77e6d0ca",
+            "contentType": "text/csv",
+            "checksum": {
+              "value": "382619b76bd0975e2bcdf2f53d4c527b",
+              "type": "MD5"
+            }
+          },
+          {
+            "name": "seabirdColony_predatorDisturbance_lowerCookInlet_metadata.html",
+            "size": 59870,
+            "url": "https://www.sciencebase.gov/catalog/file/get/6621657ad34e7eb9eb7f95c5?f=__disk__37%2F3b%2Fb7%2F373bb7610f360a24986e35366481ba11bf8593ec",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/6621657ad34e7eb9eb7f95c5?f=__disk__37%2F3b%2Fb7%2F373bb7610f360a24986e35366481ba11bf8593ec",
+            "contentType": "text/html",
+            "checksum": {
+              "value": "c9dbdf4e3c0750cf4870e1f9d26452ac",
+              "type": "MD5"
+            }
+          },
+          {
+            "name": "seabirdColony_predatorDisturbance_lowerCookInlet_metadata.xml",
+            "size": 25929,
+            "url": "https://www.sciencebase.gov/catalog/file/get/6621657ad34e7eb9eb7f95c5?f=__disk__91%2F49%2F3e%2F91493e958becf28c386da319faedeeb567d9cc3b",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/6621657ad34e7eb9eb7f95c5?f=__disk__91%2F49%2F3e%2F91493e958becf28c386da319faedeeb567d9cc3b",
+            "contentType": "application/fgdc+xml",
+            "checksum": {
+              "value": "72193b76a94eafdc65467e1995b57318",
+              "type": "MD5"
+            }
+          }
+        ],
+        "webLinks": [
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "http://marineornithology.org/article?rn=1572",
+            "title": "Marsteller, C.E., Arimitsu, M.L., Schoen, S.K., Stark, S.B., Piatt, J.F., 2024. Predator disturbance contributed to Common Murre, Uria aalge, breeding failures in Cook Inlet, Alaska following the 2014-2016 Pacific marine heatwave. Marine Ornithology 52:129-139.",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://www.boem.gov/sites/default/files/documents/regions/alaska-ocs-region/BOEM_2021-031.pdf",
+            "title": "Arimitsu, M.L., Schoen, S.K., Piatt, J.F., Marsteller, C.E., Drew, G.S. 2021. Monitoring the recovery of seabirds and forage fish following a major ecosystem disruption in Lower Cook Inlet. Anchorage, Alaska: U.S. Department of the Interior, Bureau of Ocean Energy Management. OCS Study BOEM 2021-031. 50 p.",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://doi.org/10.3354/meps14177",
+            "title": "Schoen, S.K., Arimitsu, M.L., Marsteller, C.E., Piatt, J.F., 2022. Lingering impacts of the 2014-2016 northeast Pacific marine heatwave on seabird demography in Cook Inlet, Alaska (USA). Marine Ecology Progress Series: HEATav1. https://doi.org/10.3354/meps14177",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://apps-afsc.fisheries.noaa.gov/REFM/docs/2020/GOAecosys.pdf",
+            "title": "Ferriss, B., Zador, S., 2020. Ecosystem Status Report 2020: Gulf of Alaska. North Pacific Fishery Management Council, Anchorage, Alaska",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://cdn.coastalscience.noaa.gov/projects-attachments/369/2020_StateofKachemakBay_HighRes_Finalv8.pdf",
+            "title": "NOAA/NCCOS Kasitsna Bay Laboratory, 2020. State of Kachemak Bay. National Centers for Coastal Ocean Science, NCCOS Project: Kachemak Bay Ecological Assessment. Seldovia, Alaska",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "662168f3d34e7eb9eb7f95ed",
+        "title": "Child Item 5: Population Counts at Two Seabird Colonies in Lower Cook Inlet, Alaska (ver. 3.0, January 2024)",
+        "summary": "This is a child item of the USGS Data Release: https://doi.org/10.5066/P961LWWE  This dataset consists of one table with annual population counts (censuses) for Black-legged Kittiwakes and Common Murres at two seabird nesting colonies on Gull and Chisik Islands in lower Cook Inlet, Alaska.  Version History: First release: May 2021 Revised: June 2021 (ver. 1.1) Revised: June 2022 (ver. 2.0) Revised: January 2024 (ver. 3.0)",
+        "files": [
+          {
+            "name": "seabirdColony_populationCensus_lowerCookInlet.csv",
+            "size": 2840,
+            "url": "https://www.sciencebase.gov/catalog/file/get/662168f3d34e7eb9eb7f95ed?f=__disk__5c%2F87%2F8f%2F5c878f0202b3c2212b257d1dbc97e21e37d11432",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/662168f3d34e7eb9eb7f95ed?f=__disk__5c%2F87%2F8f%2F5c878f0202b3c2212b257d1dbc97e21e37d11432",
+            "contentType": "text/csv",
+            "checksum": {
+              "value": "0f714ad274450746bdf8b917b2972359",
+              "type": "MD5"
+            }
+          },
+          {
+            "name": "seabirdColony_populationCensus_lowerCookInlet_metadata.html",
+            "size": 57258,
+            "url": "https://www.sciencebase.gov/catalog/file/get/662168f3d34e7eb9eb7f95ed?f=__disk__9c%2F1e%2F25%2F9c1e258a16c71ee5fdf6ddfa7f9dea5c3b55649a",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/662168f3d34e7eb9eb7f95ed?f=__disk__9c%2F1e%2F25%2F9c1e258a16c71ee5fdf6ddfa7f9dea5c3b55649a",
+            "contentType": "text/html",
+            "checksum": {
+              "value": "4988b7c2add1ed4d85c3567e919b662f",
+              "type": "MD5"
+            }
+          },
+          {
+            "name": "seabirdColony_populationCensus_lowerCookInlet_metadata.xml",
+            "size": 24044,
+            "url": "https://www.sciencebase.gov/catalog/file/get/662168f3d34e7eb9eb7f95ed?f=__disk__3d%2F98%2Fe4%2F3d98e4f4ac4802dc2e7858a37e8679b3e71c2233",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/662168f3d34e7eb9eb7f95ed?f=__disk__3d%2F98%2Fe4%2F3d98e4f4ac4802dc2e7858a37e8679b3e71c2233",
+            "contentType": "application/fgdc+xml",
+            "checksum": {
+              "value": "72d5b64be9f5a9b2c9d47ca3204bbb71",
+              "type": "MD5"
+            }
+          }
+        ],
+        "webLinks": [
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "http://marineornithology.org/article?rn=1572",
+            "title": "Marsteller, C.E., Arimitsu, M.L., Schoen, S.K., Stark, S.B., Piatt, J.F., 2024. Predator disturbance contributed to Common Murre, Uria aalge, breeding failures in Cook Inlet, Alaska following the 2014-2016 Pacific marine heatwave. Marine Ornithology 52:129-139.",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://www.boem.gov/sites/default/files/documents/regions/alaska-ocs-region/BOEM_2021-031.pdf",
+            "title": "Arimitsu, M.L., Schoen, S.K., Piatt, J.F., Marsteller, C.E., Drew, G.S. 2021. Monitoring the recovery of seabirds and forage fish following a major ecosystem disruption in Lower Cook Inlet. Anchorage, Alaska: U.S. Department of the Interior, Bureau of Ocean Energy Management. OCS Study BOEM 2021-031. 50 p.",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://doi.org/10.3354/meps14177",
+            "title": "Schoen, S.K., Arimitsu, M.L., Marsteller, C.E., Piatt, J.F. 2022. Lingering impacts of the 2014-2016 northeast Pacific marine heatwave on seabird demography in Cook Inlet, Alaska (USA). Marine Ecology Progress Series: HEATav1. https://doi.org/10.3354/meps14177",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://apps-afsc.fisheries.noaa.gov/REFM/docs/2020/GOAecosys.pdf",
+            "title": "Ferriss, B., Zador, S. 2020. Ecosystem Status Report 2020: Gulf of Alaska. North Pacific Fishery Management Council, Anchorage, Alaska",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://cdn.coastalscience.noaa.gov/projects-attachments/369/2020_StateofKachemakBay_HighRes_Finalv8.pdf",
+            "title": "NOAA/NCCOS Kasitsna Bay Laboratory. 2020. State of Kachemak Bay. National Centers for Coastal Ocean Science, NCCOS Project: Kachemak Bay Ecological Assessment. Seldovia, Alaska",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "id": "66216722d34e7eb9eb7f95d8",
+        "title": "Child Item 2: Forage Fish Morphology Data from Lower Cook Inlet, Alaska (ver. 3.0, January 2024)",
+        "summary": "This is a child item of the USGS Data Release: https://doi.org/10.5066/P961LWWE  This dataset consists of two tables: 1) forage fish catch and size data from hydroacoustic trawl transects, and 2) taxonomic details of fish species collected around two seabird nesting colonies on Gull and Chisik Islands in lower Cook Inlet, Alaska.  ​Version History: First release: May 2021 Revised: June 2021 (ver. 1.1) Revised: June 2022 (ver. 2.0) Revised: January 2024 (ver. 3.0)",
+        "files": [
+          {
+            "name": "seabirdColony_forageFishCountMorphology_lowerCookInlet.csv",
+            "size": 216004,
+            "url": "https://www.sciencebase.gov/catalog/file/get/66216722d34e7eb9eb7f95d8?f=__disk__d3%2F36%2F23%2Fd33623e311ddefb211c9ff57699d09a32659c026",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/66216722d34e7eb9eb7f95d8?f=__disk__d3%2F36%2F23%2Fd33623e311ddefb211c9ff57699d09a32659c026",
+            "contentType": "text/csv",
+            "checksum": {
+              "value": "d84abfaeafa688aa4980dc3db53350a3",
+              "type": "MD5"
+            }
+          },
+          {
+            "name": "seabirdColony_forageFishTaxonomy_lowerCookInlet.csv",
+            "size": 4022,
+            "url": "https://www.sciencebase.gov/catalog/file/get/66216722d34e7eb9eb7f95d8?f=__disk__e6%2F83%2Ffd%2Fe683fd35cea9319efd89d6b6f9ede1962479b812",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/66216722d34e7eb9eb7f95d8?f=__disk__e6%2F83%2Ffd%2Fe683fd35cea9319efd89d6b6f9ede1962479b812",
+            "contentType": "text/csv",
+            "checksum": {
+              "value": "79a453b1c40cbf3cd41f7851a1daf2ec",
+              "type": "MD5"
+            }
+          },
+          {
+            "name": "seabirdColony_forageFishCountMorphology_lowerCookInlet_metadata.html",
+            "size": 65580,
+            "url": "https://www.sciencebase.gov/catalog/file/get/66216722d34e7eb9eb7f95d8?f=__disk__af%2Fbe%2Fc4%2Fafbec4f0085b914be9b3e70f945e994f6f9b26ca",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/66216722d34e7eb9eb7f95d8?f=__disk__af%2Fbe%2Fc4%2Fafbec4f0085b914be9b3e70f945e994f6f9b26ca",
+            "contentType": "text/html",
+            "checksum": {
+              "value": "a7790145f8825d6786167d50bcc7db06",
+              "type": "MD5"
+            }
+          },
+          {
+            "name": "seabirdColony_forageFishCountMorphology_lowerCookInlet_metadata.xml",
+            "size": 28006,
+            "url": "https://www.sciencebase.gov/catalog/file/get/66216722d34e7eb9eb7f95d8?f=__disk__95%2Fd5%2F48%2F95d5488c506f4dc460b6c050f66db99f9fd7dbc1",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/66216722d34e7eb9eb7f95d8?f=__disk__95%2Fd5%2F48%2F95d5488c506f4dc460b6c050f66db99f9fd7dbc1",
+            "contentType": "application/fgdc+xml",
+            "checksum": {
+              "value": "b8aef597cf25c3185e1f156a2c5c3f32",
+              "type": "MD5"
+            }
+          }
+        ],
+        "webLinks": [
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "http://marineornithology.org/article?rn=1572",
+            "title": "Marsteller, C.E., Arimitsu, M.L., Schoen, S.K., Stark, S.B., Piatt, J.F., 2024. Predator disturbance contributed to Common Murre, Uria aalge, breeding failures in Cook Inlet, Alaska following the 2014-2016 Pacific marine heatwave. Marine Ornithology 52:129-139.",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://www.boem.gov/sites/default/files/documents/regions/alaska-ocs-region/BOEM_2021-031.pdf",
+            "title": "Arimitsu, M.L., Schoen, S.K., Piatt, J.F., Marsteller, C.E., Drew, G.S., 2021. Monitoring the recovery of seabirds and forage fish following a major ecosystem disruption in Lower Cook Inlet. Anchorage, Alaska: U.S. Department of the Interior, Bureau of Ocean Energy Management. OCS Study BOEM 2021-031. 50 p.",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://doi.org/10.3354/meps14177",
+            "title": "Schoen, S.K., Arimitsu, M.L., Marsteller, C.E., Piatt, J.F. 2022. Lingering impacts of the 2014-2016 northeast Pacific marine heatwave on seabird demography in Cook Inlet, Alaska (USA). Marine Ecology Progress Series: HEATav1. https://doi.org/10.3354/meps14177",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://apps-afsc.fisheries.noaa.gov/REFM/docs/2020/GOAecosys.pdf",
+            "title": "Ferriss, B., Zador, S. 2020. Ecosystem Status Report 2020: Gulf of Alaska. North Pacific Fishery Management Council, Anchorage, Alaska",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://cdn.coastalscience.noaa.gov/projects-attachments/369/2020_StateofKachemakBay_HighRes_Finalv8.pdf",
+            "title": "NOAA/NCCOS Kasitsna Bay Laboratory, 2020. State of Kachemak Bay. National Centers for Coastal Ocean Science, NCCOS Project: Kachemak Bay Ecological Assessment. Seldovia, Alaska",
+            "hidden": false
+          }
+        ]
+      }
+    ]
+  }
+}
