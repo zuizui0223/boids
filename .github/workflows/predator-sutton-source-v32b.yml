@@ -1,0 +1,19 @@
+name: Sutton camera numerical source v32b
+on:
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-sutton-source-v32b.yml']
+permissions:
+  contents: read
+jobs:
+  admission:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: python validation_predator_feedback_v1/sutton_v32b_source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sutton-v32b-source
+          path: sutton_v32b_source.json
