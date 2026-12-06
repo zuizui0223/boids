@@ -1,0 +1,5175 @@
+{
+  "run": 47617438926,
+  "job": 145980681783,
+  "status": "SOURCE_STRUCTURE_ONLY",
+  "sha256": "d0b1654327527abae84edfbf80251056d6c08e7403dfa4fc1323ea17efd8d567",
+  "cluster": {
+    "headers": [
+      "Code",
+      "Cluster",
+      "Total_Species",
+      "Margalefs_Richness",
+      "Shannon_Diversity_Index",
+      "Duration",
+      "ARDBUL",
+      "ARDCAR",
+      "ARDGRI",
+      "BALBRY",
+      "DELDEL",
+      "EUDMIN",
+      "LARDOM",
+      "LARNOV",
+      "MACHAL",
+      "MORSER",
+      "PACTUR",
+      "PELURI",
+      "PHAVAR",
+      "PROPAR",
+      "PTECOO",
+      "PTEGOU",
+      "PUFGAV",
+      "STESTR",
+      "STOPET",
+      "TURTRU",
+      "UNIDPE",
+      "UNIDTE"
+    ],
+    "rows": 179,
+    "unique_codes": 179,
+    "numeric_support": {
+      "Cluster": {
+        "numeric": 0,
+        "nonnegative": 0,
+        "missing": 0,
+        "other": [
+          [
+            "h",
+            118
+          ],
+          [
+            "e",
+            27
+          ],
+          [
+            "a",
+            10
+          ],
+          [
+            "d",
+            9
+          ],
+          [
+            "b",
+            7
+          ],
+          [
+            "g",
+            4
+          ],
+          [
+            "c",
+            2
+          ],
+          [
+            "f",
+            2
+          ]
+        ]
+      },
+      "Total_Species": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "Margalefs_Richness": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "Shannon_Diversity_Index": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "Duration": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "ARDBUL": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "ARDCAR": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "ARDGRI": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "BALBRY": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "DELDEL": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "EUDMIN": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "LARDOM": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "LARNOV": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "MACHAL": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "MORSER": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "PACTUR": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "PELURI": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "PHAVAR": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "PROPAR": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "PTECOO": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "PTEGOU": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "PUFGAV": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "STESTR": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "STOPET": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "TURTRU": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "UNIDPE": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      },
+      "UNIDTE": {
+        "numeric": 179,
+        "nonnegative": 179,
+        "missing": 0,
+        "other": []
+      }
+    }
+  },
+  "species_names": {
+    "header": [
+      "Code (old)",
+      "Common Name",
+      "Spp Name"
+    ],
+    "rows": [
+      [
+        "Afo",
+        "NZ Fur Seal (Kekeno)",
+        "Arctocephalus Forsteri"
+      ],
+      [
+        "Atr",
+        "Kahawai",
+        "Arripis trutta"
+      ],
+      [
+        "Bac",
+        "Dwarf minke whale",
+        "Balaenoptera acutorostrata"
+      ],
+      [
+        "Bar",
+        "Arnoux's beaked whale",
+        "Berardius arnuxii"
+      ],
+      [
+        "Bbon",
+        "Antarctic minke whale",
+        "Balaenoptera bonaerensis"
+      ],
+      [
+        "Bbor",
+        "Sei Whale",
+        "Balaenoptera borealis"
+      ],
+      [
+        "Bed",
+        "Bryde's whale",
+        "Balaenoptera brydei"
+      ],
+      [
+        "Bmu",
+        "Blue Whale (incl. pygmy)",
+        "Balaenoptera musculus"
+      ],
+      [
+        "Cma",
+        "Pygmy right whale",
+        "Capera marginata"
+      ],
+      [
+        "Dca",
+        "Cape Pigeon",
+        "Daption capense"
+      ],
+      [
+        "Dco",
+        "Leatherback Turtle",
+        "Dermochelys coriacea"
+      ],
+      [
+        "Dde",
+        "Common Dolphin",
+        "Delphinus delphis"
+      ],
+      [
+        "Eau",
+        "Southern right whale",
+        "Eubalaena australis"
+      ],
+      [
+        "Emi",
+        "Blue penguin",
+        "Eudyptula minor"
+      ],
+      [
+        "Gma",
+        "Pilot whale",
+        "Globicephala macrorhynchus"
+      ],
+      [
+        "Hca",
+        "Caspian Tern",
+        "Hydroprogne caspia"
+      ],
+      [
+        "Hle",
+        "Leopard Seal",
+        "Hydrurga leptonyx"
+      ],
+      [
+        "Ldo",
+        "Black-backed Gull",
+        "Larus dominicanus"
+      ],
+      [
+        "Lna",
+        null,
+        null
+      ],
+      [
+        "Lno",
+        "Red Billed Gull",
+        "Larus novaehollandiae"
+      ],
+      [
+        "Lox",
+        "Mako Shark",
+        "Isurus oxyrinchus"
+      ],
+      [
+        "Lxx",
+        "Unidentified gull",
+        "Larus spp"
+      ],
+      [
+        "Mha",
+        "Giant Petrel",
+        "Macronectes halli "
+      ],
+      [
+        "Mno",
+        "Humpback whale",
+        "Megaptera novaeangliae"
+      ],
+      [
+        "Mse",
+        "Australasian Gannet",
+        "Morus serrator"
+      ],
+      [
+        "Oor",
+        "Orca ",
+        "Orcinus orca"
+      ],
+      [
+        "Pbu",
+        "Bullers shearwater",
+        "Puffinus bulleri"
+      ],
+      [
+        "Pca",
+        "Fleshfooted shearwater",
+        "Puffinus carneipes"
+      ],
+      [
+        "Pco",
+        "Cook's petrel",
+        "Pterodroma cookii"
+      ],
+      [
+        "Pcr",
+        "False killer whale",
+        "Pseudora crassidens"
+      ],
+      [
+        "Pga",
+        "Fluttering shearwater",
+        "Puffinus gavia"
+      ],
+      [
+        "Pgo",
+        "Grey-faced Petrel",
+        "Pterodroma gouldi"
+      ],
+      [
+        "Pgr",
+        "Sooty shearwater",
+        "Puffinus griseus "
+      ],
+      [
+        "Pix",
+        "Unidentified seal",
+        "x"
+      ],
+      [
+        "Pma",
+        "White-faced storm petrel",
+        "Pelagodroma marina"
+      ],
+      [
+        "Ppa",
+        "Black Petrel",
+        "Procellaria parkinsoni"
+      ],
+      [
+        "Pts",
+        "Unidentied storm petrel",
+        null
+      ],
+      [
+        "Ptu",
+        null,
+        null
+      ],
+      [
+        "Ptx",
+        "Unidentified petrel",
+        "Pterodroma spp"
+      ],
+      [
+        "Pur",
+        "Diving petrel",
+        "Pelecanoides urinatrix"
+      ],
+      [
+        "Pux",
+        "Unidentified shearwater",
+        "Puffinus spp"
+      ],
+      [
+        "Pva",
+        "Pied Shag",
+        "Phalacrocorax varius"
+      ],
+      [
+        "Pxx",
+        "Unidentified shag",
+        "Phalacrocorax spp"
+      ],
+      [
+        "Pxx",
+        "Unidentifed shearwater or petrel",
+        null
+      ],
+      [
+        "Sel",
+        "Unidentified Shark",
+        "x"
+      ],
+      [
+        "Sne",
+        null,
+        null
+      ],
+      [
+        "Sst",
+        "White fronted tern",
+        "Sterna striata"
+      ],
+      [
+        "Sxx",
+        "Unidentified tern",
+        "Sternula spp"
+      ],
+      [
+        "Szy",
+        "Hammerhead Shark",
+        "Sphyrna zygaena"
+      ],
+      [
+        "Tca",
+        "Mollymawk",
+        "Thalassarche carteri"
+      ],
+      [
+        "Ttr",
+        "Bottlenose dolphin",
+        "Tursiops truncatus"
+      ],
+      [
+        "Wxx",
+        "Unidentified whale",
+        "x"
+      ],
+      [
+        "Zix",
+        "Unidenfied beaked whale",
+        "Ziphius spp"
+      ]
+    ]
+  },
+  "sheets": {
+    "MASTER (values only)": {
+      "header": [
+        "Date",
+        "Month",
+        "boat",
+        "work_up_number",
+        "Code",
+        "time",
+        "time in decimal format",
+        "t0 in decimal format",
+        "t0 in minutes (m)",
+        "Raw_Latitude",
+        "Raw_Longitude",
+        "NEW_DD_Latitude",
+        "NEW_DD_Longitude",
+        "Boat_driving_through",
+        "Boat_present",
+        "Boat_Type",
+        "AM_or_PM",
+        "Season",
+        "Season(Warm_Cold)",
+        "total_critters_spotted",
+        "PUFGAV_foraging",
+        "PUFGAV_rafting",
+        "PUFGAV_diving_shallow",
+        "PUFGAV_flying",
+        "PUFGAV_low_flying",
+        "PUFGAV_sitting",
+        "PUFGAV_unlisted",
+        "PUFGAV_following",
+        "PUFGAV_flying_following",
+        "PUFGAV_flying_leaving",
+        "PUFGAV_travelling",
+        "PUFGAV_flying_approaching",
+        "PUFGAV_total",
+        "HYDCAS_flying",
+        "HYDCAS_foraging",
+        "HYDCAS_unlisted",
+        "HYDCAS_total",
+        "SPHZYG_surface_swimming",
+        "SPHZYG_total",
+        "PROPAR_flying_following",
+        "PROPAR_flying",
+        "PROPAR_sitting",
+        "PROPAR_foraging",
+        "PROPAR_unspecified",
+        "PROPAR_total",
+        "ARDGRI_sitting",
+        "ARDGRI_unspecified",
+        "ARDGRI_unlisted",
+        "ARDGRI_flying",
+        "ARDGRI_foraging",
+        "ARDGRI_total",
+        "MORSER_flying_low",
+        "MORSER_flying_high",
+        "MORSER_flying_circling",
+        "MORSER_diving",
+        "MORSER_diving_high",
+        "MORSER_herding",
+        "MORSER_diving_shallow",
+        "MORSER_travelling",
+        "MORSER_sitting",
+        "MORSER_flying",
+        "MORSER_juvenile_flying",
+        "MORSER_foraging",
+        "MORSER_unlisted",
+        "MORSER_dive_plunge",
+        "MORSER_flying_following",
+        "MORSER_flying_approaching",
+        "MORSER_travelling_approaching",
+        "MORSER_flying_leaving",
+        "MORSER_spread",
+        "MORSER_total",
+        "ARDBUL_sitting",
+        "ARDBUL_foraging",
+        "ARDBUL_low_flying",
+        "ARDBUL_feeding",
+        "ARDBUL_rafting",
+        "ARDBUL_unspecified",
+        "ARDBUL_flying_approaching",
+        "ARDBUL_flying_leaving",
+        "ARDBUL_total",
+        "Unid.T_travelling",
+        "Unid.T_foraging",
+        "Unid.T_flying",
+        "Unid.T_total",
+        "ARDCAR_sitting",
+        "ARDCAR_flying_following",
+        "ARDCAR_flying",
+        "ARDCAR_foraging",
+        "ARDCAR_unlisted",
+        "ARDCAR_flying_approaching",
+        "ARDCAR_flying_low",
+        "ARDCAR_flying_leaving",
+        "ARDCAR_flying_leaving",
+        "ARDCAR_sitting",
+        "ARDCAR_flying_circling",
+        "ARDCAR_travelling",
+        "ARDCAR_total",
+        "PTECOO_foraging",
+        "PTECOO_flying",
+        "PTECOO_flying",
+        "PTECOO_unlisted",
+        "PTECOO_total",
+        "BALBRY_travelling",
+        "BALBRY_surfacing",
+        "BALBRY_bubble_net",
+        "BALBRY_foraging",
+        "BALBRY_milling",
+        "BALBRY_dive",
+        "BALBRY_lunging",
+        "BALBRY_milling",
+        "BALBRY_chinslap",
+        "BALBRY_belly_up",
+        "BALBRY_swimming",
+        "BALBRY_travelling_leaving",
+        "BALBRY_following",
+        "BALBRY_total",
+        "Unid.P_flying",
+        "Unid.P_total",
+        "PELURI_tracking",
+        "PELURI_flying",
+        "PELURI_foraging",
+        "PELURI_resting",
+        "PELURI_total",
+        "PELMAR_flying",
+        "PELMAR_foraging",
+        "PELMAR_sitting",
+        "PELMAR_leave",
+        "PELMAR_following",
+        "PELMAR_total",
+        "Unid.S_foraging",
+        "Unid.S_sitting",
+        "Unid.S_sitting",
+        "Unid.S_flying",
+        "Unid.S_total",
+        "STESTR_sitting",
+        "STESTR_flying",
+        "STESTR_foraging",
+        "STESTR_unlisted",
+        "STESTR_flying_circling",
+        "STESTR_flying_leaving",
+        "STESTR_zig_zag_search",
+        "STESTR_total",
+        "DELDEL_bow_riding",
+        "DELDEL_foraging",
+        "DELDEL_surface splash",
+        "DELDEL_socialising",
+        "DELDEL_searching",
+        "DELDEL_miling",
+        "DELDEL_lateral_breach",
+        "DELDEL_porpoising",
+        "DELDEL_leaping",
+        "DELDEL_travelling",
+        "DELDEL_milling",
+        "DELDEL_unlisted",
+        "DELDEL_travelling_approaching",
+        "DELDEL_travelling_leaving",
+        "DELDEL_mating/belly_up",
+        "DELDEL_sitting",
+        "DELDEL_diving",
+        "DELDEL_breaching",
+        "DELDEL_head_slap",
+        "DELDEL_tail_slap",
+        "DELDEL_rushing",
+        "DELDEL_chasing",
+        "DELDEL_follow_boat",
+        "DELDEL_evading_boat",
+        "DELDEL_scattering",
+        "DELDEL_total",
+        "TURTRU_travelling",
+        "TURTRU_socialising",
+        "TURTRU_leaping",
+        "TURTRU_swimming",
+        "TURTRU_foraging",
+        "TURTRU_mating",
+        "TURTRU_milling",
+        "TURTRU_total",
+        "MACHAL_foraging",
+        "MACHAL_flying",
+        "MACHAL_sitting",
+        "MACHAL_total",
+        "BALBON_milling",
+        "BALBON_foraging",
+        "BALBON_total",
+        "LARDOM_travelling",
+        "LARDOM_flying",
+        "LARDOM_sitting",
+        "LARDOM_juvenile_sitting",
+        "LARDOM_flying_circling",
+        "LARDOM_flying_leaving",
+        "LARDOM_foraging",
+        "LARDOM_unspecified",
+        "LARDOM_juvenile_circling",
+        "LARDOM_juvenile_leaving",
+        "LARDOM_juvenile_feeding",
+        "LARDOM_juvenile_chasing",
+        "LARDOM_total",
+        "STENER_foraging",
+        "STENER_total",
+        "PTEGOU_foraging",
+        "PTEGOU_total",
+        "PHAVAR_flying",
+        "PHAVAR_approaching",
+        "PHAVAR_foraging",
+        "PHAVAR_leaving",
+        "PHAVAR_sitting",
+        "PHAVAR_total",
+        "LARNOV_foraging",
+        "LARNOV_flying",
+        "LARNOV_circling",
+        "LARNOV_sitting",
+        "LARNOV_total",
+        "PACTUR_foraging",
+        "PACTUR_approaching",
+        "PACTUR_total",
+        "EUDMIN_rest",
+        "EUDMIN_leave",
+        "EUDMIN_foraging",
+        "EUDMIN_total",
+        "ORCORC_feeding",
+        "ORCORC_travelling",
+        "ORCORC_total",
+        "ARCFOR_resting",
+        "ARCFOR_total"
+      ],
+      "rows": 1370,
+      "duplicate_headers": {
+        "ARDCAR_sitting": 2,
+        "ARDCAR_flying_leaving": 2,
+        "PTECOO_flying": 2,
+        "BALBRY_milling": 2,
+        "Unid.S_sitting": 2
+      },
+      "unique_code_count": 203,
+      "matched_cluster": 179,
+      "unmatched_cluster": [],
+      "extra_codes": [
+        "20200909-0",
+        "20200909-5",
+        "20200909-6",
+        "20201022-0",
+        "20201022-1",
+        "20201120-0",
+        "20201120-5",
+        "20201216-3",
+        "20201216-6",
+        "20210419-5",
+        "20210425-PM2",
+        "20210426-AM1",
+        "20210704-1",
+        "20210715-1",
+        "20210715-3",
+        "20210715-5",
+        "20210715-8",
+        "20210723-1",
+        "20210723-2",
+        "20210723-5",
+        "20210723-7",
+        "20210724-2",
+        "20210724-8",
+        "20210724-9"
+      ],
+      "scans_per_code": {
+        "1": 28,
+        "2": 20,
+        "3": 18,
+        "4": 12,
+        "5": 11,
+        "6": 16,
+        "7": 9,
+        "8": 5,
+        "9": 9,
+        "10": 8,
+        "11": 6,
+        "12": 5,
+        "13": 1,
+        "14": 6,
+        "15": 4,
+        "16": 5,
+        "17": 2,
+        "18": 2,
+        "20": 1,
+        "21": 1,
+        "22": 2,
+        "23": 1,
+        "24": 1,
+        "25": 1,
+        "26": 1,
+        "27": 1,
+        "33": 1,
+        "35": 1,
+        "37": 1
+      },
+      "matched_rows": 1333,
+      "metadata": {
+        "Date": {
+          "nonblank": 1333,
+          "unique": 40,
+          "examples": [
+            [
+              "2021-06-18 00:00:00",
+              111
+            ],
+            [
+              "2021-05-03 00:00:00",
+              85
+            ],
+            [
+              "2020-01-23 00:00:00",
+              70
+            ],
+            [
+              "2021-03-22 00:00:00",
+              64
+            ],
+            [
+              "2020-01-24 00:00:00",
+              57
+            ],
+            [
+              "2021-04-29 00:00:00",
+              56
+            ],
+            [
+              "2021-08-15 00:00:00",
+              52
+            ],
+            [
+              "2019-11-27 00:00:00",
+              51
+            ]
+          ]
+        },
+        "Month": {
+          "nonblank": 1333,
+          "unique": 11,
+          "examples": [
+            [
+              "January",
+              237
+            ],
+            [
+              "November",
+              219
+            ],
+            [
+              "April",
+              176
+            ],
+            [
+              "June",
+              152
+            ],
+            [
+              "December",
+              137
+            ],
+            [
+              "August",
+              90
+            ],
+            [
+              "March",
+              87
+            ],
+            [
+              "May",
+              85
+            ]
+          ]
+        },
+        "boat": {
+          "nonblank": 1333,
+          "unique": 2,
+          "examples": [
+            [
+              "Hawere",
+              809
+            ],
+            [
+              "Dolphin Explorer",
+              524
+            ]
+          ]
+        },
+        "work_up_number": {
+          "nonblank": 1333,
+          "unique": 17,
+          "examples": [
+            [
+              "1",
+              323
+            ],
+            [
+              "2",
+              275
+            ],
+            [
+              "3",
+              224
+            ],
+            [
+              "4",
+              168
+            ],
+            [
+              "6",
+              97
+            ],
+            [
+              "5",
+              89
+            ],
+            [
+              "7",
+              46
+            ],
+            [
+              "AM-3",
+              35
+            ]
+          ]
+        },
+        "Season": {
+          "nonblank": 1333,
+          "unique": 4,
+          "examples": [
+            [
+              "Summer",
+              374
+            ],
+            [
+              "Autumn",
+              348
+            ],
+            [
+              "Winter",
+              311
+            ],
+            [
+              "Spring",
+              300
+            ]
+          ]
+        },
+        "Season(Warm_Cold)": {
+          "nonblank": 1333,
+          "unique": 2,
+          "examples": [
+            [
+              "warm",
+              674
+            ],
+            [
+              "cold",
+              659
+            ]
+          ]
+        },
+        "time": {
+          "nonblank": 1333,
+          "unique": 454,
+          "examples": [
+            [
+              "0.46388888888888885",
+              9
+            ],
+            [
+              "0.4576388888888889",
+              8
+            ],
+            [
+              "0.47430555555555554",
+              8
+            ],
+            [
+              "0.4875",
+              8
+            ],
+            [
+              "0.4930555555555556",
+              7
+            ],
+            [
+              "0.48819444444444443",
+              7
+            ],
+            [
+              "0.6555555555555556",
+              7
+            ],
+            [
+              "0.49444444444444446",
+              7
+            ]
+          ]
+        },
+        "t0 in minutes (m)": {
+          "nonblank": 1333,
+          "unique": 136,
+          "examples": [
+            [
+              "0",
+              179
+            ],
+            [
+              "1.999999999999993",
+              51
+            ],
+            [
+              "3.999999999999986",
+              45
+            ],
+            [
+              "7.000000000000028",
+              42
+            ],
+            [
+              "5.999999999999979",
+              37
+            ],
+            [
+              "9.999999999999964",
+              37
+            ],
+            [
+              "5.0000000000000355",
+              36
+            ],
+            [
+              "3.0000000000000426",
+              36
+            ]
+          ]
+        },
+        "NEW_DD_Latitude": {
+          "nonblank": 420,
+          "unique": 280,
+          "examples": [
+            [
+              "",
+              913
+            ],
+            [
+              "0",
+              132
+            ],
+            [
+              "-36.6736111111111",
+              2
+            ],
+            [
+              "-36.6305833333333",
+              2
+            ],
+            [
+              "-36.6765",
+              2
+            ],
+            [
+              "-36.4715555555556",
+              2
+            ],
+            [
+              "-36.0969444444444",
+              2
+            ],
+            [
+              "-36.2248611111111",
+              2
+            ]
+          ]
+        },
+        "NEW_DD_Longitude": {
+          "nonblank": 420,
+          "unique": 275,
+          "examples": [
+            [
+              "",
+              913
+            ],
+            [
+              "0",
+              132
+            ],
+            [
+              "174.90261111111113",
+              2
+            ],
+            [
+              "174.82055555555556",
+              2
+            ],
+            [
+              "175.01416666666665",
+              2
+            ],
+            [
+              "175.00869444444444",
+              2
+            ],
+            [
+              "175.0721388888889",
+              2
+            ],
+            [
+              "175.10625000000002",
+              2
+            ]
+          ]
+        },
+        "Boat_present": {
+          "nonblank": 1333,
+          "unique": 2,
+          "examples": [
+            [
+              "n",
+              1308
+            ],
+            [
+              "y",
+              25
+            ]
+          ]
+        },
+        "Boat_driving_through": {
+          "nonblank": 1259,
+          "unique": 6,
+          "examples": [
+            [
+              "0",
+              1234
+            ],
+            [
+              "",
+              74
+            ],
+            [
+              "3",
+              14
+            ],
+            [
+              "4",
+              8
+            ],
+            [
+              "1",
+              2
+            ],
+            [
+              "5",
+              1
+            ]
+          ]
+        }
+      },
+      "per_event_metadata_conflicts": {
+        "Date": 0,
+        "Month": 0,
+        "boat": 0,
+        "Season": 0,
+        "Season(Warm_Cold)": 0
+      },
+      "sample_metadata_rows": [
+        {
+          "Date": "2019-09-16 00:00:00",
+          "Month": "September",
+          "boat": "Hawere",
+          "work_up_number": "1",
+          "Season": "Spring",
+          "Season(Warm_Cold)": "warm",
+          "time": "0.4604166666666667",
+          "t0 in minutes (m)": "0",
+          "NEW_DD_Latitude": "-36.5068055555556",
+          "NEW_DD_Longitude": "174.90261111111113",
+          "Boat_present": "n",
+          "Boat_driving_through": "0",
+          "Code": "20190916-1"
+        },
+        {
+          "Date": "2019-09-16 00:00:00",
+          "Month": "September",
+          "boat": "Hawere",
+          "work_up_number": "1",
+          "Season": "Spring",
+          "Season(Warm_Cold)": "warm",
+          "time": "0.4611111111111111",
+          "t0 in minutes (m)": "0.9999999999999432",
+          "NEW_DD_Latitude": "",
+          "NEW_DD_Longitude": "",
+          "Boat_present": "n",
+          "Boat_driving_through": "0",
+          "Code": "20190916-1"
+        },
+        {
+          "Date": "2019-09-16 00:00:00",
+          "Month": "September",
+          "boat": "Hawere",
+          "work_up_number": "1",
+          "Season": "Spring",
+          "Season(Warm_Cold)": "warm",
+          "time": "0.4618055555555556",
+          "t0 in minutes (m)": "1.999999999999993",
+          "NEW_DD_Latitude": "",
+          "NEW_DD_Longitude": "",
+          "Boat_present": "n",
+          "Boat_driving_through": "0",
+          "Code": "20190916-1"
+        }
+      ],
+      "nonblank_numeric": {
+        "PUFGAV_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PUFGAV_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "HYDCAS_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "HYDCAS_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "SPHZYG_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PROPAR_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PROPAR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARDGRI_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARDGRI_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "MORSER_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "MORSER_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARDBUL_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARDBUL_feeding": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARDBUL_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "Unid.T_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "Unid.T_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARDCAR_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARDCAR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PTECOO_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PTECOO_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "BALBRY_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "BALBRY_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "Unid.P_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PELURI_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PELURI_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PELMAR_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PELMAR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "Unid.S_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "Unid.S_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "STESTR_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "STESTR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "DELDEL_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "DELDEL_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "TURTRU_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "TURTRU_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "MACHAL_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "MACHAL_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "BALBON_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "BALBON_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "LARDOM_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "LARDOM_juvenile_feeding": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "LARDOM_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "STENER_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "STENER_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PTEGOU_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PTEGOU_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PHAVAR_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PHAVAR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "LARNOV_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "LARNOV_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PACTUR_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PACTUR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "EUDMIN_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "EUDMIN_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ORCORC_feeding": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ORCORC_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARCFOR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        }
+      }
+    },
+    "Master_Data (raw)": {
+      "header": [
+        "Date",
+        "Month",
+        "boat",
+        "work_up_number",
+        "Code",
+        "time",
+        "Latitude",
+        "Longitude",
+        "Boat_driving_through",
+        "Boat_present",
+        "Boat_Type",
+        "AM_or_PM",
+        "Season",
+        "Season(Warm_Cold)",
+        "total_critters_spotted",
+        "pga_foraging",
+        "pga_rafting",
+        "pga_diving_shallow",
+        "pga_flying",
+        "pga_low_flying",
+        "pga_sitting",
+        "pga_unlisted",
+        "pga_following",
+        "pga_flying_following",
+        "pga_flying_leaving",
+        "pga_travelling",
+        "pga_flying_approaching",
+        "pga_total",
+        "Hca_flying",
+        "hca_foraging",
+        "hca_unlisted",
+        "hca_total",
+        "Szy_surface_swimming",
+        "szy_total",
+        "ppa_flying_following",
+        "ppa_flying",
+        "ppa_sitting",
+        "ppa_foraging",
+        "ppa_unspecified",
+        "ppa_total",
+        "pgr_sitting",
+        "pgr_unspecified",
+        "pgr_unlisted",
+        "pgr_flying",
+        "pgr_foraging",
+        "pgr_total",
+        "mse_flying_low",
+        "mse_flying_high",
+        "mse_flying_circling",
+        "mse_diving",
+        "mse_diving_high",
+        "mse_herding",
+        "mse_diving_shallow",
+        "mse_travelling",
+        "mse_sitting",
+        "mse_flying",
+        "mse_juvenile_flying",
+        "mse_foraging",
+        "mse_unlisted",
+        "mse_dive_plunge",
+        "mse_flying_following",
+        "mse_flying_approaching",
+        "mse_travelling_approaching",
+        "mse_flying_leaving",
+        "mse_spread",
+        "mse_total",
+        "pbu_sitting",
+        "pbu_foraging",
+        "pbu_low_flying",
+        "pbu_feeding",
+        "pbu_rafting",
+        "pbu_unspecified",
+        "pbu_flying_approaching",
+        "pbu_flying_leaving",
+        "pbu_total",
+        "sxx_travelling",
+        "sxx_foraging",
+        "sxx_flying",
+        "ssx_total",
+        "pca_sitting",
+        "pca_flying_following",
+        "pca_flying",
+        "pca_foraging",
+        "pca_unlisted",
+        "pca_flying_approaching",
+        "pca_flying_low",
+        "pca_flying_leaving",
+        "pca_flying_leaving",
+        "pca_sitting",
+        "pca_flying_circling",
+        "pca_travelling",
+        "pca_total",
+        "pco_foraging",
+        "pco_flying",
+        "pco_flying",
+        "pco_unlisted",
+        "pco_total",
+        "bed_travelling",
+        "bed_surfacing",
+        "bed_bubble_net",
+        "bed_foraging",
+        "bed_sitting",
+        "bed_dive",
+        "bed_lunging",
+        "bed_milling",
+        "bed_chinslap",
+        "bed_belly_up",
+        "bed_swimming",
+        "bed_travelling_leaving",
+        "bed_following",
+        "bed_total",
+        "pxx_flying",
+        "pxx_total",
+        "pur_tracking",
+        "pur_flying",
+        "pur_foraging",
+        "pur_resting",
+        "pur_total",
+        "pma_flying",
+        "pma_foraging",
+        "pma_sitting",
+        "pma_leave",
+        "pma_following",
+        "pma_total",
+        "pts_foraging",
+        "pts_sitting",
+        "pts_sitting",
+        "pts_flying",
+        "pts_total",
+        "sst_sitting",
+        "sst_flying",
+        "sst_foraging",
+        "sst_unlisted",
+        "sst_flying_circling",
+        "sst_flying_leaving",
+        "sst_zig_zag_search",
+        "sst_total",
+        "dde_bow_riding",
+        "dde_foraging",
+        "dde_surface splash",
+        "dde_socialising",
+        "dde_searching",
+        "dde_miling",
+        "dde_lateral_breach",
+        "dde_porpoising",
+        "dde_leaping",
+        "dde_travelling",
+        "dde_milling",
+        "dde_unlisted",
+        "dde_travelling_approaching",
+        "dde_travelling_leaving",
+        "dde_mating/belly_up",
+        "dde_sitting",
+        "dde_diving",
+        "dde_breaching",
+        "dde_head_slap",
+        "dde_tail_slap",
+        "dde_rushing",
+        "dde_chasing",
+        "dde_follow_boat",
+        "dde_evading_boat",
+        "dde_scattering",
+        "dde_total",
+        "ttr_travelling",
+        "ttr_socialising",
+        "ttr_leaping",
+        "ttr_swimming",
+        "ttr_foraging",
+        "ttr_mating",
+        "ttr_milling",
+        "ttr_total",
+        "mha_foraging",
+        "mha_flying",
+        "mha_total",
+        "bbon_milling",
+        "bbon_foraging",
+        "bbon_total",
+        "ldo_travelling",
+        "ldo_flying",
+        "ldo_sitting",
+        "ldo_flying_circling",
+        "ldo_flying_leaving",
+        "ldo_foraging",
+        "ldo_unspecified",
+        "ldo_juvenile_circling",
+        "ldo_juvenile_leaving",
+        "ldo_juvenile_feeding",
+        "ldo_juvenile_chasing",
+        "ldo_total",
+        "sne_foraging",
+        "sne_total",
+        "pgo_foraging",
+        "pgo_total",
+        "pva_flying",
+        "pva_approaching",
+        "pva_foraging",
+        "pva_leaving",
+        "pva_sitting",
+        "pva_total",
+        "lna_flying_circling",
+        "lna_total",
+        "lno_foraging",
+        "lno_flying",
+        "lno_circling",
+        "lno_total",
+        "ptu_foraging",
+        "ptu_approaching",
+        "ptu_total",
+        "emi_rest",
+        "emi_leave",
+        "emi_foraging",
+        "emi_total",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "rows": 1285,
+      "duplicate_headers": {
+        "pca_sitting": 2,
+        "pca_flying_leaving": 2,
+        "pco_flying": 2,
+        "pts_sitting": 2
+      },
+      "unique_code_count": 186,
+      "matched_cluster": 167,
+      "unmatched_cluster": [
+        "20191126-7",
+        "20191219-3",
+        "20191219-4",
+        "20191219-5",
+        "20200909-3",
+        "20200909-4",
+        "20200909-7",
+        "20200909-8",
+        "20201022-4",
+        "20201120-7",
+        "20201216-7",
+        "20201216-8"
+      ],
+      "extra_codes": [
+        "20201022-1",
+        "20201120-5",
+        "20201216-3",
+        "20201216-6",
+        "20210425-AM-3",
+        "20210425-PM2",
+        "20210426-AM1",
+        "20210704-1",
+        "20210715-1",
+        "20210715-3",
+        "20210715-5",
+        "20210715-8",
+        "20210723-1",
+        "20210723-2",
+        "20210723-5",
+        "20210723-7",
+        "20210724-2",
+        "20210724-8",
+        "20210724-9"
+      ],
+      "scans_per_code": {
+        "1": 37,
+        "2": 16,
+        "3": 12,
+        "4": 8,
+        "5": 12,
+        "6": 12,
+        "7": 5,
+        "8": 10,
+        "9": 5,
+        "10": 9,
+        "11": 4,
+        "12": 5,
+        "13": 4,
+        "14": 5,
+        "15": 3,
+        "16": 6,
+        "17": 2,
+        "20": 1,
+        "21": 2,
+        "22": 1,
+        "24": 2,
+        "25": 1,
+        "27": 1,
+        "33": 1,
+        "35": 2,
+        "40": 1
+      },
+      "matched_rows": 1247,
+      "metadata": {
+        "Date": {
+          "nonblank": 1247,
+          "unique": 40,
+          "examples": [
+            [
+              "2021-06-18 00:00:00",
+              109
+            ],
+            [
+              "2021-05-03 00:00:00",
+              83
+            ],
+            [
+              "2021-03-22 00:00:00",
+              64
+            ],
+            [
+              "2020-01-23 00:00:00",
+              59
+            ],
+            [
+              "2020-01-24 00:00:00",
+              57
+            ],
+            [
+              "2021-04-29 00:00:00",
+              56
+            ],
+            [
+              "2021-08-15 00:00:00",
+              51
+            ],
+            [
+              "2019-11-27 00:00:00",
+              46
+            ]
+          ]
+        },
+        "Month": {
+          "nonblank": 1247,
+          "unique": 11,
+          "examples": [
+            [
+              "January",
+              215
+            ],
+            [
+              "November",
+              198
+            ],
+            [
+              "April",
+              177
+            ],
+            [
+              "June",
+              144
+            ],
+            [
+              "December",
+              118
+            ],
+            [
+              "August",
+              88
+            ],
+            [
+              "March",
+              87
+            ],
+            [
+              "May",
+              83
+            ]
+          ]
+        },
+        "boat": {
+          "nonblank": 1247,
+          "unique": 3,
+          "examples": [
+            [
+              "Hawere",
+              571
+            ],
+            [
+              "Dolphin Explorer",
+              497
+            ],
+            [
+              "hawere",
+              179
+            ]
+          ]
+        },
+        "work_up_number": {
+          "nonblank": 1247,
+          "unique": 35,
+          "examples": [
+            [
+              "1",
+              307
+            ],
+            [
+              "2",
+              259
+            ],
+            [
+              "3",
+              216
+            ],
+            [
+              "4",
+              139
+            ],
+            [
+              "6",
+              89
+            ],
+            [
+              "5",
+              85
+            ],
+            [
+              "AM-3",
+              35
+            ],
+            [
+              "7",
+              30
+            ]
+          ]
+        },
+        "Season": {
+          "nonblank": 1247,
+          "unique": 4,
+          "examples": [
+            [
+              "Autumn",
+              347
+            ],
+            [
+              "Summer",
+              333
+            ],
+            [
+              "Winter",
+              299
+            ],
+            [
+              "Spring",
+              268
+            ]
+          ]
+        },
+        "Season(Warm_Cold)": {
+          "nonblank": 1247,
+          "unique": 2,
+          "examples": [
+            [
+              "cold",
+              646
+            ],
+            [
+              "warm",
+              601
+            ]
+          ]
+        },
+        "time": {
+          "nonblank": 1247,
+          "unique": 544,
+          "examples": [
+            [
+              "10:59:00",
+              7
+            ],
+            [
+              "11:23:00",
+              7
+            ],
+            [
+              "11:42:00",
+              7
+            ],
+            [
+              "15:08:00",
+              6
+            ],
+            [
+              "14:40:00",
+              6
+            ],
+            [
+              "15:44:00",
+              6
+            ],
+            [
+              "11:08:00",
+              6
+            ],
+            [
+              "11:17:00",
+              6
+            ]
+          ]
+        },
+        "Boat_present": {
+          "nonblank": 1247,
+          "unique": 2,
+          "examples": [
+            [
+              "n",
+              1222
+            ],
+            [
+              "y",
+              25
+            ]
+          ]
+        },
+        "Boat_driving_through": {
+          "nonblank": 1247,
+          "unique": 5,
+          "examples": [
+            [
+              "0",
+              1222
+            ],
+            [
+              "3",
+              14
+            ],
+            [
+              "4",
+              8
+            ],
+            [
+              "1",
+              2
+            ],
+            [
+              "5",
+              1
+            ]
+          ]
+        }
+      },
+      "per_event_metadata_conflicts": {
+        "Date": 0,
+        "Month": 0,
+        "boat": 0,
+        "Season": 0,
+        "Season(Warm_Cold)": 0
+      },
+      "sample_metadata_rows": [
+        {
+          "Date": "2019-09-16 00:00:00",
+          "Month": "September",
+          "boat": "hawere",
+          "work_up_number": "1",
+          "Season": "Spring",
+          "Season(Warm_Cold)": "warm",
+          "time": "1900-01-11 00:43:12",
+          "Boat_present": "n",
+          "Boat_driving_through": "0",
+          "Code": "20190916-1"
+        },
+        {
+          "Date": "2019-09-16 00:00:00",
+          "Month": "September",
+          "boat": "hawere",
+          "work_up_number": "1",
+          "Season": "Spring",
+          "Season(Warm_Cold)": "warm",
+          "time": "1900-01-11 00:57:36",
+          "Boat_present": "n",
+          "Boat_driving_through": "0",
+          "Code": "20190916-1"
+        },
+        {
+          "Date": "2019-09-16 00:00:00",
+          "Month": "September",
+          "boat": "hawere",
+          "work_up_number": "1",
+          "Season": "Spring",
+          "Season(Warm_Cold)": "warm",
+          "time": "1900-01-11 01:12:00",
+          "Boat_present": "n",
+          "Boat_driving_through": "0",
+          "Code": "20190916-1"
+        }
+      ],
+      "nonblank_numeric": {
+        "pga_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "pga_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "hca_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "hca_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "szy_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "ppa_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "ppa_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "pgr_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "pgr_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "mse_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "mse_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "pbu_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "pbu_feeding": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "pbu_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "sxx_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "ssx_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "pca_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "pca_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "pco_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "pco_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "bed_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "bed_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "pxx_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "pur_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "pur_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "pma_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "pma_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "pts_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "pts_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "sst_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "sst_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "dde_foraging": {
+          "numeric": 1246,
+          "nonblank": 1247
+        },
+        "dde_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "ttr_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "ttr_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "mha_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "mha_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "bbon_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "bbon_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "ldo_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "ldo_juvenile_feeding": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "ldo_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "sne_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "sne_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "pgo_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "pgo_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "pva_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "pva_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "lna_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "lno_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "lno_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "ptu_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "ptu_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "emi_foraging": {
+          "numeric": 1247,
+          "nonblank": 1247
+        },
+        "emi_total": {
+          "numeric": 1247,
+          "nonblank": 1247
+        }
+      }
+    },
+    "Behaviours": {
+      "header": [
+        "Code",
+        "Duration",
+        "PUFGAV_foraging",
+        "PUFGAV_resting",
+        "PUFGAV_other",
+        "PUFGAV_total",
+        "SPHZYG_foraging",
+        "SPHZYG_resting",
+        "SPHZYG_other",
+        "SPHZYG_total",
+        "PROPAR_foraging",
+        "PROPAR_resting",
+        "PROPAR_other",
+        "PROPAR_total",
+        "ARDGRI_foraging",
+        "ARDGRI_resting",
+        "ARDGRI_other",
+        "ARDGRI_total",
+        "MORSER_foraging",
+        "MORSER_resting",
+        "MORSER_other",
+        "MORESER_total",
+        "ARDBUL_feeding",
+        "ARDBUL_resting",
+        "ARDBUL_other",
+        "ARDBUL_total",
+        "ARDCAR_foraging",
+        "ARDCAR_resting",
+        "ARDCAR_other",
+        "ARDCAR_total",
+        "PTECOO_foraging",
+        "PTECOO_resting",
+        "PTECOO_other",
+        "PTECOO_total",
+        "BLBRY_foraging",
+        "BALBRY_resting",
+        "BALBRY_other",
+        "BALBRY_total",
+        "Unid.P_foraging",
+        "Unid.P_resting",
+        "Unid.P_other",
+        "Unid.P_total",
+        "PELURI_foraging",
+        "PELURI_resting",
+        "PELURI_other",
+        "PELURI_total",
+        "STESTR_foraging",
+        "STESTR_resting",
+        "STESTR_other",
+        "STESTR_total",
+        "DELDEL_foraging",
+        "DELDEL_resting",
+        "DELDEL_other",
+        "DELDEL_total",
+        "TURTRU_foraging",
+        "TURTRU_resting",
+        "TURTRU_other",
+        "TURTRU_total",
+        "MACHAL_foraging",
+        "MACHAL_resting",
+        "MACHAL_other",
+        "MACHAL_total",
+        "BALBON_foraging",
+        "BALBON_resting",
+        "BALBON_other",
+        "BALBON_total",
+        "LARDOM_foraging",
+        "LARDOM_resting",
+        "LARDOM_other",
+        "LARDOM_total",
+        "PTEGOU_foraging",
+        "PTEGOU_resting",
+        "PTEGOU_other",
+        "PTEGOU_total",
+        "PHAVAR_foraging",
+        "PHAVAR_resting",
+        "PHAVAR_other",
+        "PHAVAR_total",
+        "LARNOV_foraging",
+        "LARNOV_sitting",
+        "LARNOV_other",
+        "LARNOV_total",
+        "PACTUR_foraging",
+        "PACTUR_resting",
+        "PACTUR_other",
+        "PACTUR_total",
+        "EUDMIN_foraging",
+        "EUDMIN_resting",
+        "EUDMIN_other",
+        "EUDMIN_total",
+        "ORCORC_foraging",
+        "ORCORC_resting",
+        "ORCORC_other",
+        "ORCORC_total",
+        "ARCFOR_foraging",
+        "ARCFOR_resting",
+        "ARCFOR_other",
+        "ARCFOR_total",
+        "UNIDTE_foraging",
+        "UNIDTE_resting",
+        "UNIDTE_other",
+        "UNIDTE_total",
+        "STOPET_foraging",
+        "STOPET_resting",
+        "STOPET_other",
+        "STOPET_total"
+      ],
+      "rows": 1370,
+      "duplicate_headers": {},
+      "unique_code_count": 203,
+      "matched_cluster": 179,
+      "unmatched_cluster": [],
+      "extra_codes": [
+        "20200909-0",
+        "20200909-5",
+        "20200909-6",
+        "20201022-0",
+        "20201022-1",
+        "20201120-0",
+        "20201120-5",
+        "20201216-3",
+        "20201216-6",
+        "20210419-5",
+        "20210425-PM2",
+        "20210426-AM1",
+        "20210704-1",
+        "20210715-1",
+        "20210715-3",
+        "20210715-5",
+        "20210715-8",
+        "20210723-1",
+        "20210723-2",
+        "20210723-5",
+        "20210723-7",
+        "20210724-2",
+        "20210724-8",
+        "20210724-9"
+      ],
+      "scans_per_code": {
+        "1": 28,
+        "2": 20,
+        "3": 18,
+        "4": 12,
+        "5": 11,
+        "6": 16,
+        "7": 9,
+        "8": 5,
+        "9": 9,
+        "10": 8,
+        "11": 6,
+        "12": 5,
+        "13": 1,
+        "14": 6,
+        "15": 4,
+        "16": 5,
+        "17": 2,
+        "18": 2,
+        "20": 1,
+        "21": 1,
+        "22": 2,
+        "23": 1,
+        "24": 1,
+        "25": 1,
+        "26": 1,
+        "27": 1,
+        "33": 1,
+        "35": 1,
+        "37": 1
+      },
+      "matched_rows": 1333,
+      "metadata": {
+        "Duration": {
+          "nonblank": 1333,
+          "unique": 51,
+          "examples": [
+            [
+              "1.999999999999993",
+              254
+            ],
+            [
+              "1.0000000000000497",
+              227
+            ],
+            [
+              "0.9999999999999432",
+              225
+            ],
+            [
+              "1",
+              182
+            ],
+            [
+              "3.0000000000000426",
+              79
+            ],
+            [
+              "3.999999999999986",
+              74
+            ],
+            [
+              "2.999999999999936",
+              55
+            ],
+            [
+              "5.0000000000000355",
+              41
+            ]
+          ]
+        }
+      },
+      "per_event_metadata_conflicts": {},
+      "sample_metadata_rows": [
+        {
+          "Duration": "0.9999999999999432",
+          "Code": "20190916-1"
+        },
+        {
+          "Duration": "1.0000000000000497",
+          "Code": "20190916-1"
+        },
+        {
+          "Duration": "0.9999999999999432",
+          "Code": "20190916-1"
+        }
+      ],
+      "nonblank_numeric": {
+        "PUFGAV_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PUFGAV_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "SPHZYG_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "SPHZYG_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PROPAR_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PROPAR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARDGRI_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARDGRI_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "MORSER_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "MORESER_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARDBUL_feeding": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARDBUL_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARDCAR_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARDCAR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PTECOO_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PTECOO_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "BLBRY_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "BALBRY_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "Unid.P_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "Unid.P_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PELURI_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PELURI_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "STESTR_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "STESTR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "DELDEL_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "DELDEL_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "TURTRU_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "TURTRU_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "MACHAL_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "MACHAL_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "BALBON_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "BALBON_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "LARDOM_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "LARDOM_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PTEGOU_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PTEGOU_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PHAVAR_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PHAVAR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "LARNOV_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "LARNOV_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PACTUR_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PACTUR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "EUDMIN_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "EUDMIN_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ORCORC_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ORCORC_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARCFOR_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARCFOR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "UNIDTE_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "UNIDTE_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "STOPET_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "STOPET_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        }
+      }
+    },
+    "C3 - Total critters": {
+      "header": [
+        "Code",
+        "PUFGAV_total",
+        "HYDCAS_total",
+        "SPHZYG_total",
+        "PROPAR_total",
+        "ARDGRI_total",
+        "MORSER_total",
+        "ARDBUL_total",
+        "UnidT_total",
+        "ARDCAR_total",
+        "PTECOO_total",
+        "BALBRY_total",
+        "UnidP_total",
+        "PELURI_total",
+        "PELMAR_total",
+        "UnidS_total",
+        "STESTR_total",
+        "DELDEL_total",
+        "TURTRU_total",
+        "MACHAL_total",
+        "BALBON_total",
+        "LARDOM_total",
+        "STENER_total",
+        "PTEGOU_total",
+        "PHAVAR_total",
+        "LARNOV_total",
+        "PACTUR_total",
+        "EUDMIN_total",
+        "ORCORC_total",
+        "ARCFOR_total"
+      ],
+      "rows": 1370,
+      "duplicate_headers": {},
+      "unique_code_count": 203,
+      "matched_cluster": 179,
+      "unmatched_cluster": [],
+      "extra_codes": [
+        "20200909-0",
+        "20200909-5",
+        "20200909-6",
+        "20201022-0",
+        "20201022-1",
+        "20201120-0",
+        "20201120-5",
+        "20201216-3",
+        "20201216-6",
+        "20210419-5",
+        "20210425-PM2",
+        "20210426-AM1",
+        "20210704-1",
+        "20210715-1",
+        "20210715-3",
+        "20210715-5",
+        "20210715-8",
+        "20210723-1",
+        "20210723-2",
+        "20210723-5",
+        "20210723-7",
+        "20210724-2",
+        "20210724-8",
+        "20210724-9"
+      ],
+      "scans_per_code": {
+        "1": 28,
+        "2": 20,
+        "3": 18,
+        "4": 12,
+        "5": 11,
+        "6": 16,
+        "7": 9,
+        "8": 5,
+        "9": 9,
+        "10": 8,
+        "11": 6,
+        "12": 5,
+        "13": 1,
+        "14": 6,
+        "15": 4,
+        "16": 5,
+        "17": 2,
+        "18": 2,
+        "20": 1,
+        "21": 1,
+        "22": 2,
+        "23": 1,
+        "24": 1,
+        "25": 1,
+        "26": 1,
+        "27": 1,
+        "33": 1,
+        "35": 1,
+        "37": 1
+      },
+      "matched_rows": 1333,
+      "metadata": {},
+      "per_event_metadata_conflicts": {},
+      "sample_metadata_rows": [
+        {
+          "Code": "20190916-1"
+        },
+        {
+          "Code": "20190916-1"
+        },
+        {
+          "Code": "20190916-1"
+        }
+      ],
+      "nonblank_numeric": {
+        "PUFGAV_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "HYDCAS_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "SPHZYG_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PROPAR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARDGRI_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "MORSER_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARDBUL_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "UnidT_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARDCAR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PTECOO_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "BALBRY_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "UnidP_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PELURI_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PELMAR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "UnidS_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "STESTR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "DELDEL_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "TURTRU_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "MACHAL_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "BALBON_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "LARDOM_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "STENER_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PTEGOU_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PHAVAR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "LARNOV_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PACTUR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "EUDMIN_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ORCORC_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARCFOR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        }
+      }
+    },
+    "R Data": {
+      "header": [
+        "Code",
+        "Month",
+        "boat",
+        "Season",
+        "Duration",
+        "PUFGAV_foraging",
+        "PUFGAV_resting",
+        "PUFGAV_other",
+        "PUFGAV_absent",
+        "PUFGAV_total",
+        "SPHZYG_foraging",
+        "SPHZYG_resting",
+        "SPHZYG_other",
+        "SPHZYG_absent",
+        "SPHZYG_total",
+        "PROPAR_foraging",
+        "PROPAR_resting",
+        "PROPAR_other",
+        "PROPAR_absent",
+        "PROPAR_total",
+        "ARDGRI_foraging",
+        "ARDGRI_resting",
+        "ARDGRI_other",
+        "ARDGRI_absent",
+        "ARDGRI_total",
+        "MORSER_foraging",
+        "MORSER_resting",
+        "MORSER_other",
+        "MORSER_absent",
+        "MORSER_total",
+        "ARDBUL_feeding",
+        "ARDBUL_resting",
+        "ARDBUL_other",
+        "ARDBUL_absent",
+        "ARDBUL_total",
+        "ARDCAR_foraging",
+        "ARDCAR_resting",
+        "ARDCAR_other",
+        "ARDCAR_absent",
+        "ARDCAR_total",
+        "PTECOO_foraging",
+        "PTECOO_resting",
+        "PTECOO_other",
+        "PTECOO_absent",
+        "PTECOO_total",
+        "BALBRY_foraging",
+        "BALBRY_resting",
+        "BALBRY_other",
+        "BALBRY_absent",
+        "BALBRY_total",
+        "UNIDPE_foraging",
+        "UNIDPE_resting",
+        "UNIDPE_other",
+        "UNIDPE_absent",
+        "Unid.P_total",
+        "PELURI_foraging",
+        "PELURI_resting",
+        "PELURI_other",
+        "PELURI_absent",
+        "PELURI_total",
+        "STESTR_foraging",
+        "STESTR_resting",
+        "STESTR_other",
+        "STESTR_absent",
+        "STESTR_total",
+        "DELDEL_foraging",
+        "DELDEL_resting",
+        "DELDEL_other",
+        "DELDEL_absent",
+        "DELDEL_total",
+        "TURTRU_foraging",
+        "TURTRU_resting",
+        "TURTRU_other",
+        "TURTRU_absent",
+        "TURTRU_total",
+        "MACHAL_foraging",
+        "MACHAL_resting",
+        "MACHAL_other",
+        "MACHAL_absent",
+        "MACHAL_total",
+        "BALBON_foraging",
+        "BALBON_resting",
+        "BALBON_other",
+        "BALBON_absent",
+        "BALBON_total",
+        "LARDOM_foraging",
+        "LARDOM_resting",
+        "LARDOM_other",
+        "LARDOM_absent",
+        "LARDOM_total",
+        "PTEGOU_foraging",
+        "PTEGOU_resting",
+        "PTEGOU_other",
+        "PTEGOU_absent",
+        "PTEGOU_total",
+        "PHAVAR_foraging",
+        "PHAVAR_resting",
+        "PHAVAR_other",
+        "PHAVAR_absent",
+        "PHAVAR_total",
+        "LARNOV_foraging",
+        "LARNOV_sitting",
+        "LARNOV_other",
+        "LARNOV_absent",
+        "LARNOV_total",
+        "PACTUR_foraging",
+        "PACTUR_resting",
+        "PACTUR_other",
+        "PACTUR_absent",
+        "PACTUR_total",
+        "EUDMIN_foraging",
+        "EUDMIN_resting",
+        "EUDMIN_other",
+        "EUDMIN_absent",
+        "EUDMIN_total",
+        "ORCORC_foraging",
+        "ORCORC_resting",
+        "ORCORC_other",
+        "ORCORC_absent",
+        "ORCORC_total",
+        "ARCFOR_foraging",
+        "ARCFOR_resting",
+        "ARCFOR_other",
+        "ARCFOR_absent",
+        "ARCFOR_total",
+        "UNIDTE_foraging",
+        "UNIDTE_resting",
+        "UNIDTE_other",
+        "UNIDTE_absent",
+        "UNIDTE_total",
+        "STOPET_foraging",
+        "STOPET_resting",
+        "STOPET_other",
+        "STOPET_absent",
+        "STOPET_total"
+      ],
+      "rows": 1370,
+      "duplicate_headers": {},
+      "unique_code_count": 203,
+      "matched_cluster": 179,
+      "unmatched_cluster": [],
+      "extra_codes": [
+        "20200909-0",
+        "20200909-5",
+        "20200909-6",
+        "20201022-0",
+        "20201022-1",
+        "20201120-0",
+        "20201120-5",
+        "20201216-3",
+        "20201216-6",
+        "20210419-5",
+        "20210425-PM2",
+        "20210426-AM1",
+        "20210704-1",
+        "20210715-1",
+        "20210715-3",
+        "20210715-5",
+        "20210715-8",
+        "20210723-1",
+        "20210723-2",
+        "20210723-5",
+        "20210723-7",
+        "20210724-2",
+        "20210724-8",
+        "20210724-9"
+      ],
+      "scans_per_code": {
+        "1": 28,
+        "2": 20,
+        "3": 18,
+        "4": 12,
+        "5": 11,
+        "6": 16,
+        "7": 9,
+        "8": 5,
+        "9": 9,
+        "10": 8,
+        "11": 6,
+        "12": 5,
+        "13": 1,
+        "14": 6,
+        "15": 4,
+        "16": 5,
+        "17": 2,
+        "18": 2,
+        "20": 1,
+        "21": 1,
+        "22": 2,
+        "23": 1,
+        "24": 1,
+        "25": 1,
+        "26": 1,
+        "27": 1,
+        "33": 1,
+        "35": 1,
+        "37": 1
+      },
+      "matched_rows": 1333,
+      "metadata": {
+        "Month": {
+          "nonblank": 1333,
+          "unique": 11,
+          "examples": [
+            [
+              "January",
+              237
+            ],
+            [
+              "November",
+              219
+            ],
+            [
+              "April",
+              176
+            ],
+            [
+              "June",
+              152
+            ],
+            [
+              "December",
+              137
+            ],
+            [
+              "August",
+              90
+            ],
+            [
+              "March",
+              87
+            ],
+            [
+              "May",
+              85
+            ]
+          ]
+        },
+        "boat": {
+          "nonblank": 1333,
+          "unique": 2,
+          "examples": [
+            [
+              "Hawere",
+              809
+            ],
+            [
+              "Dolphin Explorer",
+              524
+            ]
+          ]
+        },
+        "Season": {
+          "nonblank": 1333,
+          "unique": 4,
+          "examples": [
+            [
+              "Summer",
+              374
+            ],
+            [
+              "Autumn",
+              348
+            ],
+            [
+              "Winter",
+              311
+            ],
+            [
+              "Spring",
+              300
+            ]
+          ]
+        },
+        "Duration": {
+          "nonblank": 1333,
+          "unique": 51,
+          "examples": [
+            [
+              "1.999999999999993",
+              254
+            ],
+            [
+              "1.0000000000000497",
+              227
+            ],
+            [
+              "0.9999999999999432",
+              225
+            ],
+            [
+              "1",
+              182
+            ],
+            [
+              "3.0000000000000426",
+              79
+            ],
+            [
+              "3.999999999999986",
+              74
+            ],
+            [
+              "2.999999999999936",
+              55
+            ],
+            [
+              "5.0000000000000355",
+              41
+            ]
+          ]
+        }
+      },
+      "per_event_metadata_conflicts": {
+        "Month": 0,
+        "boat": 0,
+        "Season": 0
+      },
+      "sample_metadata_rows": [
+        {
+          "Month": "September",
+          "boat": "Hawere",
+          "Season": "Spring",
+          "Duration": "0.9999999999999432",
+          "Code": "20190916-1"
+        },
+        {
+          "Month": "September",
+          "boat": "Hawere",
+          "Season": "Spring",
+          "Duration": "1.0000000000000497",
+          "Code": "20190916-1"
+        },
+        {
+          "Month": "September",
+          "boat": "Hawere",
+          "Season": "Spring",
+          "Duration": "0.9999999999999432",
+          "Code": "20190916-1"
+        }
+      ],
+      "nonblank_numeric": {
+        "PUFGAV_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PUFGAV_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "SPHZYG_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "SPHZYG_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PROPAR_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PROPAR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARDGRI_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARDGRI_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "MORSER_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "MORSER_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARDBUL_feeding": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARDBUL_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARDCAR_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARDCAR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PTECOO_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PTECOO_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "BALBRY_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "BALBRY_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "UNIDPE_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "Unid.P_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PELURI_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PELURI_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "STESTR_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "STESTR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "DELDEL_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "DELDEL_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "TURTRU_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "TURTRU_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "MACHAL_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "MACHAL_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "BALBON_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "BALBON_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "LARDOM_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "LARDOM_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PTEGOU_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PTEGOU_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PHAVAR_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PHAVAR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "LARNOV_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "LARNOV_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PACTUR_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "PACTUR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "EUDMIN_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "EUDMIN_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ORCORC_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ORCORC_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARCFOR_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "ARCFOR_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "UNIDTE_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "UNIDTE_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "STOPET_foraging": {
+          "numeric": 1333,
+          "nonblank": 1333
+        },
+        "STOPET_total": {
+          "numeric": 1333,
+          "nonblank": 1333
+        }
+      }
+    },
+    "Total indivs": {
+      "header": [
+        "Code",
+        "PUFGAV",
+        "SPHZYG",
+        "PROPAR",
+        "ARDGRI",
+        "MORSER",
+        "ARDBUL",
+        "ARDCAR",
+        "PTECOO",
+        "BALBRY",
+        "UNIDPE",
+        "PELURI",
+        "STESTR",
+        "DELDEL",
+        "TURTRU",
+        "MACHAL",
+        "BALBON",
+        "LARDOM",
+        "PTEGOU",
+        "PHAVAR",
+        "LARNOV",
+        "PACTUR",
+        "EUDMIN",
+        "ORCORC",
+        "ARCFOR",
+        "UNIDTE",
+        "STOPET"
+      ],
+      "rows": 1370,
+      "duplicate_headers": {},
+      "unique_code_count": 203,
+      "matched_cluster": 179,
+      "unmatched_cluster": [],
+      "extra_codes": [
+        "20200909-0",
+        "20200909-5",
+        "20200909-6",
+        "20201022-0",
+        "20201022-1",
+        "20201120-0",
+        "20201120-5",
+        "20201216-3",
+        "20201216-6",
+        "20210419-5",
+        "20210425-PM2",
+        "20210426-AM1",
+        "20210704-1",
+        "20210715-1",
+        "20210715-3",
+        "20210715-5",
+        "20210715-8",
+        "20210723-1",
+        "20210723-2",
+        "20210723-5",
+        "20210723-7",
+        "20210724-2",
+        "20210724-8",
+        "20210724-9"
+      ],
+      "scans_per_code": {
+        "1": 28,
+        "2": 20,
+        "3": 18,
+        "4": 12,
+        "5": 11,
+        "6": 16,
+        "7": 9,
+        "8": 5,
+        "9": 9,
+        "10": 8,
+        "11": 6,
+        "12": 5,
+        "13": 1,
+        "14": 6,
+        "15": 4,
+        "16": 5,
+        "17": 2,
+        "18": 2,
+        "20": 1,
+        "21": 1,
+        "22": 2,
+        "23": 1,
+        "24": 1,
+        "25": 1,
+        "26": 1,
+        "27": 1,
+        "33": 1,
+        "35": 1,
+        "37": 1
+      },
+      "matched_rows": 1333,
+      "metadata": {},
+      "per_event_metadata_conflicts": {},
+      "sample_metadata_rows": [
+        {
+          "Code": "20190916-1"
+        },
+        {
+          "Code": "20190916-1"
+        },
+        {
+          "Code": "20190916-1"
+        }
+      ],
+      "nonblank_numeric": {}
+    },
+    "raw lat long": {
+      "header": [
+        "Date",
+        "boat",
+        "work_up_number",
+        "Code",
+        "start_latitude",
+        "start_longitude",
+        "end_latitude",
+        "end_longitude"
+      ],
+      "rows": 141,
+      "duplicate_headers": {},
+      "unique_code_count": 141,
+      "matched_cluster": 134,
+      "unmatched_cluster": [
+        "20191126-7",
+        "20200909-3",
+        "20200909-4",
+        "20200909-7",
+        "20200909-8",
+        "20201022-4",
+        "20201120-7",
+        "20201216-7",
+        "20201216-8",
+        "20210704-2",
+        "20210704-3",
+        "20210715-10",
+        "20210715-11",
+        "20210715-2",
+        "20210715-4",
+        "20210715-6",
+        "20210715-7",
+        "20210715-9",
+        "20210723-3",
+        "20210723-4",
+        "20210723-6",
+        "20210724-1",
+        "20210724-10",
+        "20210724-11",
+        "20210724-12",
+        "20210724-3",
+        "20210724-4",
+        "20210724-5",
+        "20210724-6",
+        "20210724-7",
+        "20210814-1",
+        "20210814-2",
+        "20210814-3",
+        "20210814-4",
+        "20210815-1",
+        "20210815-10",
+        "20210815-11",
+        "20210815-2",
+        "20210815-3",
+        "20210815-4",
+        "20210815-5",
+        "20210815-6",
+        "20210815-7",
+        "20210815-8",
+        "20210815-9"
+      ],
+      "extra_codes": [
+        "20201022-1",
+        "20201120-5",
+        "20201216-3",
+        "20201216-6",
+        "20210425-AM-3",
+        "20210425-PM2",
+        "20210426-AM1"
+      ],
+      "scans_per_code": {
+        "1": 134
+      },
+      "matched_rows": 134,
+      "metadata": {
+        "Date": {
+          "nonblank": 134,
+          "unique": 34,
+          "examples": [
+            [
+              "2020-01-23 00:00:00",
+              9
+            ],
+            [
+              "2021-05-03 00:00:00",
+              8
+            ],
+            [
+              "2021-06-18 00:00:00",
+              7
+            ],
+            [
+              "2019-11-26 00:00:00",
+              6
+            ],
+            [
+              "2020-01-24 00:00:00",
+              6
+            ],
+            [
+              "2019-12-19 00:00:00",
+              5
+            ],
+            [
+              "2020-11-20 00:00:00",
+              5
+            ],
+            [
+              "2021-03-22 00:00:00",
+              5
+            ]
+          ]
+        },
+        "boat": {
+          "nonblank": 134,
+          "unique": 3,
+          "examples": [
+            [
+              "Hawere",
+              65
+            ],
+            [
+              "Dolphin Explorer",
+              48
+            ],
+            [
+              "hawere",
+              21
+            ]
+          ]
+        },
+        "work_up_number": {
+          "nonblank": 134,
+          "unique": 14,
+          "examples": [
+            [
+              "1",
+              31
+            ],
+            [
+              "2",
+              30
+            ],
+            [
+              "3",
+              24
+            ],
+            [
+              "4",
+              20
+            ],
+            [
+              "5",
+              10
+            ],
+            [
+              "6",
+              6
+            ],
+            [
+              "7",
+              3
+            ],
+            [
+              "8",
+              2
+            ]
+          ]
+        }
+      },
+      "per_event_metadata_conflicts": {
+        "Date": 0,
+        "boat": 0
+      },
+      "sample_metadata_rows": [
+        {
+          "Date": "2019-09-16 00:00:00",
+          "boat": "hawere",
+          "work_up_number": "1",
+          "Code": "20190916-1"
+        },
+        {
+          "Date": "2019-10-07 00:00:00",
+          "boat": "hawere",
+          "work_up_number": "1",
+          "Code": "20191007-1"
+        },
+        {
+          "Date": "2019-10-07 00:00:00",
+          "boat": "hawere",
+          "work_up_number": "2",
+          "Code": "20191007-2"
+        }
+      ],
+      "nonblank_numeric": {}
+    },
+    "RAW t0,t1...": {
+      "header": [
+        "Date",
+        "boat",
+        "work_up_number",
+        "Code",
+        "time",
+        null,
+        null,
+        null,
+        null,
+        "Lat",
+        "Long",
+        "Boat_driving_through",
+        "Boat_present",
+        "Boat_Type",
+        "AM_or_PM",
+        "Season",
+        "Season(Warm_Cold)",
+        "Dolphins_present?",
+        "Gannets_Present",
+        "total_critters_spotted",
+        "pga_foraging",
+        "pga_rafting",
+        "pga_diving_shallow",
+        "pga_flying",
+        "pga_low_flying",
+        "pga_sitting",
+        "pga_unlisted",
+        "pga_following",
+        "pga_flying_following",
+        "pga_flying_leaving",
+        "pga_travelling",
+        "pga_flying_approaching",
+        "pga_total",
+        "Hca_flying",
+        "hca_foraging",
+        "hca_unlisted",
+        "hca_total",
+        "Szy_surface_swimming",
+        "szy_total",
+        "ppa_flying_following",
+        "ppa_flying",
+        "ppa_sitting",
+        "ppa_foraging",
+        "ppa_unspecified",
+        "ppa_total",
+        "pgr_sitting",
+        "pgr_unspecified",
+        "pgr_unlisted",
+        "pgr_flying",
+        "pgr_foraging",
+        "pgr_total",
+        "mse_flying_low",
+        "mse_flying_high",
+        "mse_flying_circling",
+        "mse_diving",
+        "mse_diving_high",
+        "mse_herding",
+        "mse_diving_shallow",
+        "mse_travelling",
+        "mse_sitting",
+        "mse_flying",
+        "mse_juvenile_flying",
+        "mse_foraging",
+        "mse_unlisted",
+        "mse_dive_plunge",
+        "mse_flying_following",
+        "mse_flying_approaching",
+        "mse_travelling_approaching",
+        "mse_flying_leaving",
+        "mse_spread",
+        "mse_total",
+        "pbu_sitting",
+        "pbu_foraging",
+        "pbu_low_flying",
+        "pbu_feeding",
+        "pbu_rafting",
+        "pbu_unspecified",
+        "pbu_flying_approaching",
+        "pbu_flying_leaving",
+        "pbu_total",
+        "sxx_travelling",
+        "sxx_foraging",
+        "sxx_flying",
+        "ssx_total",
+        "pca_sitting",
+        "pca_flying_following",
+        "pca_flying",
+        "pca_foraging",
+        "pca_unlisted",
+        "pca_flying_approaching",
+        "pca_flying_low",
+        "pca_flying_leaving",
+        "pca_flying_leaving",
+        "pca_sitting",
+        "pca_flying_circling",
+        "pca_travelling",
+        "pca_total",
+        "pco_foraging",
+        "pco_flying",
+        "pco_flying",
+        "pco_unlisted",
+        "pco_total",
+        "bed_travelling",
+        "bed_surfacing",
+        "bed_bubble_net",
+        "bed_foraging",
+        "bed_sitting",
+        "bed_dive",
+        "bed_lunging",
+        "bed_milling",
+        "bed_chinslap",
+        "bed_belly_up",
+        "bed_swimming",
+        "bed_travelling_leaving",
+        "bed_following",
+        "bed_total",
+        "pxx_flying",
+        "pxx_total",
+        "pur_tracking",
+        "pur_flying",
+        "pur_foraging",
+        "pur_resting",
+        "pur_total",
+        "pma_flying",
+        "pma_foraging",
+        "pma_sitting",
+        "pma_leave",
+        "pma_following",
+        "pma_total",
+        "pts_foraging",
+        "pts_sitting",
+        "pts_sitting",
+        "pts_flying",
+        "pts_total",
+        "sst_sitting",
+        "sst_flying",
+        "sst_foraging",
+        "sst_unlisted",
+        "sst_flying_circling",
+        "sst_flying_leaving",
+        "sst_zig_zag_search",
+        "sst_total",
+        "dde_bow_riding",
+        "dde_foraging",
+        "dde_surface splash",
+        "dde_socialising",
+        "dde_searching",
+        "dde_miling",
+        "dde_lateral_breach",
+        "dde_porpoising",
+        "dde_leaping",
+        "dde_travelling",
+        "dde_milling",
+        "dde_unlisted",
+        "dde_travelling_approaching",
+        "dde_travelling_leaving",
+        "dde_mating/belly_up",
+        "dde_sitting",
+        "dde_diving",
+        "dde_breaching",
+        "dde_head_slap",
+        "dde_tail_slap",
+        "dde_rushing",
+        "dde_chasing",
+        "dde_follow_boat",
+        "dde_evading_boat",
+        "dde_scattering",
+        "dde_total",
+        "ttr_travelling",
+        "ttr_socialising",
+        "ttr_leaping",
+        "ttr_swimming",
+        "ttr_foraging",
+        "ttr_mating",
+        "ttr_milling",
+        "ttr_total",
+        "mha_foraging",
+        "mha_flying",
+        "mha_total",
+        "bbon_milling",
+        "bbon_foraging",
+        "bbon_total",
+        "ldo_travelling",
+        "ldo_flying",
+        "ldo_sitting",
+        "ldo_flying_circling",
+        "ldo_flying_leaving",
+        "ldo_foraging",
+        "ldo_unspecified",
+        "ldo_juvenile_circling",
+        "ldo_juvenile_leaving",
+        "ldo_juvenile_feeding",
+        "ldo_juvenile_chasing",
+        "ldo_total",
+        "sne_foraging",
+        "sne_total",
+        "pgo_foraging",
+        "pgo_total",
+        "pva_flying",
+        "pva_approaching",
+        "pva_foraging",
+        "pva_leaving",
+        "pva_sitting",
+        "pva_total",
+        "lna_flying_circling",
+        "lna_total",
+        "lno_foraging",
+        "lno_flying",
+        "lno_circling",
+        "lno_total",
+        "ptu_foraging",
+        "ptu_approaching",
+        "ptu_total",
+        "emi_rest",
+        "emi_leave",
+        "emi_foraging",
+        "emi_total"
+      ],
+      "rows": 1124,
+      "duplicate_headers": {
+        "pca_sitting": 2,
+        "pca_flying_leaving": 2,
+        "pco_flying": 2,
+        "pts_sitting": 2
+      },
+      "unique_code_count": 141,
+      "matched_cluster": 134,
+      "unmatched_cluster": [
+        "20191126-7",
+        "20200909-3",
+        "20200909-4",
+        "20200909-7",
+        "20200909-8",
+        "20201022-4",
+        "20201120-7",
+        "20201216-7",
+        "20201216-8",
+        "20210704-2",
+        "20210704-3",
+        "20210715-10",
+        "20210715-11",
+        "20210715-2",
+        "20210715-4",
+        "20210715-6",
+        "20210715-7",
+        "20210715-9",
+        "20210723-3",
+        "20210723-4",
+        "20210723-6",
+        "20210724-1",
+        "20210724-10",
+        "20210724-11",
+        "20210724-12",
+        "20210724-3",
+        "20210724-4",
+        "20210724-5",
+        "20210724-6",
+        "20210724-7",
+        "20210814-1",
+        "20210814-2",
+        "20210814-3",
+        "20210814-4",
+        "20210815-1",
+        "20210815-10",
+        "20210815-11",
+        "20210815-2",
+        "20210815-3",
+        "20210815-4",
+        "20210815-5",
+        "20210815-6",
+        "20210815-7",
+        "20210815-8",
+        "20210815-9"
+      ],
+      "extra_codes": [
+        "20201022-1",
+        "20201120-5",
+        "20201216-3",
+        "20201216-6",
+        "20210425-AM-3",
+        "20210425-PM2",
+        "20210426-AM1"
+      ],
+      "scans_per_code": {
+        "1": 19,
+        "2": 13,
+        "3": 11,
+        "4": 6,
+        "5": 9,
+        "6": 13,
+        "7": 5,
+        "8": 8,
+        "9": 5,
+        "10": 9,
+        "11": 2,
+        "12": 5,
+        "13": 4,
+        "14": 4,
+        "15": 3,
+        "16": 5,
+        "17": 1,
+        "20": 1,
+        "21": 2,
+        "22": 2,
+        "24": 2,
+        "25": 1,
+        "27": 1,
+        "33": 1,
+        "35": 2
+      },
+      "matched_rows": 1100,
+      "metadata": {
+        "Date": {
+          "nonblank": 1100,
+          "unique": 34,
+          "examples": [
+            [
+              "2021-06-18 00:00:00",
+              109
+            ],
+            [
+              "2021-05-03 00:00:00",
+              83
+            ],
+            [
+              "2021-03-22 00:00:00",
+              64
+            ],
+            [
+              "2020-01-23 00:00:00",
+              59
+            ],
+            [
+              "2020-01-24 00:00:00",
+              57
+            ],
+            [
+              "2021-04-29 00:00:00",
+              56
+            ],
+            [
+              "2019-11-27 00:00:00",
+              46
+            ],
+            [
+              "2019-12-19 00:00:00",
+              41
+            ]
+          ]
+        },
+        "boat": {
+          "nonblank": 1100,
+          "unique": 3,
+          "examples": [
+            [
+              "Hawere",
+              571
+            ],
+            [
+              "Dolphin Explorer",
+              350
+            ],
+            [
+              "hawere",
+              179
+            ]
+          ]
+        },
+        "work_up_number": {
+          "nonblank": 1100,
+          "unique": 14,
+          "examples": [
+            [
+              "1",
+              276
+            ],
+            [
+              "2",
+              251
+            ],
+            [
+              "3",
+              195
+            ],
+            [
+              "4",
+              124
+            ],
+            [
+              "5",
+              89
+            ],
+            [
+              "6",
+              85
+            ],
+            [
+              "AM-3",
+              35
+            ],
+            [
+              "7",
+              17
+            ]
+          ]
+        },
+        "Season": {
+          "nonblank": 1100,
+          "unique": 4,
+          "examples": [
+            [
+              "Autumn",
+              347
+            ],
+            [
+              "Summer",
+              333
+            ],
+            [
+              "Spring",
+              268
+            ],
+            [
+              "Winter",
+              152
+            ]
+          ]
+        },
+        "Season(Warm_Cold)": {
+          "nonblank": 1100,
+          "unique": 2,
+          "examples": [
+            [
+              "warm",
+              601
+            ],
+            [
+              "cold",
+              499
+            ]
+          ]
+        },
+        "time": {
+          "nonblank": 1100,
+          "unique": 543,
+          "examples": [
+            [
+              "15:08:00",
+              6
+            ],
+            [
+              "14:40:00",
+              6
+            ],
+            [
+              "15:44:00",
+              6
+            ],
+            [
+              "10:59:00",
+              6
+            ],
+            [
+              "14:47:00",
+              5
+            ],
+            [
+              "14:54:00",
+              5
+            ],
+            [
+              "15:00:00",
+              5
+            ],
+            [
+              "15:05:00",
+              5
+            ]
+          ]
+        },
+        "Boat_present": {
+          "nonblank": 1100,
+          "unique": 2,
+          "examples": [
+            [
+              "n",
+              1098
+            ],
+            [
+              "y",
+              2
+            ]
+          ]
+        },
+        "Boat_driving_through": {
+          "nonblank": 1100,
+          "unique": 2,
+          "examples": [
+            [
+              "0",
+              1098
+            ],
+            [
+              "1",
+              2
+            ]
+          ]
+        },
+        "Dolphins_present?": {
+          "nonblank": 1099,
+          "unique": 3,
+          "examples": [
+            [
+              "n",
+              689
+            ],
+            [
+              "y",
+              410
+            ],
+            [
+              "",
+              1
+            ]
+          ]
+        },
+        "Gannets_Present": {
+          "nonblank": 1099,
+          "unique": 3,
+          "examples": [
+            [
+              "y",
+              577
+            ],
+            [
+              "n",
+              522
+            ],
+            [
+              "",
+              1
+            ]
+          ]
+        }
+      },
+      "per_event_metadata_conflicts": {
+        "Date": 0,
+        "boat": 0,
+        "Season": 0,
+        "Season(Warm_Cold)": 0
+      },
+      "sample_metadata_rows": [
+        {
+          "Date": "2019-09-16 00:00:00",
+          "boat": "hawere",
+          "work_up_number": "1",
+          "Season": "Spring",
+          "Season(Warm_Cold)": "warm",
+          "time": "1900-01-11 00:43:12",
+          "Boat_present": "n",
+          "Boat_driving_through": "0",
+          "Dolphins_present?": "n",
+          "Gannets_Present": "n",
+          "Code": "20190916-1"
+        },
+        {
+          "Date": "2019-09-16 00:00:00",
+          "boat": "hawere",
+          "work_up_number": "1",
+          "Season": "Spring",
+          "Season(Warm_Cold)": "warm",
+          "time": "1900-01-11 00:57:36",
+          "Boat_present": "n",
+          "Boat_driving_through": "0",
+          "Dolphins_present?": "y",
+          "Gannets_Present": "n",
+          "Code": "20190916-1"
+        },
+        {
+          "Date": "2019-09-16 00:00:00",
+          "boat": "hawere",
+          "work_up_number": "1",
+          "Season": "Spring",
+          "Season(Warm_Cold)": "warm",
+          "time": "1900-01-11 01:12:00",
+          "Boat_present": "n",
+          "Boat_driving_through": "0",
+          "Dolphins_present?": "n",
+          "Gannets_Present": "y",
+          "Code": "20190916-1"
+        }
+      ],
+      "nonblank_numeric": {
+        "pga_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "pga_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "hca_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "hca_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "szy_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "ppa_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "ppa_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "pgr_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "pgr_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "mse_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "mse_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "pbu_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "pbu_feeding": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "pbu_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "sxx_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "ssx_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "pca_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "pca_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "pco_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "pco_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "bed_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "bed_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "pxx_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "pur_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "pur_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "pma_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "pma_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "pts_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "pts_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "sst_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "sst_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "dde_foraging": {
+          "numeric": 1099,
+          "nonblank": 1100
+        },
+        "dde_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "ttr_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "ttr_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "mha_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "mha_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "bbon_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "bbon_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "ldo_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "ldo_juvenile_feeding": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "ldo_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "sne_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "sne_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "pgo_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "pgo_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "pva_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "pva_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "lna_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "lno_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "lno_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "ptu_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "ptu_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "emi_foraging": {
+          "numeric": 1100,
+          "nonblank": 1100
+        },
+        "emi_total": {
+          "numeric": 1100,
+          "nonblank": 1100
+        }
+      }
+    },
+    "other_notes": {
+      "header": [
+        "Code:",
+        "Notes:",
+        "Prey",
+        "Fish Spp",
+        "Size (m)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "rows": 51,
+      "duplicate_headers": {},
+      "sample_rows": [
+        [
+          "20190916-1",
+          "DMS sampling taken",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "20191008-1",
+          "Sxx and Pga associating and dissociating multiple time, Pbu occasionally passing. Prey kahawai and trevally. Sst are leading the starts and stops of feeding action ",
+          null,
+          "Kahawai & Trevally",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "20191008-2",
+          "Mse moving betweens spots, Pbu coming and going at short intervals, big flock with multiple centres of activity, inreasing in size from 400m to over 1000m over time. Behaviour obs refer to an area of about 500m",
+          null,
+          null,
+          "500-1000",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "20191105-1",
+          "MSFA already running when arrived",
+          "pilchard",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ]
+    },
+    "Association SOCPROG": {
+      "header": [
+        "Name",
+        "Species"
+      ],
+      "rows": 179,
+      "duplicate_headers": {},
+      "unique_code_count": 179,
+      "matched_cluster": 0,
+      "unmatched_cluster": [
+        "20190916-1",
+        "20191007-1",
+        "20191007-2",
+        "20191008-1",
+        "20191008-2",
+        "20191105-1",
+        "20191105-2",
+        "20191105-3",
+        "20191105-4",
+        "20191106-1",
+        "20191106-2",
+        "20191106-3",
+        "20191106-4",
+        "20191119-1",
+        "20191119-2",
+        "20191119-3",
+        "20191119-4",
+        "20191121-1",
+        "20191121-2",
+        "20191121-3",
+        "20191121-4",
+        "20191126-1",
+        "20191126-2",
+        "20191126-3",
+        "20191126-4",
+        "20191126-5",
+        "20191126-6",
+        "20191126-7",
+        "20191127-1",
+        "20191127-2",
+        "20191127-3",
+        "20191127-4",
+        "20191212-1",
+        "20191212-2",
+        "20191212-3",
+        "20191213-1",
+        "20191213-2",
+        "20191219-1",
+        "20191219-2",
+        "20191219-3",
+        "20191219-4",
+        "20191219-5",
+        "20200109-1",
+        "20200109-2",
+        "20200109-3",
+        "20200115-1",
+        "20200115-2",
+        "20200117-1",
+        "20200117-2",
+        "20200117-3",
+        "20200117-4",
+        "20200121-1",
+        "20200121-2",
+        "20200121-3",
+        "20200121-4",
+        "20200123-1",
+        "20200123-2",
+        "20200123-3",
+        "20200123-4",
+        "20200123-5",
+        "20200123-6",
+        "20200123-7",
+        "20200123-8",
+        "20200123-9",
+        "20200124-1",
+        "20200124-2",
+        "20200124-3",
+        "20200124-4",
+        "20200124-5",
+        "20200124-6",
+        "20200612-1",
+        "20200612-2",
+        "20200612-3",
+        "20200714-1",
+        "20200909-1",
+        "20200909-2",
+        "20200909-3",
+        "20200909-4",
+        "20200909-7",
+        "20200909-8",
+        "20201022-2",
+        "20201022-3",
+        "20201022-4",
+        "20201120-1",
+        "20201120-2",
+        "20201120-3",
+        "20201120-4",
+        "20201120-6",
+        "20201120-7",
+        "20201216-1",
+        "20201216-2",
+        "20201216-4",
+        "20201216-5",
+        "20201216-7",
+        "20201216-8",
+        "20210312-1",
+        "20210312-2",
+        "20210312-3",
+        "20210312-4",
+        "20210322-1",
+        "20210322-2",
+        "20210322-3",
+        "20210322-4",
+        "20210322-5",
+        "20210419-1",
+        "20210419-2",
+        "20210419-3",
+        "20210419-4",
+        "20210424-1",
+        "20210424-2",
+        "20210424-3",
+        "20210425-AM-1",
+        "20210425-AM-2",
+        "20210425-PM1",
+        "20210425-PM3",
+        "20210426-AM2",
+        "20210426-AM3",
+        "20210426-PM-1",
+        "20210429-1",
+        "20210429-2",
+        "20210429-3",
+        "20210429-4",
+        "20210429-5",
+        "20210503_1",
+        "20210503_2",
+        "20210503_3",
+        "20210503_4",
+        "20210503_5",
+        "20210503_6",
+        "20210503_7",
+        "20210503_8",
+        "20210604-1",
+        "20210604-2",
+        "20210604-3",
+        "20210604-4",
+        "20210604-5",
+        "20210618-1",
+        "20210618-2",
+        "20210618-3",
+        "20210618-4",
+        "20210618-5",
+        "20210618-6",
+        "20210618-7",
+        "20210704-2",
+        "20210704-3",
+        "20210715-10",
+        "20210715-11",
+        "20210715-2",
+        "20210715-4",
+        "20210715-6",
+        "20210715-7",
+        "20210715-9",
+        "20210723-3",
+        "20210723-4",
+        "20210723-6",
+        "20210724-1",
+        "20210724-10",
+        "20210724-11",
+        "20210724-12",
+        "20210724-3",
+        "20210724-4",
+        "20210724-5",
+        "20210724-6",
+        "20210724-7",
+        "20210814-1",
+        "20210814-2",
+        "20210814-3",
+        "20210814-4",
+        "20210815-1",
+        "20210815-10",
+        "20210815-11",
+        "20210815-2",
+        "20210815-3",
+        "20210815-4",
+        "20210815-5",
+        "20210815-6",
+        "20210815-7",
+        "20210815-8",
+        "20210815-9"
+      ],
+      "extra_codes": [
+        "437240.460416666",
+        "437450.406944444",
+        "437450.488194444",
+        "437460.382638888",
+        "437460.408333333",
+        "437740.614583333",
+        "437740.620833333",
+        "437740.668055555",
+        "437740.714583333",
+        "437750.624305555",
+        "437750.672222222",
+        "437750.68125",
+        "437750.70625",
+        "437880.611111111",
+        "437880.626388888",
+        "437880.642361111",
+        "437880.674305555",
+        "437900.604166666",
+        "437900.659027777",
+        "437900.670833333",
+        "437900.691666666",
+        "437950.409027777",
+        "437950.435416666",
+        "437950.447916666",
+        "437950.488194444",
+        "437950.550694444",
+        "437950.581944444",
+        "437950.634722222",
+        "437960.406944444",
+        "437960.417361111"
+      ],
+      "scans_per_code": {},
+      "matched_rows": 0,
+      "metadata": {},
+      "per_event_metadata_conflicts": {},
+      "sample_metadata_rows": [],
+      "nonblank_numeric": {}
+    },
+    "Factors - by taxa": {
+      "header": [
+        null,
+        "Shearwater",
+        "Petrel",
+        "Gannet",
+        "Whale",
+        "Tern",
+        "Shag",
+        "Penguin",
+        "Dolphins",
+        "Gull",
+        null,
+        "Boat",
+        "Season",
+        "Season(Temp)",
+        "Shearwater",
+        "Petrel",
+        "Gannet",
+        "Whale",
+        "Tern",
+        "Shag",
+        "Penguin",
+        "Dolphins",
+        "Gull",
+        "Seabirds",
+        "Cetaceans"
+      ],
+      "rows": 128,
+      "duplicate_headers": {
+        "Shearwater": 2,
+        "Petrel": 2,
+        "Gannet": 2,
+        "Whale": 2,
+        "Tern": 2,
+        "Shag": 2,
+        "Penguin": 2,
+        "Dolphins": 2,
+        "Gull": 2
+      },
+      "sample_rows": [
+        [
+          "20190916-1",
+          50,
+          0,
+          45,
+          1,
+          0,
+          0,
+          0,
+          150,
+          18,
+          null,
+          "hawere",
+          "Spring",
+          "warm",
+          "Shearwater",
+          "No_Petrel",
+          "Gannet",
+          "Whale",
+          "No_Tern",
+          "No_Shag",
+          "No_Penguin",
+          "Dolphin",
+          "Gull",
+          "Seabird",
+          "Cetacean"
+        ],
+        [
+          "20191007-1",
+          9,
+          0,
+          100,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          null,
+          "hawere",
+          "Spring",
+          "warm",
+          "Shearwater",
+          "No_Petrel",
+          "Gannet",
+          "No_Whale",
+          "Tern",
+          "No_Shag",
+          "No_Penguin",
+          "No_Dolphin",
+          "No_Gull",
+          "Seabird",
+          "No_Cetacean"
+        ],
+        [
+          "20191007-2",
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          10,
+          0,
+          null,
+          "hawere",
+          "Spring",
+          "warm",
+          "No_Shearwater",
+          "No_Petrel",
+          "No_Gannet",
+          "No_Whale",
+          "No_Tern",
+          "Shag",
+          "No_Penguin",
+          "Dolphin",
+          "No_Gull",
+          "Seabird",
+          "Cetacean"
+        ],
+        [
+          "20191008-1",
+          53,
+          0,
+          0,
+          0,
+          50,
+          0,
+          0,
+          0,
+          3,
+          null,
+          "hawere",
+          "Spring",
+          "warm",
+          "Shearwater",
+          "No_Petrel",
+          "No_Gannet",
+          "No_Whale",
+          "Tern",
+          "No_Shag",
+          "No_Penguin",
+          "No_Dolphin",
+          "Gull",
+          "Seabird",
+          "No_Cetacean"
+        ]
+      ]
+    },
+    "Factors - by diet": {
+      "header": [
+        "Date",
+        "Plankton",
+        "Both",
+        "fish",
+        "Scavenger",
+        null,
+        "Boat",
+        "Season",
+        "Season(Temp)",
+        "Seabirds",
+        "Cetaceans",
+        "Plankton",
+        "Both",
+        "Fish",
+        "Scavenger"
+      ],
+      "rows": 128,
+      "duplicate_headers": {
+        "Plankton": 2,
+        "Both": 2,
+        "Scavenger": 2
+      },
+      "sample_rows": [
+        [
+          "20190916-1",
+          51,
+          0,
+          195,
+          18,
+          null,
+          "hawere",
+          "Spring",
+          "warm",
+          "Seabird",
+          "Cetacean",
+          "Plankton",
+          "No_Both",
+          "Fish",
+          "Scavenger"
+        ],
+        [
+          "20191007-1",
+          6,
+          3,
+          105,
+          0,
+          null,
+          "hawere",
+          "Spring",
+          "warm",
+          "Seabird",
+          "No_Cetacean",
+          "Plankton",
+          "Both",
+          "Fish",
+          "No_Scavenger"
+        ],
+        [
+          "20191007-2",
+          0,
+          0,
+          11,
+          0,
+          null,
+          "hawere",
+          "Spring",
+          "warm",
+          "Seabird",
+          "Cetacean",
+          "No_Plankton",
+          "No_Both",
+          "Fish",
+          "No_Scavenger"
+        ],
+        [
+          "20191008-1",
+          53,
+          0,
+          50,
+          3,
+          null,
+          "hawere",
+          "Spring",
+          "warm",
+          "Seabird",
+          "No_Cetacean",
+          "Plankton",
+          "No_Both",
+          "Fish",
+          "Scavenger"
+        ]
+      ]
+    }
+  }
+}
