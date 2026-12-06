@@ -1,0 +1,23 @@
+name: PWS paired prey survey source admission v30b
+on:
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-pws-admission-v30b.yml']
+permissions:
+  contents: read
+jobs:
+  admission:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python validation_predator_feedback_v1/pws_v30b_admission.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pws-v30b-admission
+          path: pws_v30b_admission.json
+          if-no-files-found: warn
