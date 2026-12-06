@@ -1,6 +1,46 @@
 # boids — 3D movement rules → ecological patterns → prediction
 
-## Latest supporting result: observed prey and whale feeding dives (2026-12-06 JST)
+## Latest macro result: relative fish availability and seabird breeding in five ecosystems (2026-12-06 JST)
+
+[日本語結果・English Results/Discussion](validation_predator_feedback_v1/V27_FISH_SEABIRD_MACRO_RESULT.md) · [figure](validation_predator_feedback_v1/cury_v27_results/cury_v27_overview.png) · [vector PDF](validation_predator_feedback_v1/cury_v27_results/cury_v27_overview.pdf) · [complete numerical receipt](validation_predator_feedback_v1/cury_v27_results/cury_v27_summary.json)
+
+The frozen predator-feedback v27 reanalysis adds a direct macro comparison of
+relative fish availability and bird reproduction from the published Cury et al.
+observations: **five fish ecosystems, 17 source series, 12 bird labels and 401
+complete pairs**. Within each series, breeding z-scores are compared between
+records with supplied prey z >= 0 and prey z < 0. Series receive equal weight
+within ecosystems, then the five ecosystems receive equal weight.
+
+- **Primary ecological contrast:** **+0.774670 source breeding-series SD units**,
+  positive in **all five fish ecosystems**. Ecosystem values are Benguela
+  **+0.271963**, California **+0.853433**, Alaska **+0.437559**, North Sea
+  **+1.144777**, and Norwegian Sea **+1.165615**. The negative Cape Gannet
+  source series **−0.181604** remains in every relevant table and the figure.
+- **Shared-prey weighting sensitivity:** grouping exact original year/prey-token
+  matches within fixed families gives **+0.786921**, with all five ecosystems
+  positive. Its **189 observed-response exposure groups are not independent
+  replicate counts**; related prey histories and temporal dependence remain.
+- **Arithmetic omissions:** primary means after omitting each fish ecosystem
+  range from **+0.676933 to +0.900346**; sensitivity means range from **+0.697760
+  to +0.915660**. These are descriptive averages, not cross-validation scores or
+  confidence intervals. The separate seven-ecosystem krill-inclusive context is
+  **+0.807918 / +0.816668**, with all original series retained.
+- **Interpretation:** this is a reanalysis of a previously tested relationship,
+  not new independent evidence. Supplied within-series z-scores cannot recover
+  a physical one-third-of-maximum biomass threshold. The contrast is not chicks
+  per nest, a percentage increase, a causal effect or a universal law. No
+  fish-school, tidal or diel mechanism is identified by these observations.
+- **Verification:** protocol and reviewed implementation were committed before
+  the single source-data execution; 13 implementation tests and eight auditor
+  synthetic checks passed. Independent PDF extraction and Decimal arithmetic
+  verified **12,745 fields**, maximum numeric difference **2.22e−16**. All 488
+  original memberships, including incomplete records, remain traceable.
+
+The [source admission and scope record](validation_predator_feedback_v1/V27_SOURCE_ADMISSION_AND_SCOPE.md)
+documents source units and dependencies. Complete signed series/family/ecosystem
+results, all 24 omission means, provenance and the independent audit are saved.
+
+## Supporting result: observed prey and whale feeding dives (2026-12-06 JST)
 
 [日本語要約・English Results/Discussion](validation_predator_feedback_v1/V26_WHALE_PREY_FEEDING_RESULT.md) · [figure](validation_predator_feedback_v1/whale_v26_results/whale_v26_overview.png) · [vector PDF](validation_predator_feedback_v1/whale_v26_results/whale_v26_overview.pdf) · [complete numerical receipt](validation_predator_feedback_v1/whale_v26_results/whale_v26_summary.json)
 

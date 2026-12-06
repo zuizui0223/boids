@@ -1,0 +1,112 @@
+{
+  "analysis_id": "cury_v27_independent_audit",
+  "status": "PASS",
+  "method": "Original PDF/PyMuPDF/strict lexical parser; 50-digit Decimal aggregates",
+  "no_model_fit": true,
+  "all_saved_values_independently_reconstructed": true,
+  "source": {
+    "reader": "PyMuPDF.get_text(text, sort=True), independent lexical parser",
+    "pymupdf_version": "1.26.6",
+    "source_pdf_sha256": "5c1f8840d3538a3034b660da3face5ab697ffb33597e24fef469b81bdaa031f1",
+    "source_pdf_bytes": 1045144,
+    "canonical_field_rows_sha256": "b91bfd067a7ce04515eb383d57a9bf99a26fbd764a723be0d23b0996230f478a",
+    "page_record_counts": {
+      "46": 69,
+      "47": 86,
+      "48": 86,
+      "49": 86,
+      "50": 86,
+      "51": 75
+    },
+    "provenance_line_convention": "Frozen layout labels from within-page record ordinal"
+  },
+  "source_counts": {
+    "records": 488,
+    "complete_pairs": 438,
+    "incomplete_records": 50,
+    "series": 19,
+    "species": 14,
+    "ecosystems": 7,
+    "fish_records": 448,
+    "fish_complete_pairs": 401,
+    "fish_series": 17,
+    "fish_species": 12,
+    "fish_ecosystems": 5,
+    "prey_present_groups": 228,
+    "complete_response_groups": 226,
+    "fish_prey_present_groups": 191,
+    "fish_complete_response_groups": 189,
+    "annotation_corrections": 1,
+    "exact_zero_prey_records": 0
+  },
+  "provenance": {
+    "protocol_sha256": "45d3ac4684c0c05961ab70c8bada67be337e80c35d864323532a58cbf1ab0b37",
+    "analysis_sha256": "31227af361b08552f3e666997e5b5df80d62889665d607ce497f3e86b8bd7659",
+    "tests_sha256": "1059720ea43d03f29ea2646e9fb7a81daa1f703e6cb370de1eb57f755adf4359",
+    "admission_prefit_sha256": "28c786dec5a656c4b74944eaea9c1c738f6ed9c82bdc8619e82c7311bf6d19dd",
+    "code_commit": "ad74812b185529677d5dca1c294da449b037a56d",
+    "protocol_freeze_commit": "0ba25f725dc3525b0d8ab8fb838c421dc9037aa4",
+    "mandatory_content_hash_checks": "verified",
+    "git_history": {
+      "original_code_commit_available": true,
+      "original_freeze_commit_available": true,
+      "code_commit_contents": "verified",
+      "freeze_commit_contents": "verified",
+      "freeze_ancestor_of_code_commit": "verified",
+      "unavailable_history_policy": "Pinned content hashes remain required; no ancestry claim when objects are absent"
+    }
+  },
+  "output_row_counts": {
+    "cury_v27_series.csv": 19,
+    "cury_v27_families.csv": 10,
+    "cury_v27_ecosystems.csv": 14,
+    "cury_v27_scopes.csv": 4,
+    "cury_v27_leave_one_out.csv": 24,
+    "cury_v27_membership.csv": 488,
+    "cury_v27_exposure_groups.csv": 228
+  },
+  "fields_checked": 12745,
+  "maximum_absolute_numeric_difference": 2.220446049250313e-16,
+  "absolute_numeric_tolerance": 2e-12,
+  "saved_output_sha256": {
+    "cury_v27_series.csv": "c0f60fabe8793947eb22715b71e53f164847706120b3decbe36ee8966ef2b680",
+    "cury_v27_families.csv": "d6ab56bbb5fedfcc92dd3807326c9236b5633f126cc1a003a223d8cd6cde20cd",
+    "cury_v27_ecosystems.csv": "0702ff03fa3717751f2143fd139943897348ae91db44e5278fe00f81e8081def",
+    "cury_v27_scopes.csv": "035faf49d4af9c81e0ab9dac56e73ad3018f5712e79196f49eb82a4236535c72",
+    "cury_v27_leave_one_out.csv": "0ebbeabfd237dd41d38b0ef9915f02e5a6f02a25576021ca737e17f16f9648bd",
+    "cury_v27_membership.csv": "a21ba490d80751890205cdd94fb54b351aae9c44c87733cd6c0232c5a8938a07",
+    "cury_v27_exposure_groups.csv": "59c84237885155a086ef775d1aa4f316992e12431de3c2b06c19011319628202",
+    "cury_v27_admission.json": "6800816a3c1200e1860a55fe5113f6f400ba8faeac617bd45a1344e601c7a46d"
+  },
+  "summary_sha256": "49401a7d8347a8d04a9b36b84f8e822a16739fde1b8883bca67c25abf29f9410",
+  "audit_code_sha256": "2504d3284d1a93d6fdfaba22f57650e2b694c4772580a0012a03f23c9d1e0ac1",
+  "software": {
+    "original_execution": {
+      "python_version": "3.12.16",
+      "python_implementation": "CPython",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "pdftotext_version": "pdftotext version 25.03.0"
+    },
+    "current_audit": {
+      "python_version": "3.12.16",
+      "python_implementation": "CPython",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "pdftotext_version": "pdftotext version 25.03.0"
+    },
+    "comparison": {
+      "python_version": "match",
+      "python_implementation": "match",
+      "platform": "match",
+      "pdftotext_version": "match"
+    },
+    "pymupdf": "1.26.6",
+    "version_difference_policy": "Recorded transparently; pinned source, content hashes and reconstructed values remain strict"
+  },
+  "scientific_limits": [
+    "Descriptive reanalysis of previously published, selected observations",
+    "Five fish ecosystems; seven-ecosystem panel is contextual",
+    "Source-standardized relative availability; no physical one-third threshold",
+    "Shared-exposure sensitivity does not establish independent prey replicates",
+    "No confidence intervals, p-values, future forecasts, or causal claims"
+  ]
+}
