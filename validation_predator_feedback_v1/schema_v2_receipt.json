@@ -1,0 +1,1174 @@
+{
+  "run": 47608595253,
+  "job": 145952835766,
+  "status": "STRUCTURE_ONLY",
+  "rows": 817,
+  "readme": [
+    "Readme for Data S1. Supplementary data for analysis of predator prey interactions in Pacher et al., 2026: Strategic choices of attack location allow predators to counter a collective prey defence",
+    "DOI: 10.1098/rspb.2026.0566",
+    "Variable name",
+    "explanation",
+    "recording_date",
+    "date of field recording",
+    "daytime",
+    "daytime of event",
+    "daytime_numeric",
+    "daytime as numeric second count",
+    "video_id",
+    "field recording video_id",
+    "event_id",
+    "id of predator attack",
+    "loc_ID",
+    "location_id of field site",
+    "sample_ID",
+    "unique sample ID from date and field location",
+    "pred_sp",
+    "predator species: ak = amazon kingfisher, gk = green kingfisher, kk = kiskadee",
+    "waves",
+    "number of repeat waves caused by attack",
+    "success",
+    "attack success",
+    "atk_loc_x",
+    "x coordinate of attack location",
+    "atk_loc_y",
+    "y coordinate of attack location",
+    "com_shoal_x",
+    "centroid of shoal x-coordinate",
+    "com_shoal_y",
+    "centroid of shoal y-coordinate",
+    "atk_com_dist",
+    "euclidean distance between attack location and shoal centroid in meter",
+    "centrality",
+    "centrality value of attack",
+    "shoal_size",
+    "shoal size as area sqm",
+    "centrality_fact",
+    "centrality as factorial:centre, periphery, outside",
+    "sequence_number",
+    "sequence number within sample",
+    "attack_in_sequence",
+    "atack number within sequence",
+    "is_last_atk",
+    "binary value if attack ends the sequence",
+    "inter_atk_dist",
+    "euclidean distance of attack location to previous attack location in meter",
+    "waves_before",
+    "waves caused by previous attack in sequence",
+    "success_before",
+    "success of previous attack in sequence",
+    "centrality_before",
+    "centrality of previous attack in sequence",
+    "cap_inter",
+    "capture interval within sequence in seconds",
+    "sequence_type",
+    "single or multi attack sequence"
+  ],
+  "counts": {
+    "recording_date": {
+      "n_unique": 10,
+      "values": {
+        "2023-05-26 00:00:00": 143,
+        "2023-05-25 00:00:00": 107,
+        "2024-02-21 00:00:00": 105,
+        "2023-02-02 00:00:00": 91,
+        "2023-01-31 00:00:00": 84,
+        "2023-01-30 00:00:00": 80,
+        "2023-05-23 00:00:00": 77,
+        "2023-05-22 00:00:00": 68,
+        "2023-05-14 00:00:00": 41,
+        "2023-02-01 00:00:00": 21
+      }
+    },
+    "video_id": {
+      "n_unique": 38,
+      "values": {
+        "recid1-26-01.mp4": 78,
+        "recid015.MP4": 61,
+        "recid1-25-01.mp4": 57,
+        "recid1-21-1-c1.MP4": 53,
+        "recid1-21-2-c1.MP4": 47,
+        "recid2-23-01.mp4": 40,
+        "recid1-26-02.mp4": 38,
+        "recid022.MP4": 34,
+        "recid2-23-02.mp4": 31,
+        "recid1-22-05.mp4": 27,
+        "recid1-26-03.mp4": 27,
+        "recid004.MP4": 26,
+        "recid1-22-02.mp4": 25,
+        "recid1-25-02.mp4": 25,
+        "recid1-25-03.mp4": 25,
+        "recid008.MP4": 23,
+        "recid009.MP4": 23,
+        "recid2-14-01.mp4": 18,
+        "recid021.MP4": 16,
+        "recid1-22-04.mp4": 16
+      }
+    },
+    "loc_ID": {
+      "n_unique": 4,
+      "values": {
+        "SmallBridge": 395,
+        "CowboyHills": 269,
+        "SmallInlet_2": 95,
+        "SmallInlet_1": 58
+      }
+    },
+    "sample_ID": {
+      "n_unique": 12,
+      "values": {
+        "1": 80,
+        "2": 84,
+        "3": 21,
+        "4": 58,
+        "5": 33,
+        "6": 41,
+        "7": 68,
+        "8": 77,
+        "9": 106,
+        "10": 143,
+        "11": 105,
+        "None": 1
+      }
+    },
+    "pred_sp": {
+      "n_unique": 3,
+      "values": {
+        "kk": 363,
+        "gk": 362,
+        "ak": 92
+      }
+    },
+    "sequence_number": {
+      "n_unique": 53,
+      "values": {
+        "1": 28,
+        "2": 28,
+        "3": 23,
+        "4": 24,
+        "5": 20,
+        "6": 26,
+        "7": 45,
+        "8": 27,
+        "9": 25,
+        "10": 40,
+        "12": 20,
+        "13": 29,
+        "14": 23,
+        "15": 33,
+        "16": 36,
+        "18": 20,
+        "21": 23,
+        "22": 26,
+        "24": 29,
+        "25": 37
+      }
+    },
+    "attack_in_sequence": {
+      "n_unique": 23,
+      "values": {
+        "1": 316,
+        "2": 170,
+        "3": 99,
+        "4": 59,
+        "5": 40,
+        "6": 32,
+        "7": 18,
+        "8": 15,
+        "9": 10,
+        "10": 8,
+        "11": 8,
+        "12": 8,
+        "13": 7,
+        "14": 6,
+        "15": 6,
+        "16": 4,
+        "17": 3,
+        "18": 3,
+        "19": 1,
+        "None": 1
+      }
+    },
+    "is_last_atk": {
+      "n_unique": 3,
+      "values": {
+        "0": 499,
+        "1": 317,
+        "None": 1
+      }
+    },
+    "sequence_type": {
+      "n_unique": 3,
+      "values": {
+        "multi": 670,
+        "single": 146,
+        "None": 1
+      }
+    },
+    "centrality_fact": {
+      "n_unique": 5,
+      "values": {
+        "centre": 328,
+        "periphery": 286,
+        "out": 132,
+        "NA": 70,
+        "None": 1
+      }
+    },
+    "centre_act": {
+      "n_unique": 3,
+      "values": {
+        "0": 743,
+        "1": 72,
+        "None": 2
+      }
+    },
+    "success": {
+      "n_unique": 4,
+      "values": {
+        "no": 407,
+        "yes": 363,
+        "NA": 37,
+        "None": 10
+      }
+    },
+    "cap_inter": {
+      "n_unique": 125,
+      "values": {
+        "str": 690,
+        "float": 120,
+        "int": 6,
+        "NoneType": 1
+      }
+    }
+  },
+  "sequence_quality": {
+    "n_seq_keys": 320,
+    "n_repeated": 172,
+    "duplicate_attack_index": 0,
+    "species_mixed": 0,
+    "sites_mixed": 0
+  },
+  "author_code": [
+    {
+      "line": 1,
+      "text": "#reproducible code for:"
+    },
+    {
+      "line": 2,
+      "text": "#Strategic choices of attack location allow predators to counter a collective prey defence"
+    },
+    {
+      "line": 3,
+      "text": "#DOI: 10.1098/rspb.2026.0566"
+    },
+    {
+      "line": 4,
+      "text": "#last updated 03/2026"
+    },
+    {
+      "line": 5,
+      "text": "#K.Pacher"
+    },
+    {
+      "line": 6,
+      "text": ""
+    },
+    {
+      "line": 7,
+      "text": "#load libraries"
+    },
+    {
+      "line": 8,
+      "text": ""
+    },
+    {
+      "line": 9,
+      "text": "library(tidyverse)"
+    },
+    {
+      "line": 10,
+      "text": "library(brms)"
+    },
+    {
+      "line": 11,
+      "text": "library(lme4)"
+    },
+    {
+      "line": 12,
+      "text": "library(GGally)"
+    },
+    {
+      "line": 13,
+      "text": "library(dunn.test)"
+    },
+    {
+      "line": 14,
+      "text": "library(ggrepel)"
+    },
+    {
+      "line": 15,
+      "text": "library(tidybayes)"
+    },
+    {
+      "line": 16,
+      "text": "library(modelr)"
+    },
+    {
+      "line": 17,
+      "text": "library(cowplot)"
+    },
+    {
+      "line": 18,
+      "text": ""
+    },
+    {
+      "line": 19,
+      "text": "#load data"
+    },
+    {
+      "line": 20,
+      "text": ""
+    },
+    {
+      "line": 21,
+      "text": "shots_r50 <- read_excel(\"shots.xlsx\")"
+    },
+    {
+      "line": 22,
+      "text": "str(shots_r50)"
+    },
+    {
+      "line": 23,
+      "text": ""
+    },
+    {
+      "line": 24,
+      "text": "event_data <- read_excel(\"events.xlsx\", col_types = c(\"text\", "
+    },
+    {
+      "line": 25,
+      "text": "                                                      \"text\", \"numeric\", \"text\", \"text\", \"text\", "
+    },
+    {
+      "line": 26,
+      "text": "                                                      \"numeric\", \"text\", \"numeric\", \"text\", "
+    },
+    {
+      "line": 27,
+      "text": "                                                      \"numeric\", \"numeric\", \"numeric\", \"numeric\", "
+    },
+    {
+      "line": 28,
+      "text": "                                                      \"numeric\", \"numeric\", \"numeric\", \"text\", "
+    },
+    {
+      "line": 29,
+      "text": "                                                      \"numeric\", \"numeric\", \"numeric\", \"numeric\", "
+    },
+    {
+      "line": 30,
+      "text": "                                                      \"numeric\", \"text\", \"numeric\", \"numeric\", "
+    },
+    {
+      "line": 31,
+      "text": "                                                      \"text\",\"text\"))"
+    },
+    {
+      "line": 32,
+      "text": "str(event_data)"
+    },
+    {
+      "line": 33,
+      "text": ""
+    },
+    {
+      "line": 34,
+      "text": "#bird colors for plots"
+    },
+    {
+      "line": 35,
+      "text": ""
+    },
+    {
+      "line": 36,
+      "text": "bird_colors = c(\"darkgreen\",\"limegreen\", \"goldenrod3\" )"
+    },
+    {
+      "line": 37,
+      "text": ""
+    },
+    {
+      "line": 38,
+      "text": "gk_color <- \"limegreen\""
+    },
+    {
+      "line": 39,
+      "text": "ak_color <- \"darkgreen\""
+    },
+    {
+      "line": 40,
+      "text": "kk_color <- \"goldenrod3\""
+    },
+    {
+      "line": 41,
+      "text": ""
+    },
+    {
+      "line": 42,
+      "text": ""
+    },
+    {
+      "line": 43,
+      "text": "#Bayesian hierarchical models"
+    },
+    {
+      "line": 44,
+      "text": "## Model m_1: Centrality of attacks"
+    },
+    {
+      "line": 45,
+      "text": ""
+    },
+    {
+      "line": 46,
+      "text": ""
+    },
+    {
+      "line": 47,
+      "text": "m_1 <- brm("
+    },
+    {
+      "line": 48,
+      "text": "  formula = bf(centrality.r50. ~ sequence_type + "
+    },
+    {
+      "line": 49,
+      "text": "                 shoal_size + "
+    },
+    {
+      "line": 50,
+      "text": "                 pred_sp + "
+    },
+    {
+      "line": 51,
+      "text": "                 attack_in_sequence + "
+    },
+    {
+      "line": 52,
+      "text": "                 central_activity + "
+    },
+    {
+      "line": 53,
+      "text": "                 (1 | loc_ID)),"
+    },
+    {
+      "line": 54,
+      "text": "  data = event_data,"
+    },
+    {
+      "line": 55,
+      "text": "  family = zero_one_inflated_beta(link = \"logit\"),"
+    },
+    {
+      "line": 56,
+      "text": "  chains = 3,"
+    },
+    {
+      "line": 57,
+      "text": "  cores = 3,"
+    },
+    {
+      "line": 58,
+      "text": "  iter = 5000,"
+    },
+    {
+      "line": 59,
+      "text": "  warmup = 2500,"
+    },
+    {
+      "line": 60,
+      "text": "  control = list(adapt_delta = 0.99, max_treedepth = 11),"
+    },
+    {
+      "line": 61,
+      "text": "  save_pars = save_pars(all = TRUE),"
+    },
+    {
+      "line": 62,
+      "text": "  file = \"m_1\""
+    },
+    {
+      "line": 63,
+      "text": ")"
+    },
+    {
+      "line": 64,
+      "text": ""
+    },
+    {
+      "line": 65,
+      "text": "summary(m_1)"
+    },
+    {
+      "line": 66,
+      "text": "pp_check(m_1)"
+    },
+    {
+      "line": 67,
+      "text": "loo(m_1, moment_match = TRUE)"
+    },
+    {
+      "line": 68,
+      "text": ""
+    },
+    {
+      "line": 69,
+      "text": ""
+    },
+    {
+      "line": 70,
+      "text": "## Model m_2: Waves caused by experimental stimulation"
+    },
+    {
+      "line": 71,
+      "text": ""
+    },
+    {
+      "line": 72,
+      "text": "m_2 <- brm("
+    },
+    {
+      "line": 73,
+      "text": "  formula = bf(NumerWaves ~ centrality.r50. + Shooter + am_pm + (1|Location)),"
+    },
+    {
+      "line": 74,
+      "text": "  data = shots_r50,"
+    },
+    {
+      "line": 75,
+      "text": "  family = negbinomial(),"
+    },
+    {
+      "line": 76,
+      "text": "  chains = 3,"
+    },
+    {
+      "line": 77,
+      "text": "  iter = 5000,"
+    },
+    {
+      "line": 78,
+      "text": "  warmup = 2500,"
+    },
+    {
+      "line": 79,
+      "text": "  thin = 1,"
+    },
+    {
+      "line": 80,
+      "text": "  cores = 3,"
+    },
+    {
+      "line": 81,
+      "text": "  control = list(adapt_delta = 0.95, max_treedepth = 10),"
+    },
+    {
+      "line": 82,
+      "text": "  save_pars = save_pars(all = TRUE),"
+    },
+    {
+      "line": 83,
+      "text": "  file = \"m_2\""
+    },
+    {
+      "line": 84,
+      "text": ")"
+    },
+    {
+      "line": 85,
+      "text": ""
+    },
+    {
+      "line": 86,
+      "text": "summary(m_2)"
+    },
+    {
+      "line": 87,
+      "text": "pp_check(m_2)"
+    },
+    {
+      "line": 88,
+      "text": "loo(m_2, moment_match = TRUE)"
+    },
+    {
+      "line": 89,
+      "text": ""
+    },
+    {
+      "line": 90,
+      "text": "## Model m_3: Waves caused by more central predator attacks"
+    },
+    {
+      "line": 91,
+      "text": ""
+    },
+    {
+      "line": 92,
+      "text": "m_3 <- brm("
+    },
+    {
+      "line": 93,
+      "text": "  formula = bf(waves ~ (centrality.r50. + sequence_type) * pred_sp + (1|loc_ID)),"
+    },
+    {
+      "line": 94,
+      "text": "  data = event_data,"
+    },
+    {
+      "line": 95,
+      "text": "  family = negbinomial(),"
+    },
+    {
+      "line": 96,
+      "text": "  chains = 3,"
+    },
+    {
+      "line": 97,
+      "text": "  iter = 5000,"
+    },
+    {
+      "line": 98,
+      "text": "  warmup = 2500,"
+    },
+    {
+      "line": 99,
+      "text": "  thin = 1,"
+    },
+    {
+      "line": 100,
+      "text": "  cores = 3,"
+    },
+    {
+      "line": 101,
+      "text": "  control = list(adapt_delta = 0.95, max_treedepth = 10),"
+    },
+    {
+      "line": 102,
+      "text": "  save_pars = save_pars(all = TRUE),"
+    },
+    {
+      "line": 103,
+      "text": "  file = \"m_3\""
+    },
+    {
+      "line": 104,
+      "text": ")"
+    },
+    {
+      "line": 105,
+      "text": ""
+    },
+    {
+      "line": 106,
+      "text": "summary(m_3)"
+    },
+    {
+      "line": 107,
+      "text": "pp_check(m_3)"
+    },
+    {
+      "line": 108,
+      "text": "loo(m_3, moment_match = TRUE)"
+    },
+    {
+      "line": 109,
+      "text": ""
+    },
+    {
+      "line": 110,
+      "text": "## Model m_4: Waves caused by predator attacks closer to shoal centroid"
+    },
+    {
+      "line": 111,
+      "text": ""
+    },
+    {
+      "line": 112,
+      "text": "m_4 <- brm("
+    },
+    {
+      "line": 113,
+      "text": "  formula = bf(waves ~ atk_com_dist + pred_sp + sequence_type + (1|loc_ID)),"
+    },
+    {
+      "line": 114,
+      "text": "  data = event_data,"
+    },
+    {
+      "line": 115,
+      "text": "  family = negbinomial(),"
+    },
+    {
+      "line": 116,
+      "text": "  chains = 3,"
+    },
+    {
+      "line": 117,
+      "text": "  iter = 6000,"
+    },
+    {
+      "line": 118,
+      "text": "  warmup = 3000,"
+    },
+    {
+      "line": 119,
+      "text": "  thin = 1,"
+    },
+    {
+      "line": 120,
+      "text": "  cores = 3,"
+    },
+    {
+      "line": 121,
+      "text": "  control = list(adapt_delta = 0.95, max_treedepth = 10),"
+    },
+    {
+      "line": 122,
+      "text": "  save_pars = save_pars(all = TRUE),"
+    },
+    {
+      "line": 123,
+      "text": "  file = \"m_4\""
+    },
+    {
+      "line": 124,
+      "text": ")"
+    },
+    {
+      "line": 125,
+      "text": ""
+    },
+    {
+      "line": 126,
+      "text": "summary(m_4)"
+    },
+    {
+      "line": 127,
+      "text": "pp_check(m_4)"
+    },
+    {
+      "line": 128,
+      "text": "loo(m_4, moment_match = TRUE)"
+    },
+    {
+      "line": 129,
+      "text": ""
+    },
+    {
+      "line": 130,
+      "text": "##"
+    },
+    {
+      "line": 131,
+      "text": ""
+    },
+    {
+      "line": 132,
+      "text": "cor.test(event_data$centrality.r50., event_data$atk_com_dist, method = \"spearman\")"
+    },
+    {
+      "line": 133,
+      "text": ""
+    },
+    {
+      "line": 134,
+      "text": "## Model m_5: Waves caused by predator attacks closer to shoal centroid for central attacks only"
+    },
+    {
+      "line": 135,
+      "text": ""
+    },
+    {
+      "line": 136,
+      "text": "m_5 <- brm("
+    },
+    {
+      "line": 137,
+      "text": "  formula = bf(waves ~ atk_com_dist + pred_sp + sequence_type + (1|loc_ID)),"
+    },
+    {
+      "line": 138,
+      "text": "  data = event_data %>% filter(centrality.r50. == 1),"
+    },
+    {
+      "line": 139,
+      "text": "  family = negbinomial(),"
+    },
+    {
+      "line": 140,
+      "text": "  chains = 3,"
+    },
+    {
+      "line": 141,
+      "text": "  iter = 5000,"
+    },
+    {
+      "line": 142,
+      "text": "  warmup = 2500,"
+    },
+    {
+      "line": 143,
+      "text": "  thin = 1,"
+    },
+    {
+      "line": 144,
+      "text": "  cores = 3,"
+    },
+    {
+      "line": 145,
+      "text": "  control = list(adapt_delta = 0.95, max_treedepth = 10),"
+    },
+    {
+      "line": 146,
+      "text": "  save_pars = save_pars(all = TRUE),"
+    },
+    {
+      "line": 147,
+      "text": "  file = \"m_5\""
+    },
+    {
+      "line": 148,
+      "text": ")"
+    },
+    {
+      "line": 149,
+      "text": ""
+    },
+    {
+      "line": 150,
+      "text": "summary(m_5)"
+    },
+    {
+      "line": 151,
+      "text": "pp_check(m_5)"
+    },
+    {
+      "line": 152,
+      "text": "loo(m_5, moment_match = TRUE)"
+    },
+    {
+      "line": 153,
+      "text": ""
+    },
+    {
+      "line": 154,
+      "text": "## Model m_7: Predator success"
+    },
+    {
+      "line": 155,
+      "text": ""
+    },
+    {
+      "line": 156,
+      "text": "event_data <- event_data %>%"
+    },
+    {
+      "line": 157,
+      "text": "  mutate(success_bin = ifelse(success == \"yes\", 1, 0))"
+    },
+    {
+      "line": 158,
+      "text": ""
+    },
+    {
+      "line": 159,
+      "text": "m_7 <- brm("
+    },
+    {
+      "line": 160,
+      "text": "  formula = bf(success_bin ~ (centrality.r50. + sequence_type + attack_in_sequence) * pred_sp + (1 | loc_ID)),"
+    },
+    {
+      "line": 161,
+      "text": "  data = event_data,"
+    },
+    {
+      "line": 162,
+      "text": "  family = bernoulli(link = \"logit\"),"
+    },
+    {
+      "line": 163,
+      "text": "  chains = 3,"
+    },
+    {
+      "line": 164,
+      "text": "  iter = 5000,"
+    },
+    {
+      "line": 165,
+      "text": "  warmup = 2500,"
+    },
+    {
+      "line": 166,
+      "text": "  thin = 1,"
+    },
+    {
+      "line": 167,
+      "text": "  cores = 3,"
+    },
+    {
+      "line": 168,
+      "text": "  control = list(adapt_delta = 0.95, max_treedepth = 10),"
+    },
+    {
+      "line": 169,
+      "text": "  save_pars = save_pars(all = TRUE),"
+    },
+    {
+      "line": 170,
+      "text": "  file = \"m_7\""
+    },
+    {
+      "line": 171,
+      "text": ")"
+    },
+    {
+      "line": 172,
+      "text": ""
+    },
+    {
+      "line": 173,
+      "text": "summary(m_7)"
+    },
+    {
+      "line": 174,
+      "text": "pp_check(m_7)"
+    },
+    {
+      "line": 175,
+      "text": "loo(m_7, moment_match = TRUE)"
+    },
+    {
+      "line": 176,
+      "text": ""
+    },
+    {
+      "line": 177,
+      "text": "## Model m_8: Predator reapproach"
+    },
+    {
+      "line": 178,
+      "text": ""
+    },
+    {
+      "line": 179,
+      "text": "event_data <- event_data %>%"
+    },
+    {
+      "line": 180,
+      "text": "  mutate(reapproach = ifelse(is_last_atk == 0, 1, 0))"
+    },
+    {
+      "line": 181,
+      "text": ""
+    },
+    {
+      "line": 182,
+      "text": "event_data <- event_data %>%"
+    },
+    {
+      "line": 183,
+      "text": "  mutate(reap_after = ifelse(reapproach == 1, \"yes\", \"no\"))"
+    },
+    {
+      "line": 184,
+      "text": ""
+    },
+    {
+      "line": 185,
+      "text": "event_data <- event_data %>%"
+    },
+    {
+      "line": 186,
+      "text": "  mutate(success1 = ifelse(success_bin == 1, \"successful\", "
+    },
+    {
+      "line": 187,
+      "text": "                           ifelse(success_bin == 0, \"unsuccessful\", NA)))"
+    },
+    {
+      "line": 188,
+      "text": ""
+    },
+    {
+      "line": 189,
+      "text": "m_8 <- brm("
+    },
+    {
+      "line": 190,
+      "text": "  formula = bf(reap_after ~ success1 + waves + centrality.r50. + attack_in_sequence + pred_sp + (1 | loc_ID)),"
+    },
+    {
+      "line": 191,
+      "text": "  data = event_data,"
+    },
+    {
+      "line": 192,
+      "text": "  family = bernoulli(link = \"logit\"),"
+    },
+    {
+      "line": 193,
+      "text": "  chains = 3,"
+    },
+    {
+      "line": 194,
+      "text": "  iter = 5000,"
+    },
+    {
+      "line": 195,
+      "text": "  warmup = 2500,"
+    },
+    {
+      "line": 196,
+      "text": "  thin = 1,"
+    },
+    {
+      "line": 197,
+      "text": "  cores = 3,"
+    },
+    {
+      "line": 198,
+      "text": "  control = list(adapt_delta = 0.95, max_treedepth = 10),"
+    },
+    {
+      "line": 199,
+      "text": "  save_pars = save_pars(all = TRUE),"
+    },
+    {
+      "line": 200,
+      "text": "  file = \"m_8\""
+    },
+    {
+      "line": 201,
+      "text": ")"
+    },
+    {
+      "line": 202,
+      "text": ""
+    },
+    {
+      "line": 203,
+      "text": "summary(m_8)"
+    },
+    {
+      "line": 204,
+      "text": "pp_check(m_8)"
+    },
+    {
+      "line": 205,
+      "text": "loo(m_8, moment_match = TRUE)"
+    },
+    {
+      "line": 206,
+      "text": ""
+    },
+    {
+      "line": 207,
+      "text": "## Model m_6: Predator Waiting time"
+    },
+    {
+      "line": 208,
+      "text": ""
+    },
+    {
+      "line": 209,
+      "text": "m_6 <- brm("
+    },
+    {
+      "line": 210,
+      "text": "  formula = bf(cap_inter ~ waves_before + pred_sp + (1|loc_ID)),"
+    },
+    {
+      "line": 211,
+      "text": "  data = event_data %>% filter(attack_in_sequence > 1) %>% filter(centrality.r50. > 0),"
+    },
+    {
+      "line": 212,
+      "text": "  family = Gamma(link = \"log\"),"
+    },
+    {
+      "line": 213,
+      "text": "  chains = 3,"
+    },
+    {
+      "line": 214,
+      "text": "  iter = 5000,"
+    },
+    {
+      "line": 215,
+      "text": "  warmup = 2500,"
+    },
+    {
+      "line": 216,
+      "text": "  thin = 1,"
+    },
+    {
+      "line": 217,
+      "text": "  cores = 3,"
+    },
+    {
+      "line": 218,
+      "text": "  control = list(adapt_delta = 0.95, max_treedepth = 10),"
+    },
+    {
+      "line": 219,
+      "text": "  save_pars = save_pars(all = TRUE),"
+    },
+    {
+      "line": 220,
+      "text": "  file = \"m_6\""
+    },
+    {
+      "line": 221,
+      "text": ")"
+    },
+    {
+      "line": 222,
+      "text": ""
+    },
+    {
+      "line": 223,
+      "text": "summary(m_6)"
+    },
+    {
+      "line": 224,
+      "text": "pp_check(m_6)"
+    },
+    {
+      "line": 225,
+      "text": "loo(m_6, moment_match = TRUE)"
+    },
+    {
+      "line": 226,
+      "text": ""
+    },
+    {
+      "line": 227,
+      "text": "###PLOT EFFECTS FOR FIGURE 2"
+    },
+    {
+      "line": 228,
+      "text": "#######################################################"
+    },
+    {
+      "line": 229,
+      "text": ""
+    },
+    {
+      "line": 230,
+      "text": "#A: Difference for experiment (Model m_2)"
+    }
+  ],
+  "sha": "c19f6e0cc53e85ba3ef88d9c9f8e555bfd323c544ee01a8de288b6387046f08a"
+}
