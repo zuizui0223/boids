@@ -7,7 +7,7 @@ from collections import Counter
 from independent_v38_source import get
 from cattano_v39 import sheets
 ROOT="https://zenodo.org/records/5009708/files/"
-WORKBOOKS={"clear":("fish positions - clear.xlsx","c5df3b77209991765bb2686df9b2563a","b684c28ab352dc25d6420a35d578e0a0a11db7bdc7bbcd7bf94d4e0e911c7b"),"turbid":("fish positions - turbid.xlsx","3f48d6bdbc3c3cb451620f16ceba0f09","02cc76d753d45a872cf7dadd1f715b4872cc0e0a01cf397026a86f434be6d35b")}
+WORKBOOKS={"clear":("fish positions - clear.xlsx","c5df3b77209991765bb2686df9b2563a","b684c28ab352dc25d6420a35d578e0a0a11db7bdc7bbcd7bf94d4e4d0e911c7b"),"turbid":("fish positions - turbid.xlsx","3f48d6bdbc3c3cb451620f16ceba0f09","02cc76d753d45a872cf7dadd1f715b4872cc0e0a01cf397026a86f434be6d35b")}
 CSV={"number of neighbours.csv":"5db765e992011c9363ae68fe55ae0fde","response latencies.csv":"13307a0aa9114de392c46c9a0fd3cf86"}
 def obtain(name,md5,sha=None):
     b=get(ROOT+urllib.parse.quote(name)+"?download=1")

@@ -2,7 +2,7 @@ name: Guppy paired collective geometry v42
 'on':
   push:
     branches: [research/predator-prey-feedback-v1-20261206]
-    paths: ['.github/workflows/predator-kimbell-geometry-v42.yml']
+    paths: ['.github/workflows/predator-kimbell-geometry-v42.yml','validation_predator_feedback_v1/kimbell_v42.py']
 permissions:
   contents: read
 jobs:
