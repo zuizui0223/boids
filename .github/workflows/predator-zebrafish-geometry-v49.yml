@@ -2,7 +2,7 @@ name: Zebrafish held-out short-horizon shoal geometry v49
 'on':
   push:
     branches: [research/predator-prey-feedback-v1-20261206]
-    paths: ['.github/workflows/predator-zebrafish-geometry-v49.yml']
+    paths: ['.github/workflows/predator-zebrafish-geometry-v49.yml','validation_predator_feedback_v1/zebrafish_geometry_v49.py']
 permissions:
   contents: read
 jobs:

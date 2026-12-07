@@ -65,17 +65,23 @@ def main():
     assert motion([(0.,0.),(1.,0.)],[(1.,0.),(0.,0.)])[0]==0
     b=get("https://zenodo.org/records/1470446/files/data.zip?download=1",75*1024**2);assert len(b)==66405345 and hashlib.sha256(b).hexdigest()==SHA
     panels={};counts=Counter();aud={};excluded=[]
+    source=json.loads(Path(__file__).with_name("zebrafish_v47_source_receipt.json").read_text())
+    allowed={p for g in source["grouped"].values() for p in g["paths"] if p.endswith(".txt") and "__MACOSX" not in PurePosixPath(p).parts and not PurePosixPath(p).name.startswith("._")}
+    assert len(allowed)==52
+    seen=set()
     with zipfile.ZipFile(io.BytesIO(b)) as z:
         data={n:[] for n in (2,3,5,7,10)}
         for i in z.infolist():
             p=PurePosixPath(i.filename);m=re.fullmatch(r"(2|3|5|7|10)AB",p.parent.name)
-            if not m or p.suffix.lower()!=".txt":continue
+            if i.filename not in allowed:continue
+            assert m and p.suffix.lower()==".txt" and i.filename not in seen
+            seen.add(i.filename)
             n=int(m.group(1));counts[n]+=1
             try:r,q=trial(z,i,n);aud[i.filename]=q
             except Exception as e:excluded.append(dict(file=i.filename,reason=type(e).__name__+": "+str(e)));continue
             if len(r)<60:excluded.append(dict(file=i.filename,reason="fewer than 60 eligible anchors"));continue
             data[n].extend(r)
-        assert dict(counts)=={2:10,3:12,5:10,7:12,10:8}
+        assert seen==allowed and dict(counts)=={2:10,3:12,5:10,7:12,10:8}
     for n,r in data.items():panels[str(n)]=evaluate(r)
     out=dict(status="COMPLETE_DESCRIPTIVE",sha256=SHA,counts=dict(counts),excluded=excluded,audit=aud,panels=panels,n_primary_sizes_passing=sum(panels[str(n)].get("gate",False) for n in (3,5,7,10)))
     p=Path("predator_v49_results");p.mkdir(exist_ok=False);(p/"summary.json").write_text(json.dumps(out,indent=2,allow_nan=False))

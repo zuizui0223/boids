@@ -1,0 +1,2 @@
+# V49 execution repair: archive manifest
+2026-12-07 JST. Run 47756079800/job 146419641793 stopped at archive count assertion before evaluation or model scoring. V47 source admission had excluded __MACOSX/AppleDouble members; V49 suffix+parent matching did not. Use the exact 52 text trial paths derived from the frozen V47 receipt, verify every admitted path is unique and present. No change to the archive, windows, geometry, conditional movement support, thresholds, models or comparisons. No prior successful V49 result. Workflow explicitly triggers on corrected code path.
