@@ -1,0 +1,98 @@
+name: OFT V46 public source admission
+'on':
+  push:
+    branches: [research/oft-source-admission-20261207]
+    paths: ['.github/workflows/oft-v46-source.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bounded public source audit (no models)
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import csv, datetime as dt, hashlib, io, json, math, pathlib, urllib.request, urllib.error
+          from collections import Counter, defaultdict
+          files = [
+              ("watanabe", "divescaledata.csv", 4797348),
+              ("watanabe", "GLMMstats.R", 4797349),
+              ("manco", "ChinstrapForagingDiveOutcomesVariables.csv", 1555935),
+              ("manco", "README_file.txt", 1555936),
+              ("mcinnes", "AP_camdata_2017.csv", 74835),
+          ]
+          missing = {"", "NA", "NaN", "nan", "NULL", "null"}
+          def parse(s):
+              for fmt in ("%Y/%m/%d %H:%M:%S", "%Y-%m-%d %H:%M:%S", "%Y/%m/%d %H:%M:%S.%f", "%Y-%m-%d %H:%M:%S.%f"):
+                  try: return dt.datetime.strptime(s, fmt)
+                  except ValueError: pass
+              raise ValueError("unrecognized date")
+          def audit_csv(b, source):
+              t=b.decode("utf-8-sig")
+              rows=list(csv.reader(io.StringIO(t)))
+              assert rows and len(rows[0]) == len(set(rows[0])), "empty or duplicate header"
+              h=rows[0]
+              bad=sum(len(r)!=len(h) for r in rows[1:])
+              good=[dict(zip(h,r)) for r in rows[1:] if len(r)==len(h)]
+              out={"header":h,"rows":len(rows)-1,"bad_width":bad,"nonmissing":{k:sum(r[k].strip() not in missing for r in good) for k in h},"candidate_id_distinct":{k:len({r[k] for r in good if r[k].strip() not in missing}) for k in h if any(x in k.lower() for x in ("id","bird","bout","dive","trip")) and len(k)<50}}
+              if source!="watanabe": return out
+              needed={"BirdID","BoutID","ForagingBoutID","Stime","Etime","nFE","diveDur","mtFE","mdFE","maxDepth","patchDur","Habitat","UTMx","UTMy"}
+              out["missing_expected_fields"]=sorted(needed-set(h))
+              if not {"BirdID","Stime","Etime","nFE"}.issubset(h): return out
+              by=defaultdict(list); timebad=0; nbad=0; nzero=0; nvalid=0
+              for r in good:
+                  try:
+                      n=float(r["nFE"])
+                      if not math.isfinite(n) or n<0 or n!=int(n): raise ValueError()
+                      nvalid+=1; nzero+=int(n==0)
+                  except ValueError: nbad+=1
+                  try:
+                      s,e=parse(r["Stime"]),parse(r["Etime"])
+                      if r["BirdID"].strip() in missing or e<=s: raise ValueError()
+                      by[r["BirdID"]].append((s,e))
+                  except ValueError: timebad+=1
+              g=Counter(); pairs=0
+              for v in by.values():
+                  v.sort()
+                  for (_,e),(s,_) in zip(v,v[1:]):
+                      gap=(s-e).total_seconds()
+                      pairs+=1
+                      g["overlap" if gap<0 else "zero_gap" if gap==0 else "lt250" if gap<250 else "ge250"]+=1
+              out["timing_audit"]={"unparsed_or_invalid":timebad,"birds_with_valid_times":len(by),"adjacent_record_pairs":pairs,"gap_counts":dict(g),"valid_nFE":nvalid,"zero_nFE":nzero,"invalid_or_missing_nFE":nbad}
+              return out
+          receipts=[]
+          for src,name,fid in files:
+              url=f"https://datadryad.org/downloads/file_stream/{fid}"
+              rec={"source":src,"file":name,"url":url}
+              try:
+                  req=urllib.request.Request(url,headers={"User-Agent":"boids-research-source-audit/1.0","Accept":"*/*"})
+                  with urllib.request.urlopen(req,timeout=20) as response:
+                      b=response.read(2000001)
+                      rec.update(status_http=response.status,content_type=response.headers.get("Content-Type",""),bytes=len(b))
+                  if len(b)>2000000: raise ValueError("size cap exceeded")
+                  rec["sha256"]=hashlib.sha256(b).hexdigest()
+                  if "html" in rec["content_type"].lower() or b.lstrip()[:100].lower().startswith((b"<!doctype html",b"<html")): raise ValueError("HTML not source data")
+                  if name.endswith(".csv"): rec["schema"]=audit_csv(b,src)
+                  else:
+                      text=b.decode("utf-8-sig")
+                      rec["text_lines"]=len(text.splitlines())
+                  rec["status"]="BYTES_SCHEMA_AUDITED_NOT_ADMITTED"
+              except urllib.error.HTTPError as e:
+                  rec.update(status="SOURCE_STOP_HTTP",status_http=e.code)
+              except Exception as e:
+                  rec.update(status="SOURCE_STOP_TRANSPORT_OR_SCHEMA",error=type(e).__name__+": "+str(e)[:180])
+              receipts.append(rec)
+              print("OFT_V46_FILE "+json.dumps(rec,ensure_ascii=False,separators=(",",":")),flush=True)
+          p=pathlib.Path("oft_v46_receipt.json")
+          p.write_text(json.dumps({"status":"SOURCE_ONLY","biological_fits":0,"files":receipts},indent=2,ensure_ascii=False))
+          print("OFT_V46_COMPLETE",flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oft-v46-source-receipt
+          path: oft_v46_receipt.json
+          if-no-files-found: warn
