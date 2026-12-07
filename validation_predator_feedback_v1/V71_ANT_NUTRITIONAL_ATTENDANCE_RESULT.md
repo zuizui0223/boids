@@ -1,0 +1,26 @@
+# V71 — Nutritional history transfers to resource attendance for tuna, including contested food, but not honey
+2026-12-07 JST. Han, Phillips & Elgar (2023), DOI 10.1186/s12862-023-02117-x. Original authors already established food-specific compensatory foraging and resource value-associated recruitment and escalation. V71 is a separate held-out year-season transfer diagnostic on their published sample, not a new independent replication or discovery of the published treatment effect. Source V69 exact original workbook SHA256 8872084feefd77350a0ee41fb1d03e98cc9aad159e692d8d8fdfe01ffee84331. V70 primary remains stopped: 18/18 literal shared IDs have different worker counts, 14/18 different years, 7/18 different value labels. No ambiguous linkage, no assumed absence of fights, no V70 model. V71 frozen at f044ac6d100caf5800280a2770c4cdea99745cd2; [successful run 47817598497](https://github.com/zuizui0223/boids/actions/runs/47817598497), job 146623613742.
+## Design and support
+Original prefeeding honey vs tuna; H=1 honey-prefed. Same tuna food has higher relative protein value in honey-prefed colonies per experimental interpretation, not measured marginal utility or energy. In honey testing, H is the same feeding-history contrast, NOT a high-honey-value indicator. Exact original Sheet 3 yields 140 individual-colony records (70 tuna and 70 honey), Sheet 6 yields 55 colony-pair records with contested tuna. No join across panels. Four year-season strata, each contains both treatments and >=5 records. Counts refer to worker attendance, not ingestion. Units differ (individual colonies vs competing pairs), measurement schedules differ, and samples may overlap; no inference of causal context interaction or independent three-study replication.
+B = year and season indicators, BH adds prefeeding H. Response log(1+attendance); leave one year-season stratum out, equal-stratum training/evaluation weights, train-only scaling, fixed ridge lambdas .001/.01/.1. Four strata are not independent field occasions, some occasions aggregated. Positive MSE gain = reduction in held-out prediction error. Primary contested tuna criterion passed; secondary uncontested tuna passed and honey failed. 
+| Panel | Records | H=1 minus H=0 mean log(1+count) | Positive stratum contrasts | Relative MSE reduction .01 | Positive held-out strata | Gate |
+|---|---:|---:|---:|---:|---:|---|
+| uncontested_tuna | 70 | 1.673184 | 4/4 | 39.234% | 4/4 | PASS |
+| uncontested_honey | 70 | 0.239405 | 3/4 | -0.825% | 3/4 | FAIL |
+| contested_tuna | 55 | 1.217323 | 3/4 | 10.896% | 3/4 | PASS |
+In all four strata, the prefeeding contrast is larger for uncontested tuna than for uncontested honey: equal-stratum difference +1.433778 in log(1+count), omission range [1.326406,1.626534]. This contrast does not rely on linking individual colony IDs between foods. It recapitulates the known food specificity; new evidence is robustness across the held-out strata. The contested-tuna contrast is negative in 2019–2020 late (−.289257 in mean log1p), while raw means 15 vs 9.5 show that the conclusion depends on weighting/scale; retain all contrasts. At .01 the H coefficients are positive in all four contested folds (.454362–.841980 on training-standardized scale). These folds share data and are not four independent tests. All arithmetic omission ranges descriptive only.
+## Complete fixed results
+| Panel | Lambda | B MSE | BH MSE | Gain | Positive strata | Omission means |
+|---|---:|---:|---:|---:|---:|---|
+| uncontested_tuna | 0.001 | 1.628263 | 0.992285 | 0.635979 | 4/4 | 0.440149 to 0.827938 |
+| uncontested_tuna | 0.01 | 1.622452 | 0.985891 | 0.636561 | 4/4 | 0.443079 to 0.826257 |
+| uncontested_tuna | 0.1 | 1.588537 | 0.951844 | 0.636694 | 4/4 | 0.464084 to 0.806252 |
+| uncontested_honey | 0.001 | 1.483485 | 1.495992 | -0.012507 | 3/4 | -0.023524 to 0.012949 |
+| uncontested_honey | 0.01 | 1.482883 | 1.495118 | -0.012235 | 3/4 | -0.023103 to 0.012929 |
+| uncontested_honey | 0.1 | 1.534998 | 1.544895 | -0.009896 | 3/4 | -0.019446 to 0.012670 |
+| contested_tuna | 0.001 | 7.800628 | 6.945989 | 0.854638 | 3/4 | 0.732645 to 1.139987 |
+| contested_tuna | 0.01 | 7.647549 | 6.814270 | 0.833279 | 3/4 | 0.711200 to 1.117159 |
+| contested_tuna | 0.1 | 6.458880 | 5.794437 | 0.664443 | 3/4 | 0.534876 to 0.931604 |
+No p-values or CI. Maximum linear-system residual <=2.23e-16. Independent JS arithmetic reproduced gains, signs, omission ranges and food specificity from saved summaries, not refits. 
+## Ecological limits and connection
+At a fixed food type/amount, nutritional history contains predictive information about deployment of workers, both where the food is uncontested and contested. The effect is food-specific, consistent with nutritional state changing the marginal value of the resource. Attendance does not establish exclusion, aggressive escalation, successful defense, net intake or an optimal policy. V70 join failure prohibits a direct attendance-to-escalation link in the supplied files. Do not confuse higher recruitment with increased economic defendability. No claim of a measured food-supply-speed effect or comparison of net reward across contexts. V71 is a new endpoint selected after V70 source-only failure, before V71 outcome scores. All prior empirical results retained, no earlier successful analyses rerun.
