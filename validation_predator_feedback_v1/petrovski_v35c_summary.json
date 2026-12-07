@@ -1,0 +1,261 @@
+{
+  "status": "SUPPORT_STOP",
+  "sha256": "9b6043a20b6a0e0d5ce7adbb52b6deb0bfbc451c27d2eb77b1f8aa031a652357",
+  "source_rows": 2078,
+  "source_id_labels": 33,
+  "colony_counts": {
+    "gi": 2003,
+    "lb": 75
+  },
+  "gi_rows": 2003,
+  "gi_ids": 24,
+  "gi_prey_labels": {
+    "Unidentified clupeiform fish": 256,
+    "Bellowsfish": 506,
+    "Unidentifiable ": 371,
+    "Anchovy ": 212,
+    "Other prey": 17,
+    "Captured from jellyfish": 309,
+    "Jellyfish ": 189,
+    "Mackerel": 125,
+    "Juvenile clupeiform": 14,
+    "Pilchard ": 4
+  },
+  "gi_abundance_labels": {
+    "0": 583,
+    "1": 1389,
+    "School - low density (SL)": 27,
+    "School - med density (SM)": 4
+  },
+  "exclusions": {
+    "noneligible_prey": 1267,
+    "no_strike_annotation": 44,
+    "unrecognized": 1
+  },
+  "eligible_rows": 691,
+  "handling_annotation_counts": {
+    "1": 691
+  },
+  "primary": {
+    "strata": [
+      {
+        "bird": "GI-LP3",
+        "prey": "Bellowsfish",
+        "school": 18,
+        "single": 49,
+        "differences": {
+          "log_approach": 0.03912013685394858,
+          "approach_seconds": 0.04551020408163266,
+          "handling_observed": 0,
+          "log_handling": 0.27076981566015923,
+          "log_total": 0.27585996355347364
+        }
+      },
+      {
+        "bird": "GI-LP9",
+        "prey": "Bellowsfish",
+        "school": 10,
+        "single": 25,
+        "differences": {
+          "log_approach": -0.007241430659865891,
+          "approach_seconds": -0.008800000000000002,
+          "handling_observed": 0,
+          "log_handling": -0.11008591141049073,
+          "log_total": -0.10830138267938816
+        }
+      }
+    ],
+    "n_birds": 2,
+    "gate": false,
+    "by_bird": {
+      "GI-LP3": {
+        "log_approach": 0.03912013685394858,
+        "approach_seconds": 0.04551020408163266,
+        "handling_observed": 0,
+        "log_handling": 0.27076981566015923,
+        "log_total": 0.27585996355347364
+      },
+      "GI-LP9": {
+        "log_approach": -0.007241430659865891,
+        "approach_seconds": -0.008800000000000002,
+        "handling_observed": 0,
+        "log_handling": -0.11008591141049073,
+        "log_total": -0.10830138267938816
+      }
+    },
+    "results": {
+      "log_approach": {
+        "mean": 0.015939353097041344,
+        "positive": 1,
+        "negative": 1,
+        "zero": 0,
+        "omission_range": [
+          -0.007241430659865891,
+          0.03912013685394858
+        ]
+      },
+      "approach_seconds": {
+        "mean": 0.018355102040816328,
+        "positive": 1,
+        "negative": 1,
+        "zero": 0,
+        "omission_range": [
+          -0.008800000000000002,
+          0.04551020408163266
+        ]
+      },
+      "handling_observed": {
+        "mean": 0,
+        "positive": 0,
+        "negative": 0,
+        "zero": 2,
+        "omission_range": [
+          0,
+          0
+        ]
+      },
+      "log_handling": {
+        "mean": 0.08034195212483425,
+        "positive": 1,
+        "negative": 1,
+        "zero": 0,
+        "omission_range": [
+          -0.11008591141049073,
+          0.27076981566015923
+        ]
+      },
+      "log_total": {
+        "mean": 0.08377929043704274,
+        "positive": 1,
+        "negative": 1,
+        "zero": 0,
+        "omission_range": [
+          -0.10830138267938816,
+          0.27585996355347364
+        ]
+      }
+    }
+  },
+  "sensitivity": {
+    "strata": [
+      {
+        "bird": "GI-LP18",
+        "prey": "Anchovy ",
+        "school": 1,
+        "single": 1,
+        "differences": {
+          "log_approach": 0,
+          "approach_seconds": 0,
+          "handling_observed": 0,
+          "log_handling": -0.09431067947124128,
+          "log_total": -0.08826340089845985
+        }
+      },
+      {
+        "bird": "GI-LP3",
+        "prey": "Bellowsfish",
+        "school": 18,
+        "single": 49,
+        "differences": {
+          "log_approach": 0.03912013685394858,
+          "approach_seconds": 0.04551020408163266,
+          "handling_observed": 0,
+          "log_handling": 0.27076981566015923,
+          "log_total": 0.27585996355347364
+        }
+      },
+      {
+        "bird": "GI-LP9",
+        "prey": "Bellowsfish",
+        "school": 10,
+        "single": 25,
+        "differences": {
+          "log_approach": -0.007241430659865891,
+          "approach_seconds": -0.008800000000000002,
+          "handling_observed": 0,
+          "log_handling": -0.11008591141049073,
+          "log_total": -0.10830138267938816
+        }
+      }
+    ],
+    "n_birds": 3,
+    "gate": false,
+    "by_bird": {
+      "GI-LP18": {
+        "log_approach": 0,
+        "approach_seconds": 0,
+        "handling_observed": 0,
+        "log_handling": -0.09431067947124128,
+        "log_total": -0.08826340089845985
+      },
+      "GI-LP3": {
+        "log_approach": 0.03912013685394858,
+        "approach_seconds": 0.04551020408163266,
+        "handling_observed": 0,
+        "log_handling": 0.27076981566015923,
+        "log_total": 0.27585996355347364
+      },
+      "GI-LP9": {
+        "log_approach": -0.007241430659865891,
+        "approach_seconds": -0.008800000000000002,
+        "handling_observed": 0,
+        "log_handling": -0.11008591141049073,
+        "log_total": -0.10830138267938816
+      }
+    },
+    "results": {
+      "log_approach": {
+        "mean": 0.010626235398027562,
+        "positive": 1,
+        "negative": 1,
+        "zero": 1,
+        "omission_range": [
+          -0.0036207153299329456,
+          0.01956006842697429
+        ]
+      },
+      "approach_seconds": {
+        "mean": 0.012236734693877552,
+        "positive": 1,
+        "negative": 1,
+        "zero": 1,
+        "omission_range": [
+          -0.004400000000000001,
+          0.02275510204081633
+        ]
+      },
+      "handling_observed": {
+        "mean": 0,
+        "positive": 0,
+        "negative": 0,
+        "zero": 3,
+        "omission_range": [
+          0,
+          0
+        ]
+      },
+      "log_handling": {
+        "mean": 0.02212440825947574,
+        "positive": 1,
+        "negative": 2,
+        "zero": 0,
+        "omission_range": [
+          -0.102198295440866,
+          0.08822956809445898
+        ]
+      },
+      "log_total": {
+        "mean": 0.026431726658541876,
+        "positive": 1,
+        "negative": 2,
+        "zero": 0,
+        "omission_range": [
+          -0.098282391788924,
+          0.0937982813275069
+        ]
+      }
+    }
+  },
+  "run": 47730273203,
+  "job": 146337800580
+}
