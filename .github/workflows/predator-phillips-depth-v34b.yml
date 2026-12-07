@@ -1,0 +1,32 @@
+name: Phillips fixed-depth field schema and profiles v34b
+on:
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-phillips-depth-v34b.yml']
+permissions:
+  contents: read
+jobs:
+  profile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: '4.4.3'
+      - run: |
+          command -v Rscript
+          Rscript --version
+      - run: python validation_predator_feedback_v1/phillips_v34_extract.py
+      - run: Rscript --vanilla validation_predator_feedback_v1/phillips_v34_profiles.R
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: phillips-v34b-profiles
+          path: |
+            v34_extraction.json
+            v34_profiles/
+          if-no-files-found: warn
