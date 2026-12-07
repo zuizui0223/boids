@@ -1,0 +1,380 @@
+{
+  "status": "SOURCE_ONLY",
+  "sha256": "7430b69719f1a26cd6c5867382670b82cef59549af911d78bf1488472a9598bd",
+  "documentation": [
+    {
+      "A": "General codes added to variables:"
+    },
+    {
+      "A": "Variables starting with \"N_\"",
+      "B": "The sample size that underlies a datapoint of the respective variable - used for bubble plots."
+    },
+    {
+      "A": "Variables ending with capital \"F\"",
+      "B": "Metric or ordinal variable (e.g. date, rank) defined as factor variable, to use as category in random effects or plots"
+    },
+    {
+      "A": "_Average",
+      "B": "The average of the respective variable across individuals at the main food patch"
+    },
+    {
+      "A": "_IndivAverage",
+      "B": "The average of the dyadic relationship of an individual (feeding or waiting) with all other feeding or waiting individuals"
+    },
+    {
+      "A": "_IndivAverageDiff",
+      "B": "The average of the dyadic relationship of an individual (feeding or waiting) with all other feeding individuals"
+    },
+    {
+      "A": "Alpha",
+      "B": "The respective value but only for the two top-ranking individuals"
+    },
+    {
+      "A": "Variables:"
+    },
+    {
+      "A": "date, scan",
+      "B": "The date of a scan and the time (sequence) of a scan during the feeding session"
+    },
+    {
+      "A": "number_additional_foodpatches",
+      "B": "The number of small food patches at the scan"
+    },
+    {
+      "A": "groupsize",
+      "B": "The number of all individuals present within 10m radius around the main food patch"
+    },
+    {
+      "A": "feeding_groupsize_mainpatch",
+      "B": "The number of all individuals feeding at the main food patch"
+    },
+    {
+      "A": "feeding_groupsize_mainpatch_Cat2",
+      "B": "A binary measure of feeding_groupsize_mainpatch, differentiating between <2 and >=3"
+    },
+    {
+      "A": "individual1, individual2, dyad",
+      "B": "For dyadic values, the names of the two individuals and a code for the respective dyad; used in random effects"
+    },
+    {
+      "A": "activity",
+      "B": "The activity of an individual at the scan. Can be feeding (ff) or waiting (wt) - searching (sc), resting (rt) or other behaviours were not considered in our analyses and filtered out."
+    },
+    {
+      "A": "wt_ff",
+      "B": "For individual values whether the individual was feeding (1) or waiting (0). For dyadic values whether both individuals were feeding (ff_ff) or one was feeding and the other waiting (wt_ff)"
+    },
+    {
+      "A": "feeding_at_mainfeedpatchF",
+      "B": "Whether an individual was feeding at the main food patch at the scan or not"
+    },
+    {
+      "A": "DS",
+      "B": "normalized David's score"
+    },
+    {
+      "A": "topds",
+      "B": "The highest DS within a dyad"
+    },
+    {
+      "A": "rankDS",
+      "B": "Ordinal rank based on DSs"
+    },
+    {
+      "A": "rankpresent_mainfeedingpatch",
+      "B": "The ordinal rank of an iondividual among those present at the main feeding patch, based on DS"
+    },
+    {
+      "A": "DSdistance",
+      "B": "Rank distance between two individuals as the difference in DS; directed"
+    },
+    {
+      "A": "ABS_DSdistance",
+      "B": "The absolute value of DSdistance, i.e. the undirected value"
+    },
+    {
+      "A": "Familiarity",
+      "B": "How often two individuals were seen in the same area during the 5min scans during behavioural observations"
+    },
+    {
+      "A": "CSIselect",
+      "B": "The CSI value of a dyad, controlled for familiarity"
+    },
+    {
+      "A": "relatedness",
+      "B": "The relatedness (PI_HAT value) of a dyad"
+    },
+    {
+      "A": "AggDoBefore, AggDoAfter",
+      "B": "The number of aggressive and dominant behaviours at the main food patch during the 1 minute before/after a scan"
+    },
+    {
+      "A": "distance(m)",
+      "B": "Distance between individuals in meter (head-head distance)"
+    },
+    {
+      "A": "distance_to_mainfeedpatch",
+      "B": "Shortest distance to the main food patch, in meter"
+    },
+    {
+      "A": "distanceclass",
+      "B": "Binary code whether two individuals were within one body length (= 0.8m) head distance or not"
+    },
+    {
+      "A": "cofeeding",
+      "B": "Whether a dyad was cofeeding within 0.8m at the scan or not"
+    },
+    {
+      "A": "NrCofeeders",
+      "B": "The number of cofeeders within 0.8m (X0.4: within 0.4m) of an individual at a scan"
+    },
+    {
+      "A": "NrCofeedersRelated",
+      "B": "The number of related cofeeders within 0.8m (X0.4: within 0.4m) of an individual at a scan"
+    },
+    {
+      "A": "NrCofeedersUnrelated",
+      "B": "The number of unrelated cofeeders within 0.8m (X0.4: within 0.4m) of an individual at a scan"
+    },
+    {
+      "A": "NrLowerCofeeders",
+      "B": "The number of lower-ranking cofeeders within 0.8m (X0.4: within 0.4m) of an individual at a scan"
+    },
+    {
+      "A": "NrLowerCofeedersRelated",
+      "B": "The number of  lower-ranking related cofeeders within 0.8m (X0.4: within 0.4m) of an individual at a scan"
+    },
+    {
+      "A": "NrLowerCofeedersUnrelated",
+      "B": "The number of  lower-ranking unrelated cofeeders within 0.8m (X0.4: within 0.4m) of an individual at a scan"
+    }
+  ],
+  "scan_rows": 160,
+  "scan_unique": 160,
+  "individual_rows": 1032,
+  "individual_unique": 1032,
+  "scan_labels": {
+    "43062": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "43068": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "43074": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "43090": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "43112": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "43116": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "43122": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "43124": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+    ]
+  },
+  "individual_activity_labels": [
+    "ff",
+    "wt"
+  ],
+  "feeding_main_labels": [
+    "0",
+    "1",
+    "x"
+  ],
+  "scan_non_numeric_tokens": {
+    "groupsize": [],
+    "feeding_groupsize_mainpatch": [],
+    "number_additional_foodpatches": [],
+    "AggDoBefore": [
+      "x"
+    ],
+    "AggDoAfter": [
+      "x"
+    ],
+    "AggDoBeforeAlpha": [
+      "x"
+    ],
+    "AggDoAfterAlpha": [
+      "x"
+    ],
+    "CSIselect_Average": [
+      "x"
+    ],
+    "Familiarity_Average": [
+      "x"
+    ],
+    "relatedness_Average": [
+      "x"
+    ],
+    "feeding_groupsize_mainpatch_Cat2": [],
+    "rankpresent_mainfeedingpatch_Average": [],
+    "CSIselect_AverageAlpha": [
+      "x"
+    ],
+    "Familiarity_AverageAlpha": [
+      "x"
+    ]
+  },
+  "individual_scan_keys_match": true,
+  "run": 47762338274,
+  "job": 146439488325
+}
