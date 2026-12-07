@@ -1,0 +1,136 @@
+{
+  "status": "SOURCE_ONLY",
+  "no_fit": true,
+  "cattano": {
+    "status": "HASH_VERIFIED",
+    "url": "https://zenodo.org/records/14713984/files/Cattano%20et%20al._Zenovo.xlsx?download=1",
+    "bytes": 19742,
+    "md5": "3b9ce97439796e9b8cfd5512f5be6f9b",
+    "sha256": "b11a0832c6ab6408ac11cfd2156af28ea5f34d1beac56e024d8309154cec422b",
+    "sheets": [
+      {
+        "sheet": "School formation (BRUV)",
+        "header_row": 1,
+        "header": {
+          "A": "Observation",
+          "B": "Year",
+          "C": "Method",
+          "D": "Condition",
+          "E": "Shadowing (Y:Yes; N:No)",
+          "F": "Blue runner attack (Y:Yes; N:No)",
+          "G": "Prey school formation (Yes:Y; No:N; NA: Not Applicable)",
+          "H": "#sharks",
+          "I": "# Blue runners",
+          "J": "Observation  (sec.)"
+        },
+        "nonempty_rows": 55,
+        "data_rows": 54,
+        "nonempty": {
+          "A": 54,
+          "B": 54,
+          "C": 54,
+          "D": 54,
+          "E": 54,
+          "F": 54,
+          "G": 54,
+          "H": 54,
+          "I": 54,
+          "J": 54
+        },
+        "candidate_ids": {
+          "C": 1,
+          "D": 3,
+          "H": 2
+        }
+      },
+      {
+        "sheet": "Schooling events (DOV)",
+        "header_row": 1,
+        "header": {
+          "A": "Observation",
+          "B": "Year",
+          "C": "Method",
+          "D": "Condition",
+          "E": "Shadowing",
+          "F": "Attacks",
+          "G": "#school formations",
+          "H": "Observation (sec.)",
+          "I": "Schooling events*sec-1"
+        },
+        "nonempty_rows": 50,
+        "data_rows": 49,
+        "nonempty": {
+          "A": 49,
+          "B": 49,
+          "C": 49,
+          "D": 49,
+          "E": 49,
+          "F": 49,
+          "G": 49,
+          "H": 49,
+          "I": 49
+        },
+        "candidate_ids": {
+          "C": 1,
+          "D": 2
+        }
+      },
+      {
+        "sheet": "Time schooling formation (DOV)",
+        "header_row": 1,
+        "header": {
+          "A": "Observation",
+          "B": "Method",
+          "C": "Condition",
+          "D": "Time between predator approach and schooling formation (sec.)"
+        },
+        "nonempty_rows": 22,
+        "data_rows": 21,
+        "nonempty": {
+          "A": 21,
+          "B": 21,
+          "C": 21,
+          "D": 21
+        },
+        "candidate_ids": {
+          "B": 1,
+          "C": 2
+        }
+      }
+    ]
+  },
+  "li": {
+    "status": "METADATA_ONLY",
+    "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.k6djh9w8j",
+    "sha256": "eba22cce7a38343d3ca2bbd1fea3a52959a0580e217320bf95adde722b9c046d",
+    "title": "Data from: Shoaling in the Trinidadian guppy: Costs, benefits, and plasticity in response to an ambush predator",
+    "identifier": "doi:10.5061/dryad.k6djh9w8j",
+    "links": {
+      "self": {
+        "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.k6djh9w8j"
+      },
+      "stash:versions": {
+        "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.k6djh9w8j/versions"
+      },
+      "stash:version": {
+        "href": "/api/v2/versions/169962"
+      },
+      "stash:download": {
+        "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.k6djh9w8j/download"
+      },
+      "curies": [
+        {
+          "name": "stash",
+          "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+          "templated": "true"
+        }
+      ]
+    },
+    "versionNumber": 5,
+    "version": null,
+    "publicationDate": "2022-03-31",
+    "license": "https://spdx.org/licenses/CC0-1.0.html"
+  },
+  "run": 47732397003,
+  "job": 146344554931
+}
