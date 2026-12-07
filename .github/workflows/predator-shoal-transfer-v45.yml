@@ -1,0 +1,20 @@
+name: Independent field and lab shoal transfer v45
+'on':
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-shoal-transfer-v45.yml']
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 validation_predator_feedback_v1/shoal_transfer_v45.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: predator-v45-result
+          path: predator_v45_results/
+          if-no-files-found: warn
