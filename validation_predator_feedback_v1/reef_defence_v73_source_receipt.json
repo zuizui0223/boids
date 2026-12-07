@@ -1,0 +1,120 @@
+{
+  "status": "SOURCE_ONLY",
+  "no_fit": true,
+  "thareja": {
+    "status": "METADATA_VERIFIED",
+    "title": "Density-dependence and territorial competitors can modulate parrotfish social foraging and herbivory on coral reefs",
+    "version": 4,
+    "files": [
+      {
+        "name": "data.zip",
+        "size": 185732,
+        "digest": "3f58d5e1d71f068a6a735830658b4f8034bbff2c235f859a33b16a2758d83eb0",
+        "digestType": "sha-256",
+        "url": "/api/v2/files/4534569/download"
+      },
+      {
+        "name": "README.md",
+        "size": 25916,
+        "digest": "54e4a283cefd888281b2ad0122652c14b0fc1a52823611cdfd22b8debfe3a5f7",
+        "digestType": "sha-256",
+        "url": "/api/v2/files/4534577/download"
+      }
+    ],
+    "downloads": [
+      {
+        "name": "README.md",
+        "status": "SOURCE_STOP",
+        "error": "HTTPError: HTTP Error 401: Unauthorized"
+      }
+    ]
+  },
+  "kindinger": {
+    "653031": {
+      "status": "PROVIDER_BYTES_HASHED",
+      "url": "https://datadocs.bco-dmo.org/dataset/653031/file/JEE1nGBuBrkjY9/DamselAttackBehavior.csv",
+      "bytes": 6797,
+      "md5": "92e7356329da8f00beb0ac696dfbb069",
+      "sha256": "a7f5fb956e6cd2d8f8f0df7bba213c9a7278e0b27521bbf8ecb8017a5b2cc595",
+      "schema": {
+        "header": [
+          "location",
+          "lat",
+          "lon",
+          "bottle_treatment",
+          "damsel_number",
+          "charge",
+          "nip",
+          "butt",
+          "continuous_attack"
+        ],
+        "n_rows": 200,
+        "widths": {
+          "9": 201
+        },
+        "nonempty": [
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200
+        ],
+        "labels": {
+          "location": [
+            "Bahamas",
+            "Caymans"
+          ]
+        }
+      }
+    },
+    "653159": {
+      "status": "PROVIDER_BYTES_HASHED",
+      "url": "https://datadocs.bco-dmo.org/dataset/653159/file/1VVMox8SEk36O5/TreatAttackNumber.csv",
+      "bytes": 7453,
+      "md5": "26c912d37554d63058d07ec90a64bc8e",
+      "sha256": "959b21eb2190c56b29c3c4d9c3288c802c12e19489e6420c77ba079b1051952d",
+      "schema": {
+        "header": [
+          "location",
+          "lat",
+          "lon",
+          "bottle_treatment",
+          "habitat",
+          "damsel_number",
+          "attack"
+        ],
+        "n_rows": 200,
+        "widths": {
+          "7": 201
+        },
+        "nonempty": [
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200
+        ],
+        "labels": {
+          "location": [
+            "Bahamas",
+            "Caymans"
+          ],
+          "habitat": [
+            "Bommies",
+            "Cont_High",
+            "Cont_Low",
+            "Dead_Flat"
+          ]
+        }
+      }
+    }
+  },
+  "run": 47818650564,
+  "job": 146627177456
+}
