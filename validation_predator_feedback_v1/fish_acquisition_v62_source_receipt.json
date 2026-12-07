@@ -1,0 +1,668 @@
+{
+  "status": "SOURCE_ONLY",
+  "no_fit": true,
+  "fish": {
+    "fish1.mat": {
+      "status": "HASH_VERIFIED",
+      "name": "fish1.mat",
+      "url": "https://raw.githubusercontent.com/schneidmanlab/zebrafishForaging/776a08eba27c30abd6a3a5648901ceb707db6b6a/fish1.mat",
+      "bytes": 4339706,
+      "blob_sha": "51ca8b9e6a79d0a8b28ca9efd5ece13aacf79f89",
+      "sha256": "5158114814d22aff0c2ab50c9de371c9ed790664ed0cefb127fd44f35cee0635",
+      "mat_keys": [
+        "data"
+      ],
+      "experiments": 14,
+      "schema": [
+        {
+          "index": 0,
+          "fields": [
+            "x",
+            "y",
+            "flake_xy",
+            "flake_app_diss_time",
+            "consumption_times",
+            "consuming_fish_id",
+            "border_x",
+            "border_y",
+            "flakes_xy_for_sim",
+            "Steps",
+            "Turns",
+            "Speed"
+          ],
+          "x": {
+            "shape": [
+              14499
+            ],
+            "dtype": "float64",
+            "finite": 14482,
+            "size": 14499
+          },
+          "y": {
+            "shape": [
+              14499
+            ],
+            "dtype": "float64",
+            "finite": 14482,
+            "size": 14499
+          },
+          "Speed": {
+            "shape": [
+              14499
+            ],
+            "dtype": "float64",
+            "finite": 14474,
+            "size": 14499
+          },
+          "flake_xy": {
+            "shape": [
+              13,
+              2
+            ],
+            "dtype": "float64",
+            "finite": 26,
+            "size": 26
+          },
+          "flake_app_diss_time": {
+            "shape": [
+              13,
+              2
+            ],
+            "dtype": "uint16",
+            "finite": 26,
+            "size": 26,
+            "integer_count": 26,
+            "nonnegative_count": 26,
+            "inside_one_based_frame_range": 26
+          },
+          "consumption_times": {
+            "shape": [
+              13
+            ],
+            "dtype": "uint16",
+            "finite": 13,
+            "size": 13,
+            "integer_count": 13,
+            "nonnegative_count": 13,
+            "inside_one_based_frame_range": 13
+          },
+          "border_x": {
+            "shape": [
+              253
+            ],
+            "dtype": "float64",
+            "finite": 253,
+            "size": 253
+          },
+          "border_y": {
+            "shape": [
+              253
+            ],
+            "dtype": "float64",
+            "finite": 253,
+            "size": 253
+          },
+          "flakes_xy_for_sim": {
+            "shape": [
+              9,
+              3,
+              2
+            ],
+            "dtype": "float64",
+            "finite": 54,
+            "size": 54
+          }
+        },
+        {
+          "index": 1,
+          "fields": [
+            "x",
+            "y",
+            "flake_xy",
+            "flake_app_diss_time",
+            "consumption_times",
+            "consuming_fish_id",
+            "border_x",
+            "border_y",
+            "flakes_xy_for_sim",
+            "Steps",
+            "Turns",
+            "Speed"
+          ],
+          "x": {
+            "shape": [
+              14750
+            ],
+            "dtype": "float64",
+            "finite": 14530,
+            "size": 14750
+          },
+          "y": {
+            "shape": [
+              14750
+            ],
+            "dtype": "float64",
+            "finite": 14530,
+            "size": 14750
+          },
+          "Speed": {
+            "shape": [
+              14750
+            ],
+            "dtype": "float64",
+            "finite": 14484,
+            "size": 14750
+          },
+          "flake_xy": {
+            "shape": [
+              8,
+              2
+            ],
+            "dtype": "float64",
+            "finite": 16,
+            "size": 16
+          },
+          "flake_app_diss_time": {
+            "shape": [
+              8,
+              2
+            ],
+            "dtype": "uint16",
+            "finite": 16,
+            "size": 16,
+            "integer_count": 16,
+            "nonnegative_count": 16,
+            "inside_one_based_frame_range": 16
+          },
+          "consumption_times": {
+            "shape": [
+              8
+            ],
+            "dtype": "uint16",
+            "finite": 8,
+            "size": 8,
+            "integer_count": 8,
+            "nonnegative_count": 8,
+            "inside_one_based_frame_range": 8
+          },
+          "border_x": {
+            "shape": [
+              253
+            ],
+            "dtype": "float64",
+            "finite": 253,
+            "size": 253
+          },
+          "border_y": {
+            "shape": [
+              253
+            ],
+            "dtype": "float64",
+            "finite": 253,
+            "size": 253
+          },
+          "flakes_xy_for_sim": {
+            "shape": [
+              8,
+              2
+            ],
+            "dtype": "float64",
+            "finite": 16,
+            "size": 16
+          }
+        }
+      ],
+      "field_patterns": {
+        "['x', 'y', 'flake_xy', 'flake_app_diss_time', 'consumption_times', 'consuming_fish_id', 'border_x', 'border_y', 'flakes_xy_for_sim', 'Steps', 'Turns', 'Speed']": 14
+      }
+    },
+    "fish3.mat": {
+      "status": "HASH_VERIFIED",
+      "name": "fish3.mat",
+      "url": "https://raw.githubusercontent.com/schneidmanlab/zebrafishForaging/776a08eba27c30abd6a3a5648901ceb707db6b6a/fish3.mat",
+      "bytes": 10353649,
+      "blob_sha": "ee001c99401312339f00af2ed2b30f5d705229fa",
+      "sha256": "50803a6ba8195784e904744b13a28f56ed2ceacb47cc645a26d9e4f80af75e1a",
+      "mat_keys": [
+        "data"
+      ],
+      "experiments": 10,
+      "schema": [
+        {
+          "index": 0,
+          "fields": [
+            "x",
+            "y",
+            "flake_xy",
+            "flake_app_diss_time",
+            "consumption_times",
+            "consuming_fish_id",
+            "border_x",
+            "border_y",
+            "flakes_xy_for_sim",
+            "Steps",
+            "Turns",
+            "Speed"
+          ],
+          "x": {
+            "shape": [
+              3,
+              14882
+            ],
+            "dtype": "float64",
+            "finite": 44646,
+            "size": 44646
+          },
+          "y": {
+            "shape": [
+              3,
+              14882
+            ],
+            "dtype": "float64",
+            "finite": 44646,
+            "size": 44646
+          },
+          "Speed": {
+            "shape": [
+              3,
+              14882
+            ],
+            "dtype": "float64",
+            "finite": 44646,
+            "size": 44646
+          },
+          "flake_xy": {
+            "shape": [
+              18,
+              2
+            ],
+            "dtype": "float64",
+            "finite": 36,
+            "size": 36
+          },
+          "flake_app_diss_time": {
+            "shape": [
+              18,
+              2
+            ],
+            "dtype": "uint16",
+            "finite": 36,
+            "size": 36,
+            "integer_count": 36,
+            "nonnegative_count": 36,
+            "inside_one_based_frame_range": 36
+          },
+          "consumption_times": {
+            "shape": [
+              18
+            ],
+            "dtype": "uint16",
+            "finite": 18,
+            "size": 18,
+            "integer_count": 18,
+            "nonnegative_count": 18,
+            "inside_one_based_frame_range": 18
+          },
+          "border_x": {
+            "shape": [
+              249
+            ],
+            "dtype": "float64",
+            "finite": 249,
+            "size": 249
+          },
+          "border_y": {
+            "shape": [
+              249
+            ],
+            "dtype": "float64",
+            "finite": 249,
+            "size": 249
+          },
+          "flakes_xy_for_sim": {
+            "shape": [
+              11,
+              3,
+              2
+            ],
+            "dtype": "float64",
+            "finite": 66,
+            "size": 66
+          }
+        },
+        {
+          "index": 1,
+          "fields": [
+            "x",
+            "y",
+            "flake_xy",
+            "flake_app_diss_time",
+            "consumption_times",
+            "consuming_fish_id",
+            "border_x",
+            "border_y",
+            "flakes_xy_for_sim",
+            "Steps",
+            "Turns",
+            "Speed"
+          ],
+          "x": {
+            "shape": [
+              3,
+              14852
+            ],
+            "dtype": "float64",
+            "finite": 44548,
+            "size": 44556
+          },
+          "y": {
+            "shape": [
+              3,
+              14852
+            ],
+            "dtype": "float64",
+            "finite": 44548,
+            "size": 44556
+          },
+          "Speed": {
+            "shape": [
+              3,
+              14852
+            ],
+            "dtype": "float64",
+            "finite": 44544,
+            "size": 44556
+          },
+          "flake_xy": {
+            "shape": [
+              24,
+              2
+            ],
+            "dtype": "float64",
+            "finite": 48,
+            "size": 48
+          },
+          "flake_app_diss_time": {
+            "shape": [
+              24,
+              2
+            ],
+            "dtype": "uint16",
+            "finite": 48,
+            "size": 48,
+            "integer_count": 48,
+            "nonnegative_count": 48,
+            "inside_one_based_frame_range": 48
+          },
+          "consumption_times": {
+            "shape": [
+              24
+            ],
+            "dtype": "uint16",
+            "finite": 24,
+            "size": 24,
+            "integer_count": 24,
+            "nonnegative_count": 24,
+            "inside_one_based_frame_range": 24
+          },
+          "border_x": {
+            "shape": [
+              249
+            ],
+            "dtype": "float64",
+            "finite": 249,
+            "size": 249
+          },
+          "border_y": {
+            "shape": [
+              249
+            ],
+            "dtype": "float64",
+            "finite": 249,
+            "size": 249
+          },
+          "flakes_xy_for_sim": {
+            "shape": [
+              16,
+              4,
+              2
+            ],
+            "dtype": "float64",
+            "finite": 128,
+            "size": 128
+          }
+        }
+      ],
+      "field_patterns": {
+        "['x', 'y', 'flake_xy', 'flake_app_diss_time', 'consumption_times', 'consuming_fish_id', 'border_x', 'border_y', 'flakes_xy_for_sim', 'Steps', 'Turns', 'Speed']": 10
+      }
+    },
+    "fish6.mat": {
+      "status": "HASH_VERIFIED",
+      "name": "fish6.mat",
+      "url": "https://raw.githubusercontent.com/schneidmanlab/zebrafishForaging/776a08eba27c30abd6a3a5648901ceb707db6b6a/fish6.mat",
+      "bytes": 20667327,
+      "blob_sha": "139992dbb1850a8408f3ce07777eb22a41f42822",
+      "sha256": "46d7bc9cffe78cbde7a8fcd80ebb77f2102d6f11eb70a56b2c705368160cdd3f",
+      "mat_keys": [
+        "data"
+      ],
+      "experiments": 10,
+      "schema": [
+        {
+          "index": 0,
+          "fields": [
+            "x",
+            "y",
+            "flake_xy",
+            "flake_app_diss_time",
+            "consumption_times",
+            "consuming_fish_id",
+            "border_x",
+            "border_y",
+            "flakes_xy_for_sim",
+            "Steps",
+            "Turns",
+            "Speed"
+          ],
+          "x": {
+            "shape": [
+              6,
+              14885
+            ],
+            "dtype": "float64",
+            "finite": 89305,
+            "size": 89310
+          },
+          "y": {
+            "shape": [
+              6,
+              14885
+            ],
+            "dtype": "float64",
+            "finite": 89305,
+            "size": 89310
+          },
+          "Speed": {
+            "shape": [
+              6,
+              14885
+            ],
+            "dtype": "float64",
+            "finite": 89303,
+            "size": 89310
+          },
+          "flake_xy": {
+            "shape": [
+              32,
+              2
+            ],
+            "dtype": "float64",
+            "finite": 64,
+            "size": 64
+          },
+          "flake_app_diss_time": {
+            "shape": [
+              32,
+              2
+            ],
+            "dtype": "uint16",
+            "finite": 64,
+            "size": 64,
+            "integer_count": 64,
+            "nonnegative_count": 64,
+            "inside_one_based_frame_range": 64
+          },
+          "consumption_times": {
+            "shape": [
+              32
+            ],
+            "dtype": "uint16",
+            "finite": 32,
+            "size": 32,
+            "integer_count": 32,
+            "nonnegative_count": 32,
+            "inside_one_based_frame_range": 32
+          },
+          "border_x": {
+            "shape": [
+              249
+            ],
+            "dtype": "float64",
+            "finite": 249,
+            "size": 249
+          },
+          "border_y": {
+            "shape": [
+              249
+            ],
+            "dtype": "float64",
+            "finite": 249,
+            "size": 249
+          },
+          "flakes_xy_for_sim": {
+            "shape": [
+              14,
+              7,
+              2
+            ],
+            "dtype": "float64",
+            "finite": 196,
+            "size": 196
+          }
+        },
+        {
+          "index": 1,
+          "fields": [
+            "x",
+            "y",
+            "flake_xy",
+            "flake_app_diss_time",
+            "consumption_times",
+            "consuming_fish_id",
+            "border_x",
+            "border_y",
+            "flakes_xy_for_sim",
+            "Steps",
+            "Turns",
+            "Speed"
+          ],
+          "x": {
+            "shape": [
+              6,
+              14884
+            ],
+            "dtype": "float64",
+            "finite": 89294,
+            "size": 89304
+          },
+          "y": {
+            "shape": [
+              6,
+              14884
+            ],
+            "dtype": "float64",
+            "finite": 89294,
+            "size": 89304
+          },
+          "Speed": {
+            "shape": [
+              6,
+              14884
+            ],
+            "dtype": "float64",
+            "finite": 89287,
+            "size": 89304
+          },
+          "flake_xy": {
+            "shape": [
+              40,
+              2
+            ],
+            "dtype": "float64",
+            "finite": 80,
+            "size": 80
+          },
+          "flake_app_diss_time": {
+            "shape": [
+              40,
+              2
+            ],
+            "dtype": "uint16",
+            "finite": 80,
+            "size": 80,
+            "integer_count": 80,
+            "nonnegative_count": 80,
+            "inside_one_based_frame_range": 80
+          },
+          "consumption_times": {
+            "shape": [
+              40
+            ],
+            "dtype": "uint16",
+            "finite": 40,
+            "size": 40,
+            "integer_count": 40,
+            "nonnegative_count": 40,
+            "inside_one_based_frame_range": 40
+          },
+          "border_x": {
+            "shape": [
+              249
+            ],
+            "dtype": "float64",
+            "finite": 249,
+            "size": 249
+          },
+          "border_y": {
+            "shape": [
+              249
+            ],
+            "dtype": "float64",
+            "finite": 249,
+            "size": 249
+          },
+          "flakes_xy_for_sim": {
+            "shape": [
+              20,
+              8,
+              2
+            ],
+            "dtype": "float64",
+            "finite": 320,
+            "size": 320
+          }
+        }
+      ],
+      "field_patterns": {
+        "['x', 'y', 'flake_xy', 'flake_app_diss_time', 'consumption_times', 'consuming_fish_id', 'border_x', 'border_y', 'flakes_xy_for_sim', 'Steps', 'Turns', 'Speed']": 10
+      }
+    }
+  },
+  "cirillo": {
+    "status": "SOURCE_STOP",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "run": 47763481173,
+  "job": 146443189534
+}
