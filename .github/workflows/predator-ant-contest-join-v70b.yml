@@ -1,0 +1,20 @@
+name: Colony contest exact source join audit v70b
+'on':
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-ant-contest-join-v70b.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 validation_predator_feedback_v1/ant_contest_v70b_audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: predator-v70b-results
+          path: predator_v70b_results/
+          if-no-files-found: warn
