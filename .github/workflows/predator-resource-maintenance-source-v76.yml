@@ -1,0 +1,20 @@
+name: Resource maintenance and protective spillover source v76
+'on':
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-resource-maintenance-source-v76.yml']
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 validation_predator_feedback_v1/resource_maintenance_v76_source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: predator-v76-source
+          path: predator_v76_results/
+          if-no-files-found: warn
