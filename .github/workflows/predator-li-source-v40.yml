@@ -1,0 +1,20 @@
+name: Li guppy experiment original source gate v40
+'on':
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-li-source-v40.yml']
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 validation_predator_feedback_v1/li_v40_source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: predator-v40-source
+          path: predator_v40_results/
+          if-no-files-found: warn
