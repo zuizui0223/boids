@@ -1,0 +1,20 @@
+name: Territorial barrier and collective reef foraging sources v73
+'on':
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-reef-defence-source-v73.yml']
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 validation_predator_feedback_v1/reef_defence_v73_source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: predator-v73-source
+          path: predator_v73_results/
+          if-no-files-found: warn
