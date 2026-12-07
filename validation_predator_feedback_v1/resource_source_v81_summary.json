@@ -1,0 +1,277 @@
+{
+  "status": "SOURCE_ONLY",
+  "no_fit": true,
+  "files": {
+    "tidepool": {
+      "status": "HASH_VERIFIED",
+      "url": "https://datadocs.bco-dmo.org/file/LAAGpKZFmzMKEr/seaweed_NH4.csv",
+      "bytes": 5427,
+      "md5": "c4f62d02805d24df0ad29c5654e6b492",
+      "sha256": "30ca07ac251d67de2e142bf009e1a3ed1ba52f6de13627d37df4bf362c2cb0a5",
+      "rows": 54,
+      "header": [
+        "site",
+        "lat",
+        "lon",
+        "species",
+        "station",
+        "treatment",
+        "sample",
+        "date",
+        "d15N",
+        "N_pcent",
+        "C_pcent"
+      ],
+      "labels": {
+        "site": {
+          "n_unique": 1,
+          "labels": [
+            "Cape_Flattery"
+          ]
+        },
+        "species": {
+          "n_unique": 2,
+          "labels": [
+            "Corallina_vancouveriensis",
+            "Prionitis_sternbergii"
+          ]
+        },
+        "station": {
+          "n_unique": 9,
+          "labels": [
+            "10",
+            "15",
+            "18",
+            "21",
+            "22",
+            "40",
+            "8",
+            "9",
+            "none"
+          ]
+        },
+        "treatment": {
+          "n_unique": 3,
+          "labels": [
+            "control",
+            "pre",
+            "removal"
+          ]
+        },
+        "sample": {
+          "n_unique": 54,
+          "labels": [
+            "2B625",
+            "2B627",
+            "2B630",
+            "2B631",
+            "2B633",
+            "2B634",
+            "2B635",
+            "2B641",
+            "2B642",
+            "2B647",
+            "2B653",
+            "2B656",
+            "2B659",
+            "2B661",
+            "2B663",
+            "2B672",
+            "2B679",
+            "2B680",
+            "2B692",
+            "2B694",
+            "2B695",
+            "2B697",
+            "2B698",
+            "2B701",
+            "2B702",
+            "2B706",
+            "2B707",
+            "2B709",
+            "2B712",
+            "2B713",
+            "2B715",
+            "2B716",
+            "2B717",
+            "2B719",
+            "2B720",
+            "2B721",
+            "2B723",
+            "2B725",
+            "2B731",
+            "2BV1",
+            "2BV11",
+            "2BV13",
+            "2BV16",
+            "2BV18",
+            "2BV19",
+            "2BV2",
+            "2BV20",
+            "2BV21",
+            "2BV3",
+            "2BV4",
+            "2BV5",
+            "2BV6",
+            "2BV7",
+            "nd"
+          ]
+        },
+        "date": {
+          "n_unique": 5,
+          "labels": [
+            "20110713",
+            "20110716",
+            "20110717",
+            "20110719",
+            "20110722"
+          ]
+        }
+      },
+      "missing": {
+        "site": 0,
+        "lat": 0,
+        "lon": 0,
+        "species": 0,
+        "station": 6,
+        "treatment": 0,
+        "sample": 1,
+        "date": 0,
+        "d15N": 0,
+        "N_pcent": 0,
+        "C_pcent": 0
+      }
+    },
+    "galapagos": {
+      "status": "PROVIDER_BYTES_HASHED",
+      "url": "https://datadocs.bco-dmo.org/dataset/894169/file/wnLxGQ5TgXVzw8/894169_v2_algal_ash-free_dry_weights.csv",
+      "bytes": 31022,
+      "md5": "fb6266c8d93f371f48f97ba4adff7768",
+      "sha256": "bdd45a228ef9feff5e9aa3ade382781d99be858acbcb0e3b051a6afd836708f5",
+      "rows": 512,
+      "header": [
+        "Trial",
+        "Cage",
+        "Treatment",
+        "N",
+        "Algae_Type",
+        "Foil_cup_weight",
+        "Sample_and_foil_cup_weight",
+        "Dry_weight",
+        "Ceramic_cup_weight",
+        "Sample_and_ceramic_cup_weight",
+        "Postburn_weight",
+        "AFDW"
+      ],
+      "labels": {
+        "Trial": {
+          "n_unique": 8,
+          "labels": [
+            "april_2022",
+            "february_2023",
+            "january_2022",
+            "march_2023",
+            "may_2022",
+            "november_2021",
+            "october_2021",
+            "september_2022"
+          ]
+        },
+        "Cage": {
+          "n_unique": 64,
+          "labels": [
+            "1",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "2",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "3",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39",
+            "4",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45",
+            "46",
+            "47",
+            "48",
+            "49",
+            "5",
+            "50",
+            "51",
+            "52",
+            "53",
+            "54",
+            "55",
+            "56",
+            "57",
+            "58",
+            "59",
+            "6",
+            "60",
+            "61",
+            "62",
+            "63",
+            "64",
+            "7",
+            "8",
+            "9"
+          ]
+        },
+        "Treatment": {
+          "n_unique": 4,
+          "labels": [
+            "All Present",
+            "None Present",
+            "Procedural",
+            "Urchins Only"
+          ]
+        }
+      },
+      "missing": {
+        "Trial": 0,
+        "Cage": 0,
+        "Treatment": 0,
+        "N": 0,
+        "Algae_Type": 280,
+        "Foil_cup_weight": 6,
+        "Sample_and_foil_cup_weight": 9,
+        "Dry_weight": 6,
+        "Ceramic_cup_weight": 135,
+        "Sample_and_ceramic_cup_weight": 134,
+        "Postburn_weight": 134,
+        "AFDW": 134
+      }
+    }
+  },
+  "run": 47860820743,
+  "job": 146774137734
+}
