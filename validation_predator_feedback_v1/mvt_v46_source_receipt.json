@@ -1,0 +1,126 @@
+{
+  "status": "SOURCE_ONLY",
+  "no_fit": true,
+  "watanabe2014": {
+    "status": "SOURCE_STOP",
+    "error": "BadZipFile: File is not a zip file"
+  },
+  "chimienti2017": {
+    "status": "METADATA_VERIFIED",
+    "title": "Data from: Taking movement data to new depths: Inferring prey availability and patch profitability from seabird foraging behavior",
+    "version": 1,
+    "files": [
+      {
+        "name": "boutModel_dfCOGU.txt",
+        "size": 1357,
+        "digest": "b42bec5f848dc616847eba5668e53355",
+        "download": "/api/v2/files/31270/download"
+      },
+      {
+        "name": "boutModel_dfRAZO.txt",
+        "size": 2984,
+        "digest": "e9efa0061d8dea9a6caa6a773e851f05",
+        "download": "/api/v2/files/31268/download"
+      },
+      {
+        "name": "catchingEventsTotCOGU.txt",
+        "size": 37185,
+        "digest": "16b7bfbac48135d7f3fe7180b1c71646",
+        "download": "/api/v2/files/31269/download"
+      },
+      {
+        "name": "catchingEventsTotRAZO.txt",
+        "size": 245186,
+        "digest": "1be82a7e239a13ad02e2a50eed9502ec",
+        "download": "/api/v2/files/31267/download"
+      }
+    ],
+    "downloads": [
+      {
+        "name": "boutModel_dfCOGU.txt",
+        "status": "SOURCE_STOP",
+        "error": "HTTPError: HTTP Error 401: Unauthorized"
+      }
+    ]
+  },
+  "zebrafish": {
+    "status": "HASH_VERIFIED",
+    "url": "https://zenodo.org/records/1470446/files/data.zip?download=1",
+    "bytes": 66405345,
+    "md5": "542382a5d3a9043734a3c9d617eacba5",
+    "sha256": "03a754d8e6d9084bd8944540189c65a20d63644063e127bf586feb5c4eacdfe0",
+    "members": 56,
+    "uncompressed_bytes": 289738620,
+    "extensions": {
+      "": 4,
+      ".txt": 52
+    },
+    "directories": {
+      "data": 1,
+      "data/5AB": 11,
+      "data/10AB": 9,
+      "data/2AB": 11,
+      "data/7AB": 12,
+      "data/3AB": 12
+    },
+    "examples": [
+      {
+        "name": "data/5AB/identNogaps-2015-10-24T135452-orientation180formated.txt",
+        "bytes": 5442139,
+        "sample_schema": {
+          "first_row_width": 1,
+          "sample_widths": {
+            "1": 20
+          },
+          "delimiter": "'\\t'"
+        }
+      },
+      {
+        "name": "data/10AB/identNogaps-2015-10-27T165259formated.txt",
+        "bytes": 10389378,
+        "sample_schema": {
+          "first_row_width": 1,
+          "sample_widths": {
+            "1": 20
+          },
+          "delimiter": "'\\t'"
+        }
+      },
+      {
+        "name": "data/2AB/identNogaps-2015-12-14T131958-orientation0formated.txt",
+        "bytes": 2414621,
+        "sample_schema": {
+          "first_row_width": 1,
+          "sample_widths": {
+            "1": 20
+          },
+          "delimiter": "'\\t'"
+        }
+      },
+      {
+        "name": "data/7AB/identNogaps-2016-04-26T094144-orientation90formated.txt",
+        "bytes": 7348968,
+        "sample_schema": {
+          "first_row_width": 1,
+          "sample_widths": {
+            "1": 20
+          },
+          "delimiter": "'\\t'"
+        }
+      },
+      {
+        "name": "data/3AB/identNogaps-2016-04-22T103527-orientation90formated.txt",
+        "bytes": 3391278,
+        "sample_schema": {
+          "first_row_width": 1,
+          "sample_widths": {
+            "1": 20
+          },
+          "delimiter": "'\\t'"
+        }
+      }
+    ]
+  },
+  "run": 47755317827,
+  "job": 146417220752
+}
