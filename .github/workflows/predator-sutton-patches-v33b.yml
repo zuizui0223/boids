@@ -1,0 +1,24 @@
+name: Sutton selected prey patches held-out individual v33b
+on:
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-sutton-patches-v33b.yml']
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --only-binary=:all: numpy==2.2.6
+      - run: python validation_predator_feedback_v1/sutton_v33.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sutton-v33b-results
+          path: sutton_v33_results/
+          if-no-files-found: warn
