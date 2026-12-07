@@ -1,0 +1,125 @@
+name: OFT V47 prior capture and next-dive behavior
+'on':
+  push:
+    branches: [research/oft-source-admission-20261207]
+    paths: ['.github/workflows/oft-v47-orca.yml']
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify original source and evaluate frozen models
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import csv, math, json, hashlib, urllib.request, io, pathlib, collections
+          from statistics import mean
+          def emit(out):
+              pathlib.Path("oft_v47_receipt.json").write_text(json.dumps(out,indent=2,allow_nan=False))
+              print("OFT_V47_RESULT "+json.dumps(out,separators=(",",":"),allow_nan=False),flush=True)
+          def solve(a,b):
+              a=[list(r)+[v] for r,v in zip(a,b)]
+              n=len(a)
+              for j in range(n):
+                  k=max(range(j,n),key=lambda i:abs(a[i][j]))
+                  if abs(a[k][j])<1e-14: raise ArithmeticError("singular Hessian")
+                  a[j],a[k]=a[k],a[j]
+                  v=a[j][j]; a[j]=[x/v for x in a[j]]
+                  for i in range(n):
+                      if i!=j:
+                          v=a[i][j]; a[i]=[x-v*y for x,y in zip(a[i],a[j])]
+              return [r[-1] for r in a]
+          def sig(x):
+              return 1/(1+math.exp(-x)) if x>=0 else math.exp(x)/(1+math.exp(x))
+          def loss(z,y):
+              return max(z,0)+math.log1p(math.exp(-abs(z)))-y*z
+          def dot(x,y): return sum(a*b for a,b in zip(x,y))
+          def fit(tr,te,idx,ep,lam):
+              cnt=collections.Counter(r[0] for r in tr)
+              w=[1/(len(cnt)*cnt[r[0]]) for r in tr]
+              n=len(idx)
+              mu=[sum(v*r[1][j] for v,r in zip(w,tr)) for j in idx]
+              sd=[math.sqrt(sum(v*(r[1][j]-m)**2 for v,r in zip(w,tr))) or 1 for j,m in zip(idx,mu)]
+              def design(r): return [1]+[(r[1][j]-m)/s for j,m,s in zip(idx,mu,sd)]
+              x=[design(r) for r in tr]; y=[r[2][ep] for r in tr]
+              p=sum(v*a for v,a in zip(w,y))
+              if not 0<p<1: raise ArithmeticError("training outcome degenerate")
+              b=[math.log(p/(1-p))]+[0]*n
+              def obj(c): return sum(v*loss(dot(z,c),a) for v,z,a in zip(w,x,y))+lam*sum(q*q for q in c[1:])/2
+              for it in range(100):
+                  g=[0.0]+[lam*q for q in b[1:]]
+                  h=[[0.0]*(n+1) for _ in range(n+1)]
+                  for i in range(1,n+1): h[i][i]=lam
+                  for v,z,a in zip(w,x,y):
+                      q=sig(dot(z,b)); e=v*(q-a); f=v*q*(1-q)
+                      for i in range(n+1):
+                          g[i]+=e*z[i]
+                          for j in range(i,n+1): h[i][j]+=f*z[i]*z[j]
+                  for i in range(n+1):
+                      for j in range(i): h[i][j]=h[j][i]
+                  if max(map(abs,g))<1e-8: break
+                  d=solve(h,g); old=obj(b); alpha=1
+                  while alpha>1e-10:
+                      bb=[q-alpha*v for q,v in zip(b,d)]
+                      if obj(bb)<=old+1e-13: b=bb; break
+                      alpha*=.5
+                  else: raise ArithmeticError("line search")
+              else: raise ArithmeticError("nonconvergence")
+              return mean(loss(dot(design(r),b),r[2][ep]) for r in te),b[-1],it,max(map(abs,g))
+          def main():
+              url="https://zenodo.org/records/13308835/files/foraging_data.csv?download=1"
+              with urllib.request.urlopen(url,timeout=35) as f: raw=f.read(2000001)
+              md5=hashlib.md5(raw).hexdigest()
+              assert md5=="86bc2e7bda51193b6810deaa6ffdf878", "MD5 mismatch "+md5
+              sha=hashlib.sha256(raw).hexdigest()
+              rr=list(csv.DictReader(io.StringIO(raw.decode("utf-8-sig"))))
+              assert len(rr)==1727, f"rows {len(rr)}"
+              data={}; ids=set()
+              for r in rr:
+                  g=r["deployment"]; ids.add(g); k=int(r["divenum"])
+                  assert g and k>=1 and (g,k) not in data
+                  v=[float(r[j]) for j in ("maxdep","durwho","NLmax","sc","bzsounds","kindet")]
+                  assert all(map(math.isfinite,v)) and v[0]>0 and v[1]>0 and all(a in (0,1) for a in v[3:])
+                  data[g,k]=v
+              assert len(ids)==25
+              pairs=[]
+              for (g,k),v in sorted(data.items()):
+                  if (g,k+1) not in data: continue
+                  vv=data[g,k+1]
+                  pairs.append((g,[math.log1p(v[0]),math.log1p(v[1]),*v[2:]],[vv[4],vv[3],vv[5]]))
+              counts=collections.Counter(r[0] for r in pairs)
+              admitted=sorted(g for g,c in counts.items() if c>=5)
+              pairs=[r for r in pairs if r[0] in admitted]
+              out=dict(status="SOURCE_VERIFIED",source_rows=len(rr),source_deployments=len(ids),source_sha256=sha,source_md5=md5,adjacent_counts=dict(sorted(counts.items())),admitted_deployments=len(admitted),pairs=len(pairs),results={})
+              for ep,name in enumerate(("pursuit","search","capture_proxy")):
+                  pos=sum(r[2][ep] for r in pairs)
+                  pos_groups=len({r[0] for r in pairs if r[2][ep]})
+                  prevpos=sum(r[1][-1] for r in pairs)
+                  base=dict(positive=int(pos),negative=int(len(pairs)-pos),positive_deployments=pos_groups,previous_capture_positive=int(prevpos),previous_capture_deployments=len({r[0] for r in pairs if r[1][-1]}))
+                  if len(admitted)<10 or min(pos,len(pairs)-pos)<10 or pos_groups<5:
+                      out["results"][name]=dict(status="SUPPORT_STOP",**base); continue
+                  res=[]
+                  for lam in (.001,.01,.1):
+                      scores=[]
+                      for g in admitted:
+                          tr=[r for r in pairs if r[0]!=g]; te=[r for r in pairs if r[0]==g]
+                          a,_,ia,ga=fit(tr,te,list(range(5)),ep,lam)
+                          b,coef,ib,gb=fit(tr,te,list(range(6)),ep,lam)
+                          scores.append(dict(deployment=g,n=len(te),baseline=a,augmented=b,gain=a-b,prior_capture_stdcoef=coef,iterations=max(ia,ib),maxgradient=max(ga,gb)))
+                      res.append(dict(penalty=lam,baseline=mean(q["baseline"] for q in scores),augmented=mean(q["augmented"] for q in scores),gain=mean(q["gain"] for q in scores),positive=sum(q["gain"]>0 for q in scores),negative=sum(q["gain"]<0 for q in scores),coef_positive=sum(q["prior_capture_stdcoef"]>0 for q in scores),folds=scores))
+                  gate=all(q["gain"]>0 for q in res) and res[1]["positive"]*3>=2*len(admitted)
+                  out["results"][name]=dict(status="COMPLETE",gate=gate,**base,penalties=res)
+              out["status"]="COMPLETE_DESCRIPTIVE"
+              emit(out)
+          try: main()
+          except Exception as e: emit({"status":"SOURCE_OR_NUMERICAL_STOP","error":type(e).__name__+": "+str(e)})
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: oft-v47-orca-receipt
+          path: oft_v47_receipt.json
+          if-no-files-found: warn
