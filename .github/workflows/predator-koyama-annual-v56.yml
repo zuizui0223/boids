@@ -1,0 +1,20 @@
+name: Japan Sea year-blocked fishery index transfer v56
+'on':
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-koyama-annual-v56.yml']
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 validation_predator_feedback_v1/koyama_annual_v56.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: predator-v56-result
+          path: predator_v56_results/
+          if-no-files-found: warn
