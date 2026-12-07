@@ -1,0 +1,78 @@
+{
+  "status": "SOURCE_ONLY",
+  "no_fit": true,
+  "pollack": {
+    "status": "SOURCE_STOP",
+    "error": "TimeoutError: The read operation timed out"
+  },
+  "niki": {
+    "status": "METADATA_VERIFIED",
+    "title": "crow_group_foraging_and_interaction_data",
+    "doi": "10.6084/m9.figshare.27124326.v4",
+    "files": [
+      {
+        "name": "data.csv",
+        "size": 1199308,
+        "md5": "2b0756f0abd35e785768782df4a34677",
+        "url": "https://ndownloader.figshare.com/files/52200668"
+      },
+      {
+        "name": "win-lose_matrix_data.xlsx",
+        "size": 9337,
+        "md5": "66c50b584a96b17191ba49f40a04d23f",
+        "url": "https://ndownloader.figshare.com/files/55772687"
+      }
+    ],
+    "downloads": [
+      {
+        "name": "data.csv",
+        "status": "HASH_VERIFIED",
+        "bytes": 1199308,
+        "md5": "2b0756f0abd35e785768782df4a34677",
+        "sha256": "2c1ef8c65f2e426c2d64bc3ec966e9ea92814fb59a3e931915456a66ba836de3",
+        "schema": {
+          "header": [
+            "Observation.id",
+            "Subject",
+            "Behavior",
+            "Behavior.type",
+            "Time"
+          ],
+          "rows": 25452,
+          "widths": {
+            "5": 25453
+          },
+          "nonempty": [
+            25452,
+            25452,
+            25452,
+            25452,
+            25452
+          ]
+        }
+      },
+      {
+        "name": "win-lose_matrix_data.xlsx",
+        "status": "HASH_VERIFIED",
+        "bytes": 9337,
+        "md5": "66c50b584a96b17191ba49f40a04d23f",
+        "sha256": "2b2043bd625cc6fe4fe188e3eb227cae21602a3b0a2d6170820518fc4c2cedd4",
+        "schema": {
+          "sheets": {
+            "Sheet1": {
+              "header": {
+                "D": "lose"
+              },
+              "rows": 11,
+              "nonempty": {
+                "D": 11
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "run": 47783962107,
+  "job": 146509439389
+}
