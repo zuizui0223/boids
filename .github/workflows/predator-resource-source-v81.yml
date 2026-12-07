@@ -1,0 +1,20 @@
+name: Independent algal assimilation and grazer resource source v81
+'on':
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-resource-source-v81.yml']
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 validation_predator_feedback_v1/resource_source_v81.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: predator-v81-source
+          path: predator_v81_results/
+          if-no-files-found: warn
