@@ -1,0 +1,1557 @@
+{
+  "status": "COMPLETE",
+  "playback": {
+    "status": "COMPLETE_DESCRIPTIVE",
+    "labels": {
+      "Context": {
+        "commuting": 130,
+        "searching": 76,
+        "after": 72
+      },
+      "Type": {
+        "call": 139,
+        "control": 139
+      },
+      "CallType": {
+        "tv": 58,
+        "control": 139,
+        "flat": 48,
+        "mod": 33
+      },
+      "ResponseYesNo": [
+        "0",
+        "1"
+      ],
+      "HeadsUpYesNo": [
+        "0",
+        "1"
+      ],
+      "ApproachYesNo": [
+        "0",
+        "1"
+      ],
+      "VocalYesNo": [
+        "0",
+        "1"
+      ]
+    },
+    "pairs": 139,
+    "date_count": 12,
+    "date_context_counts": {
+      "06/06/2022": {
+        "commuting": 2,
+        "searching": 5,
+        "after_feeding": 2
+      },
+      "07/06/2022": {
+        "commuting": 7,
+        "after_feeding": 3,
+        "searching": 2
+      },
+      "08/06/2022": {
+        "commuting": 3,
+        "searching": 4
+      },
+      "09/06/2022": {
+        "commuting": 3,
+        "searching": 6,
+        "after_feeding": 5
+      },
+      "10/06/2022": {
+        "searching": 2,
+        "after_feeding": 2
+      },
+      "15/06/2022": {
+        "commuting": 2,
+        "searching": 3,
+        "after_feeding": 4
+      },
+      "16/06/2022": {
+        "commuting": 9,
+        "after_feeding": 4,
+        "searching": 1
+      },
+      "22/06/2022": {
+        "after_feeding": 8,
+        "commuting": 9,
+        "searching": 3
+      },
+      "25/06/2022": {
+        "commuting": 11,
+        "searching": 2,
+        "after_feeding": 3
+      },
+      "26/06/2022": {
+        "commuting": 3,
+        "searching": 1
+      },
+      "27/06/2022": {
+        "commuting": 6,
+        "after_feeding": 5,
+        "searching": 5
+      },
+      "28/06/2022": {
+        "commuting": 10,
+        "searching": 4
+      }
+    },
+    "by_context": {
+      "searching": {
+        "ResponseYesNo": {
+          "n": 38,
+          "call_yes": 36,
+          "control_yes": 5,
+          "difference": 0.8157894736842105,
+          "call_only": 31,
+          "control_only": 0,
+          "both": 5,
+          "neither": 2
+        },
+        "HeadsUpYesNo": {
+          "n": 38,
+          "call_yes": 20,
+          "control_yes": 3,
+          "difference": 0.4473684210526316,
+          "call_only": 17,
+          "control_only": 0,
+          "both": 3,
+          "neither": 18
+        },
+        "ApproachYesNo": {
+          "n": 38,
+          "call_yes": 10,
+          "control_yes": 0,
+          "difference": 0.2631578947368421,
+          "call_only": 10,
+          "control_only": 0,
+          "both": 0,
+          "neither": 28
+        },
+        "VocalYesNo": {
+          "n": 38,
+          "call_yes": 32,
+          "control_yes": 2,
+          "difference": 0.7894736842105263,
+          "call_only": 30,
+          "control_only": 0,
+          "both": 2,
+          "neither": 6
+        }
+      },
+      "commuting": {
+        "ResponseYesNo": {
+          "n": 65,
+          "call_yes": 35,
+          "control_yes": 6,
+          "difference": 0.4461538461538462,
+          "call_only": 30,
+          "control_only": 1,
+          "both": 5,
+          "neither": 29
+        },
+        "HeadsUpYesNo": {
+          "n": 65,
+          "call_yes": 24,
+          "control_yes": 5,
+          "difference": 0.2923076923076923,
+          "call_only": 21,
+          "control_only": 2,
+          "both": 3,
+          "neither": 39
+        },
+        "ApproachYesNo": {
+          "n": 65,
+          "call_yes": 8,
+          "control_yes": 0,
+          "difference": 0.12307692307692308,
+          "call_only": 8,
+          "control_only": 0,
+          "both": 0,
+          "neither": 57
+        },
+        "VocalYesNo": {
+          "n": 65,
+          "call_yes": 27,
+          "control_yes": 1,
+          "difference": 0.4,
+          "call_only": 27,
+          "control_only": 1,
+          "both": 0,
+          "neither": 37
+        }
+      },
+      "after_feeding": {
+        "ResponseYesNo": {
+          "n": 36,
+          "call_yes": 19,
+          "control_yes": 7,
+          "difference": 0.3333333333333333,
+          "call_only": 13,
+          "control_only": 1,
+          "both": 6,
+          "neither": 16
+        },
+        "HeadsUpYesNo": {
+          "n": 36,
+          "call_yes": 11,
+          "control_yes": 5,
+          "difference": 0.16666666666666666,
+          "call_only": 7,
+          "control_only": 1,
+          "both": 4,
+          "neither": 24
+        },
+        "ApproachYesNo": {
+          "n": 36,
+          "call_yes": 5,
+          "control_yes": 0,
+          "difference": 0.1388888888888889,
+          "call_only": 5,
+          "control_only": 0,
+          "both": 0,
+          "neither": 31
+        },
+        "VocalYesNo": {
+          "n": 36,
+          "call_yes": 17,
+          "control_yes": 2,
+          "difference": 0.4166666666666667,
+          "call_only": 16,
+          "control_only": 1,
+          "both": 1,
+          "neither": 18
+        }
+      }
+    },
+    "overall": {
+      "ResponseYesNo": {
+        "n": 139,
+        "call_yes": 90,
+        "control_yes": 18,
+        "difference": 0.5179856115107914,
+        "call_only": 74,
+        "control_only": 2,
+        "both": 16,
+        "neither": 47
+      },
+      "HeadsUpYesNo": {
+        "n": 139,
+        "call_yes": 55,
+        "control_yes": 13,
+        "difference": 0.302158273381295,
+        "call_only": 45,
+        "control_only": 3,
+        "both": 10,
+        "neither": 81
+      },
+      "ApproachYesNo": {
+        "n": 139,
+        "call_yes": 23,
+        "control_yes": 0,
+        "difference": 0.16546762589928057,
+        "call_only": 23,
+        "control_only": 0,
+        "both": 0,
+        "neither": 116
+      },
+      "VocalYesNo": {
+        "n": 139,
+        "call_yes": 76,
+        "control_yes": 5,
+        "difference": 0.5107913669064749,
+        "call_only": 73,
+        "control_only": 2,
+        "both": 3,
+        "neither": 61
+      }
+    },
+    "primary_date_contrasts": {
+      "ResponseYesNo": {
+        "n_dates": 10,
+        "mean": 0.3739374840845429,
+        "positive": 9,
+        "negative": 1,
+        "ties": 0,
+        "omission_range": [
+          0.3361210140621905,
+          0.426597204538381
+        ],
+        "gate": true,
+        "by_date": {
+          "06/06/2022": {
+            "search": {
+              "n": 5,
+              "call_yes": 5,
+              "control_yes": 0,
+              "difference": 1,
+              "call_only": 5,
+              "control_only": 0,
+              "both": 0,
+              "neither": 0
+            },
+            "nonsearch": {
+              "n": 4,
+              "call_yes": 3,
+              "control_yes": 1,
+              "difference": 0.5,
+              "call_only": 2,
+              "control_only": 0,
+              "both": 1,
+              "neither": 1
+            },
+            "difference": 0.5
+          },
+          "07/06/2022": {
+            "search": {
+              "n": 2,
+              "call_yes": 2,
+              "control_yes": 1,
+              "difference": 0.5,
+              "call_only": 1,
+              "control_only": 0,
+              "both": 1,
+              "neither": 0
+            },
+            "nonsearch": {
+              "n": 10,
+              "call_yes": 8,
+              "control_yes": 2,
+              "difference": 0.6,
+              "call_only": 6,
+              "control_only": 0,
+              "both": 2,
+              "neither": 2
+            },
+            "difference": -0.09999999999999998
+          },
+          "08/06/2022": {
+            "search": {
+              "n": 4,
+              "call_yes": 4,
+              "control_yes": 1,
+              "difference": 0.75,
+              "call_only": 3,
+              "control_only": 0,
+              "both": 1,
+              "neither": 0
+            },
+            "nonsearch": {
+              "n": 3,
+              "call_yes": 2,
+              "control_yes": 0,
+              "difference": 0.6666666666666666,
+              "call_only": 2,
+              "control_only": 0,
+              "both": 0,
+              "neither": 1
+            },
+            "difference": 0.08333333333333337
+          },
+          "09/06/2022": {
+            "search": {
+              "n": 6,
+              "call_yes": 6,
+              "control_yes": 2,
+              "difference": 0.6666666666666666,
+              "call_only": 4,
+              "control_only": 0,
+              "both": 2,
+              "neither": 0
+            },
+            "nonsearch": {
+              "n": 8,
+              "call_yes": 6,
+              "control_yes": 3,
+              "difference": 0.375,
+              "call_only": 3,
+              "control_only": 0,
+              "both": 3,
+              "neither": 2
+            },
+            "difference": 0.29166666666666663
+          },
+          "10/06/2022": {
+            "search": {
+              "n": 2,
+              "call_yes": 2,
+              "control_yes": 1,
+              "difference": 0.5,
+              "call_only": 1,
+              "control_only": 0,
+              "both": 1,
+              "neither": 0
+            },
+            "nonsearch": {
+              "n": 2,
+              "call_yes": 0,
+              "control_yes": 0,
+              "difference": 0,
+              "call_only": 0,
+              "control_only": 0,
+              "both": 0,
+              "neither": 2
+            },
+            "difference": 0.5
+          },
+          "15/06/2022": {
+            "search": {
+              "n": 3,
+              "call_yes": 3,
+              "control_yes": 0,
+              "difference": 1,
+              "call_only": 3,
+              "control_only": 0,
+              "both": 0,
+              "neither": 0
+            },
+            "nonsearch": {
+              "n": 6,
+              "call_yes": 3,
+              "control_yes": 0,
+              "difference": 0.5,
+              "call_only": 3,
+              "control_only": 0,
+              "both": 0,
+              "neither": 3
+            },
+            "difference": 0.5
+          },
+          "22/06/2022": {
+            "search": {
+              "n": 3,
+              "call_yes": 2,
+              "control_yes": 0,
+              "difference": 0.6666666666666666,
+              "call_only": 2,
+              "control_only": 0,
+              "both": 0,
+              "neither": 1
+            },
+            "nonsearch": {
+              "n": 17,
+              "call_yes": 7,
+              "control_yes": 1,
+              "difference": 0.35294117647058826,
+              "call_only": 6,
+              "control_only": 0,
+              "both": 1,
+              "neither": 10
+            },
+            "difference": 0.31372549019607837
+          },
+          "25/06/2022": {
+            "search": {
+              "n": 2,
+              "call_yes": 2,
+              "control_yes": 0,
+              "difference": 1,
+              "call_only": 2,
+              "control_only": 0,
+              "both": 0,
+              "neither": 0
+            },
+            "nonsearch": {
+              "n": 14,
+              "call_yes": 5,
+              "control_yes": 1,
+              "difference": 0.2857142857142857,
+              "call_only": 4,
+              "control_only": 0,
+              "both": 1,
+              "neither": 9
+            },
+            "difference": 0.7142857142857143
+          },
+          "27/06/2022": {
+            "search": {
+              "n": 5,
+              "call_yes": 4,
+              "control_yes": 0,
+              "difference": 0.8,
+              "call_only": 4,
+              "control_only": 0,
+              "both": 0,
+              "neither": 1
+            },
+            "nonsearch": {
+              "n": 11,
+              "call_yes": 6,
+              "control_yes": 2,
+              "difference": 0.36363636363636365,
+              "call_only": 5,
+              "control_only": 1,
+              "both": 1,
+              "neither": 4
+            },
+            "difference": 0.4363636363636364
+          },
+          "28/06/2022": {
+            "search": {
+              "n": 4,
+              "call_yes": 4,
+              "control_yes": 0,
+              "difference": 1,
+              "call_only": 4,
+              "control_only": 0,
+              "both": 0,
+              "neither": 0
+            },
+            "nonsearch": {
+              "n": 10,
+              "call_yes": 5,
+              "control_yes": 0,
+              "difference": 0.5,
+              "call_only": 5,
+              "control_only": 0,
+              "both": 0,
+              "neither": 5
+            },
+            "difference": 0.5
+          }
+        }
+      },
+      "HeadsUpYesNo": {
+        "n_dates": 10,
+        "mean": 0.189836389101095,
+        "positive": 7,
+        "negative": 3,
+        "ties": 0,
+        "omission_range": [
+          0.11833672863084628,
+          0.2442626545567722
+        ],
+        "gate": true,
+        "by_date": {
+          "06/06/2022": {
+            "search": {
+              "n": 5,
+              "call_yes": 1,
+              "control_yes": 0,
+              "difference": 0.2,
+              "call_only": 1,
+              "control_only": 0,
+              "both": 0,
+              "neither": 4
+            },
+            "nonsearch": {
+              "n": 4,
+              "call_yes": 3,
+              "control_yes": 1,
+              "difference": 0.5,
+              "call_only": 2,
+              "control_only": 0,
+              "both": 1,
+              "neither": 1
+            },
+            "difference": -0.3
+          },
+          "07/06/2022": {
+            "search": {
+              "n": 2,
+              "call_yes": 2,
+              "control_yes": 1,
+              "difference": 0.5,
+              "call_only": 1,
+              "control_only": 0,
+              "both": 1,
+              "neither": 0
+            },
+            "nonsearch": {
+              "n": 10,
+              "call_yes": 6,
+              "control_yes": 2,
+              "difference": 0.4,
+              "call_only": 4,
+              "control_only": 0,
+              "both": 2,
+              "neither": 4
+            },
+            "difference": 0.09999999999999998
+          },
+          "08/06/2022": {
+            "search": {
+              "n": 4,
+              "call_yes": 2,
+              "control_yes": 0,
+              "difference": 0.5,
+              "call_only": 2,
+              "control_only": 0,
+              "both": 0,
+              "neither": 2
+            },
+            "nonsearch": {
+              "n": 3,
+              "call_yes": 2,
+              "control_yes": 0,
+              "difference": 0.6666666666666666,
+              "call_only": 2,
+              "control_only": 0,
+              "both": 0,
+              "neither": 1
+            },
+            "difference": -0.16666666666666663
+          },
+          "09/06/2022": {
+            "search": {
+              "n": 6,
+              "call_yes": 3,
+              "control_yes": 1,
+              "difference": 0.3333333333333333,
+              "call_only": 2,
+              "control_only": 0,
+              "both": 1,
+              "neither": 3
+            },
+            "nonsearch": {
+              "n": 8,
+              "call_yes": 5,
+              "control_yes": 2,
+              "difference": 0.375,
+              "call_only": 4,
+              "control_only": 1,
+              "both": 1,
+              "neither": 2
+            },
+            "difference": -0.041666666666666685
+          },
+          "10/06/2022": {
+            "search": {
+              "n": 2,
+              "call_yes": 2,
+              "control_yes": 1,
+              "difference": 0.5,
+              "call_only": 1,
+              "control_only": 0,
+              "both": 1,
+              "neither": 0
+            },
+            "nonsearch": {
+              "n": 2,
+              "call_yes": 0,
+              "control_yes": 0,
+              "difference": 0,
+              "call_only": 0,
+              "control_only": 0,
+              "both": 0,
+              "neither": 2
+            },
+            "difference": 0.5
+          },
+          "15/06/2022": {
+            "search": {
+              "n": 3,
+              "call_yes": 3,
+              "control_yes": 0,
+              "difference": 1,
+              "call_only": 3,
+              "control_only": 0,
+              "both": 0,
+              "neither": 0
+            },
+            "nonsearch": {
+              "n": 6,
+              "call_yes": 1,
+              "control_yes": 0,
+              "difference": 0.16666666666666666,
+              "call_only": 1,
+              "control_only": 0,
+              "both": 0,
+              "neither": 5
+            },
+            "difference": 0.8333333333333334
+          },
+          "22/06/2022": {
+            "search": {
+              "n": 3,
+              "call_yes": 1,
+              "control_yes": 0,
+              "difference": 0.3333333333333333,
+              "call_only": 1,
+              "control_only": 0,
+              "both": 0,
+              "neither": 2
+            },
+            "nonsearch": {
+              "n": 17,
+              "call_yes": 5,
+              "control_yes": 1,
+              "difference": 0.23529411764705882,
+              "call_only": 4,
+              "control_only": 0,
+              "both": 1,
+              "neither": 12
+            },
+            "difference": 0.0980392156862745
+          },
+          "25/06/2022": {
+            "search": {
+              "n": 2,
+              "call_yes": 1,
+              "control_yes": 0,
+              "difference": 0.5,
+              "call_only": 1,
+              "control_only": 0,
+              "both": 0,
+              "neither": 1
+            },
+            "nonsearch": {
+              "n": 14,
+              "call_yes": 3,
+              "control_yes": 1,
+              "difference": 0.14285714285714285,
+              "call_only": 2,
+              "control_only": 0,
+              "both": 1,
+              "neither": 11
+            },
+            "difference": 0.35714285714285715
+          },
+          "27/06/2022": {
+            "search": {
+              "n": 5,
+              "call_yes": 2,
+              "control_yes": 0,
+              "difference": 0.4,
+              "call_only": 2,
+              "control_only": 0,
+              "both": 0,
+              "neither": 3
+            },
+            "nonsearch": {
+              "n": 11,
+              "call_yes": 3,
+              "control_yes": 1,
+              "difference": 0.18181818181818182,
+              "call_only": 2,
+              "control_only": 0,
+              "both": 1,
+              "neither": 8
+            },
+            "difference": 0.2181818181818182
+          },
+          "28/06/2022": {
+            "search": {
+              "n": 4,
+              "call_yes": 2,
+              "control_yes": 0,
+              "difference": 0.5,
+              "call_only": 2,
+              "control_only": 0,
+              "both": 0,
+              "neither": 2
+            },
+            "nonsearch": {
+              "n": 10,
+              "call_yes": 2,
+              "control_yes": 0,
+              "difference": 0.2,
+              "call_only": 2,
+              "control_only": 0,
+              "both": 0,
+              "neither": 8
+            },
+            "difference": 0.3
+          }
+        }
+      },
+      "ApproachYesNo": {
+        "n_dates": 10,
+        "mean": 0.0957677616501146,
+        "positive": 5,
+        "negative": 4,
+        "ties": 1,
+        "omission_range": [
+          0.05085306850012732,
+          0.1397419573890162
+        ],
+        "gate": false,
+        "by_date": {
+          "06/06/2022": {
+            "search": {
+              "n": 5,
+              "call_yes": 1,
+              "control_yes": 0,
+              "difference": 0.2,
+              "call_only": 1,
+              "control_only": 0,
+              "both": 0,
+              "neither": 4
+            },
+            "nonsearch": {
+              "n": 4,
+              "call_yes": 2,
+              "control_yes": 0,
+              "difference": 0.5,
+              "call_only": 2,
+              "control_only": 0,
+              "both": 0,
+              "neither": 2
+            },
+            "difference": -0.3
+          },
+          "07/06/2022": {
+            "search": {
+              "n": 2,
+              "call_yes": 0,
+              "control_yes": 0,
+              "difference": 0,
+              "call_only": 0,
+              "control_only": 0,
+              "both": 0,
+              "neither": 2
+            },
+            "nonsearch": {
+              "n": 10,
+              "call_yes": 1,
+              "control_yes": 0,
+              "difference": 0.1,
+              "call_only": 1,
+              "control_only": 0,
+              "both": 0,
+              "neither": 9
+            },
+            "difference": -0.1
+          },
+          "08/06/2022": {
+            "search": {
+              "n": 4,
+              "call_yes": 0,
+              "control_yes": 0,
+              "difference": 0,
+              "call_only": 0,
+              "control_only": 0,
+              "both": 0,
+              "neither": 4
+            },
+            "nonsearch": {
+              "n": 3,
+              "call_yes": 0,
+              "control_yes": 0,
+              "difference": 0,
+              "call_only": 0,
+              "control_only": 0,
+              "both": 0,
+              "neither": 3
+            },
+            "difference": 0
+          },
+          "09/06/2022": {
+            "search": {
+              "n": 6,
+              "call_yes": 1,
+              "control_yes": 0,
+              "difference": 0.16666666666666666,
+              "call_only": 1,
+              "control_only": 0,
+              "both": 0,
+              "neither": 5
+            },
+            "nonsearch": {
+              "n": 8,
+              "call_yes": 2,
+              "control_yes": 0,
+              "difference": 0.25,
+              "call_only": 2,
+              "control_only": 0,
+              "both": 0,
+              "neither": 6
+            },
+            "difference": -0.08333333333333334
+          },
+          "10/06/2022": {
+            "search": {
+              "n": 2,
+              "call_yes": 1,
+              "control_yes": 0,
+              "difference": 0.5,
+              "call_only": 1,
+              "control_only": 0,
+              "both": 0,
+              "neither": 1
+            },
+            "nonsearch": {
+              "n": 2,
+              "call_yes": 0,
+              "control_yes": 0,
+              "difference": 0,
+              "call_only": 0,
+              "control_only": 0,
+              "both": 0,
+              "neither": 2
+            },
+            "difference": 0.5
+          },
+          "15/06/2022": {
+            "search": {
+              "n": 3,
+              "call_yes": 1,
+              "control_yes": 0,
+              "difference": 0.3333333333333333,
+              "call_only": 1,
+              "control_only": 0,
+              "both": 0,
+              "neither": 2
+            },
+            "nonsearch": {
+              "n": 6,
+              "call_yes": 0,
+              "control_yes": 0,
+              "difference": 0,
+              "call_only": 0,
+              "control_only": 0,
+              "both": 0,
+              "neither": 6
+            },
+            "difference": 0.3333333333333333
+          },
+          "22/06/2022": {
+            "search": {
+              "n": 3,
+              "call_yes": 0,
+              "control_yes": 0,
+              "difference": 0,
+              "call_only": 0,
+              "control_only": 0,
+              "both": 0,
+              "neither": 3
+            },
+            "nonsearch": {
+              "n": 17,
+              "call_yes": 2,
+              "control_yes": 0,
+              "difference": 0.11764705882352941,
+              "call_only": 2,
+              "control_only": 0,
+              "both": 0,
+              "neither": 15
+            },
+            "difference": -0.11764705882352941
+          },
+          "25/06/2022": {
+            "search": {
+              "n": 2,
+              "call_yes": 1,
+              "control_yes": 0,
+              "difference": 0.5,
+              "call_only": 1,
+              "control_only": 0,
+              "both": 0,
+              "neither": 1
+            },
+            "nonsearch": {
+              "n": 14,
+              "call_yes": 2,
+              "control_yes": 0,
+              "difference": 0.14285714285714285,
+              "call_only": 2,
+              "control_only": 0,
+              "both": 0,
+              "neither": 12
+            },
+            "difference": 0.35714285714285715
+          },
+          "27/06/2022": {
+            "search": {
+              "n": 5,
+              "call_yes": 2,
+              "control_yes": 0,
+              "difference": 0.4,
+              "call_only": 2,
+              "control_only": 0,
+              "both": 0,
+              "neither": 3
+            },
+            "nonsearch": {
+              "n": 11,
+              "call_yes": 2,
+              "control_yes": 0,
+              "difference": 0.18181818181818182,
+              "call_only": 2,
+              "control_only": 0,
+              "both": 0,
+              "neither": 9
+            },
+            "difference": 0.2181818181818182
+          },
+          "28/06/2022": {
+            "search": {
+              "n": 4,
+              "call_yes": 1,
+              "control_yes": 0,
+              "difference": 0.25,
+              "call_only": 1,
+              "control_only": 0,
+              "both": 0,
+              "neither": 3
+            },
+            "nonsearch": {
+              "n": 10,
+              "call_yes": 1,
+              "control_yes": 0,
+              "difference": 0.1,
+              "call_only": 1,
+              "control_only": 0,
+              "both": 0,
+              "neither": 9
+            },
+            "difference": 0.15
+          }
+        }
+      },
+      "VocalYesNo": {
+        "n_dates": 10,
+        "mean": 0.35070218996689584,
+        "positive": 9,
+        "negative": 1,
+        "ties": 0,
+        "omission_range": [
+          0.3103040205981383,
+          0.41189132218543983
+        ],
+        "gate": true,
+        "by_date": {
+          "06/06/2022": {
+            "search": {
+              "n": 5,
+              "call_yes": 5,
+              "control_yes": 0,
+              "difference": 1,
+              "call_only": 5,
+              "control_only": 0,
+              "both": 0,
+              "neither": 0
+            },
+            "nonsearch": {
+              "n": 4,
+              "call_yes": 2,
+              "control_yes": 0,
+              "difference": 0.5,
+              "call_only": 2,
+              "control_only": 0,
+              "both": 0,
+              "neither": 2
+            },
+            "difference": 0.5
+          },
+          "07/06/2022": {
+            "search": {
+              "n": 2,
+              "call_yes": 1,
+              "control_yes": 0,
+              "difference": 0.5,
+              "call_only": 1,
+              "control_only": 0,
+              "both": 0,
+              "neither": 1
+            },
+            "nonsearch": {
+              "n": 10,
+              "call_yes": 7,
+              "control_yes": 0,
+              "difference": 0.7,
+              "call_only": 7,
+              "control_only": 0,
+              "both": 0,
+              "neither": 3
+            },
+            "difference": -0.19999999999999996
+          },
+          "08/06/2022": {
+            "search": {
+              "n": 4,
+              "call_yes": 3,
+              "control_yes": 1,
+              "difference": 0.5,
+              "call_only": 2,
+              "control_only": 0,
+              "both": 1,
+              "neither": 1
+            },
+            "nonsearch": {
+              "n": 3,
+              "call_yes": 1,
+              "control_yes": 0,
+              "difference": 0.3333333333333333,
+              "call_only": 1,
+              "control_only": 0,
+              "both": 0,
+              "neither": 2
+            },
+            "difference": 0.16666666666666669
+          },
+          "09/06/2022": {
+            "search": {
+              "n": 6,
+              "call_yes": 6,
+              "control_yes": 1,
+              "difference": 0.8333333333333334,
+              "call_only": 5,
+              "control_only": 0,
+              "both": 1,
+              "neither": 0
+            },
+            "nonsearch": {
+              "n": 8,
+              "call_yes": 6,
+              "control_yes": 1,
+              "difference": 0.625,
+              "call_only": 5,
+              "control_only": 0,
+              "both": 1,
+              "neither": 2
+            },
+            "difference": 0.20833333333333337
+          },
+          "10/06/2022": {
+            "search": {
+              "n": 2,
+              "call_yes": 1,
+              "control_yes": 0,
+              "difference": 0.5,
+              "call_only": 1,
+              "control_only": 0,
+              "both": 0,
+              "neither": 1
+            },
+            "nonsearch": {
+              "n": 2,
+              "call_yes": 0,
+              "control_yes": 0,
+              "difference": 0,
+              "call_only": 0,
+              "control_only": 0,
+              "both": 0,
+              "neither": 2
+            },
+            "difference": 0.5
+          },
+          "15/06/2022": {
+            "search": {
+              "n": 3,
+              "call_yes": 3,
+              "control_yes": 0,
+              "difference": 1,
+              "call_only": 3,
+              "control_only": 0,
+              "both": 0,
+              "neither": 0
+            },
+            "nonsearch": {
+              "n": 6,
+              "call_yes": 3,
+              "control_yes": 0,
+              "difference": 0.5,
+              "call_only": 3,
+              "control_only": 0,
+              "both": 0,
+              "neither": 3
+            },
+            "difference": 0.5
+          },
+          "22/06/2022": {
+            "search": {
+              "n": 3,
+              "call_yes": 2,
+              "control_yes": 0,
+              "difference": 0.6666666666666666,
+              "call_only": 2,
+              "control_only": 0,
+              "both": 0,
+              "neither": 1
+            },
+            "nonsearch": {
+              "n": 17,
+              "call_yes": 4,
+              "control_yes": 0,
+              "difference": 0.23529411764705882,
+              "call_only": 4,
+              "control_only": 0,
+              "both": 0,
+              "neither": 13
+            },
+            "difference": 0.4313725490196078
+          },
+          "25/06/2022": {
+            "search": {
+              "n": 2,
+              "call_yes": 2,
+              "control_yes": 0,
+              "difference": 1,
+              "call_only": 2,
+              "control_only": 0,
+              "both": 0,
+              "neither": 0
+            },
+            "nonsearch": {
+              "n": 14,
+              "call_yes": 4,
+              "control_yes": 0,
+              "difference": 0.2857142857142857,
+              "call_only": 4,
+              "control_only": 0,
+              "both": 0,
+              "neither": 10
+            },
+            "difference": 0.7142857142857143
+          },
+          "27/06/2022": {
+            "search": {
+              "n": 5,
+              "call_yes": 4,
+              "control_yes": 0,
+              "difference": 0.8,
+              "call_only": 4,
+              "control_only": 0,
+              "both": 0,
+              "neither": 1
+            },
+            "nonsearch": {
+              "n": 11,
+              "call_yes": 5,
+              "control_yes": 1,
+              "difference": 0.36363636363636365,
+              "call_only": 5,
+              "control_only": 1,
+              "both": 0,
+              "neither": 5
+            },
+            "difference": 0.4363636363636364
+          },
+          "28/06/2022": {
+            "search": {
+              "n": 4,
+              "call_yes": 3,
+              "control_yes": 0,
+              "difference": 0.75,
+              "call_only": 3,
+              "control_only": 0,
+              "both": 0,
+              "neither": 1
+            },
+            "nonsearch": {
+              "n": 10,
+              "call_yes": 5,
+              "control_yes": 0,
+              "difference": 0.5,
+              "call_only": 5,
+              "control_only": 0,
+              "both": 0,
+              "neither": 5
+            },
+            "difference": 0.25
+          }
+        }
+      }
+    },
+    "separate_contexts": {
+      "commuting": {
+        "ResponseYesNo": {
+          "n_dates": 9,
+          "mean": 0.2808481641814975,
+          "positive": 5
+        },
+        "HeadsUpYesNo": {
+          "n_dates": 9,
+          "mean": 0.05951579284912619,
+          "positive": 5
+        },
+        "ApproachYesNo": {
+          "n_dates": 9,
+          "mean": -0.0008417508417508471,
+          "positive": 4
+        },
+        "VocalYesNo": {
+          "n_dates": 9,
+          "mean": 0.3275853775853776,
+          "positive": 6
+        }
+      },
+      "after_feeding": {
+        "ResponseYesNo": {
+          "n_dates": 8,
+          "mean": 0.553125,
+          "positive": 8
+        },
+        "HeadsUpYesNo": {
+          "n_dates": 8,
+          "mean": 0.3677083333333333,
+          "positive": 7
+        },
+        "ApproachYesNo": {
+          "n_dates": 8,
+          "mean": 0.12291666666666667,
+          "positive": 5
+        },
+        "VocalYesNo": {
+          "n_dates": 8,
+          "mean": 0.41875,
+          "positive": 7
+        }
+      }
+    },
+    "overlap": {
+      "searching": {
+        "call": {
+          "n": 38,
+          "vocal_only": 23,
+          "approach_only": 1,
+          "both": 9,
+          "neither": 5
+        },
+        "control": {
+          "n": 38,
+          "vocal_only": 2,
+          "approach_only": 0,
+          "both": 0,
+          "neither": 36
+        }
+      },
+      "commuting": {
+        "call": {
+          "n": 65,
+          "vocal_only": 21,
+          "approach_only": 2,
+          "both": 6,
+          "neither": 36
+        },
+        "control": {
+          "n": 65,
+          "vocal_only": 1,
+          "approach_only": 0,
+          "both": 0,
+          "neither": 64
+        }
+      },
+      "after_feeding": {
+        "call": {
+          "n": 36,
+          "vocal_only": 13,
+          "approach_only": 1,
+          "both": 4,
+          "neither": 18
+        },
+        "control": {
+          "n": 36,
+          "vocal_only": 2,
+          "approach_only": 0,
+          "both": 0,
+          "neither": 34
+        }
+      }
+    },
+    "pair_group_size_mismatch": 2
+  },
+  "koyama": [
+    {
+      "id": 25024958,
+      "title": "Data from \"Hidden rivals: the negative impacts of dolphinfish on seabird foraging behavior\"",
+      "doi": "10.6084/m9.figshare.25024958.v2",
+      "license": {
+        "value": null,
+        "name": null,
+        "url": null
+      },
+      "files": [
+        {
+          "id": 44121050,
+          "name": "ForagingTrip_inSOJ_Parameter.csv",
+          "size": 101954,
+          "md5": "a136f24591e714c721ce64725b7e0bd1",
+          "url": "https://ndownloader.figshare.com/files/44121050",
+          "metadata_keys": [
+            "computed_md5",
+            "download_url",
+            "id",
+            "is_link_only",
+            "mimetype",
+            "name",
+            "size",
+            "supplied_md5"
+          ],
+          "status": "HASH_VERIFIED",
+          "sha256": "99c8ab4351b803a2c85a2d58244f9e0b09aaa5843a35adb72b5bb06338c6abfc",
+          "schema": {
+            "header": [
+              "ring",
+              "year",
+              "sex",
+              "logger attachement method",
+              "trip number",
+              "maximum distance from the colony (km)",
+              "trip duration (h)"
+            ],
+            "data_rows": 2016,
+            "widths": {
+              "7": 2017
+            },
+            "nonempty": [
+              2016,
+              2016,
+              2016,
+              2016,
+              2016,
+              2016,
+              2016
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": 26442562,
+      "title": "Electronic supplementary material from Hidden rivals: the negative impacts of dolphinfish on seabird foraging behavior",
+      "doi": "10.6084/m9.figshare.26442562.v1",
+      "license": {
+        "value": 1,
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "files": [
+        {
+          "id": 48090556,
+          "name": "rsbl20240223_si_001.docx",
+          "size": 2724504,
+          "md5": "5d8e7cb80886922e7b2e3d1bd867453d",
+          "url": "https://ndownloader.figshare.com/files/48090556",
+          "metadata_keys": [
+            "computed_md5",
+            "download_url",
+            "id",
+            "is_link_only",
+            "mimetype",
+            "name",
+            "size",
+            "supplied_md5"
+          ],
+          "status": "HASH_VERIFIED",
+          "sha256": "eb706be41f57e4303620a21463561e2b7ab3acbd6b2f0ff89ddbd690d4b65beb",
+          "table_schema": [
+            {
+              "index": 0,
+              "rows": 12,
+              "header": [
+                "",
+                "mean",
+                "se_mean",
+                "sd",
+                "2.5%",
+                "97.5%",
+                "n_eff",
+                "R-hat"
+              ]
+            },
+            {
+              "index": 1,
+              "rows": 12,
+              "header": [
+                "",
+                "mean",
+                "se_mean",
+                "sd",
+                "2.5%",
+                "97.5%",
+                "n_eff",
+                "R-hat"
+              ]
+            },
+            {
+              "index": 2,
+              "rows": 13,
+              "header": [
+                "Year",
+                "common dolphinfish",
+                "Japanese anchovy "
+              ]
+            },
+            {
+              "index": 3,
+              "rows": 16,
+              "header": [
+                "",
+                "mean",
+                "se_mean",
+                "sd",
+                "2.50%",
+                "97.50%",
+                "n_eff",
+                "R-hat"
+              ]
+            },
+            {
+              "index": 4,
+              "rows": 17,
+              "header": [
+                "",
+                "mean",
+                "se_mean",
+                "sd",
+                "2.50%",
+                "97.50%",
+                "n_eff",
+                "R-hat"
+              ]
+            },
+            {
+              "index": 5,
+              "rows": 8,
+              "header": [
+                "",
+                "mean",
+                "se_mean",
+                "sd",
+                "2.50%",
+                "97.50%",
+                "n_eff",
+                "R-hat"
+              ]
+            },
+            {
+              "index": 6,
+              "rows": 8,
+              "header": [
+                "",
+                "mean",
+                "se_mean",
+                "sd",
+                "2.50%",
+                "97.50%",
+                "n_eff",
+                "R-hat"
+              ]
+            },
+            {
+              "index": 7,
+              "rows": 12,
+              "header": [
+                "",
+                "mean",
+                "se_mean",
+                "sd",
+                "2.50%",
+                "97.50%",
+                "n_eff",
+                "Rhat"
+              ]
+            },
+            {
+              "index": 8,
+              "rows": 12,
+              "header": [
+                "",
+                "mean",
+                "se_mean",
+                "sd",
+                "2.50%",
+                "97.50%",
+                "n_eff",
+                "Rhat"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "run": 47759357828,
+  "job": 146429952948
+}
