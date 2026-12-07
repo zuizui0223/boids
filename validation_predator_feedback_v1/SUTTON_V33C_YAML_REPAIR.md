@@ -1,0 +1,2 @@
+# V33c execution syntax repair
+Run 47729054355 failed without any allocated job. The newly added v33b YAML plain scalar contained a colon followed by a space in the pip command. Replace with a literal block scalar, preserving Python 3.12 and binary-only NumPy 2.2.6. This diagnosis is based on the malformed YAML line and zero jobs; the server's detailed validation annotation was not accessible. No model outcome has been scored. Original sutton_v33.py and freeze unchanged.
