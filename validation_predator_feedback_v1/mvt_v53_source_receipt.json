@@ -1,0 +1,1020 @@
+{
+  "status": "SOURCE_ONLY",
+  "no_fit": true,
+  "kane_metadata": {
+    "status": "VERIFIED_METADATA",
+    "doi": "10.7554/elife.48429.005",
+    "title": [
+      "Figure 1—source data 1. Trial-by-trial foraging behavior."
+    ],
+    "url": "https://doi.org/10.7554/elife.48429.005",
+    "resource": {
+      "primary": {
+        "URL": "https://elifesciences.org/articles/48429/figures#fig1sdata1"
+      }
+    },
+    "sha256": "0a5107890f384fb6294b181712430adc181577881e52715120cc94d8bcc96aca"
+  },
+  "kane": {
+    "elife-48429-fig1-data1-v2.csv": {
+      "url": "https://cdn.elifesciences.org/articles/48429/elife-48429-fig1-data1-v2.csv",
+      "status": "PUBLISHER_BYTES_HASHED",
+      "bytes": 18061643,
+      "md5": "9590c138ad147b0ed7677bd50fd16507",
+      "sha256": "88b80bc1e6939a2968d59cd9ee91c0dce850e8e22fec33d41917e6446a94e14b",
+      "schema": {
+        "rows": 102909,
+        "header": [
+          "X",
+          "Subject",
+          "Group",
+          "Date",
+          "Travel",
+          "Treatment",
+          "Trial",
+          "Decision",
+          "DecisionRT",
+          "DecisionTime",
+          "HandlingTime",
+          "RewardTime",
+          "RewardVolume_s",
+          "RewardVolume_mL",
+          "TravelTime",
+          "ITI",
+          "TrialTime",
+          "CumulativeTime",
+          "CumulativeReward_mL",
+          "InstantRate",
+          "CumulativeRate",
+          "Omission",
+          "PressPatch",
+          "PressPatch_Inv",
+          "startVolume",
+          "PatchTime",
+          "Experiment",
+          "RelValForage",
+          "ForageNext",
+          "PriorPresses",
+          "StateInPatch",
+          "State"
+        ],
+        "malformed_rows": 0,
+        "columns": {
+          "X": {
+            "nonmissing": 102909,
+            "distinct": 6052
+          },
+          "Subject": {
+            "nonmissing": 102909,
+            "distinct": 16,
+            "labels": {
+              "391": 10101,
+              "392": 9722,
+              "401": 8270,
+              "402": 10304,
+              "411": 10091,
+              "412": 10491,
+              "421": 10230,
+              "422": 10652,
+              "GAK-17-009": 3251,
+              "GAK-17-010": 2881,
+              "GAK-17-011": 2350,
+              "GAK-17-012": 3151,
+              "GAK-17-013": 2527,
+              "GAK-17-014": 3249,
+              "GAK-17-015": 3056,
+              "GAK-17-016": 2583
+            }
+          },
+          "Group": {
+            "nonmissing": 0,
+            "distinct": 0,
+            "labels": {}
+          },
+          "Date": {
+            "nonmissing": 102909,
+            "distinct": 48
+          },
+          "Travel": {
+            "nonmissing": 102909,
+            "distinct": 5
+          },
+          "Treatment": {
+            "nonmissing": 102909,
+            "distinct": 10,
+            "labels": {
+              "HT_0": 8804,
+              "HT_3": 8125,
+              "ITI_12": 7741,
+              "ITI_3": 15307,
+              "Travel_10": 12808,
+              "Travel_30": 9688,
+              "deplete_16": 10401,
+              "deplete_8": 11086,
+              "double": 6418,
+              "single": 12531
+            }
+          },
+          "Trial": {
+            "nonmissing": 102909,
+            "distinct": 607
+          },
+          "Decision": {
+            "nonmissing": 102909,
+            "distinct": 2
+          },
+          "DecisionRT": {
+            "nonmissing": 102909,
+            "distinct": 1294
+          },
+          "DecisionTime": {
+            "nonmissing": 102909,
+            "distinct": 89086
+          },
+          "HandlingTime": {
+            "nonmissing": 102909,
+            "distinct": 517
+          },
+          "RewardTime": {
+            "nonmissing": 102909,
+            "distinct": 78932
+          },
+          "RewardVolume_s": {
+            "nonmissing": 102909,
+            "distinct": 43
+          },
+          "RewardVolume_mL": {
+            "nonmissing": 102909,
+            "distinct": 43
+          },
+          "TravelTime": {
+            "nonmissing": 102909,
+            "distinct": 6
+          },
+          "ITI": {
+            "nonmissing": 102909,
+            "distinct": 1697
+          },
+          "TrialTime": {
+            "nonmissing": 102909,
+            "distinct": 2588
+          },
+          "CumulativeTime": {
+            "nonmissing": 102909,
+            "distinct": 87394
+          },
+          "CumulativeReward_mL": {
+            "nonmissing": 102909,
+            "distinct": 11908
+          },
+          "InstantRate": {
+            "nonmissing": 102909,
+            "distinct": 7486
+          },
+          "CumulativeRate": {
+            "nonmissing": 102909,
+            "distinct": 384
+          },
+          "Omission": {
+            "nonmissing": 102909,
+            "distinct": 1
+          },
+          "PressPatch": {
+            "nonmissing": 102909,
+            "distinct": 23
+          },
+          "PressPatch_Inv": {
+            "nonmissing": 102909,
+            "distinct": 23
+          },
+          "startVolume": {
+            "nonmissing": 102909,
+            "distinct": 4
+          },
+          "PatchTime": {
+            "nonmissing": 102909,
+            "distinct": 12014
+          },
+          "Experiment": {
+            "nonmissing": 102909,
+            "distinct": 5,
+            "labels": {
+              "Deplete": 21487,
+              "HT": 16929,
+              "ITI": 23048,
+              "Scale": 18949,
+              "Travel": 22496
+            }
+          },
+          "RelValForage": {
+            "nonmissing": 102909,
+            "distinct": 23839
+          },
+          "ForageNext": {
+            "nonmissing": 102909,
+            "distinct": 2
+          },
+          "PriorPresses": {
+            "nonmissing": 102909,
+            "distinct": 23
+          },
+          "StateInPatch": {
+            "nonmissing": 102909,
+            "distinct": 16
+          },
+          "State": {
+            "nonmissing": 102909,
+            "distinct": 34
+          }
+        }
+      }
+    },
+    "elife-48429-code1-v2.r": {
+      "url": "https://cdn.elifesciences.org/articles/48429/elife-48429-code1-v2.r",
+      "status": "PUBLISHER_BYTES_HASHED",
+      "bytes": 2161,
+      "md5": "a8c2dc331a8b1b4d0b29b0c0136b681e",
+      "sha256": "0ce2efc157219c680bfe773c542a5b0a4cdec04dc64738c27807971bbbe05bbe",
+      "source_code_lines": [
+        "leaveDat = subset(forageDat, Decision==1)",
+        "                               levels = c(\"Travel_10\", \"Travel_30\", \"deplete_8\", \"deplete_16\", \"single\", \"double\", \"HT_0\", \"HT_3\", \"ITI_3\", \"ITI_12\"),",
+        "                             levels = c(\"Travel\", \"Deplete\", \"Scale\", \"HT\"),",
+        "                             labels = c(\"travel time\", \"depletion rate\", \"scale\", \"handling time\"))",
+        "lmer_travel = lmer(data=subset(leaveDat, Experiment==\"Travel\"), PriorPresses ~ startVolume*factor(TravelTime) + (startVolume+factor(TravelTime) || Subject),",
+        "summary(lmer_travel)"
+      ]
+    }
+  },
+  "lamont": {
+    "Butterflyfish benthic availability data.csv": {
+      "url": "https://zenodo.org/records/17408240/files/Butterflyfish%20benthic%20availability%20data.csv?download=1",
+      "status": "HASH_VERIFIED",
+      "bytes": 34875,
+      "md5": "ba193d5b43a48bf983a24292228237a9",
+      "sha256": "137ff30f014896c31ee867d9ebae67d83593de668accffa5ee91326f52de8163",
+      "schema": {
+        "rows": 204,
+        "header": [
+          "Site",
+          "Habitat",
+          "Transect",
+          "Date",
+          "Picture",
+          "Acropora (branching)",
+          "Acropora (digitate)",
+          "Acropora (tabulate)",
+          "Astreopora",
+          "Ctenactis",
+          "Cyphastrea NB",
+          "Dead Acropora (branching)",
+          "Dead Acropora (digitate)",
+          "Dead Acropora (Tabulate)",
+          "Dead Massive Coral",
+          "Dead Non-Acropora (branching)",
+          "Dead Submassive Coral",
+          "Echinopora branching",
+          "Echinopora NB",
+          "Favia",
+          "Favites",
+          "Fungia",
+          "Galaxea",
+          "Goniastrea",
+          "Goniopora",
+          "Hard Coral (encrusting)",
+          "Hard Coral (foliose)",
+          "Hard Coral (massive)",
+          "Hydnophora",
+          "Isopora",
+          "Leptoria",
+          "Lobophyllia",
+          "Macroalgae",
+          "Merulina NB",
+          "Montipora branching",
+          "Montipora NB",
+          "Other invertebrate",
+          "Pachyseris",
+          "Pavona",
+          "Platygyra",
+          "Pocillopora",
+          "Porites branching",
+          "Porites NB",
+          "Psammocora branching",
+          "Psammocora NB",
+          "Reef Star",
+          "Reef Star Acropora (branching)",
+          "Reef Star Acropora (digitate)",
+          "Reef Star Acropora (tabulate)",
+          "Reef Star Dead Acropora (branching)",
+          "Reef Star dead Acropora (digitate)",
+          "Reef Star Dead Acropora (tabulate)",
+          "Reef Star Dead Non-Acropora (branching)",
+          "Reef Star Encrusting",
+          "Reef Star Pocillopora",
+          "Reef Star Seriatopora",
+          "Reef Star Stylophora",
+          "Reef Star Turf algae",
+          "Rock",
+          "Rubble",
+          "Sand",
+          "Seriatopora",
+          "Soft Coral",
+          "Sponge",
+          "Stylophora",
+          "TAPE",
+          "Turf algae",
+          "Unknown"
+        ],
+        "malformed_rows": 0,
+        "columns": {
+          "Site": {
+            "nonmissing": 204,
+            "distinct": 4,
+            "labels": {
+              "CWS22": 51,
+              "GC3": 51,
+              "SKH": 51,
+              "SKR": 51
+            }
+          },
+          "Habitat": {
+            "nonmissing": 204,
+            "distinct": 2,
+            "labels": {
+              "Healthy": 102,
+              "Restored": 102
+            }
+          },
+          "Transect": {
+            "nonmissing": 204,
+            "distinct": 4
+          },
+          "Date": {
+            "nonmissing": 204,
+            "distinct": 4
+          },
+          "Picture": {
+            "nonmissing": 204,
+            "distinct": 153
+          },
+          "Acropora (branching)": {
+            "nonmissing": 204,
+            "distinct": 15
+          },
+          "Acropora (digitate)": {
+            "nonmissing": 204,
+            "distinct": 11
+          },
+          "Acropora (tabulate)": {
+            "nonmissing": 204,
+            "distinct": 10
+          },
+          "Astreopora": {
+            "nonmissing": 204,
+            "distinct": 2
+          },
+          "Ctenactis": {
+            "nonmissing": 204,
+            "distinct": 2
+          },
+          "Cyphastrea NB": {
+            "nonmissing": 204,
+            "distinct": 2
+          },
+          "Dead Acropora (branching)": {
+            "nonmissing": 204,
+            "distinct": 6
+          },
+          "Dead Acropora (digitate)": {
+            "nonmissing": 204,
+            "distinct": 5
+          },
+          "Dead Acropora (Tabulate)": {
+            "nonmissing": 204,
+            "distinct": 7
+          },
+          "Dead Massive Coral": {
+            "nonmissing": 204,
+            "distinct": 3
+          },
+          "Dead Non-Acropora (branching)": {
+            "nonmissing": 204,
+            "distinct": 6
+          },
+          "Dead Submassive Coral": {
+            "nonmissing": 204,
+            "distinct": 2
+          },
+          "Echinopora branching": {
+            "nonmissing": 204,
+            "distinct": 2
+          },
+          "Echinopora NB": {
+            "nonmissing": 204,
+            "distinct": 5
+          },
+          "Favia": {
+            "nonmissing": 204,
+            "distinct": 3
+          },
+          "Favites": {
+            "nonmissing": 204,
+            "distinct": 4
+          },
+          "Fungia": {
+            "nonmissing": 204,
+            "distinct": 4
+          },
+          "Galaxea": {
+            "nonmissing": 204,
+            "distinct": 4
+          },
+          "Goniastrea": {
+            "nonmissing": 204,
+            "distinct": 7
+          },
+          "Goniopora": {
+            "nonmissing": 204,
+            "distinct": 4
+          },
+          "Hard Coral (encrusting)": {
+            "nonmissing": 204,
+            "distinct": 7
+          },
+          "Hard Coral (foliose)": {
+            "nonmissing": 204,
+            "distinct": 3
+          },
+          "Hard Coral (massive)": {
+            "nonmissing": 204,
+            "distinct": 8
+          },
+          "Hydnophora": {
+            "nonmissing": 204,
+            "distinct": 3
+          },
+          "Isopora": {
+            "nonmissing": 204,
+            "distinct": 15
+          },
+          "Leptoria": {
+            "nonmissing": 204,
+            "distinct": 2
+          },
+          "Lobophyllia": {
+            "nonmissing": 204,
+            "distinct": 3
+          },
+          "Macroalgae": {
+            "nonmissing": 204,
+            "distinct": 4
+          },
+          "Merulina NB": {
+            "nonmissing": 204,
+            "distinct": 3
+          },
+          "Montipora branching": {
+            "nonmissing": 204,
+            "distinct": 8
+          },
+          "Montipora NB": {
+            "nonmissing": 204,
+            "distinct": 7
+          },
+          "Other invertebrate": {
+            "nonmissing": 204,
+            "distinct": 7
+          },
+          "Pachyseris": {
+            "nonmissing": 204,
+            "distinct": 2
+          },
+          "Pavona": {
+            "nonmissing": 204,
+            "distinct": 3
+          },
+          "Platygyra": {
+            "nonmissing": 204,
+            "distinct": 3
+          },
+          "Pocillopora": {
+            "nonmissing": 204,
+            "distinct": 4
+          },
+          "Porites branching": {
+            "nonmissing": 204,
+            "distinct": 7
+          },
+          "Porites NB": {
+            "nonmissing": 204,
+            "distinct": 17
+          },
+          "Psammocora branching": {
+            "nonmissing": 204,
+            "distinct": 2
+          },
+          "Psammocora NB": {
+            "nonmissing": 204,
+            "distinct": 2
+          },
+          "Reef Star": {
+            "nonmissing": 204,
+            "distinct": 4
+          },
+          "Reef Star Acropora (branching)": {
+            "nonmissing": 204,
+            "distinct": 17
+          },
+          "Reef Star Acropora (digitate)": {
+            "nonmissing": 204,
+            "distinct": 9
+          },
+          "Reef Star Acropora (tabulate)": {
+            "nonmissing": 204,
+            "distinct": 5
+          },
+          "Reef Star Dead Acropora (branching)": {
+            "nonmissing": 204,
+            "distinct": 5
+          },
+          "Reef Star dead Acropora (digitate)": {
+            "nonmissing": 204,
+            "distinct": 2
+          },
+          "Reef Star Dead Acropora (tabulate)": {
+            "nonmissing": 204,
+            "distinct": 2
+          },
+          "Reef Star Dead Non-Acropora (branching)": {
+            "nonmissing": 204,
+            "distinct": 2
+          },
+          "Reef Star Encrusting": {
+            "nonmissing": 204,
+            "distinct": 2
+          },
+          "Reef Star Pocillopora": {
+            "nonmissing": 204,
+            "distinct": 9
+          },
+          "Reef Star Seriatopora": {
+            "nonmissing": 204,
+            "distinct": 2
+          },
+          "Reef Star Stylophora": {
+            "nonmissing": 204,
+            "distinct": 9
+          },
+          "Reef Star Turf algae": {
+            "nonmissing": 204,
+            "distinct": 3
+          },
+          "Rock": {
+            "nonmissing": 204,
+            "distinct": 12
+          },
+          "Rubble": {
+            "nonmissing": 204,
+            "distinct": 17
+          },
+          "Sand": {
+            "nonmissing": 204,
+            "distinct": 9
+          },
+          "Seriatopora": {
+            "nonmissing": 204,
+            "distinct": 7
+          },
+          "Soft Coral": {
+            "nonmissing": 204,
+            "distinct": 6
+          },
+          "Sponge": {
+            "nonmissing": 204,
+            "distinct": 7
+          },
+          "Stylophora": {
+            "nonmissing": 204,
+            "distinct": 7
+          },
+          "TAPE": {
+            "nonmissing": 204,
+            "distinct": 2
+          },
+          "Turf algae": {
+            "nonmissing": 204,
+            "distinct": 5
+          },
+          "Unknown": {
+            "nonmissing": 204,
+            "distinct": 3
+          }
+        }
+      }
+    },
+    "Butterflyfish feeding data.csv": {
+      "url": "https://zenodo.org/records/17408240/files/Butterflyfish%20feeding%20data.csv?download=1",
+      "status": "HASH_VERIFIED",
+      "bytes": 5487,
+      "md5": "c3b952b25e92aa4b72f1a5c9b8405988",
+      "sha256": "02ae0ce7f2fdca438fd5dded2dbd7d17770b83a3755eb8bb65ccfd10110f4fef",
+      "schema": {
+        "rows": 60,
+        "header": [
+          "Fish ID",
+          "Length",
+          "Site",
+          "Habitat",
+          "Acropora B",
+          "Astrea NB",
+          "Astreopora NB",
+          "CCA",
+          "Coelastrea NB",
+          "Coeloseris NB",
+          "Cyphastrea NB",
+          "Dipsastraea NB",
+          "Echinopora NB",
+          "Favites NB",
+          "Fungia NB",
+          "Galaxea NB",
+          "Goniastrea NB",
+          "Halimeda",
+          "Hydnophora B",
+          "Isopora",
+          "Leptastrea NB",
+          "Leptoria NB",
+          "Merulina NB",
+          "Montipora B",
+          "Montipora NB",
+          "Mycedium NB",
+          "Oxypora NB",
+          "Pavona NB",
+          "Platygyra NB",
+          "Pocillopora B",
+          "Porites B",
+          "Porites NB",
+          "Seriatopa B",
+          "Soft coral",
+          "Stylophora B",
+          "Turf"
+        ],
+        "malformed_rows": 0,
+        "columns": {
+          "Fish ID": {
+            "nonmissing": 60,
+            "distinct": 60
+          },
+          "Length": {
+            "nonmissing": 60,
+            "distinct": 9
+          },
+          "Site": {
+            "nonmissing": 60,
+            "distinct": 4,
+            "labels": {
+              "GC3": 15,
+              "Hope B": 15,
+              "SKH": 15,
+              "SKR": 15
+            }
+          },
+          "Habitat": {
+            "nonmissing": 60,
+            "distinct": 2,
+            "labels": {
+              "Healthy": 30,
+              "Restored": 30
+            }
+          },
+          "Acropora B": {
+            "nonmissing": 60,
+            "distinct": 13
+          },
+          "Astrea NB": {
+            "nonmissing": 60,
+            "distinct": 2
+          },
+          "Astreopora NB": {
+            "nonmissing": 60,
+            "distinct": 4
+          },
+          "CCA": {
+            "nonmissing": 60,
+            "distinct": 3
+          },
+          "Coelastrea NB": {
+            "nonmissing": 60,
+            "distinct": 2
+          },
+          "Coeloseris NB": {
+            "nonmissing": 60,
+            "distinct": 2
+          },
+          "Cyphastrea NB": {
+            "nonmissing": 60,
+            "distinct": 3
+          },
+          "Dipsastraea NB": {
+            "nonmissing": 60,
+            "distinct": 3
+          },
+          "Echinopora NB": {
+            "nonmissing": 60,
+            "distinct": 5
+          },
+          "Favites NB": {
+            "nonmissing": 60,
+            "distinct": 11
+          },
+          "Fungia NB": {
+            "nonmissing": 60,
+            "distinct": 7
+          },
+          "Galaxea NB": {
+            "nonmissing": 60,
+            "distinct": 15
+          },
+          "Goniastrea NB": {
+            "nonmissing": 60,
+            "distinct": 2
+          },
+          "Halimeda": {
+            "nonmissing": 60,
+            "distinct": 2
+          },
+          "Hydnophora B": {
+            "nonmissing": 60,
+            "distinct": 6
+          },
+          "Isopora": {
+            "nonmissing": 60,
+            "distinct": 7
+          },
+          "Leptastrea NB": {
+            "nonmissing": 60,
+            "distinct": 2
+          },
+          "Leptoria NB": {
+            "nonmissing": 60,
+            "distinct": 2
+          },
+          "Merulina NB": {
+            "nonmissing": 60,
+            "distinct": 4
+          },
+          "Montipora B": {
+            "nonmissing": 60,
+            "distinct": 4
+          },
+          "Montipora NB": {
+            "nonmissing": 60,
+            "distinct": 8
+          },
+          "Mycedium NB": {
+            "nonmissing": 60,
+            "distinct": 2
+          },
+          "Oxypora NB": {
+            "nonmissing": 60,
+            "distinct": 2
+          },
+          "Pavona NB": {
+            "nonmissing": 60,
+            "distinct": 4
+          },
+          "Platygyra NB": {
+            "nonmissing": 60,
+            "distinct": 7
+          },
+          "Pocillopora B": {
+            "nonmissing": 60,
+            "distinct": 5
+          },
+          "Porites B": {
+            "nonmissing": 60,
+            "distinct": 10
+          },
+          "Porites NB": {
+            "nonmissing": 60,
+            "distinct": 13
+          },
+          "Seriatopa B": {
+            "nonmissing": 60,
+            "distinct": 4
+          },
+          "Soft coral": {
+            "nonmissing": 60,
+            "distinct": 2
+          },
+          "Stylophora B": {
+            "nonmissing": 60,
+            "distinct": 7
+          },
+          "Turf": {
+            "nonmissing": 60,
+            "distinct": 5
+          }
+        }
+      }
+    },
+    "Butterflyfish movement data.csv": {
+      "url": "https://zenodo.org/records/17408240/files/Butterflyfish%20movement%20data.csv?download=1",
+      "status": "HASH_VERIFIED",
+      "bytes": 26527,
+      "md5": "3478fe8ec11b4e11240af54c2db449cb",
+      "sha256": "ccac09bf56588b3da8518e07607e32306b8d8f13fe0336e2fa79fb88e39bbcfd",
+      "schema": {
+        "rows": 640,
+        "header": [
+          "Site",
+          "Habitat",
+          "Individual",
+          "Size_cm",
+          "Inter-foray_distance_cm",
+          "Distance_travelled_90_seconds_(m)",
+          "Foray_shape_length_(m)",
+          "Foray_shape_width_(m)"
+        ],
+        "malformed_rows": 0,
+        "columns": {
+          "Site": {
+            "nonmissing": 640,
+            "distinct": 4,
+            "labels": {
+              "Good control 3": 164,
+              "Hope B": 154,
+              "SK Healthy": 168,
+              "SK Restored": 154
+            }
+          },
+          "Habitat": {
+            "nonmissing": 640,
+            "distinct": 2,
+            "labels": {
+              "Healthy": 332,
+              "Restored": 308
+            }
+          },
+          "Individual": {
+            "nonmissing": 640,
+            "distinct": 16
+          },
+          "Size_cm": {
+            "nonmissing": 640,
+            "distinct": 6
+          },
+          "Inter-foray_distance_cm": {
+            "nonmissing": 640,
+            "distinct": 114
+          },
+          "Distance_travelled_90_seconds_(m)": {
+            "nonmissing": 640,
+            "distinct": 44
+          },
+          "Foray_shape_length_(m)": {
+            "nonmissing": 640,
+            "distinct": 57
+          },
+          "Foray_shape_width_(m)": {
+            "nonmissing": 640,
+            "distinct": 42
+          }
+        }
+      }
+    },
+    "Coral key for benthic availability data.csv": {
+      "url": "https://zenodo.org/records/17408240/files/Coral%20key%20for%20benthic%20availability%20data.csv?download=1",
+      "status": "HASH_VERIFIED",
+      "bytes": 2787,
+      "md5": "db65d86eb032df11af0afb4ad4b525de",
+      "sha256": "c44e3c1ead6ddcb90328b21311afe9e7aaa1ca4eeb8aa6065dfba6d5df2e358d",
+      "schema": {
+        "rows": 63,
+        "header": [
+          "Benthos",
+          "Benthos.dots",
+          "Unified"
+        ],
+        "malformed_rows": 0,
+        "columns": {
+          "Benthos": {
+            "nonmissing": 63,
+            "distinct": 63
+          },
+          "Benthos.dots": {
+            "nonmissing": 63,
+            "distinct": 63
+          },
+          "Unified": {
+            "nonmissing": 63,
+            "distinct": 20
+          }
+        }
+      }
+    },
+    "Coral key for bites data.csv": {
+      "url": "https://zenodo.org/records/17408240/files/Coral%20key%20for%20bites%20data.csv?download=1",
+      "status": "HASH_VERIFIED",
+      "bytes": 1115,
+      "md5": "eb3ae1d56db4fedb7ba7776248865602",
+      "sha256": "0e5a8b6c9c57db72a3cdcaca6a0afc11c762ba8890b19dfd26b2334cce11d129",
+      "schema": {
+        "rows": 32,
+        "header": [
+          "Bites",
+          "Bites.dots",
+          "Unified"
+        ],
+        "malformed_rows": 0,
+        "columns": {
+          "Bites": {
+            "nonmissing": 32,
+            "distinct": 32
+          },
+          "Bites.dots": {
+            "nonmissing": 32,
+            "distinct": 32
+          },
+          "Unified": {
+            "nonmissing": 32,
+            "distinct": 16
+          }
+        }
+      }
+    },
+    "Lamont et al code for Figure 4.R": {
+      "url": "https://zenodo.org/records/17408240/files/Lamont%20et%20al%20code%20for%20Figure%204.R?download=1",
+      "status": "HASH_VERIFIED",
+      "bytes": 17489,
+      "md5": "7b1ae44c1193c3608f7decd891e8b68a",
+      "sha256": "faa872efa5ad41f8559fa94eddf4532da3bc788b4f340756961ff131a193602b",
+      "source_code_lines": [
+        "bites<-read.csv(\"Butterflyfish feeding data.csv\")",
+        "bites.key <- read.csv(\"Coral key for bites data.csv\")",
+        "long.bites.renamed <- left_join(long.bites,bites.key,by=join_by(Genus)) %>%",
+        "  group_by(Fish.ID,Length,Site,Habitat,Genus) %>%",
+        "  group_by(Fish.ID, Length) %>%",
+        "  group_by(Genus) %>%",
+        "filtered.bites <- left_join(long.bites.prop,inclusionkey,by=\"Genus\") %>%",
+        "  dplyr::filter(top7 == \"Y\")",
+        "ggplot(data=left_join(summary.bites,inclusionkey),aes(x=reorder(Genus,-mean),y=mean*100,fill=top7)) +"
+      ]
+    },
+    "Lamont et al code for Figure 5.R": {
+      "url": "https://zenodo.org/records/17408240/files/Lamont%20et%20al%20code%20for%20Figure%205.R?download=1",
+      "status": "HASH_VERIFIED",
+      "bytes": 16149,
+      "md5": "9aa64dd274a5fcdaa1ff5b4e2f1dceeb",
+      "sha256": "8d34ed5001cae8b1b8ca0b170869ac85109efb6feb1c9589c60fa285638cc43a",
+      "source_code_lines": [
+        "bites<-read.csv(\"Butterflyfish feeding data.csv\")",
+        "benthos<-read.csv(\"Butterflyfish benthic availability data.csv\")",
+        "bites.key <- read.csv(\"Coral key for bites data.csv\")",
+        "benthos.key <- read.csv(\"Coral key for benthic availability data.csv\")",
+        "long.bites.renamed <- left_join(long.bites,bites.key,by=join_by(Genus)) %>%",
+        "  group_by(Fish.ID,Site,Habitat,Genus) %>%",
+        "  group_by(Fish.ID) %>%",
+        "  group_by(Habitat, Genus) %>%",
+        "filtered.bites <- left_join(long.bites.prop,inclusionkey,by=\"Genus\") %>%",
+        "  dplyr::filter(keycoral == \"Y\")",
+        "long.benthos.renamed <- left_join(long.benthos,benthos.key,by=join_by(Genus)) %>%",
+        "  group_by(Site,Habitat,Transect,Date,Picture,Genus) %>%",
+        "  group_by(Habitat, Genus) %>%",
+        "  dplyr::filter(Habitat==\"Healthy\") %>%",
+        "  dplyr::filter(Habitat==\"Restored\") %>%",
+        "  group_by(Site, Genus) %>%",
+        "manly.benthos.healthy <- left_join(manly.ID,manly.benthos.all) %>%",
+        "  dplyr::filter(Habitat==\"Healthy\") %>%",
+        "manly.benthos.restored <- left_join(manly.ID,manly.benthos.all) %>%",
+        "  dplyr::filter(Habitat==\"Restored\") %>%",
+        "manly.all.ind.filtered <- left_join(manly.all.ind,inclusionkeydots)%>%",
+        "  dplyr::filter(keycoral==\"Y\") %>%",
+        "manly.final <- left_join(manly.all.ind.filtered,manly.ID,by=\"Fish.ID\") %>%",
+        "  left_join(fish.lengths,by=\"Fish.ID\")"
+      ]
+    },
+    "Lamont et al code for Figure 6.R": {
+      "url": "https://zenodo.org/records/17408240/files/Lamont%20et%20al%20code%20for%20Figure%206.R?download=1",
+      "status": "HASH_VERIFIED",
+      "bytes": 12026,
+      "md5": "134f9d6343abf1ae6d3cbb999d8b0841",
+      "sha256": "a3f8ebe0f23be61ce4dc7a9239984fa175ce18d5199bfa73d1f1a17963b0dcd1",
+      "source_code_lines": [
+        "data <- read.csv(\"Butterflyfish movement data.csv\")",
+        "  mutate(Area = Foray_shape_length_.m. * Foray_shape_width_.m.) %>%",
+        "  dplyr::select(Habitat,Site,Individual,Distance_travelled_90_seconds_.m.,Size_cm) %>%",
+        "  rename(Distance = Distance_travelled_90_seconds_.m.) %>%",
+        "# Inter-foray distance",
+        "  dplyr::select(Habitat,Site,Individual,Inter.foray_distance_cm, Size_cm) %>%",
+        "  rename(IFDistance = Inter.foray_distance_cm)",
+        "  scale_y_continuous(name=\"Inter-foray distance (cm)\", trans = \"log2\") +",
+        "  mutate(Compactness = Foray_shape_length_.m./Foray_shape_width_.m.) %>%"
+      ]
+    }
+  },
+  "execution": {
+    "run": 47759212398,
+    "job": 146429498131,
+    "workflow_commit": "752294bdd628c1d66e6eabefe105f5a7d132b1bf",
+    "no_fit": true
+  }
+}
