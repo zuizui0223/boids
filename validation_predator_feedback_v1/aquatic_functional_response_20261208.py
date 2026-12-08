@@ -80,7 +80,10 @@ def main():
     f,b,e=fit([("1",1.,{"x":0.}),("2",3.,{"x":1.}),("3",5.,{"x":2.})],["x"],.01);assert abs(f({"x":1.})-3)<1e-9 and b[0]>0
     out=dict(status="SOURCE_STOP",synthetic="PASS",files={})
     with ThreadPoolExecutor(max_workers=2) as pool:
-        hunter=pool.submit(hansen)
+        prior=json.loads(Path(__file__).with_name('aquatic_functional_response_20261208_initial_stop.json').read_text())
+        assert prior['hansen']['status']=='SOURCE_STOP' and '401' in prior['hansen']['error']
+        out['hansen']=prior['hansen']
+        out['hansen']['preserved_without_retry']=True
         try:
             data={}
             for name,md in FILES.items():
@@ -102,7 +105,7 @@ def main():
                 out["panels"]["capture"]=panel(rows,{"capture.probability","capture.prob"},{"dimensionless","proportion","1"},True)
             out["status"]="COMPLETE_DESCRIPTIVE"
         except Exception as e:out["error"]=type(e).__name__+": "+str(e)[:250]
-        out["hansen"]=hunter.result()
+        assert out["hansen"]["preserved_without_retry"]
     p=Path("predator_aquatic_components_results");p.mkdir(exist_ok=False);(p/"summary.json").write_text(json.dumps(out,indent=2,allow_nan=False))
     compact={k:v for k,v in out.items() if k!="panels"}
     compact["panels"]={k:{**{a:b for a,b in v.items() if a!="results"},"results":{l:{a:b for a,b in z.items() if a!="losses"} for l,z in v.get("results",{}).items()}} for k,v in out.get("panels",{}).items()}
