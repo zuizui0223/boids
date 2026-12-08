@@ -1,0 +1,3 @@
+# Reaction-label mapping amendment, before outcome scores
+
+Run 48060366176 stopped at label parsing before model fitting or duration/response summaries. Literal reaction labels are interaction and nothing. The original Sampaio et al. 2024 methods describe reaction as interaction with the experimental structure or not, and the code models octopus.reaction. Map interaction=1 and nothing=0, only for the reaction column; do not treat all interactions as confirmed captures. Keep all other previously frozen conditions, support thresholds, models and scoring unchanged. No prior fit has occurred. Exact labels and initial stop receipt retained. Source stop if other unexpected labels or inconsistent duration support. No post-outcome tuning.
