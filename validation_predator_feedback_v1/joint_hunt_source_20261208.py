@@ -53,7 +53,7 @@ def fetch_figshare():
             if total+v["size"]>20*MIB:break
             total+=v["size"];q=dict(status="SOURCE_STOP",id=v["id"])
             try:
-                url=v["downloadUrl"];assert url.startswith(("https://ndownloader.figshare.com/","https://api.figshare.com/"))
+                url="https://ndownloader.figshare.com/files/"+str(v["id"]);assert isinstance(v["id"],int)
                 b=get(url,min(10*MIB,v["size"]+1));q.update(digest(b));assert len(b)==v["size"]
                 md=v.get("computed_md5") or v.get("supplied_md5");assert md and q["md5"]==md
                 q.update(status="HASH_VERIFIED",schema=inspect(v["name"],b))
@@ -85,9 +85,9 @@ def dryad(doi,exact=None):
     except Exception as e:out.update(status="SOURCE_STOP",error=type(e).__name__+": "+str(e)[:200])
     return out
 def main():
-    with ThreadPoolExecutor(max_workers=3) as e:
-        a=e.submit(fetch_figshare);b=e.submit(dryad,"10.5061/dryad.b2rbnzshx");c=e.submit(dryad,"10.5061/dryad.t9m6c","Data.xlsx")
-        o=dict(status="SOURCE_ONLY",no_fit=True,sampaio=a.result(),hansen2022=b.result(),herbert_read=c.result())
+    prior=json.loads(Path(__file__).with_name("joint_hunt_source_20261208_initial.json").read_text())
+    assert "401" in prior["herbert_read"]["error"]
+    o=dict(status="SOURCE_ONLY",no_fit=True,sampaio=fetch_figshare(),hansen2022=prior["hansen2022"],herbert_read=prior["herbert_read"],preserved_dryad_without_retry=True)
     p=Path("predator_joint_hunt_source_results");p.mkdir(exist_ok=False);(p/"source.json").write_text(json.dumps(o,indent=2,ensure_ascii=False,allow_nan=False))
     print("JOINT_HUNT_SOURCE "+json.dumps(o,separators=(",",":"),ensure_ascii=False,allow_nan=False),flush=True)
 if __name__=="__main__":main()
