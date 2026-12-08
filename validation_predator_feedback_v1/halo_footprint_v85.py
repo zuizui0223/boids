@@ -43,7 +43,7 @@ def veg(a):
         if min(len(a),len(b))<4:excluded.append(dict(date=date,reef=reef,transect=tr,near_n=len(a),far_n=len(b)));continue
         out[date,reef].append(dict(transect=tr,near=mean(a),far=mean(b),delta=mean(b)-mean(a),near_n=len(a),far_n=len(b)))
     result={k:dict(n=len(v),near=mean(x["near"] for x in v),far=mean(x["far"] for x in v),delta=mean(x["delta"] for x in v),transects=v) for k,v in out.items() if len(v)>=2}
-    dates=sorted({date for date,reef in d});complete=[date for date in dates if all((date,r) in result for r in REEFS)]
+    dates=sorted({date for date,reef,tr in d});complete=[date for date in dates if all((date,r) in result for r in REEFS)]
     by={date:mean(result[date,r]["delta"] for r in sorted(REEFS)) for date in complete}
     s=describe(by);gate=len(complete)>=10 and s["positive"]>=math.ceil(.75*len(complete)) and s["omission_range"][0]>0
     return result,dict(invalid_quadrats=dict(bad),malformed_or_reversed_distance_strings=dist_bad,excluded_transects=excluded,valid_transects=sum(len(v) for v in out.values()),eligible_reef_dates=len(result),complete_dates=complete,summary=s,gate=gate,near=mean(result[date,r]["near"] for date in complete for r in sorted(REEFS)),far=mean(result[date,r]["far"] for date in complete for r in sorted(REEFS)),by_reef={r:describe({date:result[date,r]["delta"] for date in complete}) for r in sorted(REEFS)},reef_dates={"|".join(k):v for k,v in sorted(result.items())})
