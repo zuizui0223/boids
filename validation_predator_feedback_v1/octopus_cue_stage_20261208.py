@@ -36,7 +36,7 @@ def parse(rows):
     try:
         for r in rows:
             g=r["individual"].strip();day=r["day_dive"].strip();assert g and day
-            f=bait(r["status"]);c=binary(r["fish_attack"]);y=binary(r["octopus reaction"])
+            f=bait(r["status"]);c=binary(r["fish_attack"]);y={"interaction":1,"nothing":0}[r["octopus reaction"].strip().lower()]
             feat=dict(bait=f,cue=c);a.append(dict(g=g,y=y,features=feat))
             z=cells[f"{f}|{c}"];z["n"]+=1;z["reaction"]+=y
             s=r["seconds on structure"]
