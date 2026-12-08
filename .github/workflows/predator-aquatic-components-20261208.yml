@@ -11,6 +11,11 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+      - name: Install PDF text extraction dependency
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y poppler-utils
+          pdftotext -v
       - run: python3 validation_predator_feedback_v1/aquatic_functional_response_20261208.py
       - uses: actions/upload-artifact@v4
         if: always()
