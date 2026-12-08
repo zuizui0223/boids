@@ -1,0 +1,20 @@
+name: Aquatic capture probability only 20261208
+'on':
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-aquatic-capture-20261208.yml']
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 validation_predator_feedback_v1/aquatic_capture_20261208.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aquatic-capture-only-20261208
+          path: predator_aquatic_capture_results/
+          if-no-files-found: warn
