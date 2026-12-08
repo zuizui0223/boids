@@ -1,0 +1,20 @@
+name: Grazer removal and recovery source gate v87
+'on':
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-grazer-recovery-source-v87.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 validation_predator_feedback_v1/grazer_recovery_v87_source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: predator-v87-source
+          path: predator_v87_results/
+          if-no-files-found: warn
