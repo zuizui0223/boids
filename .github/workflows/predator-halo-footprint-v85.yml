@@ -1,0 +1,20 @@
+name: Reef resource spatial footprint and consumer counts v85
+'on':
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-halo-footprint-v85.yml']
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 validation_predator_feedback_v1/halo_footprint_v85.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: predator-v85-results
+          path: predator_v85_results/
+          if-no-files-found: warn
