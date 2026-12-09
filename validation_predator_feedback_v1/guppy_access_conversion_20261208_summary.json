@@ -1,0 +1,1092 @@
+{
+  "status": "COMPLETE_DESCRIPTIVE",
+  "sha256": "9bc469ddac7f3a083b71bece6de8dad140d99a579aa74dff40693e0778f15c63",
+  "exclusions": {
+    "control": 2160,
+    "food_unreliable_bite": 6,
+    "redundant_Total.fish_conflict": 1
+  },
+  "excluded_trial_ids": {
+    "redundant_Total.fish_conflict": [
+      "OID.3830"
+    ]
+  },
+  "counts": {
+    "all": {
+      "trials": 2136,
+      "members": 16625,
+      "arrivals": 3852,
+      "feeders": 2538,
+      "detected": 1230,
+      "arrival_fraction": 0.23169924812030074,
+      "feeding_given_arrival": 0.6588785046728972,
+      "feeding_fraction": 0.15266165413533836,
+      "group_detection_fraction": 0.5758426966292135,
+      "mean_feeders_per_presentation": 1.1882022471910112
+    },
+    "by_pool": {
+      "P1": {
+        "trials": 714,
+        "members": 5592,
+        "arrivals": 1995,
+        "feeders": 1322,
+        "detected": 526,
+        "arrival_fraction": 0.35675965665236054,
+        "feeding_given_arrival": 0.66265664160401,
+        "feeding_fraction": 0.23640915593705294,
+        "group_detection_fraction": 0.7366946778711485,
+        "mean_feeders_per_presentation": 1.8515406162464987
+      },
+      "P2": {
+        "trials": 359,
+        "members": 2872,
+        "arrivals": 308,
+        "feeders": 116,
+        "detected": 151,
+        "arrival_fraction": 0.10724233983286909,
+        "feeding_given_arrival": 0.37662337662337664,
+        "feeding_fraction": 0.0403899721448468,
+        "group_detection_fraction": 0.4206128133704735,
+        "mean_feeders_per_presentation": 0.3231197771587744
+      },
+      "P3": {
+        "trials": 703,
+        "members": 5521,
+        "arrivals": 925,
+        "feeders": 612,
+        "detected": 367,
+        "arrival_fraction": 0.16754211193624344,
+        "feeding_given_arrival": 0.6616216216216216,
+        "feeding_fraction": 0.11084948378916863,
+        "group_detection_fraction": 0.5220483641536273,
+        "mean_feeders_per_presentation": 0.8705547652916074
+      },
+      "P4": {
+        "trials": 360,
+        "members": 2640,
+        "arrivals": 624,
+        "feeders": 488,
+        "detected": 186,
+        "arrival_fraction": 0.23636363636363636,
+        "feeding_given_arrival": 0.782051282051282,
+        "feeding_fraction": 0.18484848484848485,
+        "group_detection_fraction": 0.5166666666666667,
+        "mean_feeders_per_presentation": 1.3555555555555556
+      }
+    },
+    "by_batch": {
+      "JK1": {
+        "trials": 120,
+        "members": 960,
+        "arrivals": 248,
+        "feeders": 210,
+        "detected": 83,
+        "arrival_fraction": 0.25833333333333336,
+        "feeding_given_arrival": 0.8467741935483871,
+        "feeding_fraction": 0.21875,
+        "group_detection_fraction": 0.6916666666666667,
+        "mean_feeders_per_presentation": 1.75
+      },
+      "JK2": {
+        "trials": 103,
+        "members": 721,
+        "arrivals": 155,
+        "feeders": 79,
+        "detected": 62,
+        "arrival_fraction": 0.21497919556171982,
+        "feeding_given_arrival": 0.5096774193548387,
+        "feeding_fraction": 0.10957004160887657,
+        "group_detection_fraction": 0.6019417475728155,
+        "mean_feeders_per_presentation": 0.7669902912621359
+      },
+      "JK3": {
+        "trials": 120,
+        "members": 960,
+        "arrivals": 176,
+        "feeders": 143,
+        "detected": 76,
+        "arrival_fraction": 0.18333333333333332,
+        "feeding_given_arrival": 0.8125,
+        "feeding_fraction": 0.14895833333333333,
+        "group_detection_fraction": 0.6333333333333333,
+        "mean_feeders_per_presentation": 1.1916666666666667
+      },
+      "JK6": {
+        "trials": 120,
+        "members": 960,
+        "arrivals": 118,
+        "feeders": 98,
+        "detected": 43,
+        "arrival_fraction": 0.12291666666666666,
+        "feeding_given_arrival": 0.8305084745762712,
+        "feeding_fraction": 0.10208333333333333,
+        "group_detection_fraction": 0.35833333333333334,
+        "mean_feeders_per_presentation": 0.8166666666666667
+      },
+      "JK7": {
+        "trials": 120,
+        "members": 960,
+        "arrivals": 134,
+        "feeders": 78,
+        "detected": 54,
+        "arrival_fraction": 0.13958333333333334,
+        "feeding_given_arrival": 0.582089552238806,
+        "feeding_fraction": 0.08125,
+        "group_detection_fraction": 0.45,
+        "mean_feeders_per_presentation": 0.65
+      },
+      "LS1": {
+        "trials": 120,
+        "members": 960,
+        "arrivals": 257,
+        "feeders": 116,
+        "detected": 85,
+        "arrival_fraction": 0.2677083333333333,
+        "feeding_given_arrival": 0.45136186770428016,
+        "feeding_fraction": 0.12083333333333333,
+        "group_detection_fraction": 0.7083333333333334,
+        "mean_feeders_per_presentation": 0.9666666666666667
+      },
+      "LS2": {
+        "trials": 117,
+        "members": 936,
+        "arrivals": 205,
+        "feeders": 140,
+        "detected": 74,
+        "arrival_fraction": 0.21901709401709402,
+        "feeding_given_arrival": 0.6829268292682927,
+        "feeding_fraction": 0.14957264957264957,
+        "group_detection_fraction": 0.6324786324786325,
+        "mean_feeders_per_presentation": 1.1965811965811965
+      },
+      "LS3": {
+        "trials": 117,
+        "members": 936,
+        "arrivals": 318,
+        "feeders": 223,
+        "detected": 89,
+        "arrival_fraction": 0.33974358974358976,
+        "feeding_given_arrival": 0.7012578616352201,
+        "feeding_fraction": 0.23824786324786323,
+        "group_detection_fraction": 0.7606837606837606,
+        "mean_feeders_per_presentation": 1.9059829059829059
+      },
+      "LS4": {
+        "trials": 120,
+        "members": 960,
+        "arrivals": 361,
+        "feeders": 219,
+        "detected": 91,
+        "arrival_fraction": 0.37604166666666666,
+        "feeding_given_arrival": 0.6066481994459834,
+        "feeding_fraction": 0.228125,
+        "group_detection_fraction": 0.7583333333333333,
+        "mean_feeders_per_presentation": 1.825
+      },
+      "LS6": {
+        "trials": 120,
+        "members": 840,
+        "arrivals": 404,
+        "feeders": 287,
+        "detected": 87,
+        "arrival_fraction": 0.48095238095238096,
+        "feeding_given_arrival": 0.7103960396039604,
+        "feeding_fraction": 0.3416666666666667,
+        "group_detection_fraction": 0.725,
+        "mean_feeders_per_presentation": 2.3916666666666666
+      },
+      "LS7": {
+        "trials": 120,
+        "members": 960,
+        "arrivals": 450,
+        "feeders": 337,
+        "detected": 100,
+        "arrival_fraction": 0.46875,
+        "feeding_given_arrival": 0.7488888888888889,
+        "feeding_fraction": 0.35104166666666664,
+        "group_detection_fraction": 0.8333333333333334,
+        "mean_feeders_per_presentation": 2.808333333333333
+      },
+      "RK1": {
+        "trials": 120,
+        "members": 960,
+        "arrivals": 128,
+        "feeders": 22,
+        "detected": 62,
+        "arrival_fraction": 0.13333333333333333,
+        "feeding_given_arrival": 0.171875,
+        "feeding_fraction": 0.022916666666666665,
+        "group_detection_fraction": 0.5166666666666667,
+        "mean_feeders_per_presentation": 0.18333333333333332
+      },
+      "RK2": {
+        "trials": 120,
+        "members": 960,
+        "arrivals": 142,
+        "feeders": 93,
+        "detected": 63,
+        "arrival_fraction": 0.14791666666666667,
+        "feeding_given_arrival": 0.6549295774647887,
+        "feeding_fraction": 0.096875,
+        "group_detection_fraction": 0.525,
+        "mean_feeders_per_presentation": 0.775
+      },
+      "RK3": {
+        "trials": 119,
+        "members": 952,
+        "arrivals": 38,
+        "feeders": 1,
+        "detected": 26,
+        "arrival_fraction": 0.03991596638655462,
+        "feeding_given_arrival": 0.02631578947368421,
+        "feeding_fraction": 0.0010504201680672268,
+        "group_detection_fraction": 0.2184873949579832,
+        "mean_feeders_per_presentation": 0.008403361344537815
+      },
+      "RK4": {
+        "trials": 120,
+        "members": 960,
+        "arrivals": 452,
+        "feeders": 445,
+        "detected": 102,
+        "arrival_fraction": 0.4708333333333333,
+        "feeding_given_arrival": 0.9845132743362832,
+        "feeding_fraction": 0.4635416666666667,
+        "group_detection_fraction": 0.85,
+        "mean_feeders_per_presentation": 3.7083333333333335
+      },
+      "RK6": {
+        "trials": 120,
+        "members": 840,
+        "arrivals": 124,
+        "feeders": 43,
+        "detected": 59,
+        "arrival_fraction": 0.14761904761904762,
+        "feeding_given_arrival": 0.3467741935483871,
+        "feeding_fraction": 0.05119047619047619,
+        "group_detection_fraction": 0.49166666666666664,
+        "mean_feeders_per_presentation": 0.35833333333333334
+      },
+      "RK7": {
+        "trials": 120,
+        "members": 840,
+        "arrivals": 48,
+        "feeders": 0,
+        "detected": 25,
+        "arrival_fraction": 0.05714285714285714,
+        "feeding_given_arrival": 0,
+        "feeding_fraction": 0,
+        "group_detection_fraction": 0.20833333333333334,
+        "mean_feeders_per_presentation": 0
+      },
+      "RK8": {
+        "trials": 120,
+        "members": 960,
+        "arrivals": 94,
+        "feeders": 4,
+        "detected": 49,
+        "arrival_fraction": 0.09791666666666667,
+        "feeding_given_arrival": 0.0425531914893617,
+        "feeding_fraction": 0.004166666666666667,
+        "group_detection_fraction": 0.4083333333333333,
+        "mean_feeders_per_presentation": 0.03333333333333333
+      }
+    },
+    "by_session_detected": {
+      "F1": {
+        "trials": 637,
+        "members": 4958,
+        "arrivals": 1986,
+        "feeders": 1263,
+        "detected": 637,
+        "arrival_fraction": 0.4005647438483259,
+        "feeding_given_arrival": 0.6359516616314199,
+        "feeding_fraction": 0.254739814441307,
+        "group_detection_fraction": 1,
+        "mean_feeders_per_presentation": 1.9827315541601256
+      },
+      "F2": {
+        "trials": 593,
+        "members": 4649,
+        "arrivals": 1866,
+        "feeders": 1275,
+        "detected": 593,
+        "arrival_fraction": 0.401376640137664,
+        "feeding_given_arrival": 0.6832797427652733,
+        "feeding_fraction": 0.27425252742525275,
+        "group_detection_fraction": 1,
+        "mean_feeders_per_presentation": 2.1500843170320403
+      }
+    }
+  },
+  "primary": {
+    "by_batch": {
+      "JK1": {
+        "pool": "P3",
+        "n": 55,
+        "first_fraction": 0.8545454545454545,
+        "later_fraction": 0.8645454545454545,
+        "difference": -0.010000000000000009,
+        "first_feeders": 47,
+        "later_members": 165,
+        "later_feeders": 150
+      },
+      "JK2": {
+        "pool": "P3",
+        "n": 50,
+        "first_fraction": 0.58,
+        "later_fraction": 0.43,
+        "difference": 0.14999999999999997,
+        "first_feeders": 29,
+        "later_members": 93,
+        "later_feeders": 45
+      },
+      "JK3": {
+        "pool": "P3",
+        "n": 46,
+        "first_fraction": 0.8478260869565217,
+        "later_fraction": 0.7844202898550725,
+        "difference": 0.06340579710144922,
+        "first_feeders": 39,
+        "later_members": 100,
+        "later_feeders": 87
+      },
+      "JK6": {
+        "pool": "P3",
+        "n": 28,
+        "first_fraction": 0.7857142857142857,
+        "later_fraction": 0.8392857142857143,
+        "difference": -0.0535714285714286,
+        "first_feeders": 22,
+        "later_members": 75,
+        "later_feeders": 67
+      },
+      "JK7": {
+        "pool": "P3",
+        "n": 37,
+        "first_fraction": 0.5945945945945946,
+        "later_fraction": 0.581081081081081,
+        "difference": 0.013513513513513598,
+        "first_feeders": 22,
+        "later_members": 80,
+        "later_feeders": 48
+      },
+      "LS1": {
+        "pool": "P1",
+        "n": 68,
+        "first_fraction": 0.5588235294117647,
+        "later_fraction": 0.39387254901960783,
+        "difference": 0.1649509803921569,
+        "first_feeders": 38,
+        "later_members": 172,
+        "later_feeders": 72
+      },
+      "LS2": {
+        "pool": "P1",
+        "n": 53,
+        "first_fraction": 0.9245283018867925,
+        "later_fraction": 0.6248427672955975,
+        "difference": 0.29968553459119496,
+        "first_feeders": 49,
+        "later_members": 131,
+        "later_feeders": 77
+      },
+      "LS3": {
+        "pool": "P1",
+        "n": 70,
+        "first_fraction": 0.8285714285714286,
+        "later_fraction": 0.7180952380952381,
+        "difference": 0.1104761904761905,
+        "first_feeders": 58,
+        "later_members": 229,
+        "later_feeders": 154
+      },
+      "LS4": {
+        "pool": "P1",
+        "n": 76,
+        "first_fraction": 0.8157894736842105,
+        "later_fraction": 0.5760964912280702,
+        "difference": 0.23969298245614035,
+        "first_feeders": 62,
+        "later_members": 270,
+        "later_feeders": 144
+      },
+      "LS6": {
+        "pool": "P1",
+        "n": 75,
+        "first_fraction": 0.9066666666666666,
+        "later_fraction": 0.6588888888888889,
+        "difference": 0.24777777777777776,
+        "first_feeders": 68,
+        "later_members": 317,
+        "later_feeders": 213
+      },
+      "LS7": {
+        "pool": "P1",
+        "n": 91,
+        "first_fraction": 0.8021978021978022,
+        "later_fraction": 0.7398744113029827,
+        "difference": 0.06232339089481953,
+        "first_feeders": 73,
+        "later_members": 350,
+        "later_feeders": 256
+      },
+      "RK1": {
+        "pool": "P2",
+        "n": 37,
+        "first_fraction": 0.2702702702702703,
+        "later_fraction": 0.11261261261261261,
+        "difference": 0.15765765765765766,
+        "first_feeders": 10,
+        "later_members": 66,
+        "later_feeders": 7
+      },
+      "RK2": {
+        "pool": "P2",
+        "n": 38,
+        "first_fraction": 0.8421052631578947,
+        "later_fraction": 0.625,
+        "difference": 0.2171052631578947,
+        "first_feeders": 32,
+        "later_members": 79,
+        "later_feeders": 46
+      },
+      "RK3": {
+        "pool": "P2",
+        "n": 10,
+        "first_fraction": 0,
+        "later_fraction": 0,
+        "difference": 0,
+        "first_feeders": 0,
+        "later_members": 12,
+        "later_feeders": 0
+      },
+      "RK4": {
+        "pool": "P4",
+        "n": 88,
+        "first_fraction": 0.9772727272727273,
+        "later_fraction": 0.9791666666666666,
+        "difference": -0.0018939393939393367,
+        "first_feeders": 86,
+        "later_members": 350,
+        "later_feeders": 347
+      },
+      "RK6": {
+        "pool": "P4",
+        "n": 38,
+        "first_fraction": 0.4473684210526316,
+        "later_fraction": 0.32894736842105265,
+        "difference": 0.11842105263157893,
+        "first_feeders": 17,
+        "later_members": 65,
+        "later_feeders": 22
+      },
+      "RK7": {
+        "pool": "P4",
+        "n": 12,
+        "first_fraction": 0,
+        "later_fraction": 0,
+        "difference": 0,
+        "first_feeders": 0,
+        "later_members": 23,
+        "later_feeders": 0
+      },
+      "RK8": {
+        "pool": "P3",
+        "n": 25,
+        "first_fraction": 0.04,
+        "later_fraction": 0.013333333333333332,
+        "difference": 0.02666666666666667,
+        "first_feeders": 1,
+        "later_members": 45,
+        "later_feeders": 1
+      }
+    },
+    "eligible_batches": 18,
+    "by_pool": {
+      "P1": {
+        "n_batches": 6,
+        "difference": 0.18748447609804667
+      },
+      "P2": {
+        "n_batches": 3,
+        "difference": 0.12492097360518412
+      },
+      "P3": {
+        "n_batches": 6,
+        "difference": 0.03166909145170014
+      },
+      "P4": {
+        "n_batches": 3,
+        "difference": 0.0388423710792132
+      }
+    },
+    "positive_batches": 13,
+    "mean": 0.09572922805853604,
+    "positive_pools": 4,
+    "omission_range": [
+      0.06514414537869916,
+      0.11708260692748132
+    ],
+    "support": true,
+    "gate": true,
+    "first_fraction": 0.5672204578223571,
+    "later_fraction": 0.471491229763821,
+    "matched_trials": 897,
+    "all_matched_trials": 897
+  },
+  "secondary_crowding": {
+    "by_batch": {
+      "LS1": {
+        "pool": "P1",
+        "n": 85,
+        "strata": [
+          {
+            "pool": "P1",
+            "session": "F1",
+            "group_size": 8,
+            "n_single": 8,
+            "n_multiple": 32,
+            "first_single": 0.25,
+            "first_multiple": 0.53125,
+            "difference": 0.28125
+          },
+          {
+            "pool": "P1",
+            "session": "F2",
+            "group_size": 8,
+            "n_single": 9,
+            "n_multiple": 36,
+            "first_single": 0.4444444444444444,
+            "first_multiple": 0.5833333333333334,
+            "difference": 0.13888888888888895
+          }
+        ],
+        "difference": 0.21006944444444448,
+        "first_single": 0.3472222222222222,
+        "first_multiple": 0.5572916666666667
+      },
+      "LS2": {
+        "pool": "P1",
+        "n": 74,
+        "strata": [
+          {
+            "pool": "P1",
+            "session": "F1",
+            "group_size": 8,
+            "n_single": 14,
+            "n_multiple": 29,
+            "first_single": 0.7142857142857143,
+            "first_multiple": 0.896551724137931,
+            "difference": 0.18226600985221675
+          },
+          {
+            "pool": "P1",
+            "session": "F2",
+            "group_size": 8,
+            "n_single": 7,
+            "n_multiple": 24,
+            "first_single": 0.5714285714285714,
+            "first_multiple": 0.9583333333333334,
+            "difference": 0.386904761904762
+          }
+        ],
+        "difference": 0.28458538587848936,
+        "first_single": 0.6428571428571428,
+        "first_multiple": 0.9274425287356323
+      },
+      "LS3": {
+        "pool": "P1",
+        "n": 89,
+        "strata": [
+          {
+            "pool": "P1",
+            "session": "F1",
+            "group_size": 8,
+            "n_single": 11,
+            "n_multiple": 35,
+            "first_single": 0.45454545454545453,
+            "first_multiple": 0.8571428571428571,
+            "difference": 0.40259740259740256
+          },
+          {
+            "pool": "P1",
+            "session": "F2",
+            "group_size": 8,
+            "n_single": 8,
+            "n_multiple": 35,
+            "first_single": 0.75,
+            "first_multiple": 0.8,
+            "difference": 0.050000000000000044
+          }
+        ],
+        "difference": 0.2262987012987013,
+        "first_single": 0.6022727272727273,
+        "first_multiple": 0.8285714285714285
+      },
+      "LS4": {
+        "pool": "P1",
+        "n": 47,
+        "strata": [
+          {
+            "pool": "P1",
+            "session": "F2",
+            "group_size": 8,
+            "n_single": 13,
+            "n_multiple": 34,
+            "first_single": 0.8461538461538461,
+            "first_multiple": 0.8235294117647058,
+            "difference": -0.022624434389140302
+          }
+        ],
+        "difference": -0.022624434389140302,
+        "first_single": 0.8461538461538461,
+        "first_multiple": 0.8235294117647058
+      },
+      "LS6": {
+        "pool": "P1",
+        "n": 87,
+        "strata": [
+          {
+            "pool": "P1",
+            "session": "F1",
+            "group_size": 7,
+            "n_single": 5,
+            "n_multiple": 44,
+            "first_single": 0.4,
+            "first_multiple": 0.8636363636363636,
+            "difference": 0.4636363636363636
+          },
+          {
+            "pool": "P1",
+            "session": "F2",
+            "group_size": 7,
+            "n_single": 7,
+            "n_multiple": 31,
+            "first_single": 0.5714285714285714,
+            "first_multiple": 0.967741935483871,
+            "difference": 0.3963133640552996
+          }
+        ],
+        "difference": 0.4299748638458316,
+        "first_single": 0.4857142857142857,
+        "first_multiple": 0.9156891495601174
+      },
+      "LS7": {
+        "pool": "P1",
+        "n": 100,
+        "strata": [
+          {
+            "pool": "P1",
+            "session": "F1",
+            "group_size": 8,
+            "n_single": 6,
+            "n_multiple": 47,
+            "first_single": 0.8333333333333334,
+            "first_multiple": 0.6595744680851063,
+            "difference": -0.17375886524822703
+          },
+          {
+            "pool": "P1",
+            "session": "F2",
+            "group_size": 8,
+            "n_single": 3,
+            "n_multiple": 44,
+            "first_single": 1,
+            "first_multiple": 0.9545454545454546,
+            "difference": -0.045454545454545414
+          }
+        ],
+        "difference": -0.10960670535138622,
+        "first_single": 0.9166666666666667,
+        "first_multiple": 0.8070599613152805
+      },
+      "RK1": {
+        "pool": "P2",
+        "n": 62,
+        "strata": [
+          {
+            "pool": "P2",
+            "session": "F1",
+            "group_size": 8,
+            "n_single": 10,
+            "n_multiple": 20,
+            "first_single": 0.5,
+            "first_multiple": 0.3,
+            "difference": -0.2
+          },
+          {
+            "pool": "P2",
+            "session": "F2",
+            "group_size": 8,
+            "n_single": 15,
+            "n_multiple": 17,
+            "first_single": 0,
+            "first_multiple": 0.23529411764705882,
+            "difference": 0.23529411764705882
+          }
+        ],
+        "difference": 0.017647058823529405,
+        "first_single": 0.25,
+        "first_multiple": 0.2676470588235294
+      },
+      "RK2": {
+        "pool": "P2",
+        "n": 63,
+        "strata": [
+          {
+            "pool": "P2",
+            "session": "F1",
+            "group_size": 8,
+            "n_single": 15,
+            "n_multiple": 13,
+            "first_single": 0.4,
+            "first_multiple": 0.5384615384615384,
+            "difference": 0.1384615384615384
+          },
+          {
+            "pool": "P2",
+            "session": "F2",
+            "group_size": 8,
+            "n_single": 10,
+            "n_multiple": 25,
+            "first_single": 0.9,
+            "first_multiple": 1,
+            "difference": 0.09999999999999998
+          }
+        ],
+        "difference": 0.1192307692307692,
+        "first_single": 0.65,
+        "first_multiple": 0.7692307692307692
+      },
+      "RK3": {
+        "pool": "P2",
+        "n": 26,
+        "strata": [
+          {
+            "pool": "P2",
+            "session": "F1",
+            "group_size": 8,
+            "n_single": 7,
+            "n_multiple": 7,
+            "first_single": 0.14285714285714285,
+            "first_multiple": 0,
+            "difference": -0.14285714285714285
+          },
+          {
+            "pool": "P2",
+            "session": "F2",
+            "group_size": 8,
+            "n_single": 9,
+            "n_multiple": 3,
+            "first_single": 0,
+            "first_multiple": 0,
+            "difference": 0
+          }
+        ],
+        "difference": -0.07142857142857142,
+        "first_single": 0.07142857142857142,
+        "first_multiple": 0
+      },
+      "JK1": {
+        "pool": "P3",
+        "n": 83,
+        "strata": [
+          {
+            "pool": "P3",
+            "session": "F1",
+            "group_size": 8,
+            "n_single": 14,
+            "n_multiple": 23,
+            "first_single": 0.42857142857142855,
+            "first_multiple": 0.9565217391304348,
+            "difference": 0.5279503105590062
+          },
+          {
+            "pool": "P3",
+            "session": "F2",
+            "group_size": 8,
+            "n_single": 14,
+            "n_multiple": 32,
+            "first_single": 0.5,
+            "first_multiple": 0.78125,
+            "difference": 0.28125
+          }
+        ],
+        "difference": 0.4046001552795031,
+        "first_single": 0.4642857142857143,
+        "first_multiple": 0.8688858695652174
+      },
+      "JK2": {
+        "pool": "P3",
+        "n": 62,
+        "strata": [
+          {
+            "pool": "P3",
+            "session": "F1",
+            "group_size": 7,
+            "n_single": 8,
+            "n_multiple": 28,
+            "first_single": 0.375,
+            "first_multiple": 0.7142857142857143,
+            "difference": 0.3392857142857143
+          },
+          {
+            "pool": "P3",
+            "session": "F2",
+            "group_size": 7,
+            "n_single": 4,
+            "n_multiple": 22,
+            "first_single": 0.5,
+            "first_multiple": 0.4090909090909091,
+            "difference": -0.09090909090909088
+          }
+        ],
+        "difference": 0.12418831168831171,
+        "first_single": 0.4375,
+        "first_multiple": 0.5616883116883117
+      },
+      "JK3": {
+        "pool": "P3",
+        "n": 76,
+        "strata": [
+          {
+            "pool": "P3",
+            "session": "F1",
+            "group_size": 8,
+            "n_single": 14,
+            "n_multiple": 22,
+            "first_single": 0.5714285714285714,
+            "first_multiple": 0.8181818181818182,
+            "difference": 0.24675324675324684
+          },
+          {
+            "pool": "P3",
+            "session": "F2",
+            "group_size": 8,
+            "n_single": 16,
+            "n_multiple": 24,
+            "first_single": 0.5625,
+            "first_multiple": 0.875,
+            "difference": 0.3125
+          }
+        ],
+        "difference": 0.2796266233766234,
+        "first_single": 0.5669642857142857,
+        "first_multiple": 0.8465909090909092
+      },
+      "JK6": {
+        "pool": "P3",
+        "n": 43,
+        "strata": [
+          {
+            "pool": "P3",
+            "session": "F1",
+            "group_size": 8,
+            "n_single": 8,
+            "n_multiple": 12,
+            "first_single": 0.5,
+            "first_multiple": 0.8333333333333334,
+            "difference": 0.33333333333333337
+          },
+          {
+            "pool": "P3",
+            "session": "F2",
+            "group_size": 8,
+            "n_single": 7,
+            "n_multiple": 16,
+            "first_single": 0.7142857142857143,
+            "first_multiple": 0.75,
+            "difference": 0.0357142857142857
+          }
+        ],
+        "difference": 0.18452380952380953,
+        "first_single": 0.6071428571428572,
+        "first_multiple": 0.7916666666666667
+      },
+      "JK7": {
+        "pool": "P3",
+        "n": 54,
+        "strata": [
+          {
+            "pool": "P3",
+            "session": "F1",
+            "group_size": 8,
+            "n_single": 8,
+            "n_multiple": 19,
+            "first_single": 0.375,
+            "first_multiple": 0.7368421052631579,
+            "difference": 0.36184210526315785
+          },
+          {
+            "pool": "P3",
+            "session": "F2",
+            "group_size": 8,
+            "n_single": 9,
+            "n_multiple": 18,
+            "first_single": 0.5555555555555556,
+            "first_multiple": 0.4444444444444444,
+            "difference": -0.11111111111111116
+          }
+        ],
+        "difference": 0.12536549707602335,
+        "first_single": 0.4652777777777778,
+        "first_multiple": 0.5906432748538011
+      },
+      "RK8": {
+        "pool": "P3",
+        "n": 49,
+        "strata": [
+          {
+            "pool": "P3",
+            "session": "F1",
+            "group_size": 8,
+            "n_single": 12,
+            "n_multiple": 14,
+            "first_single": 0.08333333333333333,
+            "first_multiple": 0.07142857142857142,
+            "difference": -0.011904761904761904
+          },
+          {
+            "pool": "P3",
+            "session": "F2",
+            "group_size": 8,
+            "n_single": 12,
+            "n_multiple": 11,
+            "first_single": 0.08333333333333333,
+            "first_multiple": 0,
+            "difference": -0.08333333333333333
+          }
+        ],
+        "difference": -0.047619047619047616,
+        "first_single": 0.08333333333333333,
+        "first_multiple": 0.03571428571428571
+      },
+      "RK4": {
+        "pool": "P4",
+        "n": 102,
+        "strata": [
+          {
+            "pool": "P4",
+            "session": "F1",
+            "group_size": 8,
+            "n_single": 9,
+            "n_multiple": 46,
+            "first_single": 0.8888888888888888,
+            "first_multiple": 1,
+            "difference": 0.11111111111111116
+          },
+          {
+            "pool": "P4",
+            "session": "F2",
+            "group_size": 8,
+            "n_single": 5,
+            "n_multiple": 42,
+            "first_single": 0.8,
+            "first_multiple": 0.9523809523809523,
+            "difference": 0.15238095238095228
+          }
+        ],
+        "difference": 0.13174603174603172,
+        "first_single": 0.8444444444444444,
+        "first_multiple": 0.9761904761904762
+      },
+      "RK6": {
+        "pool": "P4",
+        "n": 59,
+        "strata": [
+          {
+            "pool": "P4",
+            "session": "F1",
+            "group_size": 7,
+            "n_single": 15,
+            "n_multiple": 22,
+            "first_single": 0.2,
+            "first_multiple": 0.5454545454545454,
+            "difference": 0.3454545454545454
+          },
+          {
+            "pool": "P4",
+            "session": "F2",
+            "group_size": 7,
+            "n_single": 6,
+            "n_multiple": 16,
+            "first_single": 0.16666666666666666,
+            "first_multiple": 0.3125,
+            "difference": 0.14583333333333334
+          }
+        ],
+        "difference": 0.24564393939393936,
+        "first_single": 0.18333333333333335,
+        "first_multiple": 0.4289772727272727
+      },
+      "RK7": {
+        "pool": "P4",
+        "n": 25,
+        "strata": [
+          {
+            "pool": "P4",
+            "session": "F1",
+            "group_size": 7,
+            "n_single": 7,
+            "n_multiple": 9,
+            "first_single": 0,
+            "first_multiple": 0,
+            "difference": 0
+          },
+          {
+            "pool": "P4",
+            "session": "F2",
+            "group_size": 7,
+            "n_single": 6,
+            "n_multiple": 3,
+            "first_single": 0,
+            "first_multiple": 0,
+            "difference": 0
+          }
+        ],
+        "difference": 0,
+        "first_single": 0,
+        "first_multiple": 0
+      }
+    },
+    "eligible_batches": 18,
+    "by_pool": {
+      "P1": {
+        "n_batches": 6,
+        "difference": 0.16978287595449004
+      },
+      "P2": {
+        "n_batches": 3,
+        "difference": 0.021816418875242393
+      },
+      "P3": {
+        "n_batches": 6,
+        "difference": 0.17844755822087058
+      },
+      "P4": {
+        "n_batches": 3,
+        "difference": 0.12579665704665702
+      }
+    },
+    "positive_batches": 13,
+    "mean": 0.123960877524315,
+    "positive_pools": 4,
+    "omission_range": [
+      0.10579865062546315,
+      0.1580090304073392
+    ],
+    "support": true
+  },
+  "no_prior_refits": true,
+  "execution": {
+    "run": 48074415226,
+    "job": 147505477735,
+    "protocol": "c9353034c1ee2cf4a61eb5467c99652a3ed7ffdd",
+    "implementation": "e3dff1362fd824be2f06aa27d8ea1d2557fbce12",
+    "workflow": "ea76ba8dd47efc0d841a7b3812107bc82efe44c7",
+    "arithmetic_checks": 300,
+    "audit": "PASS",
+    "no_prior_model_refits": true
+  }
+}
