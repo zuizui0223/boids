@@ -1,0 +1,6070 @@
+{
+  "status": "COMPLETE_DESCRIPTIVE",
+  "sha256": "ed08243ada444a6474aa70adee055df9e8c0b0104064575341c6934b7fbfaadf",
+  "audit": {
+    "source_rows": 1765,
+    "unique_trials": 1645,
+    "source_batches": 84,
+    "source_pools": 7,
+    "batch_size_distribution": {
+      "1": 31,
+      "2": 2,
+      "3": 9,
+      "4": 9,
+      "5": 3,
+      "6": 4,
+      "7": 8,
+      "8": 18
+    },
+    "corrections": [
+      "2260",
+      "2316",
+      "2340"
+    ],
+    "excluded": {
+      "mixed_sex": 195,
+      "trial_above20": 5
+    }
+  },
+  "synthetic": "PASS",
+  "primary": {
+    "min_solo": 1,
+    "references": [
+      {
+        "pool": "P1",
+        "sex": "F",
+        "phase": 1,
+        "n_batches": 2,
+        "p": 0.25,
+        "batches": [
+          {
+            "batch": "130318_P1F1",
+            "pool": "P1",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          },
+          {
+            "batch": "190318_P1F1",
+            "pool": "P1",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 4,
+            "fraction": 0.4
+          }
+        ]
+      },
+      {
+        "pool": "P1",
+        "sex": "F",
+        "phase": 2,
+        "n_batches": 2,
+        "p": 0.2,
+        "batches": [
+          {
+            "batch": "130318_P1F1",
+            "pool": "P1",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          },
+          {
+            "batch": "190318_P1F1",
+            "pool": "P1",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 3,
+            "fraction": 0.3
+          }
+        ]
+      },
+      {
+        "pool": "P1",
+        "sex": "M",
+        "phase": 1,
+        "n_batches": 2,
+        "p": 0.25,
+        "batches": [
+          {
+            "batch": "090318_P1M1",
+            "pool": "P1",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 3,
+            "fraction": 0.3
+          },
+          {
+            "batch": "100318_P1M1",
+            "pool": "P1",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          }
+        ]
+      },
+      {
+        "pool": "P1",
+        "sex": "M",
+        "phase": 2,
+        "n_batches": 2,
+        "p": 0.2,
+        "batches": [
+          {
+            "batch": "090318_P1M1",
+            "pool": "P1",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          },
+          {
+            "batch": "100318_P1M1",
+            "pool": "P1",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          }
+        ]
+      },
+      {
+        "pool": "P2",
+        "sex": "F",
+        "phase": 1,
+        "n_batches": 3,
+        "p": 0.1,
+        "batches": [
+          {
+            "batch": "090318_P2F1",
+            "pool": "P2",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          },
+          {
+            "batch": "120318_P2F1",
+            "pool": "P2",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          },
+          {
+            "batch": "180318_P2F1",
+            "pool": "P2",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 0,
+            "fraction": 0
+          }
+        ]
+      },
+      {
+        "pool": "P2",
+        "sex": "F",
+        "phase": 2,
+        "n_batches": 3,
+        "p": 0.16666666666666669,
+        "batches": [
+          {
+            "batch": "090318_P2F1",
+            "pool": "P2",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 5,
+            "detected": 1,
+            "fraction": 0.2
+          },
+          {
+            "batch": "120318_P2F1",
+            "pool": "P2",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          },
+          {
+            "batch": "180318_P2F1",
+            "pool": "P2",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          }
+        ]
+      },
+      {
+        "pool": "P2",
+        "sex": "M",
+        "phase": 1,
+        "n_batches": 3,
+        "p": 0.16666666666666666,
+        "batches": [
+          {
+            "batch": "080318_P2M1",
+            "pool": "P2",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 3,
+            "fraction": 0.3
+          },
+          {
+            "batch": "160318_P2M1",
+            "pool": "P2",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          },
+          {
+            "batch": "170318_P2M1",
+            "pool": "P2",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          }
+        ]
+      },
+      {
+        "pool": "P2",
+        "sex": "M",
+        "phase": 2,
+        "n_batches": 3,
+        "p": 0.16666666666666669,
+        "batches": [
+          {
+            "batch": "080318_P2M1",
+            "pool": "P2",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          },
+          {
+            "batch": "160318_P2M1",
+            "pool": "P2",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          },
+          {
+            "batch": "170318_P2M1",
+            "pool": "P2",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          }
+        ]
+      },
+      {
+        "pool": "P3",
+        "sex": "F",
+        "phase": 1,
+        "n_batches": 2,
+        "p": 0.2,
+        "batches": [
+          {
+            "batch": "150318_P3F1",
+            "pool": "P3",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          },
+          {
+            "batch": "190318_P3F1",
+            "pool": "P3",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          }
+        ]
+      },
+      {
+        "pool": "P3",
+        "sex": "F",
+        "phase": 2,
+        "n_batches": 2,
+        "p": 0.15000000000000002,
+        "batches": [
+          {
+            "batch": "150318_P3F1",
+            "pool": "P3",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          },
+          {
+            "batch": "190318_P3F1",
+            "pool": "P3",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          }
+        ]
+      },
+      {
+        "pool": "P3",
+        "sex": "M",
+        "phase": 1,
+        "n_batches": 2,
+        "p": 0.05,
+        "batches": [
+          {
+            "batch": "080318_P3M1",
+            "pool": "P3",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 0,
+            "fraction": 0
+          },
+          {
+            "batch": "140318_P3M1",
+            "pool": "P3",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          }
+        ]
+      },
+      {
+        "pool": "P3",
+        "sex": "M",
+        "phase": 2,
+        "n_batches": 2,
+        "p": 0.2,
+        "batches": [
+          {
+            "batch": "080318_P3M1",
+            "pool": "P3",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          },
+          {
+            "batch": "140318_P3M1",
+            "pool": "P3",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          }
+        ]
+      },
+      {
+        "pool": "P4",
+        "sex": "F",
+        "phase": 1,
+        "n_batches": 3,
+        "p": 0.3,
+        "batches": [
+          {
+            "batch": "040318_P4F1",
+            "pool": "P4",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          },
+          {
+            "batch": "100318_P4F1",
+            "pool": "P4",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 3,
+            "fraction": 0.3
+          },
+          {
+            "batch": "200318_P4F1",
+            "pool": "P4",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 4,
+            "fraction": 0.4
+          }
+        ]
+      },
+      {
+        "pool": "P4",
+        "sex": "F",
+        "phase": 2,
+        "n_batches": 3,
+        "p": 0.16666666666666666,
+        "batches": [
+          {
+            "batch": "040318_P4F1",
+            "pool": "P4",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 5,
+            "detected": 0,
+            "fraction": 0
+          },
+          {
+            "batch": "100318_P4F1",
+            "pool": "P4",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 3,
+            "fraction": 0.3
+          },
+          {
+            "batch": "200318_P4F1",
+            "pool": "P4",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          }
+        ]
+      },
+      {
+        "pool": "P4",
+        "sex": "M",
+        "phase": 1,
+        "n_batches": 2,
+        "p": 0.1,
+        "batches": [
+          {
+            "batch": "180318_P4M1",
+            "pool": "P4",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          },
+          {
+            "batch": "190318_P4M1",
+            "pool": "P4",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          }
+        ]
+      },
+      {
+        "pool": "P4",
+        "sex": "M",
+        "phase": 2,
+        "n_batches": 2,
+        "p": 0.4,
+        "batches": [
+          {
+            "batch": "180318_P4M1",
+            "pool": "P4",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 3,
+            "fraction": 0.3
+          },
+          {
+            "batch": "190318_P4M1",
+            "pool": "P4",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 5,
+            "fraction": 0.5
+          }
+        ]
+      },
+      {
+        "pool": "P5",
+        "sex": "F",
+        "phase": 1,
+        "n_batches": 2,
+        "p": 0.2,
+        "batches": [
+          {
+            "batch": "090318_P5F1",
+            "pool": "P5",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 4,
+            "fraction": 0.4
+          },
+          {
+            "batch": "160318_P5F1",
+            "pool": "P5",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 0,
+            "fraction": 0
+          }
+        ]
+      },
+      {
+        "pool": "P5",
+        "sex": "F",
+        "phase": 2,
+        "n_batches": 2,
+        "p": 0.1,
+        "batches": [
+          {
+            "batch": "090318_P5F1",
+            "pool": "P5",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          },
+          {
+            "batch": "160318_P5F1",
+            "pool": "P5",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          }
+        ]
+      },
+      {
+        "pool": "P5",
+        "sex": "M",
+        "phase": 1,
+        "n_batches": 2,
+        "p": 0.45,
+        "batches": [
+          {
+            "batch": "130318_P5M1",
+            "pool": "P5",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 5,
+            "fraction": 0.5
+          },
+          {
+            "batch": "200318_P5M1",
+            "pool": "P5",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 4,
+            "fraction": 0.4
+          }
+        ]
+      },
+      {
+        "pool": "P5",
+        "sex": "M",
+        "phase": 2,
+        "n_batches": 2,
+        "p": 0.45,
+        "batches": [
+          {
+            "batch": "130318_P5M1",
+            "pool": "P5",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 4,
+            "fraction": 0.4
+          },
+          {
+            "batch": "200318_P5M1",
+            "pool": "P5",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 5,
+            "fraction": 0.5
+          }
+        ]
+      },
+      {
+        "pool": "P6",
+        "sex": "F",
+        "phase": 1,
+        "n_batches": 2,
+        "p": 0.4,
+        "batches": [
+          {
+            "batch": "190318_P6F1",
+            "pool": "P6",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 6,
+            "fraction": 0.6
+          },
+          {
+            "batch": "200318_P6F1",
+            "pool": "P6",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          }
+        ]
+      },
+      {
+        "pool": "P6",
+        "sex": "F",
+        "phase": 2,
+        "n_batches": 2,
+        "p": 0.2,
+        "batches": [
+          {
+            "batch": "190318_P6F1",
+            "pool": "P6",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          },
+          {
+            "batch": "200318_P6F1",
+            "pool": "P6",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 3,
+            "fraction": 0.3
+          }
+        ]
+      },
+      {
+        "pool": "P6",
+        "sex": "M",
+        "phase": 1,
+        "n_batches": 1,
+        "p": 0.2,
+        "batches": [
+          {
+            "batch": "150318_P6M1",
+            "pool": "P6",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          }
+        ]
+      },
+      {
+        "pool": "P6",
+        "sex": "M",
+        "phase": 2,
+        "n_batches": 1,
+        "p": 0.3,
+        "batches": [
+          {
+            "batch": "150318_P6M1",
+            "pool": "P6",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 3,
+            "fraction": 0.3
+          }
+        ]
+      },
+      {
+        "pool": "P7",
+        "sex": "F",
+        "phase": 1,
+        "n_batches": 2,
+        "p": 0.25,
+        "batches": [
+          {
+            "batch": "160318_P7F1",
+            "pool": "P7",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          },
+          {
+            "batch": "190318_P7F1",
+            "pool": "P7",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 3,
+            "fraction": 0.3
+          }
+        ]
+      },
+      {
+        "pool": "P7",
+        "sex": "F",
+        "phase": 2,
+        "n_batches": 2,
+        "p": 0.25,
+        "batches": [
+          {
+            "batch": "160318_P7F1",
+            "pool": "P7",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 3,
+            "fraction": 0.3
+          },
+          {
+            "batch": "190318_P7F1",
+            "pool": "P7",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          }
+        ]
+      },
+      {
+        "pool": "P7",
+        "sex": "M",
+        "phase": 1,
+        "n_batches": 3,
+        "p": 0.23333333333333334,
+        "batches": [
+          {
+            "batch": "080318_P7M1",
+            "pool": "P7",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 5,
+            "fraction": 0.5
+          },
+          {
+            "batch": "110318_P7M1",
+            "pool": "P7",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          },
+          {
+            "batch": "150318_P7M1",
+            "pool": "P7",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          }
+        ]
+      },
+      {
+        "pool": "P7",
+        "sex": "M",
+        "phase": 2,
+        "n_batches": 3,
+        "p": 0.16666666666666669,
+        "batches": [
+          {
+            "batch": "080318_P7M1",
+            "pool": "P7",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          },
+          {
+            "batch": "110318_P7M1",
+            "pool": "P7",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          },
+          {
+            "batch": "150318_P7M1",
+            "pool": "P7",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          }
+        ]
+      }
+    ],
+    "target_phases": [
+      {
+        "batch": "040318_P3F2",
+        "pool": "P3",
+        "sex": "F",
+        "size": 2,
+        "phase": 1,
+        "trials": 10,
+        "detected": 2,
+        "fraction": 0.2,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.3599999999999999,
+        "difference": -0.15999999999999986
+      },
+      {
+        "batch": "040318_P3F2",
+        "pool": "P3",
+        "sex": "F",
+        "size": 2,
+        "phase": 2,
+        "trials": 5,
+        "detected": 0,
+        "fraction": 0,
+        "solo_p": 0.15000000000000002,
+        "solo_batches": 2,
+        "expected": 0.2775000000000001,
+        "difference": -0.2775000000000001
+      },
+      {
+        "batch": "040318_P5F8",
+        "pool": "P5",
+        "sex": "F",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 6,
+        "fraction": 0.6,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.8322278399999999,
+        "difference": -0.23222783999999996
+      },
+      {
+        "batch": "040318_P5F8",
+        "pool": "P5",
+        "sex": "F",
+        "size": 8,
+        "phase": 2,
+        "trials": 5,
+        "detected": 3,
+        "fraction": 0.6,
+        "solo_p": 0.1,
+        "solo_batches": 2,
+        "expected": 0.5695327899999999,
+        "difference": 0.030467210000000078
+      },
+      {
+        "batch": "040318_P6F6",
+        "pool": "P6",
+        "sex": "F",
+        "size": 6,
+        "phase": 1,
+        "trials": 10,
+        "detected": 6,
+        "fraction": 0.6,
+        "solo_p": 0.4,
+        "solo_batches": 2,
+        "expected": 0.953344,
+        "difference": -0.353344
+      },
+      {
+        "batch": "040318_P6F6",
+        "pool": "P6",
+        "sex": "F",
+        "size": 6,
+        "phase": 2,
+        "trials": 5,
+        "detected": 3,
+        "fraction": 0.6,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.7378559999999998,
+        "difference": -0.13785599999999987
+      },
+      {
+        "batch": "040318_P7M8",
+        "pool": "P7",
+        "sex": "M",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.23333333333333334,
+        "solo_batches": 3,
+        "expected": 0.8806416929111417,
+        "difference": -0.3806416929111417
+      },
+      {
+        "batch": "040318_P7M8",
+        "pool": "P7",
+        "sex": "M",
+        "size": 8,
+        "phase": 2,
+        "trials": 5,
+        "detected": 4,
+        "fraction": 0.8,
+        "solo_p": 0.16666666666666669,
+        "solo_batches": 3,
+        "expected": 0.7674319606386223,
+        "difference": 0.032568039361377754
+      },
+      {
+        "batch": "080318_P1M8",
+        "pool": "P1",
+        "sex": "M",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.8998870849609375,
+        "difference": -0.19988708496093754
+      },
+      {
+        "batch": "080318_P1M8",
+        "pool": "P1",
+        "sex": "M",
+        "size": 8,
+        "phase": 2,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.8322278399999999,
+        "difference": -0.13222783999999999
+      },
+      {
+        "batch": "080318_P6F6",
+        "pool": "P6",
+        "sex": "F",
+        "size": 6,
+        "phase": 1,
+        "trials": 10,
+        "detected": 9,
+        "fraction": 0.9,
+        "solo_p": 0.4,
+        "solo_batches": 2,
+        "expected": 0.953344,
+        "difference": -0.05334399999999995
+      },
+      {
+        "batch": "080318_P6F6",
+        "pool": "P6",
+        "sex": "F",
+        "size": 6,
+        "phase": 2,
+        "trials": 10,
+        "detected": 9,
+        "fraction": 0.9,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.7378559999999998,
+        "difference": 0.16214400000000018
+      },
+      {
+        "batch": "090318_P3M8",
+        "pool": "P3",
+        "sex": "M",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.05,
+        "solo_batches": 2,
+        "expected": 0.33657956871093775,
+        "difference": 0.3634204312890622
+      },
+      {
+        "batch": "090318_P3M8",
+        "pool": "P3",
+        "sex": "M",
+        "size": 8,
+        "phase": 2,
+        "trials": 10,
+        "detected": 9,
+        "fraction": 0.9,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.8322278399999999,
+        "difference": 0.06777216000000008
+      },
+      {
+        "batch": "090318_P7F5",
+        "pool": "P7",
+        "sex": "F",
+        "size": 5,
+        "phase": 1,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.7626953125,
+        "difference": -0.2626953125
+      },
+      {
+        "batch": "090318_P7F5",
+        "pool": "P7",
+        "sex": "F",
+        "size": 5,
+        "phase": 2,
+        "trials": 10,
+        "detected": 9,
+        "fraction": 0.9,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.7626953125,
+        "difference": 0.13730468750000002
+      },
+      {
+        "batch": "100318_P2M3",
+        "pool": "P2",
+        "sex": "M",
+        "size": 3,
+        "phase": 1,
+        "trials": 10,
+        "detected": 4,
+        "fraction": 0.4,
+        "solo_p": 0.16666666666666666,
+        "solo_batches": 3,
+        "expected": 0.42129629629629617,
+        "difference": -0.021296296296296147
+      },
+      {
+        "batch": "100318_P2M3",
+        "pool": "P2",
+        "sex": "M",
+        "size": 3,
+        "phase": 2,
+        "trials": 10,
+        "detected": 3,
+        "fraction": 0.3,
+        "solo_p": 0.16666666666666669,
+        "solo_batches": 3,
+        "expected": 0.4212962962962965,
+        "difference": -0.12129629629629651
+      },
+      {
+        "batch": "100318_P3M8",
+        "pool": "P3",
+        "sex": "M",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.05,
+        "solo_batches": 2,
+        "expected": 0.33657956871093775,
+        "difference": 0.3634204312890622
+      },
+      {
+        "batch": "100318_P3M8",
+        "pool": "P3",
+        "sex": "M",
+        "size": 8,
+        "phase": 2,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.8322278399999999,
+        "difference": -0.13222783999999999
+      },
+      {
+        "batch": "100318_P5F3",
+        "pool": "P5",
+        "sex": "F",
+        "size": 3,
+        "phase": 1,
+        "trials": 10,
+        "detected": 8,
+        "fraction": 0.8,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.4879999999999999,
+        "difference": 0.31200000000000017
+      },
+      {
+        "batch": "100318_P5F3",
+        "pool": "P5",
+        "sex": "F",
+        "size": 3,
+        "phase": 2,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.1,
+        "solo_batches": 2,
+        "expected": 0.2709999999999999,
+        "difference": 0.42900000000000005
+      },
+      {
+        "batch": "100318_P6F8",
+        "pool": "P6",
+        "sex": "F",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 10,
+        "fraction": 1,
+        "solo_p": 0.4,
+        "solo_batches": 2,
+        "expected": 0.98320384,
+        "difference": 0.01679615999999995
+      },
+      {
+        "batch": "100318_P6F8",
+        "pool": "P6",
+        "sex": "F",
+        "size": 8,
+        "phase": 2,
+        "trials": 10,
+        "detected": 10,
+        "fraction": 1,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.8322278399999999,
+        "difference": 0.16777216000000006
+      },
+      {
+        "batch": "110318_P1M4",
+        "pool": "P1",
+        "sex": "M",
+        "size": 4,
+        "phase": 1,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.68359375,
+        "difference": 0.016406249999999956
+      },
+      {
+        "batch": "110318_P1M4",
+        "pool": "P1",
+        "sex": "M",
+        "size": 4,
+        "phase": 2,
+        "trials": 10,
+        "detected": 4,
+        "fraction": 0.4,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.5903999999999999,
+        "difference": -0.1903999999999999
+      },
+      {
+        "batch": "110318_P2M8",
+        "pool": "P2",
+        "sex": "M",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.16666666666666666,
+        "solo_batches": 3,
+        "expected": 0.7674319606386221,
+        "difference": -0.06743196063862211
+      },
+      {
+        "batch": "110318_P2M8",
+        "pool": "P2",
+        "sex": "M",
+        "size": 8,
+        "phase": 2,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.16666666666666669,
+        "solo_batches": 3,
+        "expected": 0.7674319606386223,
+        "difference": -0.2674319606386223
+      },
+      {
+        "batch": "110318_P4F3",
+        "pool": "P4",
+        "sex": "F",
+        "size": 3,
+        "phase": 1,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.3,
+        "solo_batches": 3,
+        "expected": 0.657,
+        "difference": 0.04299999999999993
+      },
+      {
+        "batch": "110318_P4F3",
+        "pool": "P4",
+        "sex": "F",
+        "size": 3,
+        "phase": 2,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.16666666666666666,
+        "solo_batches": 3,
+        "expected": 0.42129629629629617,
+        "difference": 0.2787037037037038
+      },
+      {
+        "batch": "110318_P5F8",
+        "pool": "P5",
+        "sex": "F",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 10,
+        "fraction": 1,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.8322278399999999,
+        "difference": 0.16777216000000006
+      },
+      {
+        "batch": "110318_P5F8",
+        "pool": "P5",
+        "sex": "F",
+        "size": 8,
+        "phase": 2,
+        "trials": 10,
+        "detected": 8,
+        "fraction": 0.8,
+        "solo_p": 0.1,
+        "solo_batches": 2,
+        "expected": 0.5695327899999999,
+        "difference": 0.23046721000000014
+      },
+      {
+        "batch": "120318_P1M8",
+        "pool": "P1",
+        "sex": "M",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.8998870849609375,
+        "difference": -0.19988708496093754
+      },
+      {
+        "batch": "120318_P1M8",
+        "pool": "P1",
+        "sex": "M",
+        "size": 8,
+        "phase": 2,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.8322278399999999,
+        "difference": -0.33222783999999994
+      },
+      {
+        "batch": "120318_P3F2",
+        "pool": "P3",
+        "sex": "F",
+        "size": 2,
+        "phase": 1,
+        "trials": 10,
+        "detected": 6,
+        "fraction": 0.6,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.3599999999999999,
+        "difference": 0.2400000000000001
+      },
+      {
+        "batch": "120318_P3F2",
+        "pool": "P3",
+        "sex": "F",
+        "size": 2,
+        "phase": 2,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.15000000000000002,
+        "solo_batches": 2,
+        "expected": 0.2775000000000001,
+        "difference": 0.22249999999999992
+      },
+      {
+        "batch": "120318_P4F5",
+        "pool": "P4",
+        "sex": "F",
+        "size": 5,
+        "phase": 1,
+        "trials": 10,
+        "detected": 6,
+        "fraction": 0.6,
+        "solo_p": 0.3,
+        "solo_batches": 3,
+        "expected": 0.8319300000000001,
+        "difference": -0.23193000000000008
+      },
+      {
+        "batch": "120318_P4F5",
+        "pool": "P4",
+        "sex": "F",
+        "size": 5,
+        "phase": 2,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.16666666666666666,
+        "solo_batches": 3,
+        "expected": 0.598122427983539,
+        "difference": -0.09812242798353898
+      },
+      {
+        "batch": "120318_P7M3",
+        "pool": "P7",
+        "sex": "M",
+        "size": 3,
+        "phase": 1,
+        "trials": 10,
+        "detected": 4,
+        "fraction": 0.4,
+        "solo_p": 0.23333333333333334,
+        "solo_batches": 3,
+        "expected": 0.5493703703703705,
+        "difference": -0.1493703703703705
+      },
+      {
+        "batch": "120318_P7M3",
+        "pool": "P7",
+        "sex": "M",
+        "size": 3,
+        "phase": 2,
+        "trials": 10,
+        "detected": 2,
+        "fraction": 0.2,
+        "solo_p": 0.16666666666666669,
+        "solo_batches": 3,
+        "expected": 0.4212962962962965,
+        "difference": -0.2212962962962965
+      },
+      {
+        "batch": "130318_P2F4",
+        "pool": "P2",
+        "sex": "F",
+        "size": 4,
+        "phase": 1,
+        "trials": 10,
+        "detected": 2,
+        "fraction": 0.2,
+        "solo_p": 0.1,
+        "solo_batches": 3,
+        "expected": 0.3439,
+        "difference": -0.14389999999999997
+      },
+      {
+        "batch": "130318_P2F4",
+        "pool": "P2",
+        "sex": "F",
+        "size": 4,
+        "phase": 2,
+        "trials": 10,
+        "detected": 8,
+        "fraction": 0.8,
+        "solo_p": 0.16666666666666669,
+        "solo_batches": 3,
+        "expected": 0.517746913580247,
+        "difference": 0.282253086419753
+      },
+      {
+        "batch": "130318_P3F7",
+        "pool": "P3",
+        "sex": "F",
+        "size": 7,
+        "phase": 1,
+        "trials": 10,
+        "detected": 4,
+        "fraction": 0.4,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.7902847999999999,
+        "difference": -0.3902847999999999
+      },
+      {
+        "batch": "130318_P3F7",
+        "pool": "P3",
+        "sex": "F",
+        "size": 7,
+        "phase": 2,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.15000000000000002,
+        "solo_batches": 2,
+        "expected": 0.67942291171875,
+        "difference": 0.020577088281249933
+      },
+      {
+        "batch": "130318_P4F3",
+        "pool": "P4",
+        "sex": "F",
+        "size": 3,
+        "phase": 1,
+        "trials": 10,
+        "detected": 4,
+        "fraction": 0.4,
+        "solo_p": 0.3,
+        "solo_batches": 3,
+        "expected": 0.657,
+        "difference": -0.257
+      },
+      {
+        "batch": "130318_P4F3",
+        "pool": "P4",
+        "sex": "F",
+        "size": 3,
+        "phase": 2,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.16666666666666666,
+        "solo_batches": 3,
+        "expected": 0.42129629629629617,
+        "difference": 0.07870370370370383
+      },
+      {
+        "batch": "130318_P6M4",
+        "pool": "P6",
+        "sex": "M",
+        "size": 4,
+        "phase": 1,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.2,
+        "solo_batches": 1,
+        "expected": 0.5903999999999999,
+        "difference": -0.09039999999999992
+      },
+      {
+        "batch": "130318_P6M4",
+        "pool": "P6",
+        "sex": "M",
+        "size": 4,
+        "phase": 2,
+        "trials": 10,
+        "detected": 8,
+        "fraction": 0.8,
+        "solo_p": 0.3,
+        "solo_batches": 1,
+        "expected": 0.7599,
+        "difference": 0.040100000000000025
+      },
+      {
+        "batch": "130318_P7M8",
+        "pool": "P7",
+        "sex": "M",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 10,
+        "fraction": 1,
+        "solo_p": 0.23333333333333334,
+        "solo_batches": 3,
+        "expected": 0.8806416929111417,
+        "difference": 0.1193583070888583
+      },
+      {
+        "batch": "130318_P7M8",
+        "pool": "P7",
+        "sex": "M",
+        "size": 8,
+        "phase": 2,
+        "trials": 10,
+        "detected": 9,
+        "fraction": 0.9,
+        "solo_p": 0.16666666666666669,
+        "solo_batches": 3,
+        "expected": 0.7674319606386223,
+        "difference": 0.13256803936137773
+      },
+      {
+        "batch": "140318_P1F4",
+        "pool": "P1",
+        "sex": "F",
+        "size": 4,
+        "phase": 1,
+        "trials": 10,
+        "detected": 3,
+        "fraction": 0.3,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.68359375,
+        "difference": -0.38359375
+      },
+      {
+        "batch": "140318_P1F4",
+        "pool": "P1",
+        "sex": "F",
+        "size": 4,
+        "phase": 2,
+        "trials": 10,
+        "detected": 1,
+        "fraction": 0.1,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.5903999999999999,
+        "difference": -0.49039999999999995
+      },
+      {
+        "batch": "140318_P2F7",
+        "pool": "P2",
+        "sex": "F",
+        "size": 7,
+        "phase": 1,
+        "trials": 10,
+        "detected": 4,
+        "fraction": 0.4,
+        "solo_p": 0.1,
+        "solo_batches": 3,
+        "expected": 0.5217030999999999,
+        "difference": -0.12170309999999984
+      },
+      {
+        "batch": "140318_P2F7",
+        "pool": "P2",
+        "sex": "F",
+        "size": 7,
+        "phase": 2,
+        "trials": 10,
+        "detected": 6,
+        "fraction": 0.6,
+        "solo_p": 0.16666666666666669,
+        "solo_batches": 3,
+        "expected": 0.7209183527663467,
+        "difference": -0.12091835276634677
+      },
+      {
+        "batch": "140318_P4M3",
+        "pool": "P4",
+        "sex": "M",
+        "size": 3,
+        "phase": 1,
+        "trials": 10,
+        "detected": 4,
+        "fraction": 0.4,
+        "solo_p": 0.1,
+        "solo_batches": 2,
+        "expected": 0.2709999999999999,
+        "difference": 0.12900000000000011
+      },
+      {
+        "batch": "140318_P4M3",
+        "pool": "P4",
+        "sex": "M",
+        "size": 3,
+        "phase": 2,
+        "trials": 10,
+        "detected": 4,
+        "fraction": 0.4,
+        "solo_p": 0.4,
+        "solo_batches": 2,
+        "expected": 0.784,
+        "difference": -0.384
+      },
+      {
+        "batch": "140318_P5M7",
+        "pool": "P5",
+        "sex": "M",
+        "size": 7,
+        "phase": 1,
+        "trials": 10,
+        "detected": 10,
+        "fraction": 1,
+        "solo_p": 0.45,
+        "solo_batches": 2,
+        "expected": 0.98477564765625,
+        "difference": 0.01522435234374997
+      },
+      {
+        "batch": "140318_P5M7",
+        "pool": "P5",
+        "sex": "M",
+        "size": 7,
+        "phase": 2,
+        "trials": 10,
+        "detected": 9,
+        "fraction": 0.9,
+        "solo_p": 0.45,
+        "solo_batches": 2,
+        "expected": 0.98477564765625,
+        "difference": -0.08477564765625001
+      },
+      {
+        "batch": "150318_P1F7",
+        "pool": "P1",
+        "sex": "F",
+        "size": 7,
+        "phase": 1,
+        "trials": 10,
+        "detected": 8,
+        "fraction": 0.8,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.86651611328125,
+        "difference": -0.06651611328124996
+      },
+      {
+        "batch": "150318_P1F7",
+        "pool": "P1",
+        "sex": "F",
+        "size": 7,
+        "phase": 2,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.7902847999999999,
+        "difference": -0.09028479999999994
+      },
+      {
+        "batch": "150318_P4M4",
+        "pool": "P4",
+        "sex": "M",
+        "size": 4,
+        "phase": 1,
+        "trials": 10,
+        "detected": 3,
+        "fraction": 0.3,
+        "solo_p": 0.1,
+        "solo_batches": 2,
+        "expected": 0.3439,
+        "difference": -0.043899999999999995
+      },
+      {
+        "batch": "150318_P4M4",
+        "pool": "P4",
+        "sex": "M",
+        "size": 4,
+        "phase": 2,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.4,
+        "solo_batches": 2,
+        "expected": 0.8704000000000001,
+        "difference": -0.37040000000000006
+      },
+      {
+        "batch": "150318_P5M8",
+        "pool": "P5",
+        "sex": "M",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 9,
+        "fraction": 0.9,
+        "solo_p": 0.45,
+        "solo_batches": 2,
+        "expected": 0.9916266062109375,
+        "difference": -0.09162660621093743
+      },
+      {
+        "batch": "150318_P5M8",
+        "pool": "P5",
+        "sex": "M",
+        "size": 8,
+        "phase": 2,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.45,
+        "solo_batches": 2,
+        "expected": 0.9916266062109375,
+        "difference": -0.49162660621093746
+      },
+      {
+        "batch": "160318_P3M3",
+        "pool": "P3",
+        "sex": "M",
+        "size": 3,
+        "phase": 1,
+        "trials": 10,
+        "detected": 6,
+        "fraction": 0.6,
+        "solo_p": 0.05,
+        "solo_batches": 2,
+        "expected": 0.1426250000000001,
+        "difference": 0.45737499999999986
+      },
+      {
+        "batch": "160318_P3M3",
+        "pool": "P3",
+        "sex": "M",
+        "size": 3,
+        "phase": 2,
+        "trials": 10,
+        "detected": 4,
+        "fraction": 0.4,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.4879999999999999,
+        "difference": -0.08799999999999986
+      },
+      {
+        "batch": "160318_P4M8",
+        "pool": "P4",
+        "sex": "M",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 9,
+        "fraction": 0.9,
+        "solo_p": 0.1,
+        "solo_batches": 2,
+        "expected": 0.5695327899999999,
+        "difference": 0.3304672100000001
+      },
+      {
+        "batch": "160318_P4M8",
+        "pool": "P4",
+        "sex": "M",
+        "size": 8,
+        "phase": 2,
+        "trials": 10,
+        "detected": 9,
+        "fraction": 0.9,
+        "solo_p": 0.4,
+        "solo_batches": 2,
+        "expected": 0.98320384,
+        "difference": -0.08320384000000003
+      },
+      {
+        "batch": "160318_P6F4",
+        "pool": "P6",
+        "sex": "F",
+        "size": 4,
+        "phase": 1,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.4,
+        "solo_batches": 2,
+        "expected": 0.8704000000000001,
+        "difference": -0.1704000000000001
+      },
+      {
+        "batch": "160318_P6F4",
+        "pool": "P6",
+        "sex": "F",
+        "size": 4,
+        "phase": 2,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.5903999999999999,
+        "difference": 0.10960000000000003
+      },
+      {
+        "batch": "170318_P1F6",
+        "pool": "P1",
+        "sex": "F",
+        "size": 6,
+        "phase": 1,
+        "trials": 5,
+        "detected": 2,
+        "fraction": 0.4,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.822021484375,
+        "difference": -0.422021484375
+      },
+      {
+        "batch": "170318_P1F6",
+        "pool": "P1",
+        "sex": "F",
+        "size": 6,
+        "phase": 2,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.7378559999999998,
+        "difference": -0.23785599999999985
+      },
+      {
+        "batch": "170318_P7F4",
+        "pool": "P7",
+        "sex": "F",
+        "size": 4,
+        "phase": 1,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.68359375,
+        "difference": -0.18359375
+      },
+      {
+        "batch": "170318_P7F4",
+        "pool": "P7",
+        "sex": "F",
+        "size": 4,
+        "phase": 2,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.68359375,
+        "difference": -0.18359375
+      },
+      {
+        "batch": "180318_P1M4",
+        "pool": "P1",
+        "sex": "M",
+        "size": 4,
+        "phase": 1,
+        "trials": 10,
+        "detected": 4,
+        "fraction": 0.4,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.68359375,
+        "difference": -0.28359375
+      },
+      {
+        "batch": "180318_P1M4",
+        "pool": "P1",
+        "sex": "M",
+        "size": 4,
+        "phase": 2,
+        "trials": 10,
+        "detected": 3,
+        "fraction": 0.3,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.5903999999999999,
+        "difference": -0.29039999999999994
+      },
+      {
+        "batch": "180318_P3F4",
+        "pool": "P3",
+        "sex": "F",
+        "size": 4,
+        "phase": 1,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.5903999999999999,
+        "difference": 0.10960000000000003
+      },
+      {
+        "batch": "180318_P3F4",
+        "pool": "P3",
+        "sex": "F",
+        "size": 4,
+        "phase": 2,
+        "trials": 10,
+        "detected": 6,
+        "fraction": 0.6,
+        "solo_p": 0.15000000000000002,
+        "solo_batches": 2,
+        "expected": 0.4779937500000001,
+        "difference": 0.12200624999999987
+      },
+      {
+        "batch": "180318_P5M3",
+        "pool": "P5",
+        "sex": "M",
+        "size": 3,
+        "phase": 1,
+        "trials": 10,
+        "detected": 3,
+        "fraction": 0.3,
+        "solo_p": 0.45,
+        "solo_batches": 2,
+        "expected": 0.833625,
+        "difference": -0.533625
+      },
+      {
+        "batch": "180318_P5M3",
+        "pool": "P5",
+        "sex": "M",
+        "size": 3,
+        "phase": 2,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.45,
+        "solo_batches": 2,
+        "expected": 0.833625,
+        "difference": -0.133625
+      },
+      {
+        "batch": "180318_P6M8",
+        "pool": "P6",
+        "sex": "M",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 9,
+        "fraction": 0.9,
+        "solo_p": 0.2,
+        "solo_batches": 1,
+        "expected": 0.8322278399999999,
+        "difference": 0.06777216000000008
+      },
+      {
+        "batch": "180318_P6M8",
+        "pool": "P6",
+        "sex": "M",
+        "size": 8,
+        "phase": 2,
+        "trials": 10,
+        "detected": 10,
+        "fraction": 1,
+        "solo_p": 0.3,
+        "solo_batches": 1,
+        "expected": 0.94235199,
+        "difference": 0.05764800999999997
+      },
+      {
+        "batch": "180318_P7F7",
+        "pool": "P7",
+        "sex": "F",
+        "size": 7,
+        "phase": 1,
+        "trials": 10,
+        "detected": 9,
+        "fraction": 0.9,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.86651611328125,
+        "difference": 0.03348388671875002
+      },
+      {
+        "batch": "180318_P7F7",
+        "pool": "P7",
+        "sex": "F",
+        "size": 7,
+        "phase": 2,
+        "trials": 10,
+        "detected": 4,
+        "fraction": 0.4,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.86651611328125,
+        "difference": -0.46651611328125
+      },
+      {
+        "batch": "190318_P5F3",
+        "pool": "P5",
+        "sex": "F",
+        "size": 3,
+        "phase": 1,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.4879999999999999,
+        "difference": 0.012000000000000122
+      },
+      {
+        "batch": "190318_P5F3",
+        "pool": "P5",
+        "sex": "F",
+        "size": 3,
+        "phase": 2,
+        "trials": 10,
+        "detected": 6,
+        "fraction": 0.6,
+        "solo_p": 0.1,
+        "solo_batches": 2,
+        "expected": 0.2709999999999999,
+        "difference": 0.32900000000000007
+      }
+    ],
+    "omitted": [],
+    "all": {
+      "by_batch": {
+        "040318_P3F2": {
+          "pool": "P3",
+          "size": 2,
+          "n_phases": 2,
+          "trials": 15,
+          "observed": 0.1,
+          "expected": 0.31875,
+          "difference": -0.21874999999999997
+        },
+        "040318_P5F8": {
+          "pool": "P5",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 15,
+          "observed": 0.6,
+          "expected": 0.7008803149999999,
+          "difference": -0.10088031499999994
+        },
+        "040318_P6F6": {
+          "pool": "P6",
+          "size": 6,
+          "n_phases": 2,
+          "trials": 15,
+          "observed": 0.6,
+          "expected": 0.8455999999999999,
+          "difference": -0.24559999999999993
+        },
+        "040318_P7M8": {
+          "pool": "P7",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 15,
+          "observed": 0.65,
+          "expected": 0.824036826774882,
+          "difference": -0.17403682677488197
+        },
+        "080318_P1M8": {
+          "pool": "P1",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.8660574624804687,
+          "difference": -0.16605746248046876
+        },
+        "080318_P6F6": {
+          "pool": "P6",
+          "size": 6,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.9,
+          "expected": 0.8455999999999999,
+          "difference": 0.054400000000000115
+        },
+        "090318_P3M8": {
+          "pool": "P3",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.8,
+          "expected": 0.5844037043554688,
+          "difference": 0.21559629564453114
+        },
+        "090318_P7F5": {
+          "pool": "P7",
+          "size": 5,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.7626953125,
+          "difference": -0.06269531249999999
+        },
+        "100318_P2M3": {
+          "pool": "P2",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.35,
+          "expected": 0.42129629629629634,
+          "difference": -0.07129629629629633
+        },
+        "100318_P3M8": {
+          "pool": "P3",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.5844037043554688,
+          "difference": 0.11559629564453111
+        },
+        "100318_P5F3": {
+          "pool": "P5",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.75,
+          "expected": 0.3794999999999999,
+          "difference": 0.3705000000000001
+        },
+        "100318_P6F8": {
+          "pool": "P6",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 1,
+          "expected": 0.90771584,
+          "difference": 0.09228416
+        },
+        "110318_P1M4": {
+          "pool": "P1",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.55,
+          "expected": 0.6369968749999999,
+          "difference": -0.08699687499999997
+        },
+        "110318_P2M8": {
+          "pool": "P2",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.6,
+          "expected": 0.7674319606386222,
+          "difference": -0.1674319606386222
+        },
+        "110318_P4F3": {
+          "pool": "P4",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.5391481481481482,
+          "difference": 0.16085185185185186
+        },
+        "110318_P5F8": {
+          "pool": "P5",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.9,
+          "expected": 0.7008803149999999,
+          "difference": 0.1991196850000001
+        },
+        "120318_P1M8": {
+          "pool": "P1",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.6,
+          "expected": 0.8660574624804687,
+          "difference": -0.26605746248046874
+        },
+        "120318_P3F2": {
+          "pool": "P3",
+          "size": 2,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.55,
+          "expected": 0.31875,
+          "difference": 0.23125
+        },
+        "120318_P4F5": {
+          "pool": "P4",
+          "size": 5,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.55,
+          "expected": 0.7150262139917696,
+          "difference": -0.16502621399176953
+        },
+        "120318_P7M3": {
+          "pool": "P7",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.30000000000000004,
+          "expected": 0.4853333333333335,
+          "difference": -0.1853333333333335
+        },
+        "130318_P2F4": {
+          "pool": "P2",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.5,
+          "expected": 0.4308234567901235,
+          "difference": 0.06917654320987651
+        },
+        "130318_P3F7": {
+          "pool": "P3",
+          "size": 7,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.55,
+          "expected": 0.7348538558593749,
+          "difference": -0.18485385585937497
+        },
+        "130318_P4F3": {
+          "pool": "P4",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.45,
+          "expected": 0.5391481481481482,
+          "difference": -0.08914814814814809
+        },
+        "130318_P6M4": {
+          "pool": "P6",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.65,
+          "expected": 0.6751499999999999,
+          "difference": -0.02514999999999995
+        },
+        "130318_P7M8": {
+          "pool": "P7",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.95,
+          "expected": 0.824036826774882,
+          "difference": 0.12596317322511802
+        },
+        "140318_P1F4": {
+          "pool": "P1",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.2,
+          "expected": 0.6369968749999999,
+          "difference": -0.43699687499999995
+        },
+        "140318_P2F7": {
+          "pool": "P2",
+          "size": 7,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.5,
+          "expected": 0.6213107263831733,
+          "difference": -0.1213107263831733
+        },
+        "140318_P4M3": {
+          "pool": "P4",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.4,
+          "expected": 0.5275,
+          "difference": -0.12749999999999995
+        },
+        "140318_P5M7": {
+          "pool": "P5",
+          "size": 7,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.95,
+          "expected": 0.98477564765625,
+          "difference": -0.03477564765625002
+        },
+        "150318_P1F7": {
+          "pool": "P1",
+          "size": 7,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.75,
+          "expected": 0.8284004566406249,
+          "difference": -0.07840045664062495
+        },
+        "150318_P4M4": {
+          "pool": "P4",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.4,
+          "expected": 0.6071500000000001,
+          "difference": -0.20715000000000003
+        },
+        "150318_P5M8": {
+          "pool": "P5",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.9916266062109375,
+          "difference": -0.29162660621093744
+        },
+        "160318_P3M3": {
+          "pool": "P3",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.5,
+          "expected": 0.3153125,
+          "difference": 0.1846875
+        },
+        "160318_P4M8": {
+          "pool": "P4",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.9,
+          "expected": 0.776368315,
+          "difference": 0.12363168500000005
+        },
+        "160318_P6F4": {
+          "pool": "P6",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.7303999999999999,
+          "difference": -0.030400000000000038
+        },
+        "170318_P1F6": {
+          "pool": "P1",
+          "size": 6,
+          "n_phases": 2,
+          "trials": 15,
+          "observed": 0.45,
+          "expected": 0.7799387421874999,
+          "difference": -0.3299387421874999
+        },
+        "170318_P7F4": {
+          "pool": "P7",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.5,
+          "expected": 0.68359375,
+          "difference": -0.18359375
+        },
+        "180318_P1M4": {
+          "pool": "P1",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.35,
+          "expected": 0.6369968749999999,
+          "difference": -0.28699687499999993
+        },
+        "180318_P3F4": {
+          "pool": "P3",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.6499999999999999,
+          "expected": 0.534196875,
+          "difference": 0.11580312499999995
+        },
+        "180318_P5M3": {
+          "pool": "P5",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.5,
+          "expected": 0.833625,
+          "difference": -0.333625
+        },
+        "180318_P6M8": {
+          "pool": "P6",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.95,
+          "expected": 0.887289915,
+          "difference": 0.06271008500000003
+        },
+        "180318_P7F7": {
+          "pool": "P7",
+          "size": 7,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.65,
+          "expected": 0.86651611328125,
+          "difference": -0.21651611328124998
+        },
+        "190318_P5F3": {
+          "pool": "P5",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.55,
+          "expected": 0.3794999999999999,
+          "difference": 0.1705000000000001
+        }
+      },
+      "by_pool": {
+        "P1": {
+          "n_batches": 7,
+          "observed": 0.5142857142857142,
+          "expected": 0.7502063926841517,
+          "difference": -0.23592067839843747
+        },
+        "P2": {
+          "n_batches": 4,
+          "observed": 0.4875,
+          "expected": 0.5602156100270539,
+          "difference": -0.07271561002705383
+        },
+        "P3": {
+          "n_batches": 7,
+          "observed": 0.55,
+          "expected": 0.48438151993861606,
+          "difference": 0.06561848006138389
+        },
+        "P4": {
+          "n_batches": 6,
+          "observed": 0.5666666666666667,
+          "expected": 0.617390137548011,
+          "difference": -0.05072347088134428
+        },
+        "P5": {
+          "n_batches": 7,
+          "observed": 0.7071428571428572,
+          "expected": 0.7101125548381696,
+          "difference": -0.0029696976953124438
+        },
+        "P6": {
+          "n_batches": 6,
+          "observed": 0.8,
+          "expected": 0.8152926258333333,
+          "difference": -0.015292625833333295
+        },
+        "P7": {
+          "n_batches": 6,
+          "observed": 0.625,
+          "expected": 0.7410353604440579,
+          "difference": -0.1160353604440579
+        }
+      },
+      "eligible_batches": 43,
+      "eligible_pools": 7,
+      "positive_batches": 15,
+      "positive_pools": 1,
+      "support": true,
+      "gate": false,
+      "mean": -0.061148423316879336,
+      "observed": 0.6072278911564626,
+      "expected": 0.6683763144733419,
+      "omission_range": [
+        -0.08227624054658987,
+        -0.032019714136619644
+      ]
+    },
+    "small": {
+      "by_batch": {
+        "040318_P3F2": {
+          "pool": "P3",
+          "size": 2,
+          "n_phases": 2,
+          "trials": 15,
+          "observed": 0.1,
+          "expected": 0.31875,
+          "difference": -0.21874999999999997
+        },
+        "100318_P2M3": {
+          "pool": "P2",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.35,
+          "expected": 0.42129629629629634,
+          "difference": -0.07129629629629633
+        },
+        "100318_P5F3": {
+          "pool": "P5",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.75,
+          "expected": 0.3794999999999999,
+          "difference": 0.3705000000000001
+        },
+        "110318_P1M4": {
+          "pool": "P1",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.55,
+          "expected": 0.6369968749999999,
+          "difference": -0.08699687499999997
+        },
+        "110318_P4F3": {
+          "pool": "P4",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.5391481481481482,
+          "difference": 0.16085185185185186
+        },
+        "120318_P3F2": {
+          "pool": "P3",
+          "size": 2,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.55,
+          "expected": 0.31875,
+          "difference": 0.23125
+        },
+        "120318_P7M3": {
+          "pool": "P7",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.30000000000000004,
+          "expected": 0.4853333333333335,
+          "difference": -0.1853333333333335
+        },
+        "130318_P2F4": {
+          "pool": "P2",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.5,
+          "expected": 0.4308234567901235,
+          "difference": 0.06917654320987651
+        },
+        "130318_P4F3": {
+          "pool": "P4",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.45,
+          "expected": 0.5391481481481482,
+          "difference": -0.08914814814814809
+        },
+        "130318_P6M4": {
+          "pool": "P6",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.65,
+          "expected": 0.6751499999999999,
+          "difference": -0.02514999999999995
+        },
+        "140318_P1F4": {
+          "pool": "P1",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.2,
+          "expected": 0.6369968749999999,
+          "difference": -0.43699687499999995
+        },
+        "140318_P4M3": {
+          "pool": "P4",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.4,
+          "expected": 0.5275,
+          "difference": -0.12749999999999995
+        },
+        "150318_P4M4": {
+          "pool": "P4",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.4,
+          "expected": 0.6071500000000001,
+          "difference": -0.20715000000000003
+        },
+        "160318_P3M3": {
+          "pool": "P3",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.5,
+          "expected": 0.3153125,
+          "difference": 0.1846875
+        },
+        "160318_P6F4": {
+          "pool": "P6",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.7303999999999999,
+          "difference": -0.030400000000000038
+        },
+        "170318_P7F4": {
+          "pool": "P7",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.5,
+          "expected": 0.68359375,
+          "difference": -0.18359375
+        },
+        "180318_P1M4": {
+          "pool": "P1",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.35,
+          "expected": 0.6369968749999999,
+          "difference": -0.28699687499999993
+        },
+        "180318_P3F4": {
+          "pool": "P3",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.6499999999999999,
+          "expected": 0.534196875,
+          "difference": 0.11580312499999995
+        },
+        "180318_P5M3": {
+          "pool": "P5",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.5,
+          "expected": 0.833625,
+          "difference": -0.333625
+        },
+        "190318_P5F3": {
+          "pool": "P5",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.55,
+          "expected": 0.3794999999999999,
+          "difference": 0.1705000000000001
+        }
+      },
+      "by_pool": {
+        "P1": {
+          "n_batches": 3,
+          "observed": 0.3666666666666667,
+          "expected": 0.6369968749999999,
+          "difference": -0.27033020833333327
+        },
+        "P2": {
+          "n_batches": 2,
+          "observed": 0.425,
+          "expected": 0.4260598765432099,
+          "difference": -0.0010598765432099089
+        },
+        "P3": {
+          "n_batches": 4,
+          "observed": 0.45,
+          "expected": 0.37175234375,
+          "difference": 0.07824765624999999
+        },
+        "P4": {
+          "n_batches": 4,
+          "observed": 0.4875,
+          "expected": 0.5532365740740741,
+          "difference": -0.06573657407407404
+        },
+        "P5": {
+          "n_batches": 3,
+          "observed": 0.6,
+          "expected": 0.5308749999999999,
+          "difference": 0.06912500000000006
+        },
+        "P6": {
+          "n_batches": 2,
+          "observed": 0.675,
+          "expected": 0.7027749999999999,
+          "difference": -0.027774999999999994
+        },
+        "P7": {
+          "n_batches": 2,
+          "observed": 0.4,
+          "expected": 0.5844635416666668,
+          "difference": -0.18446354166666673
+        }
+      },
+      "eligible_batches": 20,
+      "eligible_pools": 7,
+      "positive_batches": 7,
+      "positive_pools": 2,
+      "support": true,
+      "gate": false,
+      "mean": -0.057427506338183415,
+      "observed": 0.4863095238095238,
+      "expected": 0.5437370301477072,
+      "omission_range": [
+        -0.08004003343621398,
+        -0.021943722672325104
+      ]
+    },
+    "large": {
+      "by_batch": {
+        "040318_P5F8": {
+          "pool": "P5",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 15,
+          "observed": 0.6,
+          "expected": 0.7008803149999999,
+          "difference": -0.10088031499999994
+        },
+        "040318_P6F6": {
+          "pool": "P6",
+          "size": 6,
+          "n_phases": 2,
+          "trials": 15,
+          "observed": 0.6,
+          "expected": 0.8455999999999999,
+          "difference": -0.24559999999999993
+        },
+        "040318_P7M8": {
+          "pool": "P7",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 15,
+          "observed": 0.65,
+          "expected": 0.824036826774882,
+          "difference": -0.17403682677488197
+        },
+        "080318_P1M8": {
+          "pool": "P1",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.8660574624804687,
+          "difference": -0.16605746248046876
+        },
+        "080318_P6F6": {
+          "pool": "P6",
+          "size": 6,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.9,
+          "expected": 0.8455999999999999,
+          "difference": 0.054400000000000115
+        },
+        "090318_P3M8": {
+          "pool": "P3",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.8,
+          "expected": 0.5844037043554688,
+          "difference": 0.21559629564453114
+        },
+        "090318_P7F5": {
+          "pool": "P7",
+          "size": 5,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.7626953125,
+          "difference": -0.06269531249999999
+        },
+        "100318_P3M8": {
+          "pool": "P3",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.5844037043554688,
+          "difference": 0.11559629564453111
+        },
+        "100318_P6F8": {
+          "pool": "P6",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 1,
+          "expected": 0.90771584,
+          "difference": 0.09228416
+        },
+        "110318_P2M8": {
+          "pool": "P2",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.6,
+          "expected": 0.7674319606386222,
+          "difference": -0.1674319606386222
+        },
+        "110318_P5F8": {
+          "pool": "P5",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.9,
+          "expected": 0.7008803149999999,
+          "difference": 0.1991196850000001
+        },
+        "120318_P1M8": {
+          "pool": "P1",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.6,
+          "expected": 0.8660574624804687,
+          "difference": -0.26605746248046874
+        },
+        "120318_P4F5": {
+          "pool": "P4",
+          "size": 5,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.55,
+          "expected": 0.7150262139917696,
+          "difference": -0.16502621399176953
+        },
+        "130318_P3F7": {
+          "pool": "P3",
+          "size": 7,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.55,
+          "expected": 0.7348538558593749,
+          "difference": -0.18485385585937497
+        },
+        "130318_P7M8": {
+          "pool": "P7",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.95,
+          "expected": 0.824036826774882,
+          "difference": 0.12596317322511802
+        },
+        "140318_P2F7": {
+          "pool": "P2",
+          "size": 7,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.5,
+          "expected": 0.6213107263831733,
+          "difference": -0.1213107263831733
+        },
+        "140318_P5M7": {
+          "pool": "P5",
+          "size": 7,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.95,
+          "expected": 0.98477564765625,
+          "difference": -0.03477564765625002
+        },
+        "150318_P1F7": {
+          "pool": "P1",
+          "size": 7,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.75,
+          "expected": 0.8284004566406249,
+          "difference": -0.07840045664062495
+        },
+        "150318_P5M8": {
+          "pool": "P5",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.9916266062109375,
+          "difference": -0.29162660621093744
+        },
+        "160318_P4M8": {
+          "pool": "P4",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.9,
+          "expected": 0.776368315,
+          "difference": 0.12363168500000005
+        },
+        "170318_P1F6": {
+          "pool": "P1",
+          "size": 6,
+          "n_phases": 2,
+          "trials": 15,
+          "observed": 0.45,
+          "expected": 0.7799387421874999,
+          "difference": -0.3299387421874999
+        },
+        "180318_P6M8": {
+          "pool": "P6",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.95,
+          "expected": 0.887289915,
+          "difference": 0.06271008500000003
+        },
+        "180318_P7F7": {
+          "pool": "P7",
+          "size": 7,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.65,
+          "expected": 0.86651611328125,
+          "difference": -0.21651611328124998
+        }
+      },
+      "by_pool": {
+        "P1": {
+          "n_batches": 4,
+          "observed": 0.625,
+          "expected": 0.8351135309472655,
+          "difference": -0.2101135309472656
+        },
+        "P2": {
+          "n_batches": 2,
+          "observed": 0.55,
+          "expected": 0.6943713435108978,
+          "difference": -0.14437134351089775
+        },
+        "P3": {
+          "n_batches": 3,
+          "observed": 0.6833333333333333,
+          "expected": 0.6345537548567709,
+          "difference": 0.048779578476562425
+        },
+        "P4": {
+          "n_batches": 2,
+          "observed": 0.7250000000000001,
+          "expected": 0.7456972644958848,
+          "difference": -0.020697264495884743
+        },
+        "P5": {
+          "n_batches": 4,
+          "observed": 0.7875,
+          "expected": 0.8445407209667968,
+          "difference": -0.057040720966796826
+        },
+        "P6": {
+          "n_batches": 4,
+          "observed": 0.8625,
+          "expected": 0.87155143875,
+          "difference": -0.009051438749999946
+        },
+        "P7": {
+          "n_batches": 4,
+          "observed": 0.7375,
+          "expected": 0.8193212698327534,
+          "difference": -0.08182126983275348
+        }
+      },
+      "eligible_batches": 23,
+      "eligible_pools": 7,
+      "positive_batches": 8,
+      "positive_pools": 1,
+      "support": true,
+      "gate": false,
+      "mean": -0.06775942714671941,
+      "observed": 0.7101190476190476,
+      "expected": 0.777878474765767,
+      "omission_range": [
+        -0.08718259475059972,
+        -0.04403374317996172
+      ]
+    }
+  },
+  "sensitivity": {
+    "min_solo": 2,
+    "references": [
+      {
+        "pool": "P1",
+        "sex": "F",
+        "phase": 1,
+        "n_batches": 2,
+        "p": 0.25,
+        "batches": [
+          {
+            "batch": "130318_P1F1",
+            "pool": "P1",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          },
+          {
+            "batch": "190318_P1F1",
+            "pool": "P1",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 4,
+            "fraction": 0.4
+          }
+        ]
+      },
+      {
+        "pool": "P1",
+        "sex": "F",
+        "phase": 2,
+        "n_batches": 2,
+        "p": 0.2,
+        "batches": [
+          {
+            "batch": "130318_P1F1",
+            "pool": "P1",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          },
+          {
+            "batch": "190318_P1F1",
+            "pool": "P1",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 3,
+            "fraction": 0.3
+          }
+        ]
+      },
+      {
+        "pool": "P1",
+        "sex": "M",
+        "phase": 1,
+        "n_batches": 2,
+        "p": 0.25,
+        "batches": [
+          {
+            "batch": "090318_P1M1",
+            "pool": "P1",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 3,
+            "fraction": 0.3
+          },
+          {
+            "batch": "100318_P1M1",
+            "pool": "P1",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          }
+        ]
+      },
+      {
+        "pool": "P1",
+        "sex": "M",
+        "phase": 2,
+        "n_batches": 2,
+        "p": 0.2,
+        "batches": [
+          {
+            "batch": "090318_P1M1",
+            "pool": "P1",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          },
+          {
+            "batch": "100318_P1M1",
+            "pool": "P1",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          }
+        ]
+      },
+      {
+        "pool": "P2",
+        "sex": "F",
+        "phase": 1,
+        "n_batches": 3,
+        "p": 0.1,
+        "batches": [
+          {
+            "batch": "090318_P2F1",
+            "pool": "P2",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          },
+          {
+            "batch": "120318_P2F1",
+            "pool": "P2",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          },
+          {
+            "batch": "180318_P2F1",
+            "pool": "P2",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 0,
+            "fraction": 0
+          }
+        ]
+      },
+      {
+        "pool": "P2",
+        "sex": "F",
+        "phase": 2,
+        "n_batches": 3,
+        "p": 0.16666666666666669,
+        "batches": [
+          {
+            "batch": "090318_P2F1",
+            "pool": "P2",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 5,
+            "detected": 1,
+            "fraction": 0.2
+          },
+          {
+            "batch": "120318_P2F1",
+            "pool": "P2",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          },
+          {
+            "batch": "180318_P2F1",
+            "pool": "P2",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          }
+        ]
+      },
+      {
+        "pool": "P2",
+        "sex": "M",
+        "phase": 1,
+        "n_batches": 3,
+        "p": 0.16666666666666666,
+        "batches": [
+          {
+            "batch": "080318_P2M1",
+            "pool": "P2",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 3,
+            "fraction": 0.3
+          },
+          {
+            "batch": "160318_P2M1",
+            "pool": "P2",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          },
+          {
+            "batch": "170318_P2M1",
+            "pool": "P2",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          }
+        ]
+      },
+      {
+        "pool": "P2",
+        "sex": "M",
+        "phase": 2,
+        "n_batches": 3,
+        "p": 0.16666666666666669,
+        "batches": [
+          {
+            "batch": "080318_P2M1",
+            "pool": "P2",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          },
+          {
+            "batch": "160318_P2M1",
+            "pool": "P2",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          },
+          {
+            "batch": "170318_P2M1",
+            "pool": "P2",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          }
+        ]
+      },
+      {
+        "pool": "P3",
+        "sex": "F",
+        "phase": 1,
+        "n_batches": 2,
+        "p": 0.2,
+        "batches": [
+          {
+            "batch": "150318_P3F1",
+            "pool": "P3",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          },
+          {
+            "batch": "190318_P3F1",
+            "pool": "P3",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          }
+        ]
+      },
+      {
+        "pool": "P3",
+        "sex": "F",
+        "phase": 2,
+        "n_batches": 2,
+        "p": 0.15000000000000002,
+        "batches": [
+          {
+            "batch": "150318_P3F1",
+            "pool": "P3",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          },
+          {
+            "batch": "190318_P3F1",
+            "pool": "P3",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          }
+        ]
+      },
+      {
+        "pool": "P3",
+        "sex": "M",
+        "phase": 1,
+        "n_batches": 2,
+        "p": 0.05,
+        "batches": [
+          {
+            "batch": "080318_P3M1",
+            "pool": "P3",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 0,
+            "fraction": 0
+          },
+          {
+            "batch": "140318_P3M1",
+            "pool": "P3",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          }
+        ]
+      },
+      {
+        "pool": "P3",
+        "sex": "M",
+        "phase": 2,
+        "n_batches": 2,
+        "p": 0.2,
+        "batches": [
+          {
+            "batch": "080318_P3M1",
+            "pool": "P3",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          },
+          {
+            "batch": "140318_P3M1",
+            "pool": "P3",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          }
+        ]
+      },
+      {
+        "pool": "P4",
+        "sex": "F",
+        "phase": 1,
+        "n_batches": 3,
+        "p": 0.3,
+        "batches": [
+          {
+            "batch": "040318_P4F1",
+            "pool": "P4",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          },
+          {
+            "batch": "100318_P4F1",
+            "pool": "P4",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 3,
+            "fraction": 0.3
+          },
+          {
+            "batch": "200318_P4F1",
+            "pool": "P4",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 4,
+            "fraction": 0.4
+          }
+        ]
+      },
+      {
+        "pool": "P4",
+        "sex": "F",
+        "phase": 2,
+        "n_batches": 3,
+        "p": 0.16666666666666666,
+        "batches": [
+          {
+            "batch": "040318_P4F1",
+            "pool": "P4",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 5,
+            "detected": 0,
+            "fraction": 0
+          },
+          {
+            "batch": "100318_P4F1",
+            "pool": "P4",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 3,
+            "fraction": 0.3
+          },
+          {
+            "batch": "200318_P4F1",
+            "pool": "P4",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          }
+        ]
+      },
+      {
+        "pool": "P4",
+        "sex": "M",
+        "phase": 1,
+        "n_batches": 2,
+        "p": 0.1,
+        "batches": [
+          {
+            "batch": "180318_P4M1",
+            "pool": "P4",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          },
+          {
+            "batch": "190318_P4M1",
+            "pool": "P4",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          }
+        ]
+      },
+      {
+        "pool": "P4",
+        "sex": "M",
+        "phase": 2,
+        "n_batches": 2,
+        "p": 0.4,
+        "batches": [
+          {
+            "batch": "180318_P4M1",
+            "pool": "P4",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 3,
+            "fraction": 0.3
+          },
+          {
+            "batch": "190318_P4M1",
+            "pool": "P4",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 5,
+            "fraction": 0.5
+          }
+        ]
+      },
+      {
+        "pool": "P5",
+        "sex": "F",
+        "phase": 1,
+        "n_batches": 2,
+        "p": 0.2,
+        "batches": [
+          {
+            "batch": "090318_P5F1",
+            "pool": "P5",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 4,
+            "fraction": 0.4
+          },
+          {
+            "batch": "160318_P5F1",
+            "pool": "P5",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 0,
+            "fraction": 0
+          }
+        ]
+      },
+      {
+        "pool": "P5",
+        "sex": "F",
+        "phase": 2,
+        "n_batches": 2,
+        "p": 0.1,
+        "batches": [
+          {
+            "batch": "090318_P5F1",
+            "pool": "P5",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          },
+          {
+            "batch": "160318_P5F1",
+            "pool": "P5",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          }
+        ]
+      },
+      {
+        "pool": "P5",
+        "sex": "M",
+        "phase": 1,
+        "n_batches": 2,
+        "p": 0.45,
+        "batches": [
+          {
+            "batch": "130318_P5M1",
+            "pool": "P5",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 5,
+            "fraction": 0.5
+          },
+          {
+            "batch": "200318_P5M1",
+            "pool": "P5",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 4,
+            "fraction": 0.4
+          }
+        ]
+      },
+      {
+        "pool": "P5",
+        "sex": "M",
+        "phase": 2,
+        "n_batches": 2,
+        "p": 0.45,
+        "batches": [
+          {
+            "batch": "130318_P5M1",
+            "pool": "P5",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 4,
+            "fraction": 0.4
+          },
+          {
+            "batch": "200318_P5M1",
+            "pool": "P5",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 5,
+            "fraction": 0.5
+          }
+        ]
+      },
+      {
+        "pool": "P6",
+        "sex": "F",
+        "phase": 1,
+        "n_batches": 2,
+        "p": 0.4,
+        "batches": [
+          {
+            "batch": "190318_P6F1",
+            "pool": "P6",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 6,
+            "fraction": 0.6
+          },
+          {
+            "batch": "200318_P6F1",
+            "pool": "P6",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          }
+        ]
+      },
+      {
+        "pool": "P6",
+        "sex": "F",
+        "phase": 2,
+        "n_batches": 2,
+        "p": 0.2,
+        "batches": [
+          {
+            "batch": "190318_P6F1",
+            "pool": "P6",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          },
+          {
+            "batch": "200318_P6F1",
+            "pool": "P6",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 3,
+            "fraction": 0.3
+          }
+        ]
+      },
+      {
+        "pool": "P6",
+        "sex": "M",
+        "phase": 1,
+        "n_batches": 1,
+        "p": 0.2,
+        "batches": [
+          {
+            "batch": "150318_P6M1",
+            "pool": "P6",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          }
+        ]
+      },
+      {
+        "pool": "P6",
+        "sex": "M",
+        "phase": 2,
+        "n_batches": 1,
+        "p": 0.3,
+        "batches": [
+          {
+            "batch": "150318_P6M1",
+            "pool": "P6",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 3,
+            "fraction": 0.3
+          }
+        ]
+      },
+      {
+        "pool": "P7",
+        "sex": "F",
+        "phase": 1,
+        "n_batches": 2,
+        "p": 0.25,
+        "batches": [
+          {
+            "batch": "160318_P7F1",
+            "pool": "P7",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          },
+          {
+            "batch": "190318_P7F1",
+            "pool": "P7",
+            "sex": "F",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 3,
+            "fraction": 0.3
+          }
+        ]
+      },
+      {
+        "pool": "P7",
+        "sex": "F",
+        "phase": 2,
+        "n_batches": 2,
+        "p": 0.25,
+        "batches": [
+          {
+            "batch": "160318_P7F1",
+            "pool": "P7",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 3,
+            "fraction": 0.3
+          },
+          {
+            "batch": "190318_P7F1",
+            "pool": "P7",
+            "sex": "F",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          }
+        ]
+      },
+      {
+        "pool": "P7",
+        "sex": "M",
+        "phase": 1,
+        "n_batches": 3,
+        "p": 0.23333333333333334,
+        "batches": [
+          {
+            "batch": "080318_P7M1",
+            "pool": "P7",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 5,
+            "fraction": 0.5
+          },
+          {
+            "batch": "110318_P7M1",
+            "pool": "P7",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          },
+          {
+            "batch": "150318_P7M1",
+            "pool": "P7",
+            "sex": "M",
+            "size": 1,
+            "phase": 1,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          }
+        ]
+      },
+      {
+        "pool": "P7",
+        "sex": "M",
+        "phase": 2,
+        "n_batches": 3,
+        "p": 0.16666666666666669,
+        "batches": [
+          {
+            "batch": "080318_P7M1",
+            "pool": "P7",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          },
+          {
+            "batch": "110318_P7M1",
+            "pool": "P7",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 2,
+            "fraction": 0.2
+          },
+          {
+            "batch": "150318_P7M1",
+            "pool": "P7",
+            "sex": "M",
+            "size": 1,
+            "phase": 2,
+            "trials": 10,
+            "detected": 1,
+            "fraction": 0.1
+          }
+        ]
+      }
+    ],
+    "target_phases": [
+      {
+        "batch": "040318_P3F2",
+        "pool": "P3",
+        "sex": "F",
+        "size": 2,
+        "phase": 1,
+        "trials": 10,
+        "detected": 2,
+        "fraction": 0.2,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.3599999999999999,
+        "difference": -0.15999999999999986
+      },
+      {
+        "batch": "040318_P3F2",
+        "pool": "P3",
+        "sex": "F",
+        "size": 2,
+        "phase": 2,
+        "trials": 5,
+        "detected": 0,
+        "fraction": 0,
+        "solo_p": 0.15000000000000002,
+        "solo_batches": 2,
+        "expected": 0.2775000000000001,
+        "difference": -0.2775000000000001
+      },
+      {
+        "batch": "040318_P5F8",
+        "pool": "P5",
+        "sex": "F",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 6,
+        "fraction": 0.6,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.8322278399999999,
+        "difference": -0.23222783999999996
+      },
+      {
+        "batch": "040318_P5F8",
+        "pool": "P5",
+        "sex": "F",
+        "size": 8,
+        "phase": 2,
+        "trials": 5,
+        "detected": 3,
+        "fraction": 0.6,
+        "solo_p": 0.1,
+        "solo_batches": 2,
+        "expected": 0.5695327899999999,
+        "difference": 0.030467210000000078
+      },
+      {
+        "batch": "040318_P6F6",
+        "pool": "P6",
+        "sex": "F",
+        "size": 6,
+        "phase": 1,
+        "trials": 10,
+        "detected": 6,
+        "fraction": 0.6,
+        "solo_p": 0.4,
+        "solo_batches": 2,
+        "expected": 0.953344,
+        "difference": -0.353344
+      },
+      {
+        "batch": "040318_P6F6",
+        "pool": "P6",
+        "sex": "F",
+        "size": 6,
+        "phase": 2,
+        "trials": 5,
+        "detected": 3,
+        "fraction": 0.6,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.7378559999999998,
+        "difference": -0.13785599999999987
+      },
+      {
+        "batch": "040318_P7M8",
+        "pool": "P7",
+        "sex": "M",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.23333333333333334,
+        "solo_batches": 3,
+        "expected": 0.8806416929111417,
+        "difference": -0.3806416929111417
+      },
+      {
+        "batch": "040318_P7M8",
+        "pool": "P7",
+        "sex": "M",
+        "size": 8,
+        "phase": 2,
+        "trials": 5,
+        "detected": 4,
+        "fraction": 0.8,
+        "solo_p": 0.16666666666666669,
+        "solo_batches": 3,
+        "expected": 0.7674319606386223,
+        "difference": 0.032568039361377754
+      },
+      {
+        "batch": "080318_P1M8",
+        "pool": "P1",
+        "sex": "M",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.8998870849609375,
+        "difference": -0.19988708496093754
+      },
+      {
+        "batch": "080318_P1M8",
+        "pool": "P1",
+        "sex": "M",
+        "size": 8,
+        "phase": 2,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.8322278399999999,
+        "difference": -0.13222783999999999
+      },
+      {
+        "batch": "080318_P6F6",
+        "pool": "P6",
+        "sex": "F",
+        "size": 6,
+        "phase": 1,
+        "trials": 10,
+        "detected": 9,
+        "fraction": 0.9,
+        "solo_p": 0.4,
+        "solo_batches": 2,
+        "expected": 0.953344,
+        "difference": -0.05334399999999995
+      },
+      {
+        "batch": "080318_P6F6",
+        "pool": "P6",
+        "sex": "F",
+        "size": 6,
+        "phase": 2,
+        "trials": 10,
+        "detected": 9,
+        "fraction": 0.9,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.7378559999999998,
+        "difference": 0.16214400000000018
+      },
+      {
+        "batch": "090318_P3M8",
+        "pool": "P3",
+        "sex": "M",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.05,
+        "solo_batches": 2,
+        "expected": 0.33657956871093775,
+        "difference": 0.3634204312890622
+      },
+      {
+        "batch": "090318_P3M8",
+        "pool": "P3",
+        "sex": "M",
+        "size": 8,
+        "phase": 2,
+        "trials": 10,
+        "detected": 9,
+        "fraction": 0.9,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.8322278399999999,
+        "difference": 0.06777216000000008
+      },
+      {
+        "batch": "090318_P7F5",
+        "pool": "P7",
+        "sex": "F",
+        "size": 5,
+        "phase": 1,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.7626953125,
+        "difference": -0.2626953125
+      },
+      {
+        "batch": "090318_P7F5",
+        "pool": "P7",
+        "sex": "F",
+        "size": 5,
+        "phase": 2,
+        "trials": 10,
+        "detected": 9,
+        "fraction": 0.9,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.7626953125,
+        "difference": 0.13730468750000002
+      },
+      {
+        "batch": "100318_P2M3",
+        "pool": "P2",
+        "sex": "M",
+        "size": 3,
+        "phase": 1,
+        "trials": 10,
+        "detected": 4,
+        "fraction": 0.4,
+        "solo_p": 0.16666666666666666,
+        "solo_batches": 3,
+        "expected": 0.42129629629629617,
+        "difference": -0.021296296296296147
+      },
+      {
+        "batch": "100318_P2M3",
+        "pool": "P2",
+        "sex": "M",
+        "size": 3,
+        "phase": 2,
+        "trials": 10,
+        "detected": 3,
+        "fraction": 0.3,
+        "solo_p": 0.16666666666666669,
+        "solo_batches": 3,
+        "expected": 0.4212962962962965,
+        "difference": -0.12129629629629651
+      },
+      {
+        "batch": "100318_P3M8",
+        "pool": "P3",
+        "sex": "M",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.05,
+        "solo_batches": 2,
+        "expected": 0.33657956871093775,
+        "difference": 0.3634204312890622
+      },
+      {
+        "batch": "100318_P3M8",
+        "pool": "P3",
+        "sex": "M",
+        "size": 8,
+        "phase": 2,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.8322278399999999,
+        "difference": -0.13222783999999999
+      },
+      {
+        "batch": "100318_P5F3",
+        "pool": "P5",
+        "sex": "F",
+        "size": 3,
+        "phase": 1,
+        "trials": 10,
+        "detected": 8,
+        "fraction": 0.8,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.4879999999999999,
+        "difference": 0.31200000000000017
+      },
+      {
+        "batch": "100318_P5F3",
+        "pool": "P5",
+        "sex": "F",
+        "size": 3,
+        "phase": 2,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.1,
+        "solo_batches": 2,
+        "expected": 0.2709999999999999,
+        "difference": 0.42900000000000005
+      },
+      {
+        "batch": "100318_P6F8",
+        "pool": "P6",
+        "sex": "F",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 10,
+        "fraction": 1,
+        "solo_p": 0.4,
+        "solo_batches": 2,
+        "expected": 0.98320384,
+        "difference": 0.01679615999999995
+      },
+      {
+        "batch": "100318_P6F8",
+        "pool": "P6",
+        "sex": "F",
+        "size": 8,
+        "phase": 2,
+        "trials": 10,
+        "detected": 10,
+        "fraction": 1,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.8322278399999999,
+        "difference": 0.16777216000000006
+      },
+      {
+        "batch": "110318_P1M4",
+        "pool": "P1",
+        "sex": "M",
+        "size": 4,
+        "phase": 1,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.68359375,
+        "difference": 0.016406249999999956
+      },
+      {
+        "batch": "110318_P1M4",
+        "pool": "P1",
+        "sex": "M",
+        "size": 4,
+        "phase": 2,
+        "trials": 10,
+        "detected": 4,
+        "fraction": 0.4,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.5903999999999999,
+        "difference": -0.1903999999999999
+      },
+      {
+        "batch": "110318_P2M8",
+        "pool": "P2",
+        "sex": "M",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.16666666666666666,
+        "solo_batches": 3,
+        "expected": 0.7674319606386221,
+        "difference": -0.06743196063862211
+      },
+      {
+        "batch": "110318_P2M8",
+        "pool": "P2",
+        "sex": "M",
+        "size": 8,
+        "phase": 2,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.16666666666666669,
+        "solo_batches": 3,
+        "expected": 0.7674319606386223,
+        "difference": -0.2674319606386223
+      },
+      {
+        "batch": "110318_P4F3",
+        "pool": "P4",
+        "sex": "F",
+        "size": 3,
+        "phase": 1,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.3,
+        "solo_batches": 3,
+        "expected": 0.657,
+        "difference": 0.04299999999999993
+      },
+      {
+        "batch": "110318_P4F3",
+        "pool": "P4",
+        "sex": "F",
+        "size": 3,
+        "phase": 2,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.16666666666666666,
+        "solo_batches": 3,
+        "expected": 0.42129629629629617,
+        "difference": 0.2787037037037038
+      },
+      {
+        "batch": "110318_P5F8",
+        "pool": "P5",
+        "sex": "F",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 10,
+        "fraction": 1,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.8322278399999999,
+        "difference": 0.16777216000000006
+      },
+      {
+        "batch": "110318_P5F8",
+        "pool": "P5",
+        "sex": "F",
+        "size": 8,
+        "phase": 2,
+        "trials": 10,
+        "detected": 8,
+        "fraction": 0.8,
+        "solo_p": 0.1,
+        "solo_batches": 2,
+        "expected": 0.5695327899999999,
+        "difference": 0.23046721000000014
+      },
+      {
+        "batch": "120318_P1M8",
+        "pool": "P1",
+        "sex": "M",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.8998870849609375,
+        "difference": -0.19988708496093754
+      },
+      {
+        "batch": "120318_P1M8",
+        "pool": "P1",
+        "sex": "M",
+        "size": 8,
+        "phase": 2,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.8322278399999999,
+        "difference": -0.33222783999999994
+      },
+      {
+        "batch": "120318_P3F2",
+        "pool": "P3",
+        "sex": "F",
+        "size": 2,
+        "phase": 1,
+        "trials": 10,
+        "detected": 6,
+        "fraction": 0.6,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.3599999999999999,
+        "difference": 0.2400000000000001
+      },
+      {
+        "batch": "120318_P3F2",
+        "pool": "P3",
+        "sex": "F",
+        "size": 2,
+        "phase": 2,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.15000000000000002,
+        "solo_batches": 2,
+        "expected": 0.2775000000000001,
+        "difference": 0.22249999999999992
+      },
+      {
+        "batch": "120318_P4F5",
+        "pool": "P4",
+        "sex": "F",
+        "size": 5,
+        "phase": 1,
+        "trials": 10,
+        "detected": 6,
+        "fraction": 0.6,
+        "solo_p": 0.3,
+        "solo_batches": 3,
+        "expected": 0.8319300000000001,
+        "difference": -0.23193000000000008
+      },
+      {
+        "batch": "120318_P4F5",
+        "pool": "P4",
+        "sex": "F",
+        "size": 5,
+        "phase": 2,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.16666666666666666,
+        "solo_batches": 3,
+        "expected": 0.598122427983539,
+        "difference": -0.09812242798353898
+      },
+      {
+        "batch": "120318_P7M3",
+        "pool": "P7",
+        "sex": "M",
+        "size": 3,
+        "phase": 1,
+        "trials": 10,
+        "detected": 4,
+        "fraction": 0.4,
+        "solo_p": 0.23333333333333334,
+        "solo_batches": 3,
+        "expected": 0.5493703703703705,
+        "difference": -0.1493703703703705
+      },
+      {
+        "batch": "120318_P7M3",
+        "pool": "P7",
+        "sex": "M",
+        "size": 3,
+        "phase": 2,
+        "trials": 10,
+        "detected": 2,
+        "fraction": 0.2,
+        "solo_p": 0.16666666666666669,
+        "solo_batches": 3,
+        "expected": 0.4212962962962965,
+        "difference": -0.2212962962962965
+      },
+      {
+        "batch": "130318_P2F4",
+        "pool": "P2",
+        "sex": "F",
+        "size": 4,
+        "phase": 1,
+        "trials": 10,
+        "detected": 2,
+        "fraction": 0.2,
+        "solo_p": 0.1,
+        "solo_batches": 3,
+        "expected": 0.3439,
+        "difference": -0.14389999999999997
+      },
+      {
+        "batch": "130318_P2F4",
+        "pool": "P2",
+        "sex": "F",
+        "size": 4,
+        "phase": 2,
+        "trials": 10,
+        "detected": 8,
+        "fraction": 0.8,
+        "solo_p": 0.16666666666666669,
+        "solo_batches": 3,
+        "expected": 0.517746913580247,
+        "difference": 0.282253086419753
+      },
+      {
+        "batch": "130318_P3F7",
+        "pool": "P3",
+        "sex": "F",
+        "size": 7,
+        "phase": 1,
+        "trials": 10,
+        "detected": 4,
+        "fraction": 0.4,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.7902847999999999,
+        "difference": -0.3902847999999999
+      },
+      {
+        "batch": "130318_P3F7",
+        "pool": "P3",
+        "sex": "F",
+        "size": 7,
+        "phase": 2,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.15000000000000002,
+        "solo_batches": 2,
+        "expected": 0.67942291171875,
+        "difference": 0.020577088281249933
+      },
+      {
+        "batch": "130318_P4F3",
+        "pool": "P4",
+        "sex": "F",
+        "size": 3,
+        "phase": 1,
+        "trials": 10,
+        "detected": 4,
+        "fraction": 0.4,
+        "solo_p": 0.3,
+        "solo_batches": 3,
+        "expected": 0.657,
+        "difference": -0.257
+      },
+      {
+        "batch": "130318_P4F3",
+        "pool": "P4",
+        "sex": "F",
+        "size": 3,
+        "phase": 2,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.16666666666666666,
+        "solo_batches": 3,
+        "expected": 0.42129629629629617,
+        "difference": 0.07870370370370383
+      },
+      {
+        "batch": "130318_P7M8",
+        "pool": "P7",
+        "sex": "M",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 10,
+        "fraction": 1,
+        "solo_p": 0.23333333333333334,
+        "solo_batches": 3,
+        "expected": 0.8806416929111417,
+        "difference": 0.1193583070888583
+      },
+      {
+        "batch": "130318_P7M8",
+        "pool": "P7",
+        "sex": "M",
+        "size": 8,
+        "phase": 2,
+        "trials": 10,
+        "detected": 9,
+        "fraction": 0.9,
+        "solo_p": 0.16666666666666669,
+        "solo_batches": 3,
+        "expected": 0.7674319606386223,
+        "difference": 0.13256803936137773
+      },
+      {
+        "batch": "140318_P1F4",
+        "pool": "P1",
+        "sex": "F",
+        "size": 4,
+        "phase": 1,
+        "trials": 10,
+        "detected": 3,
+        "fraction": 0.3,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.68359375,
+        "difference": -0.38359375
+      },
+      {
+        "batch": "140318_P1F4",
+        "pool": "P1",
+        "sex": "F",
+        "size": 4,
+        "phase": 2,
+        "trials": 10,
+        "detected": 1,
+        "fraction": 0.1,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.5903999999999999,
+        "difference": -0.49039999999999995
+      },
+      {
+        "batch": "140318_P2F7",
+        "pool": "P2",
+        "sex": "F",
+        "size": 7,
+        "phase": 1,
+        "trials": 10,
+        "detected": 4,
+        "fraction": 0.4,
+        "solo_p": 0.1,
+        "solo_batches": 3,
+        "expected": 0.5217030999999999,
+        "difference": -0.12170309999999984
+      },
+      {
+        "batch": "140318_P2F7",
+        "pool": "P2",
+        "sex": "F",
+        "size": 7,
+        "phase": 2,
+        "trials": 10,
+        "detected": 6,
+        "fraction": 0.6,
+        "solo_p": 0.16666666666666669,
+        "solo_batches": 3,
+        "expected": 0.7209183527663467,
+        "difference": -0.12091835276634677
+      },
+      {
+        "batch": "140318_P4M3",
+        "pool": "P4",
+        "sex": "M",
+        "size": 3,
+        "phase": 1,
+        "trials": 10,
+        "detected": 4,
+        "fraction": 0.4,
+        "solo_p": 0.1,
+        "solo_batches": 2,
+        "expected": 0.2709999999999999,
+        "difference": 0.12900000000000011
+      },
+      {
+        "batch": "140318_P4M3",
+        "pool": "P4",
+        "sex": "M",
+        "size": 3,
+        "phase": 2,
+        "trials": 10,
+        "detected": 4,
+        "fraction": 0.4,
+        "solo_p": 0.4,
+        "solo_batches": 2,
+        "expected": 0.784,
+        "difference": -0.384
+      },
+      {
+        "batch": "140318_P5M7",
+        "pool": "P5",
+        "sex": "M",
+        "size": 7,
+        "phase": 1,
+        "trials": 10,
+        "detected": 10,
+        "fraction": 1,
+        "solo_p": 0.45,
+        "solo_batches": 2,
+        "expected": 0.98477564765625,
+        "difference": 0.01522435234374997
+      },
+      {
+        "batch": "140318_P5M7",
+        "pool": "P5",
+        "sex": "M",
+        "size": 7,
+        "phase": 2,
+        "trials": 10,
+        "detected": 9,
+        "fraction": 0.9,
+        "solo_p": 0.45,
+        "solo_batches": 2,
+        "expected": 0.98477564765625,
+        "difference": -0.08477564765625001
+      },
+      {
+        "batch": "150318_P1F7",
+        "pool": "P1",
+        "sex": "F",
+        "size": 7,
+        "phase": 1,
+        "trials": 10,
+        "detected": 8,
+        "fraction": 0.8,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.86651611328125,
+        "difference": -0.06651611328124996
+      },
+      {
+        "batch": "150318_P1F7",
+        "pool": "P1",
+        "sex": "F",
+        "size": 7,
+        "phase": 2,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.7902847999999999,
+        "difference": -0.09028479999999994
+      },
+      {
+        "batch": "150318_P4M4",
+        "pool": "P4",
+        "sex": "M",
+        "size": 4,
+        "phase": 1,
+        "trials": 10,
+        "detected": 3,
+        "fraction": 0.3,
+        "solo_p": 0.1,
+        "solo_batches": 2,
+        "expected": 0.3439,
+        "difference": -0.043899999999999995
+      },
+      {
+        "batch": "150318_P4M4",
+        "pool": "P4",
+        "sex": "M",
+        "size": 4,
+        "phase": 2,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.4,
+        "solo_batches": 2,
+        "expected": 0.8704000000000001,
+        "difference": -0.37040000000000006
+      },
+      {
+        "batch": "150318_P5M8",
+        "pool": "P5",
+        "sex": "M",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 9,
+        "fraction": 0.9,
+        "solo_p": 0.45,
+        "solo_batches": 2,
+        "expected": 0.9916266062109375,
+        "difference": -0.09162660621093743
+      },
+      {
+        "batch": "150318_P5M8",
+        "pool": "P5",
+        "sex": "M",
+        "size": 8,
+        "phase": 2,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.45,
+        "solo_batches": 2,
+        "expected": 0.9916266062109375,
+        "difference": -0.49162660621093746
+      },
+      {
+        "batch": "160318_P3M3",
+        "pool": "P3",
+        "sex": "M",
+        "size": 3,
+        "phase": 1,
+        "trials": 10,
+        "detected": 6,
+        "fraction": 0.6,
+        "solo_p": 0.05,
+        "solo_batches": 2,
+        "expected": 0.1426250000000001,
+        "difference": 0.45737499999999986
+      },
+      {
+        "batch": "160318_P3M3",
+        "pool": "P3",
+        "sex": "M",
+        "size": 3,
+        "phase": 2,
+        "trials": 10,
+        "detected": 4,
+        "fraction": 0.4,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.4879999999999999,
+        "difference": -0.08799999999999986
+      },
+      {
+        "batch": "160318_P4M8",
+        "pool": "P4",
+        "sex": "M",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 9,
+        "fraction": 0.9,
+        "solo_p": 0.1,
+        "solo_batches": 2,
+        "expected": 0.5695327899999999,
+        "difference": 0.3304672100000001
+      },
+      {
+        "batch": "160318_P4M8",
+        "pool": "P4",
+        "sex": "M",
+        "size": 8,
+        "phase": 2,
+        "trials": 10,
+        "detected": 9,
+        "fraction": 0.9,
+        "solo_p": 0.4,
+        "solo_batches": 2,
+        "expected": 0.98320384,
+        "difference": -0.08320384000000003
+      },
+      {
+        "batch": "160318_P6F4",
+        "pool": "P6",
+        "sex": "F",
+        "size": 4,
+        "phase": 1,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.4,
+        "solo_batches": 2,
+        "expected": 0.8704000000000001,
+        "difference": -0.1704000000000001
+      },
+      {
+        "batch": "160318_P6F4",
+        "pool": "P6",
+        "sex": "F",
+        "size": 4,
+        "phase": 2,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.5903999999999999,
+        "difference": 0.10960000000000003
+      },
+      {
+        "batch": "170318_P1F6",
+        "pool": "P1",
+        "sex": "F",
+        "size": 6,
+        "phase": 1,
+        "trials": 5,
+        "detected": 2,
+        "fraction": 0.4,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.822021484375,
+        "difference": -0.422021484375
+      },
+      {
+        "batch": "170318_P1F6",
+        "pool": "P1",
+        "sex": "F",
+        "size": 6,
+        "phase": 2,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.7378559999999998,
+        "difference": -0.23785599999999985
+      },
+      {
+        "batch": "170318_P7F4",
+        "pool": "P7",
+        "sex": "F",
+        "size": 4,
+        "phase": 1,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.68359375,
+        "difference": -0.18359375
+      },
+      {
+        "batch": "170318_P7F4",
+        "pool": "P7",
+        "sex": "F",
+        "size": 4,
+        "phase": 2,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.68359375,
+        "difference": -0.18359375
+      },
+      {
+        "batch": "180318_P1M4",
+        "pool": "P1",
+        "sex": "M",
+        "size": 4,
+        "phase": 1,
+        "trials": 10,
+        "detected": 4,
+        "fraction": 0.4,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.68359375,
+        "difference": -0.28359375
+      },
+      {
+        "batch": "180318_P1M4",
+        "pool": "P1",
+        "sex": "M",
+        "size": 4,
+        "phase": 2,
+        "trials": 10,
+        "detected": 3,
+        "fraction": 0.3,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.5903999999999999,
+        "difference": -0.29039999999999994
+      },
+      {
+        "batch": "180318_P3F4",
+        "pool": "P3",
+        "sex": "F",
+        "size": 4,
+        "phase": 1,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.5903999999999999,
+        "difference": 0.10960000000000003
+      },
+      {
+        "batch": "180318_P3F4",
+        "pool": "P3",
+        "sex": "F",
+        "size": 4,
+        "phase": 2,
+        "trials": 10,
+        "detected": 6,
+        "fraction": 0.6,
+        "solo_p": 0.15000000000000002,
+        "solo_batches": 2,
+        "expected": 0.4779937500000001,
+        "difference": 0.12200624999999987
+      },
+      {
+        "batch": "180318_P5M3",
+        "pool": "P5",
+        "sex": "M",
+        "size": 3,
+        "phase": 1,
+        "trials": 10,
+        "detected": 3,
+        "fraction": 0.3,
+        "solo_p": 0.45,
+        "solo_batches": 2,
+        "expected": 0.833625,
+        "difference": -0.533625
+      },
+      {
+        "batch": "180318_P5M3",
+        "pool": "P5",
+        "sex": "M",
+        "size": 3,
+        "phase": 2,
+        "trials": 10,
+        "detected": 7,
+        "fraction": 0.7,
+        "solo_p": 0.45,
+        "solo_batches": 2,
+        "expected": 0.833625,
+        "difference": -0.133625
+      },
+      {
+        "batch": "180318_P7F7",
+        "pool": "P7",
+        "sex": "F",
+        "size": 7,
+        "phase": 1,
+        "trials": 10,
+        "detected": 9,
+        "fraction": 0.9,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.86651611328125,
+        "difference": 0.03348388671875002
+      },
+      {
+        "batch": "180318_P7F7",
+        "pool": "P7",
+        "sex": "F",
+        "size": 7,
+        "phase": 2,
+        "trials": 10,
+        "detected": 4,
+        "fraction": 0.4,
+        "solo_p": 0.25,
+        "solo_batches": 2,
+        "expected": 0.86651611328125,
+        "difference": -0.46651611328125
+      },
+      {
+        "batch": "190318_P5F3",
+        "pool": "P5",
+        "sex": "F",
+        "size": 3,
+        "phase": 1,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "solo_p": 0.2,
+        "solo_batches": 2,
+        "expected": 0.4879999999999999,
+        "difference": 0.012000000000000122
+      },
+      {
+        "batch": "190318_P5F3",
+        "pool": "P5",
+        "sex": "F",
+        "size": 3,
+        "phase": 2,
+        "trials": 10,
+        "detected": 6,
+        "fraction": 0.6,
+        "solo_p": 0.1,
+        "solo_batches": 2,
+        "expected": 0.2709999999999999,
+        "difference": 0.32900000000000007
+      }
+    ],
+    "omitted": [
+      {
+        "batch": "130318_P6M4",
+        "pool": "P6",
+        "sex": "M",
+        "size": 4,
+        "phase": 1,
+        "trials": 10,
+        "detected": 5,
+        "fraction": 0.5,
+        "reason": "reference_support"
+      },
+      {
+        "batch": "130318_P6M4",
+        "pool": "P6",
+        "sex": "M",
+        "size": 4,
+        "phase": 2,
+        "trials": 10,
+        "detected": 8,
+        "fraction": 0.8,
+        "reason": "reference_support"
+      },
+      {
+        "batch": "180318_P6M8",
+        "pool": "P6",
+        "sex": "M",
+        "size": 8,
+        "phase": 1,
+        "trials": 10,
+        "detected": 9,
+        "fraction": 0.9,
+        "reason": "reference_support"
+      },
+      {
+        "batch": "180318_P6M8",
+        "pool": "P6",
+        "sex": "M",
+        "size": 8,
+        "phase": 2,
+        "trials": 10,
+        "detected": 10,
+        "fraction": 1,
+        "reason": "reference_support"
+      }
+    ],
+    "all": {
+      "by_batch": {
+        "040318_P3F2": {
+          "pool": "P3",
+          "size": 2,
+          "n_phases": 2,
+          "trials": 15,
+          "observed": 0.1,
+          "expected": 0.31875,
+          "difference": -0.21874999999999997
+        },
+        "040318_P5F8": {
+          "pool": "P5",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 15,
+          "observed": 0.6,
+          "expected": 0.7008803149999999,
+          "difference": -0.10088031499999994
+        },
+        "040318_P6F6": {
+          "pool": "P6",
+          "size": 6,
+          "n_phases": 2,
+          "trials": 15,
+          "observed": 0.6,
+          "expected": 0.8455999999999999,
+          "difference": -0.24559999999999993
+        },
+        "040318_P7M8": {
+          "pool": "P7",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 15,
+          "observed": 0.65,
+          "expected": 0.824036826774882,
+          "difference": -0.17403682677488197
+        },
+        "080318_P1M8": {
+          "pool": "P1",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.8660574624804687,
+          "difference": -0.16605746248046876
+        },
+        "080318_P6F6": {
+          "pool": "P6",
+          "size": 6,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.9,
+          "expected": 0.8455999999999999,
+          "difference": 0.054400000000000115
+        },
+        "090318_P3M8": {
+          "pool": "P3",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.8,
+          "expected": 0.5844037043554688,
+          "difference": 0.21559629564453114
+        },
+        "090318_P7F5": {
+          "pool": "P7",
+          "size": 5,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.7626953125,
+          "difference": -0.06269531249999999
+        },
+        "100318_P2M3": {
+          "pool": "P2",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.35,
+          "expected": 0.42129629629629634,
+          "difference": -0.07129629629629633
+        },
+        "100318_P3M8": {
+          "pool": "P3",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.5844037043554688,
+          "difference": 0.11559629564453111
+        },
+        "100318_P5F3": {
+          "pool": "P5",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.75,
+          "expected": 0.3794999999999999,
+          "difference": 0.3705000000000001
+        },
+        "100318_P6F8": {
+          "pool": "P6",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 1,
+          "expected": 0.90771584,
+          "difference": 0.09228416
+        },
+        "110318_P1M4": {
+          "pool": "P1",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.55,
+          "expected": 0.6369968749999999,
+          "difference": -0.08699687499999997
+        },
+        "110318_P2M8": {
+          "pool": "P2",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.6,
+          "expected": 0.7674319606386222,
+          "difference": -0.1674319606386222
+        },
+        "110318_P4F3": {
+          "pool": "P4",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.5391481481481482,
+          "difference": 0.16085185185185186
+        },
+        "110318_P5F8": {
+          "pool": "P5",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.9,
+          "expected": 0.7008803149999999,
+          "difference": 0.1991196850000001
+        },
+        "120318_P1M8": {
+          "pool": "P1",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.6,
+          "expected": 0.8660574624804687,
+          "difference": -0.26605746248046874
+        },
+        "120318_P3F2": {
+          "pool": "P3",
+          "size": 2,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.55,
+          "expected": 0.31875,
+          "difference": 0.23125
+        },
+        "120318_P4F5": {
+          "pool": "P4",
+          "size": 5,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.55,
+          "expected": 0.7150262139917696,
+          "difference": -0.16502621399176953
+        },
+        "120318_P7M3": {
+          "pool": "P7",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.30000000000000004,
+          "expected": 0.4853333333333335,
+          "difference": -0.1853333333333335
+        },
+        "130318_P2F4": {
+          "pool": "P2",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.5,
+          "expected": 0.4308234567901235,
+          "difference": 0.06917654320987651
+        },
+        "130318_P3F7": {
+          "pool": "P3",
+          "size": 7,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.55,
+          "expected": 0.7348538558593749,
+          "difference": -0.18485385585937497
+        },
+        "130318_P4F3": {
+          "pool": "P4",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.45,
+          "expected": 0.5391481481481482,
+          "difference": -0.08914814814814809
+        },
+        "130318_P7M8": {
+          "pool": "P7",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.95,
+          "expected": 0.824036826774882,
+          "difference": 0.12596317322511802
+        },
+        "140318_P1F4": {
+          "pool": "P1",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.2,
+          "expected": 0.6369968749999999,
+          "difference": -0.43699687499999995
+        },
+        "140318_P2F7": {
+          "pool": "P2",
+          "size": 7,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.5,
+          "expected": 0.6213107263831733,
+          "difference": -0.1213107263831733
+        },
+        "140318_P4M3": {
+          "pool": "P4",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.4,
+          "expected": 0.5275,
+          "difference": -0.12749999999999995
+        },
+        "140318_P5M7": {
+          "pool": "P5",
+          "size": 7,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.95,
+          "expected": 0.98477564765625,
+          "difference": -0.03477564765625002
+        },
+        "150318_P1F7": {
+          "pool": "P1",
+          "size": 7,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.75,
+          "expected": 0.8284004566406249,
+          "difference": -0.07840045664062495
+        },
+        "150318_P4M4": {
+          "pool": "P4",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.4,
+          "expected": 0.6071500000000001,
+          "difference": -0.20715000000000003
+        },
+        "150318_P5M8": {
+          "pool": "P5",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.9916266062109375,
+          "difference": -0.29162660621093744
+        },
+        "160318_P3M3": {
+          "pool": "P3",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.5,
+          "expected": 0.3153125,
+          "difference": 0.1846875
+        },
+        "160318_P4M8": {
+          "pool": "P4",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.9,
+          "expected": 0.776368315,
+          "difference": 0.12363168500000005
+        },
+        "160318_P6F4": {
+          "pool": "P6",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.7303999999999999,
+          "difference": -0.030400000000000038
+        },
+        "170318_P1F6": {
+          "pool": "P1",
+          "size": 6,
+          "n_phases": 2,
+          "trials": 15,
+          "observed": 0.45,
+          "expected": 0.7799387421874999,
+          "difference": -0.3299387421874999
+        },
+        "170318_P7F4": {
+          "pool": "P7",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.5,
+          "expected": 0.68359375,
+          "difference": -0.18359375
+        },
+        "180318_P1M4": {
+          "pool": "P1",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.35,
+          "expected": 0.6369968749999999,
+          "difference": -0.28699687499999993
+        },
+        "180318_P3F4": {
+          "pool": "P3",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.6499999999999999,
+          "expected": 0.534196875,
+          "difference": 0.11580312499999995
+        },
+        "180318_P5M3": {
+          "pool": "P5",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.5,
+          "expected": 0.833625,
+          "difference": -0.333625
+        },
+        "180318_P7F7": {
+          "pool": "P7",
+          "size": 7,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.65,
+          "expected": 0.86651611328125,
+          "difference": -0.21651611328124998
+        },
+        "190318_P5F3": {
+          "pool": "P5",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.55,
+          "expected": 0.3794999999999999,
+          "difference": 0.1705000000000001
+        }
+      },
+      "by_pool": {
+        "P1": {
+          "n_batches": 7,
+          "observed": 0.5142857142857142,
+          "expected": 0.7502063926841517,
+          "difference": -0.23592067839843747
+        },
+        "P2": {
+          "n_batches": 4,
+          "observed": 0.4875,
+          "expected": 0.5602156100270539,
+          "difference": -0.07271561002705383
+        },
+        "P3": {
+          "n_batches": 7,
+          "observed": 0.55,
+          "expected": 0.48438151993861606,
+          "difference": 0.06561848006138389
+        },
+        "P4": {
+          "n_batches": 6,
+          "observed": 0.5666666666666667,
+          "expected": 0.617390137548011,
+          "difference": -0.05072347088134428
+        },
+        "P5": {
+          "n_batches": 7,
+          "observed": 0.7071428571428572,
+          "expected": 0.7101125548381696,
+          "difference": -0.0029696976953124438
+        },
+        "P6": {
+          "n_batches": 4,
+          "observed": 0.8,
+          "expected": 0.8323289599999999,
+          "difference": -0.03232895999999996
+        },
+        "P7": {
+          "n_batches": 6,
+          "observed": 0.625,
+          "expected": 0.7410353604440579,
+          "difference": -0.1160353604440579
+        }
+      },
+      "eligible_batches": 41,
+      "eligible_pools": 7,
+      "positive_batches": 14,
+      "positive_pools": 1,
+      "support": true,
+      "gate": false,
+      "mean": -0.06358218534068885,
+      "observed": 0.6072278911564626,
+      "expected": 0.6708100764971514,
+      "omission_range": [
+        -0.08511562957436765,
+        -0.03485910316439742
+      ]
+    },
+    "small": {
+      "by_batch": {
+        "040318_P3F2": {
+          "pool": "P3",
+          "size": 2,
+          "n_phases": 2,
+          "trials": 15,
+          "observed": 0.1,
+          "expected": 0.31875,
+          "difference": -0.21874999999999997
+        },
+        "100318_P2M3": {
+          "pool": "P2",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.35,
+          "expected": 0.42129629629629634,
+          "difference": -0.07129629629629633
+        },
+        "100318_P5F3": {
+          "pool": "P5",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.75,
+          "expected": 0.3794999999999999,
+          "difference": 0.3705000000000001
+        },
+        "110318_P1M4": {
+          "pool": "P1",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.55,
+          "expected": 0.6369968749999999,
+          "difference": -0.08699687499999997
+        },
+        "110318_P4F3": {
+          "pool": "P4",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.5391481481481482,
+          "difference": 0.16085185185185186
+        },
+        "120318_P3F2": {
+          "pool": "P3",
+          "size": 2,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.55,
+          "expected": 0.31875,
+          "difference": 0.23125
+        },
+        "120318_P7M3": {
+          "pool": "P7",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.30000000000000004,
+          "expected": 0.4853333333333335,
+          "difference": -0.1853333333333335
+        },
+        "130318_P2F4": {
+          "pool": "P2",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.5,
+          "expected": 0.4308234567901235,
+          "difference": 0.06917654320987651
+        },
+        "130318_P4F3": {
+          "pool": "P4",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.45,
+          "expected": 0.5391481481481482,
+          "difference": -0.08914814814814809
+        },
+        "140318_P1F4": {
+          "pool": "P1",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.2,
+          "expected": 0.6369968749999999,
+          "difference": -0.43699687499999995
+        },
+        "140318_P4M3": {
+          "pool": "P4",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.4,
+          "expected": 0.5275,
+          "difference": -0.12749999999999995
+        },
+        "150318_P4M4": {
+          "pool": "P4",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.4,
+          "expected": 0.6071500000000001,
+          "difference": -0.20715000000000003
+        },
+        "160318_P3M3": {
+          "pool": "P3",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.5,
+          "expected": 0.3153125,
+          "difference": 0.1846875
+        },
+        "160318_P6F4": {
+          "pool": "P6",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.7303999999999999,
+          "difference": -0.030400000000000038
+        },
+        "170318_P7F4": {
+          "pool": "P7",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.5,
+          "expected": 0.68359375,
+          "difference": -0.18359375
+        },
+        "180318_P1M4": {
+          "pool": "P1",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.35,
+          "expected": 0.6369968749999999,
+          "difference": -0.28699687499999993
+        },
+        "180318_P3F4": {
+          "pool": "P3",
+          "size": 4,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.6499999999999999,
+          "expected": 0.534196875,
+          "difference": 0.11580312499999995
+        },
+        "180318_P5M3": {
+          "pool": "P5",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.5,
+          "expected": 0.833625,
+          "difference": -0.333625
+        },
+        "190318_P5F3": {
+          "pool": "P5",
+          "size": 3,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.55,
+          "expected": 0.3794999999999999,
+          "difference": 0.1705000000000001
+        }
+      },
+      "by_pool": {
+        "P1": {
+          "n_batches": 3,
+          "observed": 0.3666666666666667,
+          "expected": 0.6369968749999999,
+          "difference": -0.27033020833333327
+        },
+        "P2": {
+          "n_batches": 2,
+          "observed": 0.425,
+          "expected": 0.4260598765432099,
+          "difference": -0.0010598765432099089
+        },
+        "P3": {
+          "n_batches": 4,
+          "observed": 0.45,
+          "expected": 0.37175234375,
+          "difference": 0.07824765624999999
+        },
+        "P4": {
+          "n_batches": 4,
+          "observed": 0.4875,
+          "expected": 0.5532365740740741,
+          "difference": -0.06573657407407404
+        },
+        "P5": {
+          "n_batches": 3,
+          "observed": 0.6,
+          "expected": 0.5308749999999999,
+          "difference": 0.06912500000000006
+        },
+        "P7": {
+          "n_batches": 2,
+          "observed": 0.4,
+          "expected": 0.5844635416666668,
+          "difference": -0.18446354166666673
+        }
+      },
+      "eligible_batches": 18,
+      "eligible_pools": 6,
+      "positive_batches": 7,
+      "positive_pools": 2,
+      "support": true,
+      "gate": false,
+      "mean": -0.06236959072788065,
+      "observed": 0.4548611111111111,
+      "expected": 0.5172307018389918,
+      "omission_range": [
+        -0.09049304012345678,
+        -0.020777467206790128
+      ]
+    },
+    "large": {
+      "by_batch": {
+        "040318_P5F8": {
+          "pool": "P5",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 15,
+          "observed": 0.6,
+          "expected": 0.7008803149999999,
+          "difference": -0.10088031499999994
+        },
+        "040318_P6F6": {
+          "pool": "P6",
+          "size": 6,
+          "n_phases": 2,
+          "trials": 15,
+          "observed": 0.6,
+          "expected": 0.8455999999999999,
+          "difference": -0.24559999999999993
+        },
+        "040318_P7M8": {
+          "pool": "P7",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 15,
+          "observed": 0.65,
+          "expected": 0.824036826774882,
+          "difference": -0.17403682677488197
+        },
+        "080318_P1M8": {
+          "pool": "P1",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.8660574624804687,
+          "difference": -0.16605746248046876
+        },
+        "080318_P6F6": {
+          "pool": "P6",
+          "size": 6,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.9,
+          "expected": 0.8455999999999999,
+          "difference": 0.054400000000000115
+        },
+        "090318_P3M8": {
+          "pool": "P3",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.8,
+          "expected": 0.5844037043554688,
+          "difference": 0.21559629564453114
+        },
+        "090318_P7F5": {
+          "pool": "P7",
+          "size": 5,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.7626953125,
+          "difference": -0.06269531249999999
+        },
+        "100318_P3M8": {
+          "pool": "P3",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.5844037043554688,
+          "difference": 0.11559629564453111
+        },
+        "100318_P6F8": {
+          "pool": "P6",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 1,
+          "expected": 0.90771584,
+          "difference": 0.09228416
+        },
+        "110318_P2M8": {
+          "pool": "P2",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.6,
+          "expected": 0.7674319606386222,
+          "difference": -0.1674319606386222
+        },
+        "110318_P5F8": {
+          "pool": "P5",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.9,
+          "expected": 0.7008803149999999,
+          "difference": 0.1991196850000001
+        },
+        "120318_P1M8": {
+          "pool": "P1",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.6,
+          "expected": 0.8660574624804687,
+          "difference": -0.26605746248046874
+        },
+        "120318_P4F5": {
+          "pool": "P4",
+          "size": 5,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.55,
+          "expected": 0.7150262139917696,
+          "difference": -0.16502621399176953
+        },
+        "130318_P3F7": {
+          "pool": "P3",
+          "size": 7,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.55,
+          "expected": 0.7348538558593749,
+          "difference": -0.18485385585937497
+        },
+        "130318_P7M8": {
+          "pool": "P7",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.95,
+          "expected": 0.824036826774882,
+          "difference": 0.12596317322511802
+        },
+        "140318_P2F7": {
+          "pool": "P2",
+          "size": 7,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.5,
+          "expected": 0.6213107263831733,
+          "difference": -0.1213107263831733
+        },
+        "140318_P5M7": {
+          "pool": "P5",
+          "size": 7,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.95,
+          "expected": 0.98477564765625,
+          "difference": -0.03477564765625002
+        },
+        "150318_P1F7": {
+          "pool": "P1",
+          "size": 7,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.75,
+          "expected": 0.8284004566406249,
+          "difference": -0.07840045664062495
+        },
+        "150318_P5M8": {
+          "pool": "P5",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.7,
+          "expected": 0.9916266062109375,
+          "difference": -0.29162660621093744
+        },
+        "160318_P4M8": {
+          "pool": "P4",
+          "size": 8,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.9,
+          "expected": 0.776368315,
+          "difference": 0.12363168500000005
+        },
+        "170318_P1F6": {
+          "pool": "P1",
+          "size": 6,
+          "n_phases": 2,
+          "trials": 15,
+          "observed": 0.45,
+          "expected": 0.7799387421874999,
+          "difference": -0.3299387421874999
+        },
+        "180318_P7F7": {
+          "pool": "P7",
+          "size": 7,
+          "n_phases": 2,
+          "trials": 20,
+          "observed": 0.65,
+          "expected": 0.86651611328125,
+          "difference": -0.21651611328124998
+        }
+      },
+      "by_pool": {
+        "P1": {
+          "n_batches": 4,
+          "observed": 0.625,
+          "expected": 0.8351135309472655,
+          "difference": -0.2101135309472656
+        },
+        "P2": {
+          "n_batches": 2,
+          "observed": 0.55,
+          "expected": 0.6943713435108978,
+          "difference": -0.14437134351089775
+        },
+        "P3": {
+          "n_batches": 3,
+          "observed": 0.6833333333333333,
+          "expected": 0.6345537548567709,
+          "difference": 0.048779578476562425
+        },
+        "P4": {
+          "n_batches": 2,
+          "observed": 0.7250000000000001,
+          "expected": 0.7456972644958848,
+          "difference": -0.020697264495884743
+        },
+        "P5": {
+          "n_batches": 4,
+          "observed": 0.7875,
+          "expected": 0.8445407209667968,
+          "difference": -0.057040720966796826
+        },
+        "P6": {
+          "n_batches": 3,
+          "observed": 0.8333333333333334,
+          "expected": 0.86630528,
+          "difference": -0.032971946666666606
+        },
+        "P7": {
+          "n_batches": 4,
+          "observed": 0.7375,
+          "expected": 0.8193212698327534,
+          "difference": -0.08182126983275348
+        }
+      },
+      "eligible_batches": 22,
+      "eligible_pools": 7,
+      "positive_batches": 7,
+      "positive_pools": 1,
+      "support": true,
+      "gate": false,
+      "mean": -0.07117664256338609,
+      "observed": 0.705952380952381,
+      "expected": 0.7771290235157671,
+      "omission_range": [
+        -0.09116934607004416,
+        -0.048020494499406166
+      ]
+    }
+  },
+  "no_prior_refits": true,
+  "execution": {
+    "run": 48305081898,
+    "job": 148307228145,
+    "protocol": "96da3bf69bdab35f3ee79f48582667e7774fe50c",
+    "implementation": "666b2126fbbdcb0fb40f63aa3f2c0f40b1a4250e",
+    "workflow": "f128f48024d04af13926020e3ac8a911eccaeeb7",
+    "arithmetic_checks": 2023,
+    "audit": "PASS",
+    "no_prior_model_refits": true
+  }
+}
