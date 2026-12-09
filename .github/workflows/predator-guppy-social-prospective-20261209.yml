@@ -1,0 +1,20 @@
+name: Guppy prospective sociality 20261209
+'on':
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-guppy-social-prospective-20261209.yml']
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 validation_predator_feedback_v1/guppy_social_prospective_20261209.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: predator-guppy-social-prospective-20261209
+          path: predator_guppy_social_prospective_results/
+          if-no-files-found: warn
