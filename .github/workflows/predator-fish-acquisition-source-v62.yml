@@ -1,0 +1,25 @@
+name: Fish resource acquisition original trajectory source v62
+'on':
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-fish-acquisition-source-v62.yml']
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - run: python validation_predator_feedback_v1/fish_acquisition_v62_source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: predator-v62-source
+          path: predator_v62_results/
+          if-no-files-found: warn

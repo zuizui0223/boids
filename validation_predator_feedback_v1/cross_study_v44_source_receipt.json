@@ -1,0 +1,230 @@
+{
+  "status": "SOURCE_ONLY",
+  "no_fit": true,
+  "tiddy": {
+    "status": "SOURCE_STOP",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "ward": {
+    "README_for_Groupdata.csv": {
+      "status": "HASH_VERIFIED",
+      "name": "README_for_Groupdata.csv",
+      "url": "https://zenodo.org/records/4965332/files/README_for_Groupdata.csv?download=1",
+      "bytes": 2530,
+      "sha256": "1756ec4b12cec02aa9cd3e5cfedf462ecb6df77baf63cb12d4aeafca36559485",
+      "md5": "3b1e5bc4ba3e26cf2328d597f6788cf7",
+      "note": "Named README actually contains group-level numerical observations, encountered during source audit. Not an outcome-blind source for Ward; numeric contents not redistributed."
+    },
+    "Groupdata.xlsx": {
+      "status": "HASH_VERIFIED",
+      "name": "Groupdata.xlsx",
+      "url": "https://zenodo.org/records/4965332/files/Groupdata.xlsx?download=1",
+      "bytes": 12914,
+      "sha256": "c1d65a2ee0beb940bf2faa7631a0b42db4bd2d6271decc8584522362b737b81c",
+      "md5": "a18fa8d909e21019cf517190a07f6620",
+      "sheets": {
+        "Groupdata": {
+          "header": {
+            "A": "Group",
+            "B": "Groupsize",
+            "C": "Aspect ratio",
+            "D": "Polar",
+            "E": "Polar.transformed",
+            "F": "Body length",
+            "G": "Speed",
+            "H": "CoVSpeed",
+            "I": "MeanNNdistance"
+          },
+          "n_rows": 53,
+          "nonempty": {
+            "A": 53,
+            "B": 53,
+            "C": 53,
+            "D": 53,
+            "E": 53,
+            "F": 53,
+            "G": 53,
+            "H": 53,
+            "I": 53
+          }
+        }
+      }
+    },
+    "Position and distance to centroid.xlsx": {
+      "status": "HASH_VERIFIED",
+      "name": "Position and distance to centroid.xlsx",
+      "url": "https://zenodo.org/records/4965332/files/Position%20and%20distance%20to%20centroid.xlsx?download=1",
+      "bytes": 71289,
+      "sha256": "157135a450c9f3cdd2148396c0b317630a1ac8c83fffb9ce448ad590ac651497",
+      "md5": "ed1a5cb1ddd0c56645a4ba34480b0c3b",
+      "sheets": {
+        "Position and distance to centro": {
+          "header": {
+            "A": "Group",
+            "B": "Position",
+            "C": "DtoC",
+            "D": "NND",
+            "E": "Size",
+            "F": "Speed",
+            "G": "Ang.deviation",
+            "H": "NN3BL"
+          },
+          "n_rows": 739,
+          "nonempty": {
+            "A": 739,
+            "B": 739,
+            "C": 739,
+            "D": 739,
+            "E": 739,
+            "F": 739,
+            "G": 734,
+            "H": 739
+          }
+        }
+      }
+    },
+    "FocaltoNearNeighbourDifferences.xlsx": {
+      "status": "HASH_VERIFIED",
+      "name": "FocaltoNearNeighbourDifferences.xlsx",
+      "url": "https://zenodo.org/records/4965332/files/FocaltoNearNeighbourDifferences.xlsx?download=1",
+      "bytes": 26140,
+      "sha256": "e539a473709ff7d3c50d2c67b0fa37f06a4944de96d6e3782d28430497297b77",
+      "md5": "7e4e8dee0dafd7824ffc435bfe0f8ece",
+      "sheets": {
+        "FocaltoNearNeighbourDifferences": {
+          "header": {
+            "A": "Group",
+            "B": "NNRank",
+            "C": "BL",
+            "D": "Speed",
+            "E": "Orient"
+          },
+          "n_rows": 330,
+          "nonempty": {
+            "A": 330,
+            "B": 330,
+            "C": 330,
+            "D": 330,
+            "E": 330
+          }
+        }
+      }
+    }
+  },
+  "macgregor": {
+    "status": "METADATA_VERIFIED",
+    "title": "Data and code for: Collective motion diminishes, but variation between groups emerges, through time in fish shoals",
+    "doi": "10.5061/dryad.547d7wm8p",
+    "files": [
+      {
+        "name": "Readme.csv",
+        "size": 1459,
+        "checksum": "md5:b218297083017b93e6ddf197a8b26588"
+      },
+      {
+        "name": "MacGregorIoannou_Data.csv",
+        "size": 41146,
+        "checksum": "md5:9419a57df0bffa7336a67d6b60c8c5f1"
+      }
+    ],
+    "downloads": {
+      "Readme.csv": {
+        "status": "SOURCE_STOP",
+        "error": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0x92 in position 492: invalid start byte"
+      },
+      "MacGregorIoannou_Data.csv": {
+        "status": "HASH_VERIFIED",
+        "name": "MacGregorIoannou_Data.csv",
+        "url": "https://zenodo.org/records/5490572/files/MacGregorIoannou_Data.csv?download=1",
+        "bytes": 41146,
+        "sha256": "f642200bfcd0741e80969981b0a7358462f63ac816bd93dba1b95983855ea3f3",
+        "md5": "9419a57df0bffa7336a67d6b60c8c5f1",
+        "schema": {
+          "header": [
+            "File_Name",
+            "Group",
+            "Trial",
+            "Presentation",
+            "medGroup_NND",
+            "medConvex_Hull_Area",
+            "medSpeed_Centroid",
+            "medPolarisation",
+            "meanMax_cor",
+            "meanProp_first_rank_changes",
+            "Prop_transitions",
+            "Day"
+          ],
+          "rows": 417,
+          "widths": {
+            "12": 417
+          }
+        }
+      }
+    }
+  },
+  "swanson": {
+    "status": "METADATA_VERIFIED",
+    "title": "Data and code from: Polarized schooling emerges in tetra species with cohesive social networks",
+    "version": 8,
+    "files": [
+      {
+        "name": "compiled_data.csv",
+        "size": 23080,
+        "digest": "2c1543ba917c5a2d86b317e865d971e0913a4af756f8638a43f0a7f368fc1fe5",
+        "digestType": "sha-256",
+        "download": "/api/v2/files/4790196/download"
+      },
+      {
+        "name": "experiment_log.csv",
+        "size": 4601,
+        "digest": "3e9435cf06d4b93baca33c01086c46d778a3895e2aa3eaab642de8213fbb05df",
+        "digestType": "sha-256",
+        "download": "/api/v2/files/4790199/download"
+      },
+      {
+        "name": "kinematics_acquisition.zip",
+        "size": 54326,
+        "digest": "1c14b7ef27b8d3df4ba8d065e2ee26e2f371321a0df84cad9a45038e00d440f7",
+        "digestType": "sha-256",
+        "download": "/api/v2/files/4790198/download"
+      },
+      {
+        "name": "README_compiled_data.md",
+        "size": 10419,
+        "digest": "23ffce9506a3e764bb89cf9623bb5f869dc4cd4d3aa797f277a827079a3b4352",
+        "digestType": "sha-256",
+        "download": "/api/v2/files/4790197/download"
+      },
+      {
+        "name": "README_experiment_log.md",
+        "size": 7479,
+        "digest": "c3d33a9886e0ce29e317f245bb3b53529c66ce0a31b0939654720aca092a4945",
+        "digestType": "sha-256",
+        "download": "/api/v2/files/4790200/download"
+      },
+      {
+        "name": "README.md",
+        "size": 10659,
+        "digest": "570e7a556e926f8341d8417facb53042babce7e2c85b4675e671b399aefa1c71",
+        "digestType": "sha-256",
+        "download": "/api/v2/files/4790203/download"
+      },
+      {
+        "name": "schooling_analysis.zip",
+        "size": 1424065,
+        "digest": "65bf9d4d30ce4a38ca4b497f7e454bf6054d838ec3eb1d5c97bc873a9e3f3772",
+        "digestType": "sha-256",
+        "download": "/api/v2/files/4790195/download"
+      }
+    ],
+    "downloads": [
+      {
+        "name": "README_compiled_data.md",
+        "status": "SOURCE_STOP",
+        "error": "HTTPError: HTTP Error 401: Unauthorized"
+      }
+    ]
+  },
+  "run": 47738222594,
+  "job": 146363168902
+}

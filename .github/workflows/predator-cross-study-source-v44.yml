@@ -1,0 +1,20 @@
+name: Cross-study schooling source gate v44
+'on':
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-cross-study-source-v44.yml']
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 validation_predator_feedback_v1/cross_study_v44_source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: predator-v44-source
+          path: predator_v44_results/
+          if-no-files-found: warn

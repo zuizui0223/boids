@@ -1,0 +1,56 @@
+# V57 — Dynamic economic defendability of moving prey: a conditional extension of patch-use optimality
+2026-12-07 JST. Theoretical proposal only. No raw observations fitted, no prior successful empirical analyses rerun. The goal is to connect economic defendability (Brown 1964) with MVT (Charnov 1976) in a system where prey distribution is itself a dynamically organized collective. This is not a claim that optimality and territoriality have never been integrated.
+## Prior art and scope
+- Brown 1964, Wilson Bulletin 76:160–169, https://www.biodiversitylibrary.org/part/209116.
+- Charnov 1976, Theor Popul Biol 9:129–136, https://doi.org/10.1016/0040-5809(76)90040-X.
+- Optimal patch use by a territorial forager, https://doi.org/10.1016/S0022-5193(05)80114-6: revisiting renewing patches.
+- Pereira et al. 2003, socially stable territories, https://doi.org/10.1086/344919.
+- Laguë et al. 2012, group foraging facilitation and competition, https://doi.org/10.1016/j.jtbi.2012.06.024.
+- Grand & Grant 1994, randomized spatial predictability experiment, https://doi.org/10.1006/anbe.1994.1010; Grant & Kramer 1992 temporal clumping experiment, https://doi.org/10.1016/S0003-3472(05)80759-6. More predictable or sustained prey delivery increased monopolization in these experiments. Do not claim the importance of resource predictability/duration itself is novel.
+- Parker et al. 2019, economic defendability plus MVT in human foragers, https://doi.org/10.1016/j.quaint.2018.05.034.
+- Seabird social-information review, https://doi.org/10.1111/brv.13089, already discusses mobile and ephemeral food swarms, social information and territoriality.
+The potential new question is how endogenous collective motion of prey and predator-relative accessibility modify economic defense versus open exploitation, joint hunting and leaving. A systematic novelty audit and cross-system validation remain necessary. Distinguish prey collective antipredator defense from a predator defending food against a rival. Group hunting is not necessarily resource defense; reserve defense for exclusion/access control.
+## Common currency and choices
+At an encounter with a prey patch, compare remaining without defense (U), defending access against rivals (D), cooperative exploitation (C), and leaving (outside option, incremental value zero). For a fixed outside net reward rate rho, let r_a(t) be expected net instantaneous reward conditional on the accessible patch still being available, after ongoing search/capture/chase/maintenance costs, losses to rivals and any facilitation gains. K_a is incremental one-time energy-equivalent setup cost; if setup time is modeled separately add rho times setup duration, not twice. S_a(t) is probability that the patch remains accessible to the focal predator through elapsed time t, conditional on state/action. Define
+V_a(rho) = max_{T>=0} [ integral_0^T S_a(t) [r_a(t)-rho] dt - K_a ].
+Assume after abandonment or loss the same outside continuation value applies; K paid on entry into a strategy; no additional strategy-specific terminal value or return-to-patch legacy. Energy-equivalent costs and risk need justification; do not count actual mortality linearly as calories unless a valid currency conversion exists. With known curves, S positive, r decreasing, the interior planned departure T satisfies r_a(T)=rho. The economic choice at encounter is argmax(0,V_U,V_D,V_C). Defensibility requires V_D>max(0,V_U,V_C), not simply that gross intake increases or that a predator remains at a patch. For repeated stationary cycles, rho should be solved as the optimal renewal reward rate including travel/search, not chosen independently of the same choices. With mobile/renewing patches, switching costs, incomplete knowledge, rival responses and future exclusive-access benefits, use dynamic programming/game-theoretic extension rather than claim this simplified rule is a universal MVT.
+## Conditional comparative statics: two strategies
+Take identical exogenous accessibility survival S(t)=exp(-lambda*t) in both strategies; decreasing deterministic r_D(t)>=r_U(t)>=0 for every t, fixed incremental entry cost C=K_D-K_U>0. Planned optimal residence in D is no shorter than U for given rho. Optimized difference can be expressed
+Delta V = integral_0^infty exp(-lambda*t) ([r_D(t)-rho]_+ - [r_U(t)-rho]_+) dt - C.
+This identity follows because decreasing rates allow the integrand's positive part to be selected by a single contiguous residence interval. It implies Delta V is nonincreasing in common lambda (shorter accessibility lifetime) and common rho (more profitable alternatives); strictly decreasing where the integrand difference and residence difference have positive measure. For rho, the envelope derivative is minus the difference in expected occupied duration, i.e. -integral_(T_U)^(T_D) S(t)dt. If lambda -> infinity and rates bounded, Delta V -> -C. If r_D>=r_U only on an initial interval, defense alters survival, returns cross, search costs differ, or facilitation is lost with exclusion, no universal monotonic result. Absolute value against leaving must also be checked.
+For an illustrative equal fixed horizon H, common survival and constant incremental net gain delta>0, defense is preferred to tolerance exactly if delta*T_eff>C, T_eff=(1-exp(-lambda*H))/lambda (H at lambda=0). Thus effective secure time must exceed C/delta. This is a special-case inequality, not a universal threshold based on mean school lifetime. The relevant lifetime is access in the focal predator's frame (tracking success, depth/detectability, dispersal, competitor exclusion), not merely geographic stationarity or alignment. Predictable moving schools can be more defendable than stationary but erratic or undefendable patches.
+## Numerical illustration, not biological estimation
+Choose arbitrary units: r_U=4 exp(-0.2t), r_D=6 exp(-0.2t), C=2, K_U=0, time in arbitrary units. T_a=max(0,log(b_a/rho)/k), integral factor I(z,T)=(1-exp(-zT))/z or T at z=0; V_a=b_a I(k+lambda,T_a)-rho I(lambda,T_a)-K_a. All numbers below generated algebraically, not calibrated. Positive difference favors D over U; U>=0 by construction; zero U can mean leaving. 
+| Outside rate rho | lambda=0 | .1 | .25 | .5 | 1 |
+|---:|---:|---:|---:|---:|---:|
+| 0.5 | 6.9863 | 4.4504 | 2.4182 | 0.8561 | -0.3333 |
+| 1 | 5.9727 | 4.0550 | 2.3195 | 0.8458 | -0.3335 |
+| 2 | 3.9453 | 2.9366 | 1.8501 | 0.7284 | -0.3424 |
+| 3 | 1.9180 | 1.4883 | 0.9644 | 0.3251 | -0.4364 |
+| 4 | -0.1093 | -0.2268 | -0.3829 | -0.5991 | -0.9122 |
+Numerical checks: values nonincreasing in both rho and lambda on grid (tolerance 1e-12); U,D optimized by closed form. This illustrates the boundary; no group-size optimum, aggression or biological threshold inferred. Reproduce:
+```python
+from math import log, expm1
+def V(b,rho,lam,K,k=.2):
+    t=max(0.,log(b/rho)/k)
+    def I(z): return -expm1(-z*t)/z if z else t
+    return b*I(k+lam)-rho*I(lam)-K
+for rho in [.5,1,2,3,4]:
+    print(rho,[V(6,rho,l,2)-V(4,rho,l,0) for l in [0,.1,.25,.5,1]])
+```
+## Ecological hypotheses and falsification
+H1 Access lifetime: at matched prey amount, depletion, rival pressure, individual ability and outside rate, actual exclusion is more profitable when the patch remains trackable longer. Measure expected accessible lifetime using matched fish/prey tracking and predator sensory/locomotor limits; global extent/polarization alone does not estimate it.
+H2 Outside opportunity: at matched current patch and competitor conditions, high independent alternative net intake rates reduce investment in exclusion and expected residency in the restricted model. Measure independent alternative patches and travel/search costs before choices, not other birds' past occupancy alone.
+H3 Social role: when net facilitation from cooperative detection/herding exceeds loss from sharing plus cooperation costs, open joint use can beat defense; if others are nonfacilitating competitors and exclusion is feasible, defense may beat sharing. Mutualism, interference, tolerance and scramble must be coded separately. Competitor density may change both rates and costs; hump-shaped aggression possible but not entailed by present model.
+H4 Rhythm: independently measured tide and diel cycles may alter access persistence and replacement opportunities in different ways, so high density alone cannot determine defense. Predictions should follow predator-relative accessibility and actual alternative payoff, not tide phase by itself.
+## Evidence ladder in current repository
+- V49 group extent adds 0.38–2.68% to future polarization predictions across zebrafish group sizes 3,5,7,10; 2 fish redundant control. Geometry information, NOT accessible lifetime, explicit sensing, or predator economics.
+- V42/V43 guppy turbidity changes collective response; V42 incomplete-pair primary stop, V43 group summaries. Prey antipredator response, not resource defense.
+- V33c selected little-penguin patches: density predicts residence/dives more consistently than capture outcomes; no failed attempts, alternative reward or defense. 
+- V39 Cattano shadowing: prey schooling-event rate lower with shark-associated runner; selected observational contexts, no capture outcomes. Not evidence of deliberate cooperation or exclusive defense.
+- V54 paired African-penguin playbacks: searching increases vocal response contrast in 9/10 dates, approach context criterion fails; social response not recruitment success or food payoff.
+- V56 Japan Sea annual dolphinfish catches improve travel-duration predictions over anchovy-index baseline, but simpler trend comparison weak, range fails; no causal competitor or exclusion effect.
+- V54_MVT_NOMINAL_RETURN_RESULT: controlled rat reward schedule demonstrates departure deviations and nominal rate consequences; no rivals/collective prey. Existing V48/V50/V52 history proxies fail added-information gates; not tests of measured outside reward or falsifications of MVT.
+No existing analysis simultaneously observes exclusive defense decisions, accessible patch persistence, earned reward and alternative payoff. Therefore **dynamic economic defendability remains untested**.
+## Next empirical priority (no new result claimed)
+Start with resource-defense experiments with manipulated predictability/renewal, food delivery matched and known, observed aggressive exclusion and actual per-individual acquisition. Admit only original data with treatment, independent tank/group units, measured outcomes and denominators. Compare held-out independent groups/species and test whether economic benefit of exclusion changes with persistence and independent outside option. Second, marine natural experiments measuring synchronized prey and predator positions, attacker numbers, capture/failed attempt, local accessibility duration, independent alternative encounters and travel. Estimate net benefit of each strategy against same choice set before attempting full Boids agent-based simulations. No source acquisition for these future tests in V57.

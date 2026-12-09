@@ -1,0 +1,1706 @@
+{
+  "status": "COMPLETE_DESCRIPTIVE",
+  "codebook_verified": true,
+  "p2_rerun": false,
+  "p1": {
+    "status": "COMPLETE_DESCRIPTIVE",
+    "labels": {
+      "Habitat": [
+        "NS",
+        "ST"
+      ],
+      "Treatment": [
+        "ANM",
+        "FM",
+        "M"
+      ],
+      "Date": [
+        "26.1.18",
+        "27.1.18",
+        "28.1.18",
+        "29.1.18"
+      ],
+      "Order": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "trial_count": 30,
+    "date_counts": {
+      "26.1.18": 5,
+      "29.1.18": 16,
+      "27.1.18": 3,
+      "28.1.18": 6
+    },
+    "primary_gate": true,
+    "treatments": {
+      "M": {
+        "pooled": {
+          "n": 30,
+          "inside": {
+            "near": {
+              "n": 30,
+              "positive": 29,
+              "zeros": 1,
+              "total": 242,
+              "incidence": 0.9666666666666667,
+              "mean": 8.066666666666666,
+              "positive_mean": 8.344827586206897
+            },
+            "attackers": {
+              "n": 30,
+              "positive": 12,
+              "zeros": 18,
+              "total": 47,
+              "incidence": 0.4,
+              "mean": 1.5666666666666667,
+              "positive_mean": 3.9166666666666665
+            },
+            "strikes": {
+              "n": 30,
+              "positive": 13,
+              "zeros": 17,
+              "total": 371,
+              "incidence": 0.43333333333333335,
+              "mean": 12.366666666666667,
+              "positive_mean": 28.53846153846154
+            },
+            "chases": {
+              "n": 30,
+              "positive": 9,
+              "zeros": 21,
+              "total": 27,
+              "incidence": 0.3,
+              "mean": 0.9,
+              "positive_mean": 3
+            }
+          },
+          "outside": {
+            "near": {
+              "n": 30,
+              "positive": 28,
+              "zeros": 2,
+              "total": 749,
+              "incidence": 0.9333333333333333,
+              "mean": 24.966666666666665,
+              "positive_mean": 26.75
+            },
+            "attackers": {
+              "n": 30,
+              "positive": 26,
+              "zeros": 4,
+              "total": 293,
+              "incidence": 0.8666666666666667,
+              "mean": 9.766666666666667,
+              "positive_mean": 11.26923076923077
+            },
+            "strikes": {
+              "n": 30,
+              "positive": 26,
+              "zeros": 4,
+              "total": 2817,
+              "incidence": 0.8666666666666667,
+              "mean": 93.9,
+              "positive_mean": 108.34615384615384
+            },
+            "chases": {
+              "n": 30,
+              "positive": 1,
+              "zeros": 29,
+              "total": 1,
+              "incidence": 0.03333333333333333,
+              "mean": 0.03333333333333333,
+              "positive_mean": 1
+            }
+          },
+          "difference": {
+            "any": -0.43333333333333335,
+            "strikes": -81.53333333333333,
+            "attackers": -8.2,
+            "near": -16.9,
+            "chases": 0.8666666666666667
+          },
+          "paired_incidence": {
+            "10": 1,
+            "11": 12,
+            "01": 14,
+            "00": 3
+          }
+        },
+        "by_date": {
+          "26.1.18": {
+            "n": 5,
+            "inside": {
+              "near": {
+                "n": 5,
+                "positive": 4,
+                "zeros": 1,
+                "total": 45,
+                "incidence": 0.8,
+                "mean": 9,
+                "positive_mean": 11.25
+              },
+              "attackers": {
+                "n": 5,
+                "positive": 3,
+                "zeros": 2,
+                "total": 8,
+                "incidence": 0.6,
+                "mean": 1.6,
+                "positive_mean": 2.6666666666666665
+              },
+              "strikes": {
+                "n": 5,
+                "positive": 3,
+                "zeros": 2,
+                "total": 100,
+                "incidence": 0.6,
+                "mean": 20,
+                "positive_mean": 33.333333333333336
+              },
+              "chases": {
+                "n": 5,
+                "positive": 2,
+                "zeros": 3,
+                "total": 3,
+                "incidence": 0.4,
+                "mean": 0.6,
+                "positive_mean": 1.5
+              }
+            },
+            "outside": {
+              "near": {
+                "n": 5,
+                "positive": 4,
+                "zeros": 1,
+                "total": 191,
+                "incidence": 0.8,
+                "mean": 38.2,
+                "positive_mean": 47.75
+              },
+              "attackers": {
+                "n": 5,
+                "positive": 4,
+                "zeros": 1,
+                "total": 77,
+                "incidence": 0.8,
+                "mean": 15.4,
+                "positive_mean": 19.25
+              },
+              "strikes": {
+                "n": 5,
+                "positive": 4,
+                "zeros": 1,
+                "total": 542,
+                "incidence": 0.8,
+                "mean": 108.4,
+                "positive_mean": 135.5
+              },
+              "chases": {
+                "n": 5,
+                "positive": 0,
+                "zeros": 5,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              }
+            },
+            "difference": {
+              "any": -0.2,
+              "strikes": -88.4,
+              "attackers": -13.8,
+              "near": -29.2,
+              "chases": 0.6
+            },
+            "paired_incidence": {
+              "11": 3,
+              "01": 1,
+              "00": 1
+            }
+          },
+          "27.1.18": {
+            "n": 3,
+            "inside": {
+              "near": {
+                "n": 3,
+                "positive": 3,
+                "zeros": 0,
+                "total": 18,
+                "incidence": 1,
+                "mean": 6,
+                "positive_mean": 6
+              },
+              "attackers": {
+                "n": 3,
+                "positive": 1,
+                "zeros": 2,
+                "total": 1,
+                "incidence": 0.3333333333333333,
+                "mean": 0.3333333333333333,
+                "positive_mean": 1
+              },
+              "strikes": {
+                "n": 3,
+                "positive": 1,
+                "zeros": 2,
+                "total": 5,
+                "incidence": 0.3333333333333333,
+                "mean": 1.6666666666666667,
+                "positive_mean": 5
+              },
+              "chases": {
+                "n": 3,
+                "positive": 0,
+                "zeros": 3,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              }
+            },
+            "outside": {
+              "near": {
+                "n": 3,
+                "positive": 3,
+                "zeros": 0,
+                "total": 63,
+                "incidence": 1,
+                "mean": 21,
+                "positive_mean": 21
+              },
+              "attackers": {
+                "n": 3,
+                "positive": 3,
+                "zeros": 0,
+                "total": 13,
+                "incidence": 1,
+                "mean": 4.333333333333333,
+                "positive_mean": 4.333333333333333
+              },
+              "strikes": {
+                "n": 3,
+                "positive": 3,
+                "zeros": 0,
+                "total": 172,
+                "incidence": 1,
+                "mean": 57.333333333333336,
+                "positive_mean": 57.333333333333336
+              },
+              "chases": {
+                "n": 3,
+                "positive": 0,
+                "zeros": 3,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              }
+            },
+            "difference": {
+              "any": -0.6666666666666666,
+              "strikes": -55.666666666666664,
+              "attackers": -4,
+              "near": -15,
+              "chases": 0
+            },
+            "paired_incidence": {
+              "11": 1,
+              "01": 2
+            }
+          },
+          "28.1.18": {
+            "n": 6,
+            "inside": {
+              "near": {
+                "n": 6,
+                "positive": 6,
+                "zeros": 0,
+                "total": 41,
+                "incidence": 1,
+                "mean": 6.833333333333333,
+                "positive_mean": 6.833333333333333
+              },
+              "attackers": {
+                "n": 6,
+                "positive": 3,
+                "zeros": 3,
+                "total": 11,
+                "incidence": 0.5,
+                "mean": 1.8333333333333333,
+                "positive_mean": 3.6666666666666665
+              },
+              "strikes": {
+                "n": 6,
+                "positive": 3,
+                "zeros": 3,
+                "total": 65,
+                "incidence": 0.5,
+                "mean": 10.833333333333334,
+                "positive_mean": 21.666666666666668
+              },
+              "chases": {
+                "n": 6,
+                "positive": 3,
+                "zeros": 3,
+                "total": 7,
+                "incidence": 0.5,
+                "mean": 1.1666666666666667,
+                "positive_mean": 2.3333333333333335
+              }
+            },
+            "outside": {
+              "near": {
+                "n": 6,
+                "positive": 6,
+                "zeros": 0,
+                "total": 157,
+                "incidence": 1,
+                "mean": 26.166666666666668,
+                "positive_mean": 26.166666666666668
+              },
+              "attackers": {
+                "n": 6,
+                "positive": 6,
+                "zeros": 0,
+                "total": 59,
+                "incidence": 1,
+                "mean": 9.833333333333334,
+                "positive_mean": 9.833333333333334
+              },
+              "strikes": {
+                "n": 6,
+                "positive": 6,
+                "zeros": 0,
+                "total": 668,
+                "incidence": 1,
+                "mean": 111.33333333333333,
+                "positive_mean": 111.33333333333333
+              },
+              "chases": {
+                "n": 6,
+                "positive": 1,
+                "zeros": 5,
+                "total": 1,
+                "incidence": 0.16666666666666666,
+                "mean": 0.16666666666666666,
+                "positive_mean": 1
+              }
+            },
+            "difference": {
+              "any": -0.5,
+              "strikes": -100.5,
+              "attackers": -8,
+              "near": -19.333333333333332,
+              "chases": 1
+            },
+            "paired_incidence": {
+              "11": 3,
+              "01": 3
+            }
+          },
+          "29.1.18": {
+            "n": 16,
+            "inside": {
+              "near": {
+                "n": 16,
+                "positive": 16,
+                "zeros": 0,
+                "total": 138,
+                "incidence": 1,
+                "mean": 8.625,
+                "positive_mean": 8.625
+              },
+              "attackers": {
+                "n": 16,
+                "positive": 5,
+                "zeros": 11,
+                "total": 27,
+                "incidence": 0.3125,
+                "mean": 1.6875,
+                "positive_mean": 5.4
+              },
+              "strikes": {
+                "n": 16,
+                "positive": 6,
+                "zeros": 10,
+                "total": 201,
+                "incidence": 0.375,
+                "mean": 12.5625,
+                "positive_mean": 33.5
+              },
+              "chases": {
+                "n": 16,
+                "positive": 4,
+                "zeros": 12,
+                "total": 17,
+                "incidence": 0.25,
+                "mean": 1.0625,
+                "positive_mean": 4.25
+              }
+            },
+            "outside": {
+              "near": {
+                "n": 16,
+                "positive": 15,
+                "zeros": 1,
+                "total": 338,
+                "incidence": 0.9375,
+                "mean": 21.125,
+                "positive_mean": 22.533333333333335
+              },
+              "attackers": {
+                "n": 16,
+                "positive": 13,
+                "zeros": 3,
+                "total": 144,
+                "incidence": 0.8125,
+                "mean": 9,
+                "positive_mean": 11.076923076923077
+              },
+              "strikes": {
+                "n": 16,
+                "positive": 13,
+                "zeros": 3,
+                "total": 1435,
+                "incidence": 0.8125,
+                "mean": 89.6875,
+                "positive_mean": 110.38461538461539
+              },
+              "chases": {
+                "n": 16,
+                "positive": 0,
+                "zeros": 16,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              }
+            },
+            "difference": {
+              "any": -0.4375,
+              "strikes": -77.125,
+              "attackers": -7.3125,
+              "near": -12.5,
+              "chases": 1.0625
+            },
+            "paired_incidence": {
+              "10": 1,
+              "11": 5,
+              "01": 8,
+              "00": 2
+            }
+          }
+        },
+        "summary": {
+          "any": {
+            "n": 4,
+            "mean": -0.4510416666666667,
+            "positive": 0,
+            "negative": 4,
+            "ties": 0,
+            "omission_range": [
+              -0.5347222222222222,
+              -0.37916666666666665
+            ],
+            "by_group": {
+              "26.1.18": -0.2,
+              "27.1.18": -0.6666666666666666,
+              "28.1.18": -0.5,
+              "29.1.18": -0.4375
+            }
+          },
+          "strikes": {
+            "n": 4,
+            "mean": -80.42291666666667,
+            "positive": 0,
+            "negative": 4,
+            "ties": 0,
+            "omission_range": [
+              -88.675,
+              -73.73055555555555
+            ],
+            "by_group": {
+              "26.1.18": -88.4,
+              "27.1.18": -55.666666666666664,
+              "28.1.18": -100.5,
+              "29.1.18": -77.125
+            }
+          },
+          "attackers": {
+            "n": 4,
+            "mean": -8.278125,
+            "positive": 0,
+            "negative": 4,
+            "ties": 0,
+            "omission_range": [
+              -9.704166666666667,
+              -6.4375
+            ],
+            "by_group": {
+              "26.1.18": -13.8,
+              "27.1.18": -4,
+              "28.1.18": -8,
+              "29.1.18": -7.3125
+            }
+          },
+          "near": {
+            "n": 4,
+            "mean": -19.008333333333333,
+            "positive": 0,
+            "negative": 4,
+            "ties": 0,
+            "omission_range": [
+              -21.177777777777777,
+              -15.61111111111111
+            ],
+            "by_group": {
+              "26.1.18": -29.2,
+              "27.1.18": -15,
+              "28.1.18": -19.333333333333332,
+              "29.1.18": -12.5
+            }
+          },
+          "chases": {
+            "n": 4,
+            "mean": 0.665625,
+            "positive": 3,
+            "negative": 0,
+            "ties": 1,
+            "omission_range": [
+              0.5333333333333333,
+              0.8875
+            ],
+            "by_group": {
+              "26.1.18": 0.6,
+              "27.1.18": 0,
+              "28.1.18": 1,
+              "29.1.18": 1.0625
+            }
+          }
+        }
+      },
+      "FM": {
+        "pooled": {
+          "n": 30,
+          "inside": {
+            "near": {
+              "n": 30,
+              "positive": 30,
+              "zeros": 0,
+              "total": 227,
+              "incidence": 1,
+              "mean": 7.566666666666666,
+              "positive_mean": 7.566666666666666
+            },
+            "attackers": {
+              "n": 30,
+              "positive": 1,
+              "zeros": 29,
+              "total": 1,
+              "incidence": 0.03333333333333333,
+              "mean": 0.03333333333333333,
+              "positive_mean": 1
+            },
+            "strikes": {
+              "n": 30,
+              "positive": 2,
+              "zeros": 28,
+              "total": 7,
+              "incidence": 0.06666666666666667,
+              "mean": 0.23333333333333334,
+              "positive_mean": 3.5
+            },
+            "chases": {
+              "n": 30,
+              "positive": 7,
+              "zeros": 23,
+              "total": 14,
+              "incidence": 0.23333333333333334,
+              "mean": 0.4666666666666667,
+              "positive_mean": 2
+            }
+          },
+          "outside": {
+            "near": {
+              "n": 30,
+              "positive": 29,
+              "zeros": 1,
+              "total": 511,
+              "incidence": 0.9666666666666667,
+              "mean": 17.033333333333335,
+              "positive_mean": 17.620689655172413
+            },
+            "attackers": {
+              "n": 30,
+              "positive": 3,
+              "zeros": 27,
+              "total": 4,
+              "incidence": 0.1,
+              "mean": 0.13333333333333333,
+              "positive_mean": 1.3333333333333333
+            },
+            "strikes": {
+              "n": 30,
+              "positive": 3,
+              "zeros": 27,
+              "total": 8,
+              "incidence": 0.1,
+              "mean": 0.26666666666666666,
+              "positive_mean": 2.6666666666666665
+            },
+            "chases": {
+              "n": 30,
+              "positive": 0,
+              "zeros": 30,
+              "total": 0,
+              "incidence": 0,
+              "mean": 0,
+              "positive_mean": null
+            }
+          },
+          "difference": {
+            "any": -0.03333333333333333,
+            "strikes": -0.03333333333333333,
+            "attackers": -0.1,
+            "near": -9.466666666666667,
+            "chases": 0.4666666666666667
+          },
+          "paired_incidence": {
+            "10": 1,
+            "11": 1,
+            "00": 26,
+            "01": 2
+          }
+        },
+        "by_date": {
+          "26.1.18": {
+            "n": 5,
+            "inside": {
+              "near": {
+                "n": 5,
+                "positive": 5,
+                "zeros": 0,
+                "total": 31,
+                "incidence": 1,
+                "mean": 6.2,
+                "positive_mean": 6.2
+              },
+              "attackers": {
+                "n": 5,
+                "positive": 0,
+                "zeros": 5,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              },
+              "strikes": {
+                "n": 5,
+                "positive": 0,
+                "zeros": 5,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              },
+              "chases": {
+                "n": 5,
+                "positive": 0,
+                "zeros": 5,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              }
+            },
+            "outside": {
+              "near": {
+                "n": 5,
+                "positive": 5,
+                "zeros": 0,
+                "total": 104,
+                "incidence": 1,
+                "mean": 20.8,
+                "positive_mean": 20.8
+              },
+              "attackers": {
+                "n": 5,
+                "positive": 0,
+                "zeros": 5,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              },
+              "strikes": {
+                "n": 5,
+                "positive": 0,
+                "zeros": 5,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              },
+              "chases": {
+                "n": 5,
+                "positive": 0,
+                "zeros": 5,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              }
+            },
+            "difference": {
+              "any": 0,
+              "strikes": 0,
+              "attackers": 0,
+              "near": -14.6,
+              "chases": 0
+            },
+            "paired_incidence": {
+              "00": 5
+            }
+          },
+          "27.1.18": {
+            "n": 3,
+            "inside": {
+              "near": {
+                "n": 3,
+                "positive": 3,
+                "zeros": 0,
+                "total": 18,
+                "incidence": 1,
+                "mean": 6,
+                "positive_mean": 6
+              },
+              "attackers": {
+                "n": 3,
+                "positive": 0,
+                "zeros": 3,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              },
+              "strikes": {
+                "n": 3,
+                "positive": 0,
+                "zeros": 3,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              },
+              "chases": {
+                "n": 3,
+                "positive": 0,
+                "zeros": 3,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              }
+            },
+            "outside": {
+              "near": {
+                "n": 3,
+                "positive": 3,
+                "zeros": 0,
+                "total": 48,
+                "incidence": 1,
+                "mean": 16,
+                "positive_mean": 16
+              },
+              "attackers": {
+                "n": 3,
+                "positive": 0,
+                "zeros": 3,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              },
+              "strikes": {
+                "n": 3,
+                "positive": 0,
+                "zeros": 3,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              },
+              "chases": {
+                "n": 3,
+                "positive": 0,
+                "zeros": 3,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              }
+            },
+            "difference": {
+              "any": 0,
+              "strikes": 0,
+              "attackers": 0,
+              "near": -10,
+              "chases": 0
+            },
+            "paired_incidence": {
+              "00": 3
+            }
+          },
+          "28.1.18": {
+            "n": 6,
+            "inside": {
+              "near": {
+                "n": 6,
+                "positive": 6,
+                "zeros": 0,
+                "total": 42,
+                "incidence": 1,
+                "mean": 7,
+                "positive_mean": 7
+              },
+              "attackers": {
+                "n": 6,
+                "positive": 0,
+                "zeros": 6,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              },
+              "strikes": {
+                "n": 6,
+                "positive": 0,
+                "zeros": 6,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              },
+              "chases": {
+                "n": 6,
+                "positive": 2,
+                "zeros": 4,
+                "total": 3,
+                "incidence": 0.3333333333333333,
+                "mean": 0.5,
+                "positive_mean": 1.5
+              }
+            },
+            "outside": {
+              "near": {
+                "n": 6,
+                "positive": 6,
+                "zeros": 0,
+                "total": 138,
+                "incidence": 1,
+                "mean": 23,
+                "positive_mean": 23
+              },
+              "attackers": {
+                "n": 6,
+                "positive": 1,
+                "zeros": 5,
+                "total": 2,
+                "incidence": 0.16666666666666666,
+                "mean": 0.3333333333333333,
+                "positive_mean": 2
+              },
+              "strikes": {
+                "n": 6,
+                "positive": 1,
+                "zeros": 5,
+                "total": 3,
+                "incidence": 0.16666666666666666,
+                "mean": 0.5,
+                "positive_mean": 3
+              },
+              "chases": {
+                "n": 6,
+                "positive": 0,
+                "zeros": 6,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              }
+            },
+            "difference": {
+              "any": -0.16666666666666666,
+              "strikes": -0.5,
+              "attackers": -0.3333333333333333,
+              "near": -16,
+              "chases": 0.5
+            },
+            "paired_incidence": {
+              "00": 5,
+              "01": 1
+            }
+          },
+          "29.1.18": {
+            "n": 16,
+            "inside": {
+              "near": {
+                "n": 16,
+                "positive": 16,
+                "zeros": 0,
+                "total": 136,
+                "incidence": 1,
+                "mean": 8.5,
+                "positive_mean": 8.5
+              },
+              "attackers": {
+                "n": 16,
+                "positive": 1,
+                "zeros": 15,
+                "total": 1,
+                "incidence": 0.0625,
+                "mean": 0.0625,
+                "positive_mean": 1
+              },
+              "strikes": {
+                "n": 16,
+                "positive": 2,
+                "zeros": 14,
+                "total": 7,
+                "incidence": 0.125,
+                "mean": 0.4375,
+                "positive_mean": 3.5
+              },
+              "chases": {
+                "n": 16,
+                "positive": 5,
+                "zeros": 11,
+                "total": 11,
+                "incidence": 0.3125,
+                "mean": 0.6875,
+                "positive_mean": 2.2
+              }
+            },
+            "outside": {
+              "near": {
+                "n": 16,
+                "positive": 15,
+                "zeros": 1,
+                "total": 221,
+                "incidence": 0.9375,
+                "mean": 13.8125,
+                "positive_mean": 14.733333333333333
+              },
+              "attackers": {
+                "n": 16,
+                "positive": 2,
+                "zeros": 14,
+                "total": 2,
+                "incidence": 0.125,
+                "mean": 0.125,
+                "positive_mean": 1
+              },
+              "strikes": {
+                "n": 16,
+                "positive": 2,
+                "zeros": 14,
+                "total": 5,
+                "incidence": 0.125,
+                "mean": 0.3125,
+                "positive_mean": 2.5
+              },
+              "chases": {
+                "n": 16,
+                "positive": 0,
+                "zeros": 16,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              }
+            },
+            "difference": {
+              "any": 0,
+              "strikes": 0.125,
+              "attackers": -0.0625,
+              "near": -5.3125,
+              "chases": 0.6875
+            },
+            "paired_incidence": {
+              "10": 1,
+              "11": 1,
+              "00": 13,
+              "01": 1
+            }
+          }
+        },
+        "summary": {
+          "any": {
+            "n": 4,
+            "mean": -0.041666666666666664,
+            "positive": 0,
+            "negative": 1,
+            "ties": 3,
+            "omission_range": [
+              -0.05555555555555555,
+              0
+            ],
+            "by_group": {
+              "26.1.18": 0,
+              "27.1.18": 0,
+              "28.1.18": -0.16666666666666666,
+              "29.1.18": 0
+            }
+          },
+          "strikes": {
+            "n": 4,
+            "mean": -0.09375,
+            "positive": 1,
+            "negative": 1,
+            "ties": 2,
+            "omission_range": [
+              -0.16666666666666666,
+              0.041666666666666664
+            ],
+            "by_group": {
+              "26.1.18": 0,
+              "27.1.18": 0,
+              "28.1.18": -0.5,
+              "29.1.18": 0.125
+            }
+          },
+          "attackers": {
+            "n": 4,
+            "mean": -0.09895833333333333,
+            "positive": 0,
+            "negative": 2,
+            "ties": 2,
+            "omission_range": [
+              -0.13194444444444445,
+              -0.020833333333333332
+            ],
+            "by_group": {
+              "26.1.18": 0,
+              "27.1.18": 0,
+              "28.1.18": -0.3333333333333333,
+              "29.1.18": -0.0625
+            }
+          },
+          "near": {
+            "n": 4,
+            "mean": -11.478125,
+            "positive": 0,
+            "negative": 4,
+            "ties": 0,
+            "omission_range": [
+              -13.533333333333333,
+              -9.970833333333333
+            ],
+            "by_group": {
+              "26.1.18": -14.6,
+              "27.1.18": -10,
+              "28.1.18": -16,
+              "29.1.18": -5.3125
+            }
+          },
+          "chases": {
+            "n": 4,
+            "mean": 0.296875,
+            "positive": 2,
+            "negative": 0,
+            "ties": 2,
+            "omission_range": [
+              0.16666666666666666,
+              0.3958333333333333
+            ],
+            "by_group": {
+              "26.1.18": 0,
+              "27.1.18": 0,
+              "28.1.18": 0.5,
+              "29.1.18": 0.6875
+            }
+          }
+        }
+      },
+      "ANM": {
+        "pooled": {
+          "n": 30,
+          "inside": {
+            "near": {
+              "n": 30,
+              "positive": 30,
+              "zeros": 0,
+              "total": 279,
+              "incidence": 1,
+              "mean": 9.3,
+              "positive_mean": 9.3
+            },
+            "attackers": {
+              "n": 30,
+              "positive": 1,
+              "zeros": 29,
+              "total": 2,
+              "incidence": 0.03333333333333333,
+              "mean": 0.06666666666666667,
+              "positive_mean": 2
+            },
+            "strikes": {
+              "n": 30,
+              "positive": 1,
+              "zeros": 29,
+              "total": 7,
+              "incidence": 0.03333333333333333,
+              "mean": 0.23333333333333334,
+              "positive_mean": 7
+            },
+            "chases": {
+              "n": 30,
+              "positive": 9,
+              "zeros": 21,
+              "total": 15,
+              "incidence": 0.3,
+              "mean": 0.5,
+              "positive_mean": 1.6666666666666667
+            }
+          },
+          "outside": {
+            "near": {
+              "n": 30,
+              "positive": 30,
+              "zeros": 0,
+              "total": 579,
+              "incidence": 1,
+              "mean": 19.3,
+              "positive_mean": 19.3
+            },
+            "attackers": {
+              "n": 30,
+              "positive": 1,
+              "zeros": 29,
+              "total": 1,
+              "incidence": 0.03333333333333333,
+              "mean": 0.03333333333333333,
+              "positive_mean": 1
+            },
+            "strikes": {
+              "n": 30,
+              "positive": 2,
+              "zeros": 28,
+              "total": 11,
+              "incidence": 0.06666666666666667,
+              "mean": 0.36666666666666664,
+              "positive_mean": 5.5
+            },
+            "chases": {
+              "n": 30,
+              "positive": 0,
+              "zeros": 30,
+              "total": 0,
+              "incidence": 0,
+              "mean": 0,
+              "positive_mean": null
+            }
+          },
+          "difference": {
+            "any": -0.03333333333333333,
+            "strikes": -0.13333333333333333,
+            "attackers": 0.03333333333333333,
+            "near": -10,
+            "chases": 0.5
+          },
+          "paired_incidence": {
+            "10": 1,
+            "00": 27,
+            "01": 2
+          }
+        },
+        "by_date": {
+          "26.1.18": {
+            "n": 5,
+            "inside": {
+              "near": {
+                "n": 5,
+                "positive": 5,
+                "zeros": 0,
+                "total": 36,
+                "incidence": 1,
+                "mean": 7.2,
+                "positive_mean": 7.2
+              },
+              "attackers": {
+                "n": 5,
+                "positive": 0,
+                "zeros": 5,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              },
+              "strikes": {
+                "n": 5,
+                "positive": 0,
+                "zeros": 5,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              },
+              "chases": {
+                "n": 5,
+                "positive": 0,
+                "zeros": 5,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              }
+            },
+            "outside": {
+              "near": {
+                "n": 5,
+                "positive": 5,
+                "zeros": 0,
+                "total": 148,
+                "incidence": 1,
+                "mean": 29.6,
+                "positive_mean": 29.6
+              },
+              "attackers": {
+                "n": 5,
+                "positive": 0,
+                "zeros": 5,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              },
+              "strikes": {
+                "n": 5,
+                "positive": 0,
+                "zeros": 5,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              },
+              "chases": {
+                "n": 5,
+                "positive": 0,
+                "zeros": 5,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              }
+            },
+            "difference": {
+              "any": 0,
+              "strikes": 0,
+              "attackers": 0,
+              "near": -22.4,
+              "chases": 0
+            },
+            "paired_incidence": {
+              "00": 5
+            }
+          },
+          "27.1.18": {
+            "n": 3,
+            "inside": {
+              "near": {
+                "n": 3,
+                "positive": 3,
+                "zeros": 0,
+                "total": 21,
+                "incidence": 1,
+                "mean": 7,
+                "positive_mean": 7
+              },
+              "attackers": {
+                "n": 3,
+                "positive": 0,
+                "zeros": 3,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              },
+              "strikes": {
+                "n": 3,
+                "positive": 0,
+                "zeros": 3,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              },
+              "chases": {
+                "n": 3,
+                "positive": 0,
+                "zeros": 3,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              }
+            },
+            "outside": {
+              "near": {
+                "n": 3,
+                "positive": 3,
+                "zeros": 0,
+                "total": 43,
+                "incidence": 1,
+                "mean": 14.333333333333334,
+                "positive_mean": 14.333333333333334
+              },
+              "attackers": {
+                "n": 3,
+                "positive": 0,
+                "zeros": 3,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              },
+              "strikes": {
+                "n": 3,
+                "positive": 1,
+                "zeros": 2,
+                "total": 10,
+                "incidence": 0.3333333333333333,
+                "mean": 3.3333333333333335,
+                "positive_mean": 10
+              },
+              "chases": {
+                "n": 3,
+                "positive": 0,
+                "zeros": 3,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              }
+            },
+            "difference": {
+              "any": -0.3333333333333333,
+              "strikes": -3.3333333333333335,
+              "attackers": 0,
+              "near": -7.333333333333333,
+              "chases": 0
+            },
+            "paired_incidence": {
+              "00": 2,
+              "01": 1
+            }
+          },
+          "28.1.18": {
+            "n": 6,
+            "inside": {
+              "near": {
+                "n": 6,
+                "positive": 6,
+                "zeros": 0,
+                "total": 53,
+                "incidence": 1,
+                "mean": 8.833333333333334,
+                "positive_mean": 8.833333333333334
+              },
+              "attackers": {
+                "n": 6,
+                "positive": 0,
+                "zeros": 6,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              },
+              "strikes": {
+                "n": 6,
+                "positive": 0,
+                "zeros": 6,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              },
+              "chases": {
+                "n": 6,
+                "positive": 1,
+                "zeros": 5,
+                "total": 3,
+                "incidence": 0.16666666666666666,
+                "mean": 0.5,
+                "positive_mean": 3
+              }
+            },
+            "outside": {
+              "near": {
+                "n": 6,
+                "positive": 6,
+                "zeros": 0,
+                "total": 133,
+                "incidence": 1,
+                "mean": 22.166666666666668,
+                "positive_mean": 22.166666666666668
+              },
+              "attackers": {
+                "n": 6,
+                "positive": 0,
+                "zeros": 6,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              },
+              "strikes": {
+                "n": 6,
+                "positive": 0,
+                "zeros": 6,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              },
+              "chases": {
+                "n": 6,
+                "positive": 0,
+                "zeros": 6,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              }
+            },
+            "difference": {
+              "any": 0,
+              "strikes": 0,
+              "attackers": 0,
+              "near": -13.333333333333334,
+              "chases": 0.5
+            },
+            "paired_incidence": {
+              "00": 6
+            }
+          },
+          "29.1.18": {
+            "n": 16,
+            "inside": {
+              "near": {
+                "n": 16,
+                "positive": 16,
+                "zeros": 0,
+                "total": 169,
+                "incidence": 1,
+                "mean": 10.5625,
+                "positive_mean": 10.5625
+              },
+              "attackers": {
+                "n": 16,
+                "positive": 1,
+                "zeros": 15,
+                "total": 2,
+                "incidence": 0.0625,
+                "mean": 0.125,
+                "positive_mean": 2
+              },
+              "strikes": {
+                "n": 16,
+                "positive": 1,
+                "zeros": 15,
+                "total": 7,
+                "incidence": 0.0625,
+                "mean": 0.4375,
+                "positive_mean": 7
+              },
+              "chases": {
+                "n": 16,
+                "positive": 8,
+                "zeros": 8,
+                "total": 12,
+                "incidence": 0.5,
+                "mean": 0.75,
+                "positive_mean": 1.5
+              }
+            },
+            "outside": {
+              "near": {
+                "n": 16,
+                "positive": 16,
+                "zeros": 0,
+                "total": 255,
+                "incidence": 1,
+                "mean": 15.9375,
+                "positive_mean": 15.9375
+              },
+              "attackers": {
+                "n": 16,
+                "positive": 1,
+                "zeros": 15,
+                "total": 1,
+                "incidence": 0.0625,
+                "mean": 0.0625,
+                "positive_mean": 1
+              },
+              "strikes": {
+                "n": 16,
+                "positive": 1,
+                "zeros": 15,
+                "total": 1,
+                "incidence": 0.0625,
+                "mean": 0.0625,
+                "positive_mean": 1
+              },
+              "chases": {
+                "n": 16,
+                "positive": 0,
+                "zeros": 16,
+                "total": 0,
+                "incidence": 0,
+                "mean": 0,
+                "positive_mean": null
+              }
+            },
+            "difference": {
+              "any": 0,
+              "strikes": 0.375,
+              "attackers": 0.0625,
+              "near": -5.375,
+              "chases": 0.75
+            },
+            "paired_incidence": {
+              "10": 1,
+              "00": 14,
+              "01": 1
+            }
+          }
+        },
+        "summary": {
+          "any": {
+            "n": 4,
+            "mean": -0.08333333333333333,
+            "positive": 0,
+            "negative": 1,
+            "ties": 3,
+            "omission_range": [
+              -0.1111111111111111,
+              0
+            ],
+            "by_group": {
+              "26.1.18": 0,
+              "27.1.18": -0.3333333333333333,
+              "28.1.18": 0,
+              "29.1.18": 0
+            }
+          },
+          "strikes": {
+            "n": 4,
+            "mean": -0.7395833333333334,
+            "positive": 1,
+            "negative": 1,
+            "ties": 2,
+            "omission_range": [
+              -1.1111111111111112,
+              0.125
+            ],
+            "by_group": {
+              "26.1.18": 0,
+              "27.1.18": -3.3333333333333335,
+              "28.1.18": 0,
+              "29.1.18": 0.375
+            }
+          },
+          "attackers": {
+            "n": 4,
+            "mean": 0.015625,
+            "positive": 1,
+            "negative": 0,
+            "ties": 3,
+            "omission_range": [
+              0,
+              0.020833333333333332
+            ],
+            "by_group": {
+              "26.1.18": 0,
+              "27.1.18": 0,
+              "28.1.18": 0,
+              "29.1.18": 0.0625
+            }
+          },
+          "near": {
+            "n": 4,
+            "mean": -12.110416666666666,
+            "positive": 0,
+            "negative": 4,
+            "ties": 0,
+            "omission_range": [
+              -14.355555555555554,
+              -8.680555555555555
+            ],
+            "by_group": {
+              "26.1.18": -22.4,
+              "27.1.18": -7.333333333333333,
+              "28.1.18": -13.333333333333334,
+              "29.1.18": -5.375
+            }
+          },
+          "chases": {
+            "n": 4,
+            "mean": 0.3125,
+            "positive": 2,
+            "negative": 0,
+            "ties": 2,
+            "omission_range": [
+              0.16666666666666666,
+              0.4166666666666667
+            ],
+            "by_group": {
+              "26.1.18": 0,
+              "27.1.18": 0,
+              "28.1.18": 0.5,
+              "29.1.18": 0.75
+            }
+          }
+        }
+      }
+    },
+    "M_minus_ANM_incidence": {
+      "n": 4,
+      "mean": -0.3677083333333333,
+      "positive": 0,
+      "negative": 4,
+      "ties": 0,
+      "omission_range": [
+        -0.4236111111111111,
+        -0.3236111111111111
+      ],
+      "by_group": {
+        "26.1.18": -0.2,
+        "29.1.18": -0.4375,
+        "27.1.18": -0.3333333333333333,
+        "28.1.18": -0.5
+      }
+    },
+    "source_legend": [
+      "  + Habitat: benthic habitat ((NS) outside longfin damselfish farm, (ST) within longfin damselfish farm).",
+      "  + Treatment: treatment type ((ANM) bag with seawater only, (FM) bag with imitation mysids, (M) bag with live mysids).",
+      "  + Treatment: farm type ((Removal) damselfish removed in P2, (Control) damselfish present in P2.",
+      "  + Treatment: farm type ((WM) with associated mysids, (NM) without associated mysids."
+    ]
+  },
+  "run": 47855351037,
+  "job": 146754686534,
+  "arithmetic_audit": {
+    "verified_treatments": [
+      "M",
+      "FM",
+      "ANM"
+    ],
+    "outside_inside_strike_ratio": 7.592991913746631,
+    "incidence_ratio": 2,
+    "conditional_positive_ratio": 3.796495956873315,
+    "verified": "Recomputed from saved counts and date summaries; no rerun."
+  }
+}

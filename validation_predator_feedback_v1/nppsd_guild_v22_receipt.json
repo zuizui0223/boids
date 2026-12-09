@@ -1,0 +1,4690 @@
+{
+  "run": 47640646985,
+  "job": 146054013749,
+  "status": "COMPLETED_EXPLORATORY",
+  "admission": {
+    "base_locations": 417568,
+    "invalid_location_context": 1664,
+    "invalid_ON_count_locations": 8,
+    "admitted_locations": 415896,
+    "survey_ids": 801,
+    "years": [
+      1974,
+      2021
+    ],
+    "mammal_locations": 23908,
+    "mammal_rows": 26411,
+    "mammal_taxa": 51,
+    "trait_bird_records": 316320,
+    "trait_bird_location_species": 265771,
+    "trait_bird_locations": 164248,
+    "trait_bird_species": 55,
+    "trait_bird_species_by_M": {
+      "0": 54,
+      "1": 49
+    },
+    "feeding_location_species": 1782,
+    "holding_or_feeding_location_species": 2374
+  },
+  "primary_transfer_gate": false,
+  "modes": {
+    "strict": {
+      "admission": {
+        "location_counts": {
+          "N0": 389884,
+          "P": 8157,
+          "OTHER": 6489,
+          "D": 6394,
+          "B": 3047,
+          "MIXED": 1925
+        },
+        "bird_positive_counts": {
+          "N0": 150741,
+          "P": 4432,
+          "OTHER": 3145,
+          "D": 2941,
+          "B": 1662,
+          "MIXED": 1327
+        },
+        "mammal_record_counts": {
+          "P": 9779,
+          "OTHER": 7945,
+          "D": 7359,
+          "B": 3751
+        }
+      },
+      "main": {
+        "three_group_support": {
+          "strata": 5,
+          "locations": 56
+        },
+        "pairs": {
+          "D_minus_P": {
+            "n_strata": 64,
+            "surveys": 37,
+            "summary": {
+              "S": {
+                "n": 37,
+                "mean": -0.021411470994804328,
+                "median": 0,
+                "interval": [
+                  -0.07268295408503742,
+                  0.02556051974593639
+                ],
+                "positive": 15,
+                "negative": 17,
+                "zero": 5
+              },
+              "Sweighted": {
+                "n": 37,
+                "mean": -0.023100239378847563,
+                "median": -0.009471450617283966,
+                "interval": [
+                  -0.06785867792406505,
+                  0.016670143086974527
+                ],
+                "positive": 12,
+                "negative": 20,
+                "zero": 5
+              },
+              "richness": {
+                "n": 37,
+                "mean": 0.01784749034749035,
+                "median": 0,
+                "interval": [
+                  -0.16780050586300585,
+                  0.2071616705991704
+                ],
+                "positive": 14,
+                "negative": 13,
+                "zero": 10
+              },
+              "logdensity": {
+                "n": 37,
+                "mean": 0.10055838756468449,
+                "median": 0.07449741900784268,
+                "interval": [
+                  -0.1640828022611395,
+                  0.36495942291567307
+                ],
+                "positive": 23,
+                "negative": 14,
+                "zero": 0
+              }
+            },
+            "positive_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "support": {
+              "input_rows": 7373,
+              "total_strata": 4511,
+              "matched_strata": 64,
+              "matched_rows": 410,
+              "M0": 217,
+              "M1": 193,
+              "dates": 58,
+              "surveys": 37
+            },
+            "transfer": {
+              "regions_available": 7,
+              "heldout_survey_union": 36,
+              "summary": {
+                "n": 4,
+                "mean": -0.031879996046023526,
+                "median": -0.05537428013563195,
+                "interval": [
+                  -0.0818792381313011,
+                  0.04004598810107858
+                ],
+                "positive": 1,
+                "negative": 3,
+                "zero": 0
+              },
+              "positive_gate": false,
+              "folds": [
+                {
+                  "region": "30N_220E360",
+                  "test_surveys": 11,
+                  "training_surveys": 26,
+                  "training_regions": 6,
+                  "strata": 19,
+                  "score": -0.04055425911001347,
+                  "train_norm": 0.0720920692677772,
+                  "test_norm": 0.07016702349314197
+                },
+                {
+                  "region": "30N_240E360",
+                  "test_surveys": 9,
+                  "training_surveys": 28,
+                  "training_regions": 6,
+                  "strata": 10,
+                  "score": 0.07679275118852158,
+                  "train_norm": 0.08495523102963129,
+                  "test_norm": 0.17640016219659294
+                },
+                {
+                  "region": "50N_180E360",
+                  "test_surveys": 11,
+                  "training_surveys": 26,
+                  "training_regions": 6,
+                  "strata": 22,
+                  "score": -0.07019430116125042,
+                  "train_norm": 0.19944764495439987,
+                  "test_norm": 0.09954551097779776
+                },
+                {
+                  "region": "50N_200E360",
+                  "test_surveys": 6,
+                  "training_surveys": 31,
+                  "training_regions": 6,
+                  "strata": 6,
+                  "score": -0.0935641751013518,
+                  "train_norm": 0.1032389706410053,
+                  "test_norm": 0.32466051436612575
+                }
+              ],
+              "stops": [
+                {
+                  "region": "30N_140E360",
+                  "test_surveys": 1,
+                  "training_surveys": 36,
+                  "training_regions": 6,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "40N_140E360",
+                  "test_surveys": 2,
+                  "training_surveys": 35,
+                  "training_regions": 5,
+                  "strata": 4,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "40N_220E360",
+                  "test_surveys": 2,
+                  "training_surveys": 35,
+                  "training_regions": 6,
+                  "strata": 2,
+                  "reason": "SUPPORT"
+                }
+              ]
+            },
+            "species_share_deltas": {
+              "Aechmophorus clarkii": 0,
+              "Aechmophorus occidentalis": 0,
+              "Anous minutus": 0,
+              "Anous stolidus": 0,
+              "Ardea herodias": 0,
+              "Brachyramphus brevirostris": 0,
+              "Bulweria bulwerii": 0,
+              "Calonectris leucomelas": 0.0033783783783783786,
+              "Cepphus carbo": 0,
+              "Cepphus columba": 0.03701201201201201,
+              "Cepphus grylle": 0,
+              "Cerorhinca monocerata": 0.007359740693074028,
+              "Fratercula cirrhata": 0.015255612755612751,
+              "Fratercula corniculata": -0.008405071738405072,
+              "Fregata minor": 0,
+              "Fulmarus glacialis": 0.0010859073359073355,
+              "Gavia adamsii": 0,
+              "Gavia arctica": 0,
+              "Gavia immer": 0,
+              "Gavia pacifica": -0.002223652223652224,
+              "Gavia stellata": 0,
+              "Gygis alba": 0,
+              "Megaceryle alcyon": 0,
+              "Mergus merganser": 0.002815315315315315,
+              "Mergus serrator": -0.00487987987987988,
+              "Pandion haliaetus": 0,
+              "Pelecanus erythrorhynchos": 0,
+              "Pelecanus occidentalis": 0.016541541541541537,
+              "Phaethon aethereus": 0,
+              "Phaethon lepturus": 0,
+              "Phaethon rubricauda": 0,
+              "Phoebastria nigripes": -0.009715846799180134,
+              "Podiceps auritus": -0.0073198198198198205,
+              "Podiceps grisegena": -0.0016891891891891893,
+              "Pterodroma externa": 0,
+              "Pterodroma hypoleuca": 0,
+              "Pterodroma inexpectata": 0,
+              "Pterodroma sandwichensis": 0,
+              "Puffinus nativitatis": 0,
+              "Puffinus newelli": 0,
+              "Puffinus opisthomelas": -0.022222222222222223,
+              "Puffinus puffinus": 0,
+              "Rissa brevirostris": 0.0114473401973402,
+              "Rynchops niger": 0,
+              "Sterna forsteri": 0,
+              "Sterna hirundo": 0,
+              "Sterna paradisaea": 0.0008460841794175127,
+              "Sula dactylatra": 0,
+              "Sula granti": 0,
+              "Sula leucogaster": 0,
+              "Sula sula": 0,
+              "Synthliboramphus craveri": 0,
+              "Synthliboramphus hypoleucus": 0,
+              "Uria aalge": -0.028664497831164495,
+              "Uria lomvia": -0.010621752705086036
+            }
+          },
+          "B_minus_P": {
+            "n_strata": 30,
+            "surveys": 18,
+            "summary": {
+              "S": {
+                "n": 18,
+                "mean": -0.07040880364491478,
+                "median": -0.04270833333333335,
+                "interval": [
+                  -0.21741493790417404,
+                  0.07266694040270426
+                ],
+                "positive": 8,
+                "negative": 10,
+                "zero": 0
+              },
+              "Sweighted": {
+                "n": 18,
+                "mean": -0.099647076376753,
+                "median": -0.044130169598919584,
+                "interval": [
+                  -0.24765677570552297,
+                  0.03509539723727025
+                ],
+                "positive": 8,
+                "negative": 10,
+                "zero": 0
+              },
+              "richness": {
+                "n": 18,
+                "mean": -0.0008597883597883506,
+                "median": -0.03422619047619041,
+                "interval": [
+                  -0.20493303571428573,
+                  0.20846615961199297
+                ],
+                "positive": 8,
+                "negative": 10,
+                "zero": 0
+              },
+              "logdensity": {
+                "n": 18,
+                "mean": -0.09548112668144426,
+                "median": 0.05047152347011036,
+                "interval": [
+                  -0.4922114880044587,
+                  0.21523402822367002
+                ],
+                "positive": 9,
+                "negative": 9,
+                "zero": 0
+              }
+            },
+            "positive_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "support": {
+              "input_rows": 6094,
+              "total_strata": 3662,
+              "matched_strata": 30,
+              "matched_rows": 223,
+              "M0": 120,
+              "M1": 103,
+              "dates": 30,
+              "surveys": 18
+            },
+            "transfer": {
+              "regions_available": 2,
+              "heldout_survey_union": 0,
+              "summary": null,
+              "positive_gate": false,
+              "folds": [],
+              "stops": [
+                {
+                  "region": "30N_220E360",
+                  "test_surveys": 13,
+                  "training_surveys": 5,
+                  "training_regions": 1,
+                  "strata": 23,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "50N_180E360",
+                  "test_surveys": 5,
+                  "training_surveys": 13,
+                  "training_regions": 1,
+                  "strata": 7,
+                  "reason": "SUPPORT"
+                }
+              ]
+            },
+            "species_share_deltas": {
+              "Aechmophorus clarkii": 0,
+              "Aechmophorus occidentalis": 0.001851851851851852,
+              "Anous minutus": 0,
+              "Anous stolidus": 0,
+              "Ardea herodias": 0,
+              "Brachyramphus brevirostris": 0,
+              "Bulweria bulwerii": 0,
+              "Calonectris leucomelas": 0,
+              "Cepphus carbo": 0,
+              "Cepphus columba": 0.00648148148148148,
+              "Cepphus grylle": 0,
+              "Cerorhinca monocerata": 0.012223508230452675,
+              "Fratercula cirrhata": 0.018724279835390947,
+              "Fratercula corniculata": -0.002317386831275721,
+              "Fregata minor": 0,
+              "Fulmarus glacialis": -0.1093426660787772,
+              "Gavia adamsii": 0,
+              "Gavia arctica": 0,
+              "Gavia immer": -0.0006944444444444445,
+              "Gavia pacifica": 0.015142746913580245,
+              "Gavia stellata": 0,
+              "Gygis alba": 0,
+              "Megaceryle alcyon": 0,
+              "Mergus merganser": 0,
+              "Mergus serrator": 0,
+              "Pandion haliaetus": 0,
+              "Pelecanus erythrorhynchos": 0,
+              "Pelecanus occidentalis": -0.04991181657848325,
+              "Phaethon aethereus": 0,
+              "Phaethon lepturus": 0,
+              "Phaethon rubricauda": 0,
+              "Phoebastria nigripes": 0.0036090902410346897,
+              "Podiceps auritus": 0,
+              "Podiceps grisegena": 0,
+              "Pterodroma externa": 0,
+              "Pterodroma hypoleuca": 0,
+              "Pterodroma inexpectata": 0,
+              "Pterodroma sandwichensis": 0,
+              "Puffinus nativitatis": 0,
+              "Puffinus newelli": 0,
+              "Puffinus opisthomelas": 0.004629629629629632,
+              "Puffinus puffinus": 0,
+              "Rissa brevirostris": 0.006748971193415637,
+              "Rynchops niger": 0,
+              "Sterna forsteri": 0,
+              "Sterna hirundo": -0.0026455026455026454,
+              "Sterna paradisaea": -0.004629629629629629,
+              "Sula dactylatra": 0,
+              "Sula granti": 0,
+              "Sula leucogaster": 0,
+              "Sula sula": 0,
+              "Synthliboramphus craveri": 0,
+              "Synthliboramphus hypoleucus": 0,
+              "Uria aalge": 0.08088091563786007,
+              "Uria lomvia": 0.019248971193415638
+            }
+          },
+          "D_minus_B": {
+            "n_strata": 26,
+            "surveys": 20,
+            "summary": {
+              "S": {
+                "n": 20,
+                "mean": 0.04542222222222221,
+                "median": 0.004444444444444459,
+                "interval": [
+                  -0.03748375000000002,
+                  0.14183888888888885
+                ],
+                "positive": 10,
+                "negative": 8,
+                "zero": 2
+              },
+              "Sweighted": {
+                "n": 20,
+                "mean": 0.054128460824823386,
+                "median": 0,
+                "interval": [
+                  -0.01888242085007575,
+                  0.1467260848677599
+                ],
+                "positive": 9,
+                "negative": 9,
+                "zero": 2
+              },
+              "richness": {
+                "n": 20,
+                "mean": 0.018500000000000006,
+                "median": 0,
+                "interval": [
+                  -0.16983333333333328,
+                  0.2125041666666666
+                ],
+                "positive": 7,
+                "negative": 9,
+                "zero": 4
+              },
+              "logdensity": {
+                "n": 20,
+                "mean": -0.05113682384834813,
+                "median": -0.09282749133755408,
+                "interval": [
+                  -0.2956197032267744,
+                  0.1962572273733958
+                ],
+                "positive": 9,
+                "negative": 11,
+                "zero": 0
+              }
+            },
+            "positive_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "support": {
+              "input_rows": 4603,
+              "total_strata": 3122,
+              "matched_strata": 26,
+              "matched_rows": 152,
+              "M0": 77,
+              "M1": 75,
+              "dates": 26,
+              "surveys": 20
+            },
+            "transfer": {
+              "regions_available": 6,
+              "heldout_survey_union": 9,
+              "summary": {
+                "n": 2,
+                "mean": -0.01836129088191959,
+                "median": -0.01836129088191959,
+                "interval": [
+                  -0.04527224559810819,
+                  0.008549663834269012
+                ],
+                "positive": 1,
+                "negative": 1,
+                "zero": 0
+              },
+              "positive_gate": false,
+              "folds": [
+                {
+                  "region": "50N_180E360",
+                  "test_surveys": 4,
+                  "training_surveys": 16,
+                  "training_regions": 5,
+                  "strata": 4,
+                  "score": -0.04527224559810819,
+                  "train_norm": 0.21772854549095058,
+                  "test_norm": 0.10206207261596575
+                },
+                {
+                  "region": "50N_200E360",
+                  "test_surveys": 5,
+                  "training_surveys": 15,
+                  "training_regions": 5,
+                  "strata": 6,
+                  "score": 0.008549663834269012,
+                  "train_norm": 0.21338874153861093,
+                  "test_norm": 0.11536977587386216
+                }
+              ],
+              "stops": [
+                {
+                  "region": "30N_220E360",
+                  "test_surveys": 8,
+                  "training_surveys": 12,
+                  "training_regions": 5,
+                  "strata": 12,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "40N_220E360",
+                  "test_surveys": 2,
+                  "training_surveys": 18,
+                  "training_regions": 5,
+                  "strata": 2,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "50N_160E360",
+                  "test_surveys": 1,
+                  "training_surveys": 19,
+                  "training_regions": 5,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "50N_220E360",
+                  "test_surveys": 1,
+                  "training_surveys": 19,
+                  "training_regions": 5,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                }
+              ]
+            },
+            "species_share_deltas": {
+              "Aechmophorus clarkii": 0,
+              "Aechmophorus occidentalis": 0,
+              "Anous minutus": 0,
+              "Anous stolidus": 0,
+              "Ardea herodias": 0,
+              "Brachyramphus brevirostris": 0,
+              "Bulweria bulwerii": 0,
+              "Calonectris leucomelas": 0,
+              "Cepphus carbo": 0,
+              "Cepphus columba": 0.0020833333333333333,
+              "Cepphus grylle": 0,
+              "Cerorhinca monocerata": -0.07736111111111112,
+              "Fratercula cirrhata": 0.02631944444444444,
+              "Fratercula corniculata": 0.009583333333333333,
+              "Fregata minor": 0,
+              "Fulmarus glacialis": -0.00718055555555556,
+              "Gavia adamsii": 0,
+              "Gavia arctica": 0,
+              "Gavia immer": 0,
+              "Gavia pacifica": -0.005833333333333334,
+              "Gavia stellata": 0,
+              "Gygis alba": 0,
+              "Megaceryle alcyon": 0,
+              "Mergus merganser": 0,
+              "Mergus serrator": 0,
+              "Pandion haliaetus": 0,
+              "Pelecanus erythrorhynchos": 0,
+              "Pelecanus occidentalis": -0.012333333333333333,
+              "Phaethon aethereus": 0,
+              "Phaethon lepturus": 0,
+              "Phaethon rubricauda": 0,
+              "Phoebastria nigripes": 0.05283333333333333,
+              "Podiceps auritus": 0,
+              "Podiceps grisegena": 0,
+              "Pterodroma externa": 0,
+              "Pterodroma hypoleuca": 0,
+              "Pterodroma inexpectata": 0.008333333333333333,
+              "Pterodroma sandwichensis": 0,
+              "Puffinus nativitatis": 0,
+              "Puffinus newelli": 0,
+              "Puffinus opisthomelas": 0,
+              "Puffinus puffinus": 0,
+              "Rissa brevirostris": 0,
+              "Rynchops niger": 0,
+              "Sterna forsteri": 0,
+              "Sterna hirundo": 0,
+              "Sterna paradisaea": 0,
+              "Sula dactylatra": 0,
+              "Sula granti": 0,
+              "Sula leucogaster": 0,
+              "Sula sula": 0,
+              "Synthliboramphus craveri": 0,
+              "Synthliboramphus hypoleucus": 0,
+              "Uria aalge": 0.005430555555555555,
+              "Uria lomvia": -0.001875
+            }
+          }
+        },
+        "reference": {
+          "D_minus_N0": {
+            "support": {
+              "input_rows": 396278,
+              "total_strata": 54258,
+              "matched_strata": 1184,
+              "matched_rows": 32573,
+              "M0": 29181,
+              "M1": 3392
+            },
+            "n_strata": 1184,
+            "surveys": 312,
+            "summary": {
+              "bird": {
+                "n": 312,
+                "mean": 0.0011944838522653602,
+                "median": 0,
+                "interval": [
+                  -0.01933910568596397,
+                  0.021232366322298385
+                ],
+                "positive": 133,
+                "negative": 126,
+                "zero": 53
+              },
+              "surface": {
+                "n": 312,
+                "mean": -0.0026885934580093483,
+                "median": 0,
+                "interval": [
+                  -0.022986632770162396,
+                  0.017409102372022423
+                ],
+                "positive": 100,
+                "negative": 131,
+                "zero": 81
+              },
+              "underwater": {
+                "n": 312,
+                "mean": -0.0029214657169059684,
+                "median": 0,
+                "interval": [
+                  -0.023503242885738986,
+                  0.017474189317582062
+                ],
+                "positive": 120,
+                "negative": 142,
+                "zero": 50
+              },
+              "surface_minus_underwater": {
+                "n": 312,
+                "mean": 0.00023287225889662358,
+                "median": 0,
+                "interval": [
+                  -0.030883392501440697,
+                  0.03143250902573876
+                ],
+                "positive": 144,
+                "negative": 136,
+                "zero": 32
+              },
+              "logdensity": {
+                "n": 312,
+                "mean": 0.003883994277257462,
+                "median": -0.004930632138142469,
+                "interval": [
+                  -0.05104335458901053,
+                  0.05826876783946478
+                ],
+                "positive": 148,
+                "negative": 157,
+                "zero": 7
+              }
+            },
+            "positive_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            }
+          },
+          "B_minus_N0": {
+            "support": {
+              "input_rows": 392931,
+              "total_strata": 54117,
+              "matched_strata": 535,
+              "matched_rows": 13126,
+              "M0": 11477,
+              "M1": 1649
+            },
+            "n_strata": 535,
+            "surveys": 180,
+            "summary": {
+              "bird": {
+                "n": 180,
+                "mean": 0.01141030684300886,
+                "median": 0,
+                "interval": [
+                  -0.020644180454166612,
+                  0.04341424086697973
+                ],
+                "positive": 74,
+                "negative": 79,
+                "zero": 27
+              },
+              "surface": {
+                "n": 180,
+                "mean": 0.011691064408324094,
+                "median": 0,
+                "interval": [
+                  -0.01974866196821897,
+                  0.04377919106626288
+                ],
+                "positive": 66,
+                "negative": 83,
+                "zero": 31
+              },
+              "underwater": {
+                "n": 180,
+                "mean": 0.01221457901916172,
+                "median": 0,
+                "interval": [
+                  -0.020063736834940258,
+                  0.0446501222981062
+                ],
+                "positive": 71,
+                "negative": 76,
+                "zero": 33
+              },
+              "surface_minus_underwater": {
+                "n": 180,
+                "mean": -0.0005235146108376301,
+                "median": 0,
+                "interval": [
+                  -0.047201499060157304,
+                  0.046256313640889946
+                ],
+                "positive": 77,
+                "negative": 82,
+                "zero": 21
+              },
+              "logdensity": {
+                "n": 180,
+                "mean": 0.05813417948208014,
+                "median": 0,
+                "interval": [
+                  -0.012255014077878804,
+                  0.12957692092293013
+                ],
+                "positive": 86,
+                "negative": 83,
+                "zero": 11
+              }
+            },
+            "positive_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            }
+          },
+          "P_minus_N0": {
+            "support": {
+              "input_rows": 398041,
+              "total_strata": 54507,
+              "matched_strata": 1364,
+              "matched_rows": 30667,
+              "M0": 25771,
+              "M1": 4896
+            },
+            "n_strata": 1364,
+            "surveys": 305,
+            "summary": {
+              "bird": {
+                "n": 305,
+                "mean": 0.00814257796161232,
+                "median": 0,
+                "interval": [
+                  -0.0142272405142783,
+                  0.03035516792793798
+                ],
+                "positive": 126,
+                "negative": 122,
+                "zero": 57
+              },
+              "surface": {
+                "n": 305,
+                "mean": -0.007433074426279495,
+                "median": 0,
+                "interval": [
+                  -0.027505858312923077,
+                  0.013114276767297789
+                ],
+                "positive": 99,
+                "negative": 136,
+                "zero": 70
+              },
+              "underwater": {
+                "n": 305,
+                "mean": 0.020780905763443915,
+                "median": 0,
+                "interval": [
+                  -0.00016215678798957108,
+                  0.04195943062868382
+                ],
+                "positive": 132,
+                "negative": 118,
+                "zero": 55
+              },
+              "surface_minus_underwater": {
+                "n": 305,
+                "mean": -0.02821398018972341,
+                "median": -0.0028252699681271093,
+                "interval": [
+                  -0.05582153654343867,
+                  -0.0006402807704568068
+                ],
+                "positive": 126,
+                "negative": 155,
+                "zero": 24
+              },
+              "logdensity": {
+                "n": 305,
+                "mean": 0.04218668611167027,
+                "median": 0,
+                "interval": [
+                  -0.003980562573239056,
+                  0.08847659194087677
+                ],
+                "positive": 151,
+                "negative": 150,
+                "zero": 4
+              }
+            },
+            "positive_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            }
+          }
+        }
+      },
+      "shifted": {
+        "three_group_support": {
+          "strata": 8,
+          "locations": 84
+        },
+        "pairs": {
+          "D_minus_P": {
+            "n_strata": 65,
+            "surveys": 39,
+            "summary": {
+              "S": {
+                "n": 39,
+                "mean": -0.01863405915072583,
+                "median": 0,
+                "interval": [
+                  -0.09596993606701941,
+                  0.0597442099104599
+                ],
+                "positive": 17,
+                "negative": 18,
+                "zero": 4
+              },
+              "Sweighted": {
+                "n": 39,
+                "mean": 0.006603552260790964,
+                "median": 0.01667984189723315,
+                "interval": [
+                  -0.07059875408138737,
+                  0.08071072679091823
+                ],
+                "positive": 23,
+                "negative": 14,
+                "zero": 2
+              },
+              "richness": {
+                "n": 39,
+                "mean": -0.010844017094017094,
+                "median": 0,
+                "interval": [
+                  -0.1978781924094424,
+                  0.18184797262922262
+                ],
+                "positive": 17,
+                "negative": 13,
+                "zero": 9
+              },
+              "logdensity": {
+                "n": 39,
+                "mean": 0.13199439571724872,
+                "median": 0.13620276366300788,
+                "interval": [
+                  -0.12371719943333025,
+                  0.3898547372556998
+                ],
+                "positive": 23,
+                "negative": 16,
+                "zero": 0
+              }
+            },
+            "positive_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "support": {
+              "input_rows": 7373,
+              "total_strata": 4500,
+              "matched_strata": 65,
+              "matched_rows": 437,
+              "M0": 238,
+              "M1": 199,
+              "dates": 62,
+              "surveys": 39
+            },
+            "transfer": {
+              "regions_available": 7,
+              "heldout_survey_union": 38,
+              "summary": {
+                "n": 4,
+                "mean": 0.01443829371863196,
+                "median": 0.013060501619488976,
+                "interval": [
+                  -0.007896818709941538,
+                  0.03677340614720546
+                ],
+                "positive": 2,
+                "negative": 2,
+                "zero": 0
+              },
+              "positive_gate": false,
+              "folds": [
+                {
+                  "region": "30N_220E360",
+                  "test_surveys": 12,
+                  "training_surveys": 27,
+                  "training_regions": 6,
+                  "strata": 19,
+                  "score": 0.043667292800283024,
+                  "train_norm": 0.06835618247510798,
+                  "test_norm": 0.1421581782054506
+                },
+                {
+                  "region": "30N_240E360",
+                  "test_surveys": 10,
+                  "training_surveys": 29,
+                  "training_regions": 6,
+                  "strata": 10,
+                  "score": 0.02987951949412789,
+                  "train_norm": 0.0698478979411036,
+                  "test_norm": 0.1534993140020273
+                },
+                {
+                  "region": "50N_180E360",
+                  "test_surveys": 13,
+                  "training_surveys": 26,
+                  "training_regions": 5,
+                  "strata": 26,
+                  "score": -0.003758516255149938,
+                  "train_norm": 0.11480835268585105,
+                  "test_norm": 0.09022979194704367
+                },
+                {
+                  "region": "50N_200E360",
+                  "test_surveys": 4,
+                  "training_surveys": 35,
+                  "training_regions": 6,
+                  "strata": 5,
+                  "score": -0.012035121164733136,
+                  "train_norm": 0.0686942237902833,
+                  "test_norm": 0.26645770892985654
+                }
+              ],
+              "stops": [
+                {
+                  "region": "30N_140E360",
+                  "test_surveys": 1,
+                  "training_surveys": 38,
+                  "training_regions": 6,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "40N_140E360",
+                  "test_surveys": 2,
+                  "training_surveys": 37,
+                  "training_regions": 4,
+                  "strata": 3,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "40N_220E360",
+                  "test_surveys": 1,
+                  "training_surveys": 38,
+                  "training_regions": 6,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                }
+              ]
+            },
+            "species_share_deltas": {
+              "Aechmophorus clarkii": 0,
+              "Aechmophorus occidentalis": 0,
+              "Anous minutus": 0,
+              "Anous stolidus": 0,
+              "Ardea herodias": 0,
+              "Brachyramphus brevirostris": 0,
+              "Bulweria bulwerii": 0,
+              "Calonectris leucomelas": 0.003205128205128205,
+              "Cepphus carbo": 0,
+              "Cepphus columba": 0.027314814814814816,
+              "Cepphus grylle": 0,
+              "Cerorhinca monocerata": 0.021229480396147065,
+              "Fratercula cirrhata": 0.010534450888617552,
+              "Fratercula corniculata": -0.002118309930809931,
+              "Fregata minor": 0,
+              "Fulmarus glacialis": -0.035678105073938406,
+              "Gavia adamsii": 0,
+              "Gavia arctica": 0,
+              "Gavia immer": 0,
+              "Gavia pacifica": -0.012773707773707772,
+              "Gavia stellata": 0,
+              "Gygis alba": 0,
+              "Megaceryle alcyon": 0,
+              "Mergus merganser": 0.0026709401709401706,
+              "Mergus serrator": -0.006232193732193732,
+              "Pandion haliaetus": 0,
+              "Pelecanus erythrorhynchos": 0,
+              "Pelecanus occidentalis": 0.002716727716727716,
+              "Phaethon aethereus": 0,
+              "Phaethon lepturus": 0,
+              "Phaethon rubricauda": 0,
+              "Phoebastria nigripes": 0.03363247863247863,
+              "Podiceps auritus": -0.008547008547008546,
+              "Podiceps grisegena": -0.0016025641025641025,
+              "Pterodroma externa": 0,
+              "Pterodroma hypoleuca": 0,
+              "Pterodroma inexpectata": 0,
+              "Pterodroma sandwichensis": 0,
+              "Puffinus nativitatis": 0,
+              "Puffinus newelli": 0,
+              "Puffinus opisthomelas": -0.02235958485958486,
+              "Puffinus puffinus": 0,
+              "Rissa brevirostris": 0.0070247252747252745,
+              "Rynchops niger": 0,
+              "Sterna forsteri": 0,
+              "Sterna hirundo": 0,
+              "Sterna paradisaea": 0.0013024013024013025,
+              "Sula dactylatra": 0,
+              "Sula granti": 0,
+              "Sula leucogaster": 0,
+              "Sula sula": 0,
+              "Synthliboramphus craveri": 0,
+              "Synthliboramphus hypoleucus": 0,
+              "Uria aalge": -0.0006290954415954384,
+              "Uria lomvia": -0.019690577940577943
+            }
+          },
+          "B_minus_P": {
+            "n_strata": 33,
+            "surveys": 20,
+            "summary": {
+              "S": {
+                "n": 20,
+                "mean": -0.05052017195767196,
+                "median": -0.048267195767195736,
+                "interval": [
+                  -0.18659260912698417,
+                  0.08136884920634921
+                ],
+                "positive": 6,
+                "negative": 13,
+                "zero": 1
+              },
+              "Sweighted": {
+                "n": 20,
+                "mean": -0.06191010364800632,
+                "median": -0.01926558626558626,
+                "interval": [
+                  -0.2015709391974962,
+                  0.06745065800017368
+                ],
+                "positive": 8,
+                "negative": 11,
+                "zero": 1
+              },
+              "richness": {
+                "n": 20,
+                "mean": 0.09698430735930737,
+                "median": 0,
+                "interval": [
+                  -0.08704388528138529,
+                  0.2950387175324675
+                ],
+                "positive": 9,
+                "negative": 8,
+                "zero": 3
+              },
+              "logdensity": {
+                "n": 20,
+                "mean": 0.17207051482429597,
+                "median": 0.08573038901383805,
+                "interval": [
+                  -0.0785797305310431,
+                  0.42962179950819807
+                ],
+                "positive": 13,
+                "negative": 7,
+                "zero": 0
+              }
+            },
+            "positive_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "support": {
+              "input_rows": 6094,
+              "total_strata": 3639,
+              "matched_strata": 33,
+              "matched_rows": 257,
+              "M0": 146,
+              "M1": 111,
+              "dates": 33,
+              "surveys": 20
+            },
+            "transfer": {
+              "regions_available": 4,
+              "heldout_survey_union": 3,
+              "summary": {
+                "n": 1,
+                "mean": -0.08541994335411404,
+                "median": -0.08541994335411404,
+                "interval": [
+                  -0.08541994335411404,
+                  -0.08541994335411404
+                ],
+                "positive": 0,
+                "negative": 1,
+                "zero": 0
+              },
+              "positive_gate": false,
+              "folds": [
+                {
+                  "region": "50N_180E360",
+                  "test_surveys": 3,
+                  "training_surveys": 17,
+                  "training_regions": 3,
+                  "strata": 6,
+                  "score": -0.08541994335411404,
+                  "train_norm": 0.14099899185541095,
+                  "test_norm": 0.2404503303095956
+                }
+              ],
+              "stops": [
+                {
+                  "region": "30N_220E360",
+                  "test_surveys": 14,
+                  "training_surveys": 6,
+                  "training_regions": 3,
+                  "strata": 24,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "30N_240E360",
+                  "test_surveys": 1,
+                  "training_surveys": 19,
+                  "training_regions": 3,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "60N_180E360",
+                  "test_surveys": 2,
+                  "training_surveys": 18,
+                  "training_regions": 3,
+                  "strata": 2,
+                  "reason": "SUPPORT"
+                }
+              ]
+            },
+            "species_share_deltas": {
+              "Aechmophorus clarkii": 0,
+              "Aechmophorus occidentalis": 0.0020833333333333333,
+              "Anous minutus": 0,
+              "Anous stolidus": 0,
+              "Ardea herodias": 0,
+              "Brachyramphus brevirostris": 0,
+              "Bulweria bulwerii": 0,
+              "Calonectris leucomelas": 0,
+              "Cepphus carbo": 0,
+              "Cepphus columba": 0,
+              "Cepphus grylle": 0,
+              "Cerorhinca monocerata": 0.005805720899470898,
+              "Fratercula cirrhata": 0.015085227272727274,
+              "Fratercula corniculata": -0.0018118686868686868,
+              "Fregata minor": 0,
+              "Fulmarus glacialis": -0.06634424603174602,
+              "Gavia adamsii": 0,
+              "Gavia arctica": 0,
+              "Gavia immer": -0.006874999999999999,
+              "Gavia pacifica": 0.00015625000000000014,
+              "Gavia stellata": 0,
+              "Gygis alba": 0,
+              "Megaceryle alcyon": 0,
+              "Mergus merganser": 0,
+              "Mergus serrator": 0,
+              "Pandion haliaetus": 0,
+              "Pelecanus erythrorhynchos": 0,
+              "Pelecanus occidentalis": -0.012638888888888889,
+              "Phaethon aethereus": 0,
+              "Phaethon lepturus": 0,
+              "Phaethon rubricauda": 0,
+              "Phoebastria nigripes": 0.011178736772486758,
+              "Podiceps auritus": 0,
+              "Podiceps grisegena": 0,
+              "Pterodroma externa": 0,
+              "Pterodroma hypoleuca": 0,
+              "Pterodroma inexpectata": 0,
+              "Pterodroma sandwichensis": 0,
+              "Puffinus nativitatis": 0,
+              "Puffinus newelli": 0,
+              "Puffinus opisthomelas": -0.003809523809523807,
+              "Puffinus puffinus": 0,
+              "Rissa brevirostris": 0.0030792297979797987,
+              "Rynchops niger": 0,
+              "Sterna forsteri": 0,
+              "Sterna hirundo": 0,
+              "Sterna paradisaea": 0,
+              "Sula dactylatra": 0,
+              "Sula granti": 0,
+              "Sula leucogaster": 0,
+              "Sula sula": 0,
+              "Synthliboramphus craveri": 0,
+              "Synthliboramphus hypoleucus": 0,
+              "Uria aalge": 0.04439563792688791,
+              "Uria lomvia": 0.009695391414141417
+            }
+          },
+          "D_minus_B": {
+            "n_strata": 28,
+            "surveys": 21,
+            "summary": {
+              "S": {
+                "n": 21,
+                "mean": 0.05651146384479716,
+                "median": 0,
+                "interval": [
+                  -0.05349338624338625,
+                  0.17831040564373896
+                ],
+                "positive": 8,
+                "negative": 10,
+                "zero": 3
+              },
+              "Sweighted": {
+                "n": 21,
+                "mean": 0.07153196440677556,
+                "median": 0,
+                "interval": [
+                  -0.037927042777525205,
+                  0.1944261446990634
+                ],
+                "positive": 10,
+                "negative": 10,
+                "zero": 1
+              },
+              "richness": {
+                "n": 21,
+                "mean": 0.052910052910052914,
+                "median": 0,
+                "interval": [
+                  -0.14126984126984132,
+                  0.2328174603174602
+                ],
+                "positive": 8,
+                "negative": 5,
+                "zero": 8
+              },
+              "logdensity": {
+                "n": 21,
+                "mean": 0.01088991186609351,
+                "median": 0.048522312045288896,
+                "interval": [
+                  -0.4003894454459584,
+                  0.4288509301637225
+                ],
+                "positive": 12,
+                "negative": 9,
+                "zero": 0
+              }
+            },
+            "positive_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "support": {
+              "input_rows": 4603,
+              "total_strata": 3134,
+              "matched_strata": 28,
+              "matched_rows": 159,
+              "M0": 75,
+              "M1": 84,
+              "dates": 27,
+              "surveys": 21
+            },
+            "transfer": {
+              "regions_available": 7,
+              "heldout_survey_union": 8,
+              "summary": {
+                "n": 2,
+                "mean": -0.1457141874347027,
+                "median": -0.1457141874347027,
+                "interval": [
+                  -0.16583592414005502,
+                  -0.12559245072935044
+                ],
+                "positive": 0,
+                "negative": 2,
+                "zero": 0
+              },
+              "positive_gate": false,
+              "folds": [
+                {
+                  "region": "50N_180E360",
+                  "test_surveys": 3,
+                  "training_surveys": 18,
+                  "training_regions": 5,
+                  "strata": 3,
+                  "score": -0.16583592414005502,
+                  "train_norm": 0.13026422072127838,
+                  "test_norm": 0.20926745313358003
+                },
+                {
+                  "region": "50N_200E360",
+                  "test_surveys": 5,
+                  "training_surveys": 16,
+                  "training_regions": 6,
+                  "strata": 7,
+                  "score": -0.12559245072935044,
+                  "train_norm": 0.09037197728075794,
+                  "test_norm": 0.1684332710714866
+                }
+              ],
+              "stops": [
+                {
+                  "region": "30N_220E360",
+                  "test_surveys": 9,
+                  "training_surveys": 12,
+                  "training_regions": 6,
+                  "strata": 13,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "30N_240E360",
+                  "test_surveys": 1,
+                  "training_surveys": 20,
+                  "training_regions": 6,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "40N_220E360",
+                  "test_surveys": 1,
+                  "training_surveys": 20,
+                  "training_regions": 6,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "50N_160E360",
+                  "test_surveys": 1,
+                  "training_surveys": 20,
+                  "training_regions": 6,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "50N_220E360",
+                  "test_surveys": 2,
+                  "training_surveys": 19,
+                  "training_regions": 6,
+                  "strata": 2,
+                  "reason": "SUPPORT"
+                }
+              ]
+            },
+            "species_share_deltas": {
+              "Aechmophorus clarkii": 0,
+              "Aechmophorus occidentalis": 0,
+              "Anous minutus": 0,
+              "Anous stolidus": 0,
+              "Ardea herodias": 0,
+              "Brachyramphus brevirostris": 0,
+              "Bulweria bulwerii": 0,
+              "Calonectris leucomelas": 0,
+              "Cepphus carbo": 0,
+              "Cepphus columba": 0,
+              "Cepphus grylle": 0,
+              "Cerorhinca monocerata": -0.046225749559082895,
+              "Fratercula cirrhata": 0.004744268077601411,
+              "Fratercula corniculata": 0.01587301587301587,
+              "Fregata minor": 0,
+              "Fulmarus glacialis": 0.015414462081128748,
+              "Gavia adamsii": 0,
+              "Gavia arctica": 0,
+              "Gavia immer": 0,
+              "Gavia pacifica": -0.014285714285714285,
+              "Gavia stellata": 0,
+              "Gygis alba": 0,
+              "Megaceryle alcyon": 0,
+              "Mergus merganser": 0,
+              "Mergus serrator": 0,
+              "Pandion haliaetus": 0,
+              "Pelecanus erythrorhynchos": 0,
+              "Pelecanus occidentalis": 0.021428571428571425,
+              "Phaethon aethereus": 0,
+              "Phaethon lepturus": 0,
+              "Phaethon rubricauda": 0,
+              "Phoebastria nigripes": 0.05502645502645502,
+              "Podiceps auritus": 0,
+              "Podiceps grisegena": 0,
+              "Pterodroma externa": 0,
+              "Pterodroma hypoleuca": 0,
+              "Pterodroma inexpectata": 0.007936507936507936,
+              "Pterodroma sandwichensis": 0,
+              "Puffinus nativitatis": 0,
+              "Puffinus newelli": 0,
+              "Puffinus opisthomelas": -2.64338815386942e-18,
+              "Puffinus puffinus": 0,
+              "Rissa brevirostris": 0,
+              "Rynchops niger": 0,
+              "Sterna forsteri": -0.0026455026455026454,
+              "Sterna hirundo": 0,
+              "Sterna paradisaea": 0,
+              "Sula dactylatra": 0,
+              "Sula granti": 0,
+              "Sula leucogaster": 0,
+              "Sula sula": 0,
+              "Synthliboramphus craveri": 0,
+              "Synthliboramphus hypoleucus": 0,
+              "Uria aalge": -0.0534567901234568,
+              "Uria lomvia": -0.003809523809523808
+            }
+          }
+        },
+        "reference": {
+          "D_minus_N0": {
+            "support": {
+              "input_rows": 396278,
+              "total_strata": 54157,
+              "matched_strata": 1186,
+              "matched_rows": 32815,
+              "M0": 29415,
+              "M1": 3400
+            },
+            "n_strata": 1186,
+            "surveys": 313,
+            "summary": {
+              "bird": {
+                "n": 313,
+                "mean": -0.005092184087356774,
+                "median": 0,
+                "interval": [
+                  -0.024767491855655372,
+                  0.014437018433238042
+                ],
+                "positive": 127,
+                "negative": 130,
+                "zero": 56
+              },
+              "surface": {
+                "n": 313,
+                "mean": 0.003421159596342555,
+                "median": 0,
+                "interval": [
+                  -0.015595082959635818,
+                  0.022862791552658246
+                ],
+                "positive": 95,
+                "negative": 147,
+                "zero": 71
+              },
+              "underwater": {
+                "n": 313,
+                "mean": -0.005021171437905127,
+                "median": 0,
+                "interval": [
+                  -0.02455587859335915,
+                  0.014168061360103157
+                ],
+                "positive": 120,
+                "negative": 136,
+                "zero": 57
+              },
+              "surface_minus_underwater": {
+                "n": 313,
+                "mean": 0.00844233103424768,
+                "median": 0,
+                "interval": [
+                  -0.020666646150596775,
+                  0.03733372546360979
+                ],
+                "positive": 143,
+                "negative": 136,
+                "zero": 34
+              },
+              "logdensity": {
+                "n": 313,
+                "mean": 0.009533224156361219,
+                "median": -0.01147128679068877,
+                "interval": [
+                  -0.03846970572341189,
+                  0.057466653526086396
+                ],
+                "positive": 141,
+                "negative": 163,
+                "zero": 9
+              }
+            },
+            "positive_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            }
+          },
+          "B_minus_N0": {
+            "support": {
+              "input_rows": 392931,
+              "total_strata": 53987,
+              "matched_strata": 536,
+              "matched_rows": 13407,
+              "M0": 11748,
+              "M1": 1659
+            },
+            "n_strata": 536,
+            "surveys": 179,
+            "summary": {
+              "bird": {
+                "n": 179,
+                "mean": 0.0037758521463878226,
+                "median": 0,
+                "interval": [
+                  -0.02736645352183737,
+                  0.034689185207225845
+                ],
+                "positive": 69,
+                "negative": 78,
+                "zero": 32
+              },
+              "surface": {
+                "n": 179,
+                "mean": -0.003447078031311011,
+                "median": 0,
+                "interval": [
+                  -0.03394296450298492,
+                  0.02689789704742492
+                ],
+                "positive": 55,
+                "negative": 85,
+                "zero": 39
+              },
+              "underwater": {
+                "n": 179,
+                "mean": 0.0017650830854256535,
+                "median": 0,
+                "interval": [
+                  -0.03100373229250725,
+                  0.033028489193969265
+                ],
+                "positive": 65,
+                "negative": 76,
+                "zero": 38
+              },
+              "surface_minus_underwater": {
+                "n": 179,
+                "mean": -0.005212161116736665,
+                "median": 0,
+                "interval": [
+                  -0.05035299010553713,
+                  0.04004672962187731
+                ],
+                "positive": 79,
+                "negative": 80,
+                "zero": 20
+              },
+              "logdensity": {
+                "n": 179,
+                "mean": 0.06203783046552162,
+                "median": 0,
+                "interval": [
+                  -0.00934433712941533,
+                  0.13525340664744084
+                ],
+                "positive": 78,
+                "negative": 87,
+                "zero": 14
+              }
+            },
+            "positive_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            }
+          },
+          "P_minus_N0": {
+            "support": {
+              "input_rows": 398041,
+              "total_strata": 54343,
+              "matched_strata": 1353,
+              "matched_rows": 31078,
+              "M0": 26177,
+              "M1": 4901
+            },
+            "n_strata": 1353,
+            "surveys": 298,
+            "summary": {
+              "bird": {
+                "n": 298,
+                "mean": 0.02260932287642592,
+                "median": 0,
+                "interval": [
+                  0.0024134975979203666,
+                  0.04306693441251422
+                ],
+                "positive": 133,
+                "negative": 105,
+                "zero": 60
+              },
+              "surface": {
+                "n": 298,
+                "mean": 0.000754359135017798,
+                "median": 0,
+                "interval": [
+                  -0.016182523835014614,
+                  0.0177655143714314
+                ],
+                "positive": 107,
+                "negative": 122,
+                "zero": 69
+              },
+              "underwater": {
+                "n": 298,
+                "mean": 0.008632486975017057,
+                "median": 0,
+                "interval": [
+                  -0.01373458798790792,
+                  0.031309890346537486
+                ],
+                "positive": 125,
+                "negative": 121,
+                "zero": 52
+              },
+              "surface_minus_underwater": {
+                "n": 298,
+                "mean": -0.007878127839999258,
+                "median": 0,
+                "interval": [
+                  -0.03611395071653923,
+                  0.020424030687260793
+                ],
+                "positive": 131,
+                "negative": 136,
+                "zero": 31
+              },
+              "logdensity": {
+                "n": 298,
+                "mean": 0.02837231232543693,
+                "median": 0.0015821768205942586,
+                "interval": [
+                  -0.01412632894415022,
+                  0.07101397199526373
+                ],
+                "positive": 150,
+                "negative": 138,
+                "zero": 10
+              }
+            },
+            "positive_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            }
+          }
+        }
+      }
+    },
+    "broad": {
+      "admission": {
+        "location_counts": {
+          "N0": 389884,
+          "P": 9367,
+          "D": 6732,
+          "OTHER": 4980,
+          "B": 3152,
+          "MIXED": 1781
+        },
+        "bird_positive_counts": {
+          "N0": 150741,
+          "P": 4775,
+          "D": 3083,
+          "OTHER": 2664,
+          "B": 1703,
+          "MIXED": 1282
+        },
+        "mammal_record_counts": {
+          "P": 11042,
+          "D": 7749,
+          "OTHER": 6177,
+          "B": 3866
+        }
+      },
+      "main": {
+        "three_group_support": {
+          "strata": 9,
+          "locations": 103
+        },
+        "pairs": {
+          "D_minus_P": {
+            "n_strata": 75,
+            "surveys": 41,
+            "summary": {
+              "S": {
+                "n": 41,
+                "mean": -0.02853946131298047,
+                "median": 0,
+                "interval": [
+                  -0.08206012204339731,
+                  0.02157755585974223
+                ],
+                "positive": 17,
+                "negative": 19,
+                "zero": 5
+              },
+              "Sweighted": {
+                "n": 41,
+                "mean": -0.028608953683169545,
+                "median": -0.009999999999999953,
+                "interval": [
+                  -0.07926812281240188,
+                  0.018010011107169988
+                ],
+                "positive": 13,
+                "negative": 23,
+                "zero": 5
+              },
+              "richness": {
+                "n": 41,
+                "mean": -0.015038299872794644,
+                "median": 0,
+                "interval": [
+                  -0.18392416763453348,
+                  0.15925559634422873
+                ],
+                "positive": 15,
+                "negative": 15,
+                "zero": 11
+              },
+              "logdensity": {
+                "n": 41,
+                "mean": 0.08468672790479971,
+                "median": 0.07449741900784268,
+                "interval": [
+                  -0.14407214933391108,
+                  0.31779847078908124
+                ],
+                "positive": 24,
+                "negative": 17,
+                "zero": 0
+              }
+            },
+            "positive_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "support": {
+              "input_rows": 7858,
+              "total_strata": 4773,
+              "matched_strata": 75,
+              "matched_rows": 506,
+              "M0": 280,
+              "M1": 226,
+              "dates": 69,
+              "surveys": 41
+            },
+            "transfer": {
+              "regions_available": 7,
+              "heldout_survey_union": 40,
+              "summary": {
+                "n": 4,
+                "mean": -0.04526132274674259,
+                "median": -0.06379268081211817,
+                "interval": [
+                  -0.09866470811810017,
+                  0.026673420689990554
+                ],
+                "positive": 1,
+                "negative": 3,
+                "zero": 0
+              },
+              "positive_gate": false,
+              "folds": [
+                {
+                  "region": "30N_220E360",
+                  "test_surveys": 12,
+                  "training_surveys": 29,
+                  "training_regions": 6,
+                  "strata": 22,
+                  "score": -0.054562682376254265,
+                  "train_norm": 0.07798267325068729,
+                  "test_norm": 0.09058840911580911
+                },
+                {
+                  "region": "30N_240E360",
+                  "test_surveys": 10,
+                  "training_surveys": 31,
+                  "training_regions": 6,
+                  "strata": 11,
+                  "score": 0.059905454002648094,
+                  "train_norm": 0.07904348524101341,
+                  "test_norm": 0.27865611135423124
+                },
+                {
+                  "region": "50N_180E360",
+                  "test_surveys": 12,
+                  "training_surveys": 29,
+                  "training_regions": 6,
+                  "strata": 28,
+                  "score": -0.07302267924798207,
+                  "train_norm": 0.19663416160361233,
+                  "test_norm": 0.11854253008188628
+                },
+                {
+                  "region": "50N_200E360",
+                  "test_surveys": 7,
+                  "training_surveys": 34,
+                  "training_regions": 6,
+                  "strata": 7,
+                  "score": -0.11336538336538214,
+                  "train_norm": 0.10842043133639206,
+                  "test_norm": 0.29536847479588973
+                }
+              ],
+              "stops": [
+                {
+                  "region": "30N_140E360",
+                  "test_surveys": 1,
+                  "training_surveys": 40,
+                  "training_regions": 6,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "40N_140E360",
+                  "test_surveys": 2,
+                  "training_surveys": 39,
+                  "training_regions": 5,
+                  "strata": 4,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "40N_220E360",
+                  "test_surveys": 2,
+                  "training_surveys": 39,
+                  "training_regions": 6,
+                  "strata": 2,
+                  "reason": "SUPPORT"
+                }
+              ]
+            }
+          },
+          "B_minus_P": {
+            "n_strata": 37,
+            "surveys": 23,
+            "summary": {
+              "S": {
+                "n": 23,
+                "mean": -0.06260081665516448,
+                "median": 0,
+                "interval": [
+                  -0.1756264852196917,
+                  0.0413531357832988
+                ],
+                "positive": 9,
+                "negative": 10,
+                "zero": 4
+              },
+              "Sweighted": {
+                "n": 23,
+                "mean": -0.0845831127981858,
+                "median": 0,
+                "interval": [
+                  -0.19593904704405,
+                  0.01457217177454845
+                ],
+                "positive": 9,
+                "negative": 10,
+                "zero": 4
+              },
+              "richness": {
+                "n": 23,
+                "mean": -0.01610593512767424,
+                "median": 0,
+                "interval": [
+                  -0.20532198930296755,
+                  0.1649527691511387
+                ],
+                "positive": 10,
+                "negative": 11,
+                "zero": 2
+              },
+              "logdensity": {
+                "n": 23,
+                "mean": -0.13841436303370674,
+                "median": -0.049368427615477994,
+                "interval": [
+                  -0.4629276942745629,
+                  0.13082503149350788
+                ],
+                "positive": 11,
+                "negative": 12,
+                "zero": 0
+              }
+            },
+            "positive_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "support": {
+              "input_rows": 6478,
+              "total_strata": 3867,
+              "matched_strata": 37,
+              "matched_rows": 260,
+              "M0": 136,
+              "M1": 124,
+              "dates": 37,
+              "surveys": 23
+            },
+            "transfer": {
+              "regions_available": 4,
+              "heldout_survey_union": 5,
+              "summary": {
+                "n": 1,
+                "mean": 0.06861538887828783,
+                "median": 0.06861538887828783,
+                "interval": [
+                  0.06861538887828783,
+                  0.06861538887828783
+                ],
+                "positive": 1,
+                "negative": 0,
+                "zero": 0
+              },
+              "positive_gate": false,
+              "folds": [
+                {
+                  "region": "50N_180E360",
+                  "test_surveys": 5,
+                  "training_surveys": 18,
+                  "training_regions": 3,
+                  "strata": 7,
+                  "score": 0.06861538887828783,
+                  "train_norm": 0.14483476911430126,
+                  "test_norm": 0.16008870997583932
+                }
+              ],
+              "stops": [
+                {
+                  "region": "30N_220E360",
+                  "test_surveys": 16,
+                  "training_surveys": 7,
+                  "training_regions": 3,
+                  "strata": 28,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "50N_200E360",
+                  "test_surveys": 1,
+                  "training_surveys": 22,
+                  "training_regions": 3,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "60N_180E360",
+                  "test_surveys": 1,
+                  "training_surveys": 22,
+                  "training_regions": 3,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                }
+              ]
+            }
+          },
+          "D_minus_B": {
+            "n_strata": 30,
+            "surveys": 22,
+            "summary": {
+              "S": {
+                "n": 22,
+                "mean": 0.007732323232323213,
+                "median": -1.1102230246251565e-16,
+                "interval": [
+                  -0.06798042929292933,
+                  0.09692121212121207
+                ],
+                "positive": 8,
+                "negative": 12,
+                "zero": 2
+              },
+              "Sweighted": {
+                "n": 22,
+                "mean": 0.030747667536027454,
+                "median": -5.551115123125783e-17,
+                "interval": [
+                  -0.035219081290882234,
+                  0.11435322163096662
+                ],
+                "positive": 9,
+                "negative": 11,
+                "zero": 2
+              },
+              "richness": {
+                "n": 22,
+                "mean": -0.002121212121212125,
+                "median": 0,
+                "interval": [
+                  -0.19546969696969693,
+                  0.17954545454545454
+                ],
+                "positive": 9,
+                "negative": 9,
+                "zero": 4
+              },
+              "logdensity": {
+                "n": 22,
+                "mean": -0.1258453957261974,
+                "median": -0.17074522652074697,
+                "interval": [
+                  -0.3439954325415447,
+                  0.09496170258758113
+                ],
+                "positive": 10,
+                "negative": 12,
+                "zero": 0
+              }
+            },
+            "positive_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "support": {
+              "input_rows": 4786,
+              "total_strata": 3230,
+              "matched_strata": 30,
+              "matched_rows": 174,
+              "M0": 88,
+              "M1": 86,
+              "dates": 30,
+              "surveys": 22
+            },
+            "transfer": {
+              "regions_available": 6,
+              "heldout_survey_union": 10,
+              "summary": {
+                "n": 2,
+                "mean": 0.011801008647576751,
+                "median": 0.011801008647576751,
+                "interval": [
+                  0.00013103577073616938,
+                  0.02347098152441733
+                ],
+                "positive": 2,
+                "negative": 0,
+                "zero": 0
+              },
+              "positive_gate": false,
+              "folds": [
+                {
+                  "region": "50N_180E360",
+                  "test_surveys": 5,
+                  "training_surveys": 17,
+                  "training_regions": 5,
+                  "strata": 6,
+                  "score": 0.00013103577073616938,
+                  "train_norm": 0.2012495109198551,
+                  "test_norm": 0.18387231378806812
+                },
+                {
+                  "region": "50N_200E360",
+                  "test_surveys": 5,
+                  "training_surveys": 17,
+                  "training_regions": 5,
+                  "strata": 6,
+                  "score": 0.02347098152441733,
+                  "train_norm": 0.20884386107008404,
+                  "test_norm": 0.11536977587386216
+                }
+              ],
+              "stops": [
+                {
+                  "region": "30N_220E360",
+                  "test_surveys": 9,
+                  "training_surveys": 13,
+                  "training_regions": 5,
+                  "strata": 14,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "40N_220E360",
+                  "test_surveys": 2,
+                  "training_surveys": 20,
+                  "training_regions": 5,
+                  "strata": 2,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "50N_160E360",
+                  "test_surveys": 1,
+                  "training_surveys": 21,
+                  "training_regions": 5,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "50N_220E360",
+                  "test_surveys": 1,
+                  "training_surveys": 21,
+                  "training_regions": 5,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                }
+              ]
+            }
+          }
+        },
+        "reference": {
+          "D_minus_N0": {
+            "support": {
+              "input_rows": 396616,
+              "total_strata": 54286,
+              "matched_strata": 1260,
+              "matched_rows": 34701,
+              "M0": 31077,
+              "M1": 3624
+            },
+            "n_strata": 1260,
+            "surveys": 319,
+            "summary": {
+              "bird": {
+                "n": 319,
+                "mean": -0.0009026772242706532,
+                "median": 0,
+                "interval": [
+                  -0.020216346077478367,
+                  0.01749569518159129
+                ],
+                "positive": 137,
+                "negative": 125,
+                "zero": 57
+              },
+              "surface": {
+                "n": 319,
+                "mean": -0.004473256399756855,
+                "median": 0,
+                "interval": [
+                  -0.02379884064910629,
+                  0.01440759980568074
+                ],
+                "positive": 102,
+                "negative": 137,
+                "zero": 80
+              },
+              "underwater": {
+                "n": 319,
+                "mean": -0.0031772101855426726,
+                "median": 0,
+                "interval": [
+                  -0.02305717292024681,
+                  0.017004464292757954
+                ],
+                "positive": 127,
+                "negative": 144,
+                "zero": 48
+              },
+              "surface_minus_underwater": {
+                "n": 319,
+                "mean": -0.0012960462142141797,
+                "median": 0,
+                "interval": [
+                  -0.0320185033653269,
+                  0.02871167668291408
+                ],
+                "positive": 147,
+                "negative": 140,
+                "zero": 32
+              },
+              "logdensity": {
+                "n": 319,
+                "mean": 0.0046636030343362375,
+                "median": 0,
+                "interval": [
+                  -0.04993327475515123,
+                  0.05659420891862524
+                ],
+                "positive": 154,
+                "negative": 158,
+                "zero": 7
+              }
+            },
+            "positive_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            }
+          },
+          "B_minus_N0": {
+            "support": {
+              "input_rows": 393036,
+              "total_strata": 54118,
+              "matched_strata": 553,
+              "matched_rows": 13896,
+              "M0": 12175,
+              "M1": 1721
+            },
+            "n_strata": 553,
+            "surveys": 183,
+            "summary": {
+              "bird": {
+                "n": 183,
+                "mean": 0.012418318160322569,
+                "median": 0,
+                "interval": [
+                  -0.01952608222515701,
+                  0.044085123366031466
+                ],
+                "positive": 76,
+                "negative": 81,
+                "zero": 26
+              },
+              "surface": {
+                "n": 183,
+                "mean": 0.014915014358474614,
+                "median": 0,
+                "interval": [
+                  -0.016470144477442338,
+                  0.046360369353686794
+                ],
+                "positive": 68,
+                "negative": 85,
+                "zero": 30
+              },
+              "underwater": {
+                "n": 183,
+                "mean": 0.01307196737497082,
+                "median": 0,
+                "interval": [
+                  -0.01839565355237028,
+                  0.044231722761959975
+                ],
+                "positive": 72,
+                "negative": 79,
+                "zero": 32
+              },
+              "surface_minus_underwater": {
+                "n": 183,
+                "mean": 0.0018430469835037915,
+                "median": 0,
+                "interval": [
+                  -0.043852836481599634,
+                  0.04966156518213133
+                ],
+                "positive": 80,
+                "negative": 82,
+                "zero": 21
+              },
+              "logdensity": {
+                "n": 183,
+                "mean": 0.06326377951805313,
+                "median": 0,
+                "interval": [
+                  -0.006818214666819707,
+                  0.134608769271263
+                ],
+                "positive": 90,
+                "negative": 83,
+                "zero": 10
+              }
+            },
+            "positive_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            }
+          },
+          "P_minus_N0": {
+            "support": {
+              "input_rows": 399251,
+              "total_strata": 54557,
+              "matched_strata": 1594,
+              "matched_rows": 34745,
+              "M0": 28956,
+              "M1": 5789
+            },
+            "n_strata": 1594,
+            "surveys": 315,
+            "summary": {
+              "bird": {
+                "n": 315,
+                "mean": 0.012074599534495318,
+                "median": 0,
+                "interval": [
+                  -0.008244316761794337,
+                  0.03268001372206524
+                ],
+                "positive": 133,
+                "negative": 125,
+                "zero": 57
+              },
+              "surface": {
+                "n": 315,
+                "mean": -0.0006807411111605271,
+                "median": 0,
+                "interval": [
+                  -0.018283252094351245,
+                  0.01759686423946978
+                ],
+                "positive": 104,
+                "negative": 136,
+                "zero": 75
+              },
+              "underwater": {
+                "n": 315,
+                "mean": 0.019715290482051246,
+                "median": 0,
+                "interval": [
+                  0.00008275091591960858,
+                  0.039792979575796555
+                ],
+                "positive": 136,
+                "negative": 126,
+                "zero": 53
+              },
+              "surface_minus_underwater": {
+                "n": 315,
+                "mean": -0.02039603159321177,
+                "median": -0.002018633540372675,
+                "interval": [
+                  -0.045855293057807285,
+                  0.004924777019072831
+                ],
+                "positive": 133,
+                "negative": 158,
+                "zero": 24
+              },
+              "logdensity": {
+                "n": 315,
+                "mean": 0.04506491710830586,
+                "median": 0.0057680752027595705,
+                "interval": [
+                  0.0005332243468991738,
+                  0.08889687714074553
+                ],
+                "positive": 162,
+                "negative": 149,
+                "zero": 4
+              }
+            },
+            "positive_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            }
+          }
+        }
+      },
+      "shifted": {
+        "three_group_support": {
+          "strata": 11,
+          "locations": 121
+        },
+        "pairs": {
+          "D_minus_P": {
+            "n_strata": 78,
+            "surveys": 43,
+            "summary": {
+              "S": {
+                "n": 43,
+                "mean": -0.010812813256224126,
+                "median": 0,
+                "interval": [
+                  -0.08656925090234201,
+                  0.06536412575366057
+                ],
+                "positive": 20,
+                "negative": 19,
+                "zero": 4
+              },
+              "Sweighted": {
+                "n": 43,
+                "mean": 0.006108201667303623,
+                "median": 0.015215585259444941,
+                "interval": [
+                  -0.06689087991305223,
+                  0.07812798718014044
+                ],
+                "positive": 25,
+                "negative": 16,
+                "zero": 2
+              },
+              "richness": {
+                "n": 43,
+                "mean": -0.04553301564929473,
+                "median": 0,
+                "interval": [
+                  -0.21535313405371548,
+                  0.13008862294036708
+                ],
+                "positive": 15,
+                "negative": 17,
+                "zero": 11
+              },
+              "logdensity": {
+                "n": 43,
+                "mean": 0.14270214943837659,
+                "median": 0.13996957635713092,
+                "interval": [
+                  -0.09877128537558773,
+                  0.38760524153626696
+                ],
+                "positive": 24,
+                "negative": 19,
+                "zero": 0
+              }
+            },
+            "positive_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "support": {
+              "input_rows": 7858,
+              "total_strata": 4762,
+              "matched_strata": 78,
+              "matched_rows": 537,
+              "M0": 297,
+              "M1": 240,
+              "dates": 74,
+              "surveys": 43
+            },
+            "transfer": {
+              "regions_available": 7,
+              "heldout_survey_union": 42,
+              "summary": {
+                "n": 4,
+                "mean": -0.0003068005189586923,
+                "median": 0.00070699403807673,
+                "interval": [
+                  -0.007421069571326938,
+                  0.006807468533409553
+                ],
+                "positive": 2,
+                "negative": 2,
+                "zero": 0
+              },
+              "positive_gate": false,
+              "folds": [
+                {
+                  "region": "30N_220E360",
+                  "test_surveys": 14,
+                  "training_surveys": 29,
+                  "training_regions": 6,
+                  "strata": 23,
+                  "score": 0.008052184026748524,
+                  "train_norm": 0.07396556891524161,
+                  "test_norm": 0.13133492394873303
+                },
+                {
+                  "region": "30N_240E360",
+                  "test_surveys": 11,
+                  "training_surveys": 32,
+                  "training_regions": 6,
+                  "strata": 12,
+                  "score": 0.0055627530400705815,
+                  "train_norm": 0.0670156953018063,
+                  "test_norm": 0.2349366817252727
+                },
+                {
+                  "region": "50N_180E360",
+                  "test_surveys": 14,
+                  "training_surveys": 29,
+                  "training_regions": 5,
+                  "strata": 33,
+                  "score": -0.0041487649639171216,
+                  "train_norm": 0.11409177565480332,
+                  "test_norm": 0.09212588047248846
+                },
+                {
+                  "region": "50N_200E360",
+                  "test_surveys": 4,
+                  "training_surveys": 39,
+                  "training_regions": 6,
+                  "strata": 5,
+                  "score": -0.010693374178736753,
+                  "train_norm": 0.06740581444201085,
+                  "test_norm": 0.26645770892985654
+                }
+              ],
+              "stops": [
+                {
+                  "region": "30N_140E360",
+                  "test_surveys": 1,
+                  "training_surveys": 42,
+                  "training_regions": 6,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "40N_140E360",
+                  "test_surveys": 2,
+                  "training_surveys": 41,
+                  "training_regions": 4,
+                  "strata": 3,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "40N_220E360",
+                  "test_surveys": 1,
+                  "training_surveys": 42,
+                  "training_regions": 6,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                }
+              ]
+            }
+          },
+          "B_minus_P": {
+            "n_strata": 37,
+            "surveys": 21,
+            "summary": {
+              "S": {
+                "n": 21,
+                "mean": -0.03629325186864868,
+                "median": -0.03541666666666665,
+                "interval": [
+                  -0.18006987223901907,
+                  0.09893089936591919
+                ],
+                "positive": 6,
+                "negative": 13,
+                "zero": 2
+              },
+              "Sweighted": {
+                "n": 21,
+                "mean": -0.04608459241080682,
+                "median": -0.003784479409479402,
+                "interval": [
+                  -0.19303458668271553,
+                  0.0916212233521295
+                ],
+                "positive": 8,
+                "negative": 11,
+                "zero": 2
+              },
+              "richness": {
+                "n": 21,
+                "mean": 0.13485879200164919,
+                "median": 0,
+                "interval": [
+                  -0.037978251906823315,
+                  0.3237767341785198
+                ],
+                "positive": 10,
+                "negative": 7,
+                "zero": 4
+              },
+              "logdensity": {
+                "n": 21,
+                "mean": 0.14693784269185792,
+                "median": 0.08485549469514986,
+                "interval": [
+                  -0.09354927685281576,
+                  0.3926112603819187
+                ],
+                "positive": 12,
+                "negative": 9,
+                "zero": 0
+              }
+            },
+            "positive_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "support": {
+              "input_rows": 6478,
+              "total_strata": 3848,
+              "matched_strata": 37,
+              "matched_rows": 287,
+              "M0": 157,
+              "M1": 130,
+              "dates": 37,
+              "surveys": 21
+            },
+            "transfer": {
+              "regions_available": 4,
+              "heldout_survey_union": 6,
+              "summary": {
+                "n": 2,
+                "mean": -0.1446363890001656,
+                "median": -0.1446363890001656,
+                "interval": [
+                  -0.2828782812059864,
+                  -0.006394496794344801
+                ],
+                "positive": 0,
+                "negative": 2,
+                "zero": 0
+              },
+              "positive_gate": false,
+              "folds": [
+                {
+                  "region": "50N_180E360",
+                  "test_surveys": 3,
+                  "training_surveys": 18,
+                  "training_regions": 3,
+                  "strata": 6,
+                  "score": -0.006394496794344801,
+                  "train_norm": 0.1404978363711328,
+                  "test_norm": 0.2404503303095956
+                },
+                {
+                  "region": "60N_180E360",
+                  "test_surveys": 4,
+                  "training_surveys": 17,
+                  "training_regions": 3,
+                  "strata": 4,
+                  "score": -0.2828782812059864,
+                  "train_norm": 0.25528302997332825,
+                  "test_norm": 0.35403183708060304
+                }
+              ],
+              "stops": [
+                {
+                  "region": "30N_220E360",
+                  "test_surveys": 14,
+                  "training_surveys": 7,
+                  "training_regions": 3,
+                  "strata": 26,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "30N_240E360",
+                  "test_surveys": 1,
+                  "training_surveys": 20,
+                  "training_regions": 3,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                }
+              ]
+            }
+          },
+          "D_minus_B": {
+            "n_strata": 30,
+            "surveys": 21,
+            "summary": {
+              "S": {
+                "n": 21,
+                "mean": 0.04135273368606701,
+                "median": 0,
+                "interval": [
+                  -0.06202910052910054,
+                  0.1588915343915344
+                ],
+                "positive": 8,
+                "negative": 10,
+                "zero": 3
+              },
+              "Sweighted": {
+                "n": 21,
+                "mean": 0.0558409257554296,
+                "median": 0,
+                "interval": [
+                  -0.0476533466442916,
+                  0.17441050401787606
+                ],
+                "positive": 10,
+                "negative": 10,
+                "zero": 1
+              },
+              "richness": {
+                "n": 21,
+                "mean": 0.056878306878306875,
+                "median": 0,
+                "interval": [
+                  -0.14126984126984127,
+                  0.24367063492063465
+                ],
+                "positive": 8,
+                "negative": 5,
+                "zero": 8
+              },
+              "logdensity": {
+                "n": 21,
+                "mean": -0.011224697785857668,
+                "median": 0.02185964002821139,
+                "interval": [
+                  -0.42112646101844364,
+                  0.4050713609268578
+                ],
+                "positive": 11,
+                "negative": 10,
+                "zero": 0
+              }
+            },
+            "positive_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "support": {
+              "input_rows": 4786,
+              "total_strata": 3238,
+              "matched_strata": 30,
+              "matched_rows": 171,
+              "M0": 81,
+              "M1": 90,
+              "dates": 29,
+              "surveys": 21
+            },
+            "transfer": {
+              "regions_available": 7,
+              "heldout_survey_union": 8,
+              "summary": {
+                "n": 2,
+                "mean": -0.13670956151712563,
+                "median": -0.13670956151712563,
+                "interval": [
+                  -0.15200756733294926,
+                  -0.12141155570130198
+                ],
+                "positive": 0,
+                "negative": 2,
+                "zero": 0
+              },
+              "positive_gate": false,
+              "folds": [
+                {
+                  "region": "50N_180E360",
+                  "test_surveys": 3,
+                  "training_surveys": 18,
+                  "training_regions": 5,
+                  "strata": 4,
+                  "score": -0.15200756733294926,
+                  "train_norm": 0.12413006635364955,
+                  "test_norm": 0.2037473648495302
+                },
+                {
+                  "region": "50N_200E360",
+                  "test_surveys": 5,
+                  "training_surveys": 16,
+                  "training_regions": 6,
+                  "strata": 7,
+                  "score": -0.12141155570130198,
+                  "train_norm": 0.08765119270171721,
+                  "test_norm": 0.1684332710714866
+                }
+              ],
+              "stops": [
+                {
+                  "region": "30N_220E360",
+                  "test_surveys": 9,
+                  "training_surveys": 12,
+                  "training_regions": 6,
+                  "strata": 14,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "30N_240E360",
+                  "test_surveys": 1,
+                  "training_surveys": 20,
+                  "training_regions": 6,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "40N_220E360",
+                  "test_surveys": 1,
+                  "training_surveys": 20,
+                  "training_regions": 6,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "50N_160E360",
+                  "test_surveys": 1,
+                  "training_surveys": 20,
+                  "training_regions": 6,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "50N_220E360",
+                  "test_surveys": 2,
+                  "training_surveys": 19,
+                  "training_regions": 6,
+                  "strata": 2,
+                  "reason": "SUPPORT"
+                }
+              ]
+            }
+          }
+        },
+        "reference": {
+          "D_minus_N0": {
+            "support": {
+              "input_rows": 396616,
+              "total_strata": 54179,
+              "matched_strata": 1259,
+              "matched_rows": 34824,
+              "M0": 31188,
+              "M1": 3636
+            },
+            "n_strata": 1259,
+            "surveys": 321,
+            "summary": {
+              "bird": {
+                "n": 321,
+                "mean": -0.004794224908733628,
+                "median": 0,
+                "interval": [
+                  -0.024291894190824736,
+                  0.01424939840274067
+                ],
+                "positive": 135,
+                "negative": 129,
+                "zero": 57
+              },
+              "surface": {
+                "n": 321,
+                "mean": 0.004294368117372951,
+                "median": 0,
+                "interval": [
+                  -0.014555949954141292,
+                  0.02266019461981479
+                ],
+                "positive": 98,
+                "negative": 154,
+                "zero": 69
+              },
+              "underwater": {
+                "n": 321,
+                "mean": -0.0028054127129211893,
+                "median": 0,
+                "interval": [
+                  -0.022122122140369137,
+                  0.016376382448644602
+                ],
+                "positive": 129,
+                "negative": 136,
+                "zero": 56
+              },
+              "surface_minus_underwater": {
+                "n": 321,
+                "mean": 0.007099780830294141,
+                "median": 0,
+                "interval": [
+                  -0.0207482941914572,
+                  0.03484038168667903
+                ],
+                "positive": 145,
+                "negative": 143,
+                "zero": 33
+              },
+              "logdensity": {
+                "n": 321,
+                "mean": 0.009929627238148393,
+                "median": -0.01816008016608084,
+                "interval": [
+                  -0.037633176924765664,
+                  0.05789040183163721
+                ],
+                "positive": 145,
+                "negative": 168,
+                "zero": 8
+              }
+            },
+            "positive_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            }
+          },
+          "B_minus_N0": {
+            "support": {
+              "input_rows": 393036,
+              "total_strata": 53988,
+              "matched_strata": 556,
+              "matched_rows": 14086,
+              "M0": 12352,
+              "M1": 1734
+            },
+            "n_strata": 556,
+            "surveys": 182,
+            "summary": {
+              "bird": {
+                "n": 182,
+                "mean": 0.0005144461626416839,
+                "median": 0,
+                "interval": [
+                  -0.0307174844086723,
+                  0.03172203500525714
+                ],
+                "positive": 71,
+                "negative": 79,
+                "zero": 32
+              },
+              "surface": {
+                "n": 182,
+                "mean": -0.003394022764461513,
+                "median": 0,
+                "interval": [
+                  -0.0343879724696921,
+                  0.027840635401772035
+                ],
+                "positive": 57,
+                "negative": 86,
+                "zero": 39
+              },
+              "underwater": {
+                "n": 182,
+                "mean": 0.0001728435195766882,
+                "median": 0,
+                "interval": [
+                  -0.0316669853023563,
+                  0.03233009535194344
+                ],
+                "positive": 66,
+                "negative": 78,
+                "zero": 38
+              },
+              "surface_minus_underwater": {
+                "n": 182,
+                "mean": -0.003566866284038206,
+                "median": 0,
+                "interval": [
+                  -0.047945199555945645,
+                  0.04090391775918452
+                ],
+                "positive": 82,
+                "negative": 79,
+                "zero": 21
+              },
+              "logdensity": {
+                "n": 182,
+                "mean": 0.054366575407256465,
+                "median": 0,
+                "interval": [
+                  -0.019088879143098394,
+                  0.12866871100302285
+                ],
+                "positive": 80,
+                "negative": 88,
+                "zero": 14
+              }
+            },
+            "positive_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            }
+          },
+          "P_minus_N0": {
+            "support": {
+              "input_rows": 399251,
+              "total_strata": 54395,
+              "matched_strata": 1590,
+              "matched_rows": 35193,
+              "M0": 29404,
+              "M1": 5789
+            },
+            "n_strata": 1590,
+            "surveys": 309,
+            "summary": {
+              "bird": {
+                "n": 309,
+                "mean": 0.014598231664104662,
+                "median": 0,
+                "interval": [
+                  -0.0064993437116700825,
+                  0.035996533931784695
+                ],
+                "positive": 131,
+                "negative": 122,
+                "zero": 56
+              },
+              "surface": {
+                "n": 309,
+                "mean": 0.00044941215189135366,
+                "median": 0,
+                "interval": [
+                  -0.01563431721168108,
+                  0.01664614552097908
+                ],
+                "positive": 110,
+                "negative": 129,
+                "zero": 70
+              },
+              "underwater": {
+                "n": 309,
+                "mean": 0.004227783177158142,
+                "median": 0,
+                "interval": [
+                  -0.01861493993334994,
+                  0.02708055638597343
+                ],
+                "positive": 127,
+                "negative": 132,
+                "zero": 50
+              },
+              "surface_minus_underwater": {
+                "n": 309,
+                "mean": -0.0037783710252667926,
+                "median": 0,
+                "interval": [
+                  -0.03141459177673958,
+                  0.0235184797962613
+                ],
+                "positive": 138,
+                "negative": 142,
+                "zero": 29
+              },
+              "logdensity": {
+                "n": 309,
+                "mean": 0.018746498964494235,
+                "median": 0.006241405182253579,
+                "interval": [
+                  -0.024634665651496992,
+                  0.06148307048200427
+                ],
+                "positive": 156,
+                "negative": 145,
+                "zero": 8
+              }
+            },
+            "positive_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            }
+          }
+        }
+      }
+    },
+    "restricted": {
+      "admission": {
+        "location_counts": {
+          "N0": 389884,
+          "OTHER": 7589,
+          "P": 7564,
+          "D": 5863,
+          "B": 3047,
+          "MIXED": 1949
+        },
+        "bird_positive_counts": {
+          "N0": 150741,
+          "P": 4314,
+          "OTHER": 3492,
+          "D": 2703,
+          "B": 1662,
+          "MIXED": 1336
+        },
+        "mammal_record_counts": {
+          "OTHER": 9180,
+          "P": 9143,
+          "D": 6760,
+          "B": 3751
+        }
+      },
+      "main": {
+        "three_group_support": {
+          "strata": 2,
+          "locations": 22
+        },
+        "pairs": {
+          "D_minus_P": {
+            "n_strata": 54,
+            "surveys": 34,
+            "summary": {
+              "S": {
+                "n": 34,
+                "mean": -0.03289009492685963,
+                "median": 0,
+                "interval": [
+                  -0.0896318491285403,
+                  0.01802921626984128
+                ],
+                "positive": 14,
+                "negative": 16,
+                "zero": 4
+              },
+              "Sweighted": {
+                "n": 34,
+                "mean": -0.03430357452454222,
+                "median": -0.021136363636363634,
+                "interval": [
+                  -0.08561660849803392,
+                  0.011383082024030279
+                ],
+                "positive": 11,
+                "negative": 19,
+                "zero": 4
+              },
+              "richness": {
+                "n": 34,
+                "mean": 0.010721288515406154,
+                "median": 0,
+                "interval": [
+                  -0.19763387021475257,
+                  0.22127958683473392
+                ],
+                "positive": 13,
+                "negative": 12,
+                "zero": 9
+              },
+              "logdensity": {
+                "n": 34,
+                "mean": 0.06230620078920202,
+                "median": 0.05271999315485518,
+                "interval": [
+                  -0.2161836113099728,
+                  0.34348656811010353
+                ],
+                "positive": 19,
+                "negative": 15,
+                "zero": 0
+              }
+            },
+            "positive_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "support": {
+              "input_rows": 7017,
+              "total_strata": 4295,
+              "matched_strata": 54,
+              "matched_rows": 345,
+              "M0": 180,
+              "M1": 165,
+              "dates": 50,
+              "surveys": 34
+            },
+            "transfer": {
+              "regions_available": 7,
+              "heldout_survey_union": 33,
+              "summary": {
+                "n": 4,
+                "mean": -0.017807765503066758,
+                "median": -0.03877908933061281,
+                "interval": [
+                  -0.0668196308884193,
+                  0.04417484479301016
+                ],
+                "positive": 1,
+                "negative": 3,
+                "zero": 0
+              },
+              "positive_gate": false,
+              "folds": [
+                {
+                  "region": "30N_220E360",
+                  "test_surveys": 8,
+                  "training_surveys": 26,
+                  "training_regions": 6,
+                  "strata": 13,
+                  "score": -0.016758239634887886,
+                  "train_norm": 0.07776371056791509,
+                  "test_norm": 0.04510610025756
+                },
+                {
+                  "region": "30N_240E360",
+                  "test_surveys": 9,
+                  "training_surveys": 25,
+                  "training_regions": 6,
+                  "strata": 9,
+                  "score": 0.07916643939945946,
+                  "train_norm": 0.0897002203621533,
+                  "test_norm": 0.18339255808572336
+                },
+                {
+                  "region": "50N_180E360",
+                  "test_surveys": 10,
+                  "training_surveys": 24,
+                  "training_regions": 6,
+                  "strata": 19,
+                  "score": -0.060799939026337735,
+                  "train_norm": 0.1996625872324282,
+                  "test_norm": 0.11842723592778258
+                },
+                {
+                  "region": "50N_200E360",
+                  "test_surveys": 6,
+                  "training_surveys": 28,
+                  "training_regions": 6,
+                  "strata": 6,
+                  "score": -0.07283932275050087,
+                  "train_norm": 0.10469761319871963,
+                  "test_norm": 0.32466051436612575
+                }
+              ],
+              "stops": [
+                {
+                  "region": "30N_140E360",
+                  "test_surveys": 1,
+                  "training_surveys": 33,
+                  "training_regions": 6,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "40N_140E360",
+                  "test_surveys": 2,
+                  "training_surveys": 32,
+                  "training_regions": 5,
+                  "strata": 4,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "40N_220E360",
+                  "test_surveys": 2,
+                  "training_surveys": 32,
+                  "training_regions": 6,
+                  "strata": 2,
+                  "reason": "SUPPORT"
+                }
+              ]
+            }
+          },
+          "B_minus_P": {
+            "n_strata": 30,
+            "surveys": 18,
+            "summary": {
+              "S": {
+                "n": 18,
+                "mean": -0.07040880364491478,
+                "median": -0.04270833333333335,
+                "interval": [
+                  -0.21741493790417404,
+                  0.07266694040270426
+                ],
+                "positive": 8,
+                "negative": 10,
+                "zero": 0
+              },
+              "Sweighted": {
+                "n": 18,
+                "mean": -0.099647076376753,
+                "median": -0.044130169598919584,
+                "interval": [
+                  -0.24765677570552297,
+                  0.03509539723727025
+                ],
+                "positive": 8,
+                "negative": 10,
+                "zero": 0
+              },
+              "richness": {
+                "n": 18,
+                "mean": -0.0008597883597883506,
+                "median": -0.03422619047619041,
+                "interval": [
+                  -0.20493303571428573,
+                  0.20846615961199297
+                ],
+                "positive": 8,
+                "negative": 10,
+                "zero": 0
+              },
+              "logdensity": {
+                "n": 18,
+                "mean": -0.09548112668144426,
+                "median": 0.05047152347011036,
+                "interval": [
+                  -0.4922114880044587,
+                  0.21523402822367002
+                ],
+                "positive": 9,
+                "negative": 9,
+                "zero": 0
+              }
+            },
+            "positive_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "support": {
+              "input_rows": 5976,
+              "total_strata": 3586,
+              "matched_strata": 30,
+              "matched_rows": 223,
+              "M0": 120,
+              "M1": 103,
+              "dates": 30,
+              "surveys": 18
+            },
+            "transfer": {
+              "regions_available": 2,
+              "heldout_survey_union": 0,
+              "summary": null,
+              "positive_gate": false,
+              "folds": [],
+              "stops": [
+                {
+                  "region": "30N_220E360",
+                  "test_surveys": 13,
+                  "training_surveys": 5,
+                  "training_regions": 1,
+                  "strata": 23,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "50N_180E360",
+                  "test_surveys": 5,
+                  "training_surveys": 13,
+                  "training_regions": 1,
+                  "strata": 7,
+                  "reason": "SUPPORT"
+                }
+              ]
+            }
+          },
+          "D_minus_B": {
+            "n_strata": 22,
+            "surveys": 18,
+            "summary": {
+              "S": {
+                "n": 18,
+                "mean": 0.05530864197530864,
+                "median": 0.006111111111111133,
+                "interval": [
+                  -0.03611111111111112,
+                  0.15842669753086416
+                ],
+                "positive": 10,
+                "negative": 6,
+                "zero": 2
+              },
+              "Sweighted": {
+                "n": 18,
+                "mean": 0.07069174004149961,
+                "median": 0.007143502164510954,
+                "interval": [
+                  -0.005491640397459117,
+                  0.1662729465391357
+                ],
+                "positive": 10,
+                "negative": 6,
+                "zero": 2
+              },
+              "richness": {
+                "n": 18,
+                "mean": -0.02407407407407406,
+                "median": -0.041666666666666685,
+                "interval": [
+                  -0.2268518518518519,
+                  0.18981481481481483
+                ],
+                "positive": 5,
+                "negative": 9,
+                "zero": 4
+              },
+              "logdensity": {
+                "n": 18,
+                "mean": -0.033938948128693136,
+                "median": -0.07162262938747432,
+                "interval": [
+                  -0.3169999614602819,
+                  0.25314349532514324
+                ],
+                "positive": 9,
+                "negative": 9,
+                "zero": 0
+              }
+            },
+            "positive_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "support": {
+              "input_rows": 4365,
+              "total_strata": 2971,
+              "matched_strata": 22,
+              "matched_rows": 125,
+              "M0": 62,
+              "M1": 63,
+              "dates": 22,
+              "surveys": 18
+            },
+            "transfer": {
+              "regions_available": 5,
+              "heldout_survey_union": 3,
+              "summary": {
+                "n": 1,
+                "mean": -0.04577685090068937,
+                "median": -0.04577685090068937,
+                "interval": [
+                  -0.04577685090068937,
+                  -0.04577685090068937
+                ],
+                "positive": 0,
+                "negative": 1,
+                "zero": 0
+              },
+              "positive_gate": false,
+              "folds": [
+                {
+                  "region": "50N_180E360",
+                  "test_surveys": 3,
+                  "training_surveys": 15,
+                  "training_regions": 4,
+                  "strata": 3,
+                  "score": -0.04577685090068937,
+                  "train_norm": 0.2437979176448299,
+                  "test_norm": 0.10393492741038726
+                }
+              ],
+              "stops": [
+                {
+                  "region": "30N_220E360",
+                  "test_surveys": 8,
+                  "training_surveys": 10,
+                  "training_regions": 4,
+                  "strata": 10,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "40N_220E360",
+                  "test_surveys": 2,
+                  "training_surveys": 16,
+                  "training_regions": 4,
+                  "strata": 2,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "50N_200E360",
+                  "test_surveys": 5,
+                  "training_surveys": 13,
+                  "training_regions": 4,
+                  "strata": 6,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "50N_220E360",
+                  "test_surveys": 1,
+                  "training_surveys": 17,
+                  "training_regions": 4,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                }
+              ]
+            }
+          }
+        },
+        "reference": {
+          "D_minus_N0": {
+            "support": {
+              "input_rows": 395747,
+              "total_strata": 54234,
+              "matched_strata": 1064,
+              "matched_rows": 29383,
+              "M0": 26350,
+              "M1": 3033
+            },
+            "n_strata": 1064,
+            "surveys": 299,
+            "summary": {
+              "bird": {
+                "n": 299,
+                "mean": 0.011007918881221284,
+                "median": 0,
+                "interval": [
+                  -0.010342296785006217,
+                  0.03173771434373944
+                ],
+                "positive": 130,
+                "negative": 116,
+                "zero": 53
+              },
+              "surface": {
+                "n": 299,
+                "mean": -0.007009462543108992,
+                "median": 0,
+                "interval": [
+                  -0.027295943581910644,
+                  0.01265360678652531
+                ],
+                "positive": 93,
+                "negative": 123,
+                "zero": 83
+              },
+              "underwater": {
+                "n": 299,
+                "mean": 0.0032016138433584515,
+                "median": 0,
+                "interval": [
+                  -0.017767117950685644,
+                  0.024877569383362306
+                ],
+                "positive": 116,
+                "negative": 130,
+                "zero": 53
+              },
+              "surface_minus_underwater": {
+                "n": 299,
+                "mean": -0.01021107638646745,
+                "median": 0,
+                "interval": [
+                  -0.04344062717352845,
+                  0.020941935996195746
+                ],
+                "positive": 136,
+                "negative": 131,
+                "zero": 32
+              },
+              "logdensity": {
+                "n": 299,
+                "mean": 0.01607834319567876,
+                "median": -0.010775431020781486,
+                "interval": [
+                  -0.03866911460954754,
+                  0.07196637157774785
+                ],
+                "positive": 136,
+                "negative": 153,
+                "zero": 10
+              }
+            },
+            "positive_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            }
+          },
+          "B_minus_N0": {
+            "support": {
+              "input_rows": 392931,
+              "total_strata": 54117,
+              "matched_strata": 535,
+              "matched_rows": 13126,
+              "M0": 11477,
+              "M1": 1649
+            },
+            "n_strata": 535,
+            "surveys": 180,
+            "summary": {
+              "bird": {
+                "n": 180,
+                "mean": 0.01141030684300886,
+                "median": 0,
+                "interval": [
+                  -0.020644180454166612,
+                  0.04341424086697973
+                ],
+                "positive": 74,
+                "negative": 79,
+                "zero": 27
+              },
+              "surface": {
+                "n": 180,
+                "mean": 0.011691064408324094,
+                "median": 0,
+                "interval": [
+                  -0.01974866196821897,
+                  0.04377919106626288
+                ],
+                "positive": 66,
+                "negative": 83,
+                "zero": 31
+              },
+              "underwater": {
+                "n": 180,
+                "mean": 0.01221457901916172,
+                "median": 0,
+                "interval": [
+                  -0.020063736834940258,
+                  0.0446501222981062
+                ],
+                "positive": 71,
+                "negative": 76,
+                "zero": 33
+              },
+              "surface_minus_underwater": {
+                "n": 180,
+                "mean": -0.0005235146108376301,
+                "median": 0,
+                "interval": [
+                  -0.047201499060157304,
+                  0.046256313640889946
+                ],
+                "positive": 77,
+                "negative": 82,
+                "zero": 21
+              },
+              "logdensity": {
+                "n": 180,
+                "mean": 0.05813417948208014,
+                "median": 0,
+                "interval": [
+                  -0.012255014077878804,
+                  0.12957692092293013
+                ],
+                "positive": 86,
+                "negative": 83,
+                "zero": 11
+              }
+            },
+            "positive_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            }
+          },
+          "P_minus_N0": {
+            "support": {
+              "input_rows": 397448,
+              "total_strata": 54474,
+              "matched_strata": 1258,
+              "matched_rows": 29344,
+              "M0": 24842,
+              "M1": 4502
+            },
+            "n_strata": 1258,
+            "surveys": 296,
+            "summary": {
+              "bird": {
+                "n": 296,
+                "mean": 0.013174765122839133,
+                "median": 0,
+                "interval": [
+                  -0.01043911977029787,
+                  0.03689909041346929
+                ],
+                "positive": 119,
+                "negative": 118,
+                "zero": 59
+              },
+              "surface": {
+                "n": 296,
+                "mean": -0.0035889868535128465,
+                "median": 0,
+                "interval": [
+                  -0.023564562273346967,
+                  0.01683211183229066
+                ],
+                "positive": 92,
+                "negative": 133,
+                "zero": 71
+              },
+              "underwater": {
+                "n": 296,
+                "mean": 0.023902705009140587,
+                "median": 0,
+                "interval": [
+                  0.000873468206779111,
+                  0.047453067692441404
+                ],
+                "positive": 126,
+                "negative": 119,
+                "zero": 51
+              },
+              "surface_minus_underwater": {
+                "n": 296,
+                "mean": -0.027491691862653437,
+                "median": 0,
+                "interval": [
+                  -0.05626365257943723,
+                  0.0010448621801224624
+                ],
+                "positive": 123,
+                "negative": 147,
+                "zero": 26
+              },
+              "logdensity": {
+                "n": 296,
+                "mean": 0.05322395665815489,
+                "median": 0.0006557301550758066,
+                "interval": [
+                  0.003359408735834305,
+                  0.10357110785352874
+                ],
+                "positive": 148,
+                "negative": 143,
+                "zero": 5
+              }
+            },
+            "positive_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            }
+          }
+        }
+      },
+      "shifted": {
+        "three_group_support": {
+          "strata": 6,
+          "locations": 53
+        },
+        "pairs": {
+          "D_minus_P": {
+            "n_strata": 55,
+            "surveys": 34,
+            "summary": {
+              "S": {
+                "n": 34,
+                "mean": -0.004343331777155325,
+                "median": 0,
+                "interval": [
+                  -0.08644277836134456,
+                  0.0770275482415188
+                ],
+                "positive": 15,
+                "negative": 16,
+                "zero": 3
+              },
+              "Sweighted": {
+                "n": 34,
+                "mean": 0.014843373542768774,
+                "median": 0.009259433868690502,
+                "interval": [
+                  -0.06325881943502044,
+                  0.0921521811357183
+                ],
+                "positive": 19,
+                "negative": 14,
+                "zero": 1
+              },
+              "richness": {
+                "n": 34,
+                "mean": -0.0344654528478058,
+                "median": 0,
+                "interval": [
+                  -0.2474734477124183,
+                  0.18278944911297848
+                ],
+                "positive": 13,
+                "negative": 14,
+                "zero": 7
+              },
+              "logdensity": {
+                "n": 34,
+                "mean": 0.012954333427759805,
+                "median": 0.04911253809023619,
+                "interval": [
+                  -0.266359172241665,
+                  0.2992353458775706
+                ],
+                "positive": 18,
+                "negative": 16,
+                "zero": 0
+              }
+            },
+            "positive_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "support": {
+              "input_rows": 7017,
+              "total_strata": 4289,
+              "matched_strata": 55,
+              "matched_rows": 367,
+              "M0": 198,
+              "M1": 169,
+              "dates": 52,
+              "surveys": 34
+            },
+            "transfer": {
+              "regions_available": 7,
+              "heldout_survey_union": 33,
+              "summary": {
+                "n": 4,
+                "mean": 0.012040338199149835,
+                "median": 0.01219374806471953,
+                "interval": [
+                  -0.003469779645156816,
+                  0.027550456043456486
+                ],
+                "positive": 2,
+                "negative": 2,
+                "zero": 0
+              },
+              "positive_gate": false,
+              "folds": [
+                {
+                  "region": "30N_220E360",
+                  "test_surveys": 10,
+                  "training_surveys": 24,
+                  "training_regions": 6,
+                  "strata": 14,
+                  "score": 0.02447855093506499,
+                  "train_norm": 0.08240689458762705,
+                  "test_norm": 0.18050776441515842
+                },
+                {
+                  "region": "30N_240E360",
+                  "test_surveys": 7,
+                  "training_surveys": 27,
+                  "training_regions": 6,
+                  "strata": 7,
+                  "score": 0.030622361151847983,
+                  "train_norm": 0.07321136174865527,
+                  "test_norm": 0.28531097526683014
+                },
+                {
+                  "region": "50N_180E360",
+                  "test_surveys": 13,
+                  "training_surveys": 21,
+                  "training_regions": 5,
+                  "strata": 24,
+                  "score": -0.0000910548056259259,
+                  "train_norm": 0.12664908823877605,
+                  "test_norm": 0.0878127571832181
+                },
+                {
+                  "region": "50N_200E360",
+                  "test_surveys": 4,
+                  "training_surveys": 30,
+                  "training_regions": 6,
+                  "strata": 5,
+                  "score": -0.006848504484687707,
+                  "train_norm": 0.08198732830775743,
+                  "test_norm": 0.26645770892985654
+                }
+              ],
+              "stops": [
+                {
+                  "region": "30N_140E360",
+                  "test_surveys": 1,
+                  "training_surveys": 33,
+                  "training_regions": 6,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "40N_140E360",
+                  "test_surveys": 2,
+                  "training_surveys": 32,
+                  "training_regions": 4,
+                  "strata": 3,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "40N_220E360",
+                  "test_surveys": 1,
+                  "training_surveys": 33,
+                  "training_regions": 6,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                }
+              ]
+            }
+          },
+          "B_minus_P": {
+            "n_strata": 33,
+            "surveys": 20,
+            "summary": {
+              "S": {
+                "n": 20,
+                "mean": -0.05052017195767196,
+                "median": -0.048267195767195736,
+                "interval": [
+                  -0.18659260912698417,
+                  0.08136884920634921
+                ],
+                "positive": 6,
+                "negative": 13,
+                "zero": 1
+              },
+              "Sweighted": {
+                "n": 20,
+                "mean": -0.06191010364800632,
+                "median": -0.01926558626558626,
+                "interval": [
+                  -0.2015709391974962,
+                  0.06745065800017368
+                ],
+                "positive": 8,
+                "negative": 11,
+                "zero": 1
+              },
+              "richness": {
+                "n": 20,
+                "mean": 0.09698430735930737,
+                "median": 0,
+                "interval": [
+                  -0.08704388528138529,
+                  0.2950387175324675
+                ],
+                "positive": 9,
+                "negative": 8,
+                "zero": 3
+              },
+              "logdensity": {
+                "n": 20,
+                "mean": 0.17207051482429597,
+                "median": 0.08573038901383805,
+                "interval": [
+                  -0.0785797305310431,
+                  0.42962179950819807
+                ],
+                "positive": 13,
+                "negative": 7,
+                "zero": 0
+              }
+            },
+            "positive_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "support": {
+              "input_rows": 5976,
+              "total_strata": 3565,
+              "matched_strata": 33,
+              "matched_rows": 257,
+              "M0": 146,
+              "M1": 111,
+              "dates": 33,
+              "surveys": 20
+            },
+            "transfer": {
+              "regions_available": 4,
+              "heldout_survey_union": 3,
+              "summary": {
+                "n": 1,
+                "mean": -0.08541994335411404,
+                "median": -0.08541994335411404,
+                "interval": [
+                  -0.08541994335411404,
+                  -0.08541994335411404
+                ],
+                "positive": 0,
+                "negative": 1,
+                "zero": 0
+              },
+              "positive_gate": false,
+              "folds": [
+                {
+                  "region": "50N_180E360",
+                  "test_surveys": 3,
+                  "training_surveys": 17,
+                  "training_regions": 3,
+                  "strata": 6,
+                  "score": -0.08541994335411404,
+                  "train_norm": 0.14099899185541095,
+                  "test_norm": 0.2404503303095956
+                }
+              ],
+              "stops": [
+                {
+                  "region": "30N_220E360",
+                  "test_surveys": 14,
+                  "training_surveys": 6,
+                  "training_regions": 3,
+                  "strata": 24,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "30N_240E360",
+                  "test_surveys": 1,
+                  "training_surveys": 19,
+                  "training_regions": 3,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "60N_180E360",
+                  "test_surveys": 2,
+                  "training_surveys": 18,
+                  "training_regions": 3,
+                  "strata": 2,
+                  "reason": "SUPPORT"
+                }
+              ]
+            }
+          },
+          "D_minus_B": {
+            "n_strata": 25,
+            "surveys": 20,
+            "summary": {
+              "S": {
+                "n": 20,
+                "mean": 0.05128425925925926,
+                "median": -5.551115123125783e-17,
+                "interval": [
+                  -0.06492914351851851,
+                  0.18571620370370365
+                ],
+                "positive": 8,
+                "negative": 10,
+                "zero": 2
+              },
+              "Sweighted": {
+                "n": 20,
+                "mean": 0.060232935805281926,
+                "median": -5.551115123125783e-17,
+                "interval": [
+                  -0.053515066968674044,
+                  0.19262773247162382
+                ],
+                "positive": 9,
+                "negative": 10,
+                "zero": 1
+              },
+              "richness": {
+                "n": 20,
+                "mean": 0.019722222222222224,
+                "median": 0,
+                "interval": [
+                  -0.18777777777777777,
+                  0.2155625
+                ],
+                "positive": 7,
+                "negative": 6,
+                "zero": 7
+              },
+              "logdensity": {
+                "n": 20,
+                "mean": -0.10264517049493879,
+                "median": 0.03835483275990481,
+                "interval": [
+                  -0.48088288618180525,
+                  0.24077916008097047
+                ],
+                "positive": 11,
+                "negative": 9,
+                "zero": 0
+              }
+            },
+            "positive_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "S": false,
+              "Sweighted": false,
+              "richness": false,
+              "logdensity": false
+            },
+            "support": {
+              "input_rows": 4365,
+              "total_strata": 2980,
+              "matched_strata": 25,
+              "matched_rows": 136,
+              "M0": 64,
+              "M1": 72,
+              "dates": 24,
+              "surveys": 20
+            },
+            "transfer": {
+              "regions_available": 6,
+              "heldout_survey_union": 8,
+              "summary": {
+                "n": 2,
+                "mean": -0.08343358444889373,
+                "median": -0.08343358444889373,
+                "interval": [
+                  -0.13328495456146025,
+                  -0.0335822143363272
+                ],
+                "positive": 0,
+                "negative": 2,
+                "zero": 0
+              },
+              "positive_gate": false,
+              "folds": [
+                {
+                  "region": "50N_180E360",
+                  "test_surveys": 3,
+                  "training_surveys": 17,
+                  "training_regions": 4,
+                  "strata": 3,
+                  "score": -0.13328495456146025,
+                  "train_norm": 0.15037382616102868,
+                  "test_norm": 0.20712447633451003
+                },
+                {
+                  "region": "50N_200E360",
+                  "test_surveys": 5,
+                  "training_surveys": 15,
+                  "training_regions": 5,
+                  "strata": 7,
+                  "score": -0.0335822143363272,
+                  "train_norm": 0.11522776692969856,
+                  "test_norm": 0.1684332710714866
+                }
+              ],
+              "stops": [
+                {
+                  "region": "30N_220E360",
+                  "test_surveys": 9,
+                  "training_surveys": 11,
+                  "training_regions": 5,
+                  "strata": 11,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "40N_220E360",
+                  "test_surveys": 1,
+                  "training_surveys": 19,
+                  "training_regions": 5,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "50N_160E360",
+                  "test_surveys": 1,
+                  "training_surveys": 19,
+                  "training_regions": 5,
+                  "strata": 1,
+                  "reason": "SUPPORT"
+                },
+                {
+                  "region": "50N_220E360",
+                  "test_surveys": 2,
+                  "training_surveys": 18,
+                  "training_regions": 5,
+                  "strata": 2,
+                  "reason": "SUPPORT"
+                }
+              ]
+            }
+          }
+        },
+        "reference": {
+          "D_minus_N0": {
+            "support": {
+              "input_rows": 395747,
+              "total_strata": 54129,
+              "matched_strata": 1074,
+              "matched_rows": 29329,
+              "M0": 26275,
+              "M1": 3054
+            },
+            "n_strata": 1074,
+            "surveys": 299,
+            "summary": {
+              "bird": {
+                "n": 299,
+                "mean": -0.0030841752662881185,
+                "median": 0,
+                "interval": [
+                  -0.023686340774801688,
+                  0.017073173076139543
+                ],
+                "positive": 117,
+                "negative": 128,
+                "zero": 54
+              },
+              "surface": {
+                "n": 299,
+                "mean": -0.0037023571450851347,
+                "median": 0,
+                "interval": [
+                  -0.02242031918450397,
+                  0.015034851365487472
+                ],
+                "positive": 87,
+                "negative": 138,
+                "zero": 74
+              },
+              "underwater": {
+                "n": 299,
+                "mean": -0.0003298488509363499,
+                "median": 0,
+                "interval": [
+                  -0.02090982600007496,
+                  0.019910643305696724
+                ],
+                "positive": 114,
+                "negative": 126,
+                "zero": 59
+              },
+              "surface_minus_underwater": {
+                "n": 299,
+                "mean": -0.0033725082941487854,
+                "median": 0,
+                "interval": [
+                  -0.03271355754069584,
+                  0.025938130704388888
+                ],
+                "positive": 132,
+                "negative": 135,
+                "zero": 32
+              },
+              "logdensity": {
+                "n": 299,
+                "mean": 0.008825525935998143,
+                "median": -0.011511816623604856,
+                "interval": [
+                  -0.04056829202467282,
+                  0.05811979894766041
+                ],
+                "positive": 132,
+                "negative": 155,
+                "zero": 12
+              }
+            },
+            "positive_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            }
+          },
+          "B_minus_N0": {
+            "support": {
+              "input_rows": 392931,
+              "total_strata": 53987,
+              "matched_strata": 536,
+              "matched_rows": 13407,
+              "M0": 11748,
+              "M1": 1659
+            },
+            "n_strata": 536,
+            "surveys": 179,
+            "summary": {
+              "bird": {
+                "n": 179,
+                "mean": 0.0037758521463878226,
+                "median": 0,
+                "interval": [
+                  -0.02736645352183737,
+                  0.034689185207225845
+                ],
+                "positive": 69,
+                "negative": 78,
+                "zero": 32
+              },
+              "surface": {
+                "n": 179,
+                "mean": -0.003447078031311011,
+                "median": 0,
+                "interval": [
+                  -0.03394296450298492,
+                  0.02689789704742492
+                ],
+                "positive": 55,
+                "negative": 85,
+                "zero": 39
+              },
+              "underwater": {
+                "n": 179,
+                "mean": 0.0017650830854256535,
+                "median": 0,
+                "interval": [
+                  -0.03100373229250725,
+                  0.033028489193969265
+                ],
+                "positive": 65,
+                "negative": 76,
+                "zero": 38
+              },
+              "surface_minus_underwater": {
+                "n": 179,
+                "mean": -0.005212161116736665,
+                "median": 0,
+                "interval": [
+                  -0.05035299010553713,
+                  0.04004672962187731
+                ],
+                "positive": 79,
+                "negative": 80,
+                "zero": 20
+              },
+              "logdensity": {
+                "n": 179,
+                "mean": 0.06203783046552162,
+                "median": 0,
+                "interval": [
+                  -0.00934433712941533,
+                  0.13525340664744084
+                ],
+                "positive": 78,
+                "negative": 87,
+                "zero": 14
+              }
+            },
+            "positive_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            }
+          },
+          "P_minus_N0": {
+            "support": {
+              "input_rows": 397448,
+              "total_strata": 54308,
+              "matched_strata": 1253,
+              "matched_rows": 29714,
+              "M0": 25196,
+              "M1": 4518
+            },
+            "n_strata": 1253,
+            "surveys": 290,
+            "summary": {
+              "bird": {
+                "n": 290,
+                "mean": 0.025188804466889803,
+                "median": 0,
+                "interval": [
+                  0.003885656358476893,
+                  0.04762053915082907
+                ],
+                "positive": 129,
+                "negative": 104,
+                "zero": 57
+              },
+              "surface": {
+                "n": 290,
+                "mean": 0.0019554290435573143,
+                "median": 0,
+                "interval": [
+                  -0.01606862709781406,
+                  0.02061397461857803
+                ],
+                "positive": 103,
+                "negative": 119,
+                "zero": 68
+              },
+              "underwater": {
+                "n": 290,
+                "mean": 0.007856431133235978,
+                "median": 0,
+                "interval": [
+                  -0.015758421816431202,
+                  0.03158817767250726
+                ],
+                "positive": 120,
+                "negative": 122,
+                "zero": 48
+              },
+              "surface_minus_underwater": {
+                "n": 290,
+                "mean": -0.0059010020896786645,
+                "median": 0,
+                "interval": [
+                  -0.0360034365270612,
+                  0.024411883314495026
+                ],
+                "positive": 131,
+                "negative": 132,
+                "zero": 27
+              },
+              "logdensity": {
+                "n": 290,
+                "mean": 0.032548300348624284,
+                "median": 0.003996311814615486,
+                "interval": [
+                  -0.012776959629574224,
+                  0.07682138228841211
+                ],
+                "positive": 147,
+                "negative": 137,
+                "zero": 6
+              }
+            },
+            "positive_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            },
+            "negative_gate": {
+              "bird": false,
+              "surface": false,
+              "underwater": false,
+              "surface_minus_underwater": false,
+              "logdensity": false
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "status": "SOURCE_ONLY",
+  "no_fit": true,
+  "files": {
+    "patches.xlsx": {
+      "status": "HASH_VERIFIED",
+      "name": "patches.xlsx",
+      "bytes": 575256,
+      "md5": "05aa120e5961d4556856de300f430316",
+      "sha256": "c4b63cdad5146f1d05ec529308622f97db167b4b36f7b0778e5abafc0cda5eb4",
+      "sheets": {
+        "patches": {
+          "header": {
+            "A": "PatchID",
+            "B": "TagID",
+            "C": "tideID",
+            "D": "X",
+            "E": "Y",
+            "F": "Xsd",
+            "G": "Ysd",
+            "H": "StartTime",
+            "I": "EndTime",
+            "J": "HTtime",
+            "K": "HTwater",
+            "L": "LTtime",
+            "M": "LTwater",
+            "N": "HTtime2",
+            "O": "HTwater2",
+            "P": "DayTime",
+            "Q": "GizzardCatch",
+            "R": "GizzardRelease",
+            "S": "Treatment",
+            "T": "ReleaseDay"
+          },
+          "n_rows": 3904,
+          "nonempty": {
+            "A": 3904,
+            "B": 3904,
+            "C": 3904,
+            "D": 3904,
+            "E": 3904,
+            "F": 3904,
+            "G": 3904,
+            "H": 3904,
+            "I": 3904,
+            "J": 3904,
+            "K": 3904,
+            "L": 3904,
+            "M": 3904,
+            "N": 3904,
+            "O": 3904,
+            "P": 3904,
+            "Q": 3904,
+            "R": 3904,
+            "S": 3904,
+            "T": 3904
+          },
+          "distinct": {
+            "A": 3904,
+            "B": 38,
+            "C": 66,
+            "D": 3826,
+            "E": 3228,
+            "F": 3904,
+            "G": 3904,
+            "H": 3892,
+            "I": 3888,
+            "J": 66,
+            "K": 39,
+            "L": 66,
+            "M": 39,
+            "N": 66,
+            "O": 39,
+            "P": 2,
+            "Q": 38,
+            "R": 38,
+            "S": 3,
+            "T": 4
+          },
+          "widths": {
+            "20": 3904
+          }
+        },
+        "column description": {
+          "header": {
+            "A": "Column",
+            "B": "Description"
+          },
+          "n_rows": 20,
+          "nonempty": {
+            "A": 20,
+            "B": 20
+          },
+          "distinct": {
+            "A": 20,
+            "B": 20
+          },
+          "widths": {
+            "2": 20
+          },
+          "documentation_rows": [
+            {
+              "A": "PatchID",
+              "B": "Unique ID per Residence patch"
+            },
+            {
+              "A": "TagID",
+              "B": "Unique ID per tagged bird"
+            },
+            {
+              "A": "tideID",
+              "B": "Unique ID per low tide"
+            },
+            {
+              "A": "X",
+              "B": "Longitude (UTM zone 28N)"
+            },
+            {
+              "A": "Y",
+              "B": "Latitude (UTM zone 28N)"
+            },
+            {
+              "A": "Xsd",
+              "B": "Error estimate in Longitude in meters"
+            },
+            {
+              "A": "Ysd",
+              "B": "Error estimate in Latitude in meters"
+            },
+            {
+              "A": "StartTime",
+              "B": "Estimated time of arrival at residence patch (UTC)"
+            },
+            {
+              "A": "EndTime",
+              "B": "Estimated time of departure from residence patch (UTC)"
+            },
+            {
+              "A": "HTtime",
+              "B": "Time of preceding high tide (UTC)"
+            },
+            {
+              "A": "HTwater",
+              "B": "Water level at preceding high tide (meters)"
+            },
+            {
+              "A": "LTtime",
+              "B": "Time of low tide"
+            },
+            {
+              "A": "LTwater",
+              "B": "Water level at low tide (meters)"
+            },
+            {
+              "A": "HTtime2",
+              "B": "Time of next high tide"
+            },
+            {
+              "A": "HTwater2",
+              "B": "Water level at succeeding high tide (meters)"
+            },
+            {
+              "A": "DayTime",
+              "B": "Whether the low tide overlaps with the daytime (0) or not (1)"
+            },
+            {
+              "A": "GizzardCatch",
+              "B": "Estimated gizzard mass after catch (g)"
+            },
+            {
+              "A": "GizzardRelease",
+              "B": "Estimated gizzard mass before release (g)"
+            },
+            {
+              "A": "Treatment",
+              "B": "Whether the bird was in a treatment group"
+            },
+            {
+              "A": "ReleaseDay",
+              "B": "Day of release (count starting at 9 January 2013)"
+            }
+          ]
+        }
+      }
+    },
+    "benthos.xlsx": {
+      "status": "HASH_VERIFIED",
+      "name": "benthos.xlsx",
+      "bytes": 227840,
+      "md5": "d7270da5582e8b9ff5150a884b57df2c",
+      "sha256": "8d328ea9d9a31bdca6a4d3c2503b4237ba03c3c647d1051c1ee314eb2cb5fdcb",
+      "sheets": {
+        "benthos": {
+          "header": {
+            "A": "PreyID",
+            "B": "SampleID",
+            "C": "LocationID",
+            "D": "Species",
+            "E": "Length",
+            "F": "DQ"
+          },
+          "n_rows": 6748,
+          "nonempty": {
+            "A": 6748,
+            "B": 6748,
+            "C": 6748,
+            "D": 6748,
+            "E": 6748,
+            "F": 6748
+          },
+          "distinct": {
+            "A": 6748,
+            "B": 302,
+            "C": 42,
+            "D": 12,
+            "E": 160,
+            "F": 521
+          },
+          "widths": {
+            "6": 6748
+          }
+        },
+        "description": {
+          "header": {
+            "A": "Column",
+            "B": "Description"
+          },
+          "n_rows": 6,
+          "nonempty": {
+            "A": 6,
+            "B": 6
+          },
+          "distinct": {
+            "A": 6,
+            "B": 6
+          },
+          "widths": {
+            "2": 6
+          },
+          "documentation_rows": [
+            {
+              "A": "PreyID",
+              "B": "Unique ID per individual prey"
+            },
+            {
+              "A": "SampleID",
+              "B": "Unique ID per sample"
+            },
+            {
+              "A": "LocationID",
+              "B": "Unique ID per location"
+            },
+            {
+              "A": "Species",
+              "B": "Species name"
+            },
+            {
+              "A": "Length",
+              "B": "Length in mm"
+            },
+            {
+              "A": "DQ",
+              "B": "Estimated digestive quality (ash-free dry flesh mass divided by dry shell mass)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "run": 47757132742,
+  "job": 146422946871
+}

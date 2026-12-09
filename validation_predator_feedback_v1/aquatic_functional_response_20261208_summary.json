@@ -1,0 +1,1086 @@
+{
+  "status": "COMPLETE_DESCRIPTIVE",
+  "synthetic": "PASS",
+  "files": {
+    "Portalier_et_al_2021_Predator_Prey_Interactions.csv": {
+      "bytes": 66184,
+      "md5": "e35d59ce9c3423e942f7325ce803989c",
+      "sha256": "5615e83d2529b3c39159f04c9dc14ccab3948c26b874849d3c112c88552ad3ff"
+    },
+    "Portalier_et_al_2021_Species_Speeds.csv": {
+      "bytes": 7226,
+      "md5": "7d190a0a4d972d2d305e6813b0ecfa36",
+      "sha256": "9acd09b57dc8325e7828d895c8a94f340f508e4bda6994438e8c951d676032a9"
+    },
+    "Readme.pdf": {
+      "bytes": 168905,
+      "md5": "e1b4ebe6eecd246fd8ae415de12b7cbd",
+      "sha256": "3e7242c9ee1805abd77aca8566006db13224fd122a0968d6b9ef61f345b18f09"
+    }
+  },
+  "hansen": {
+    "status": "SOURCE_STOP",
+    "title": "Evidence for a by-product mutualism in a group hunter depends on prey movement state",
+    "identifier": "doi:10.5061/dryad.5x69p8dc9",
+    "version": "/api/v2/versions/308104",
+    "inventory": [
+      {
+        "path": "drivers_of_isolation_events.CSV",
+        "size": 33123901,
+        "digest": "824586609fccdf166ac62c562ef42bbd9354554d54dc8ae2b71a7bc30f13612b",
+        "download": "/api/v2/files/3360465/download"
+      },
+      {
+        "path": "predator_positions_during_attacks_isolate_analysis.csv",
+        "size": 3327,
+        "digest": "629da2964ea9f99c7b45caba3455ab04d30793f53e3d995ab5a09e1806178076",
+        "download": "/api/v2/files/3360461/download"
+      },
+      {
+        "path": "predator_positions_during_attacks_stat_mob_analysis.csv",
+        "size": 3567,
+        "digest": "a543e5b5b6ff9129b2607ad7971343ae596858c14cede39452a12ac2676234e2",
+        "download": "/api/v2/files/3360462/download"
+      },
+      {
+        "path": "README.md",
+        "size": 11061,
+        "digest": "ad5b557b0b78c54c0e25a3e268ad1891231b4811a741c3fba15ace656c1ddfa0",
+        "download": "/api/v2/files/3360470/download"
+      },
+      {
+        "path": "the_relationship_between_predator_behaviour_and_differences_in_prey.csv",
+        "size": 258027,
+        "digest": "085e8e445cd5ea1f1057a7a6a951193cf62ace93e7721697d38c5765a403f0cf",
+        "download": "/api/v2/files/3360464/download"
+      }
+    ],
+    "error": "HTTPError: HTTP Error 401: Unauthorized",
+    "preserved_without_retry": true
+  },
+  "readme_definition_excerpt": "Inferring size-based functional responses from the physical prop-\nerties of the medium\nSébastien M.J. Portalier, Gregor F. Fussmann, Michel Loreau, Mehdi Cherif\n\nFrontiers in Ecology and Evolution\n\nDOI: 10.3389/fevo.2021.761984\n\n\n\nCorresponding author: sebastien.portalier@mail.mcgill.ca\n\n\n\nThe present file provides explanations for all the variables in the two databases used in the main\n\ntext and supplementary material, as well as references for the data.\n\n\n\nFile: Portalier_et_al_2021_Species_Speeds.csv\n\nThis database contains data used to test the species-speed computed by the model presented in the\n\nmain text. Data comes from a meta-analysis Hirt et al. (2017).\n\nEach entry includes:\n\n    • species.name: species taxonomic name\n\n\n    • taxonomic.group: species taxonomic group\n\n\n    • locomotion.mode: locomotion mode1\n\n\n    • body.mass.kg: body mass (in kg)\n\n\n    • speed.m.s−1: species-speed (in m.s−1 )\n\n\n    • references: reference link to studies where each entry was found2\n\n                                                                                         1\n\fNotes\n\n1 some species may exhibit different locomotion modes, but only the measured mode is mentioned\n\n\nhere\n\n2 references link to the meta-analysis where each entry was found. Therefore the present database\n\n\ndoes not refer to the original study where the data point was measured.\n\n\n\n\nFile: Portalier_et_al_2021_Predator_Prey_Interactions.csv\n\nThis database contains data used to test the model presented in the main text. Data comes from\n\nseveral sources.\n\nEach entry includes:\n\n\n    • habitat: habitat1\n\n\n    • predator.species: predator taxonomic name\n\n\n    • predator.mass.kg: predator mass (in kg)\n\n\n    • prey species: prey taxonomic name\n\n\n    • prey.mass.kg: prey mass (in kg)\n\n\n    • predation.trait: trait measured2\n\n\n    • trait.value: trait value\n\n\n    • trait.unit: trait unit\n\n\n\n                                                                                        2\n\f    • references: reference link to original studies where each entry was found3\n\n\n    • meta.analysis: reference link to meta-analysis where each entry was found4\n\n\n\n\nNotes\n\n1 \"habitat\" refers to the habitat where the measured was done, which may differ from the living\n\n\nhabitat of one of the species\n\n2 the measured traits are \"attack.rate\" for attack rate, \"handling.time\" for handling time, and \"cap-\n\n\nture.probability\" for capture probability.\n\n3 references link to studies where each entry was originally measured.     The full reference list is\n\navailable at the end of the present document.\n\n4 references link to the meta-analysis where each entry was found, if the corresponding study was\n\n\na meta-analysis, and \"NA\" is displayed otherwise. The original study where the data point was\n\nmeasured is referenced in the column \"references\". The full reference list is available at the end of\n\nthe present document.\n\n\n\n\nReferences\n\nAnderson, R. M., Whitfield, P. J., Dobson, A. P., and Keymer, A. E. (1978). Concomitant Predation\n\n  and Infection Processes: An Experimental Study. J. Anim. Ecol. 47, 891. doi:10.2307/3677\n\n\nBailey, P. C. (1989). The effect of water temperature on the functional response of the water stick\n\n\n\n                                                                                           3\n\f  insect Ranatra dispar (Heteroptera: Nepidae). Aust. J. Ecol. 14, 381–386. doi:10.1111/J.1442-\n\n  9993.1989.TB01448.X\n\n\nBarnhisel, D. R. and Kerfoot, W. C. (2004). Fitting into Food Webs: Behavioral and Func-\n\n  tional Response of Young Lake Trout (Salvelinus namaycush) to an Introduced Prey, the Spiny\n\n  Cladoceran (Bythotrephes cederstroemi). J. Great Lakes Res. 30, 300–314. doi:10.1016/S0380-\n\n  1330(04)70393-7\n\n\nBergman, E. (1987). Temperature-dependent differences in foraging ability of two percids,\n\n  Perca fluviatilis and Gymnocephalus cernuus.       Environ. Biol. Fishes 19, 45–53.      doi:\n\n  10.1007/BF00002736\n\n\nBergström, U. and Englund, G. (2004). Spatial scale, heterogeneity and functional responses. J.\n\n  Anim. Ecol. 73, 487–493. doi:10.1111/J.0021-8790.2004.00823.X\n\n\nBuckel, J. A. and Stoner, A. W. (2000). Functional response and switching behavior of young-\n\n  of-the-year piscivorous bluefish. J. Exp. Mar. Biol. Ecol. 245, 25–41. doi:10.1016/S0022-\n\n  0981(99)00155-0\n\n\nButler, M. I. and Burns, C. W. (1993). Water Mite Predation on Planktonic Cladocera: Parallel\n\n  Curve Analysis of Functional Responses. Oikos 66, 5. doi:10.2307/3545189\n\n\nColton, T. F. (1987). Extending Functional Response Models to Include a Second Prey Type: An\n\n  Experimental Test. Ecology 68, 900–912. doi:10.2307/1938361\n\n\nCothran, M. L. and Thorp, J. H. (1985). Tests of Preference and Switching Behavior of the\n\n  Dragonfly Celithemis fasciata. Oikos 44, 350. doi:10.2307/3544710\n\n                                                                                      4\n\fDeBlois, E. M. and Leggett, W. C. (1991). Functional response and potential impact of inverte-\n\n  brate predators on benthic fish eggs: Analysis of the Calliopius laeviusculus-capelin(Mallotus\n\n  villosus) predator-prey system. Mar. Ecol. Prog. Ser. 69, 205–216\n\n\nFox, L. R. and Murdoch, W. W. (1978). Effects of Feeding History on Short-Term and Long-Term\n\n  Functional Responses in Notonecta hoffmanni. J. Anim. Ecol. 47, 945. doi:10.2307/3680\n\n\nFuiman, L. A. (1991). Influence of temperature on evasive responses of Atlantic herring larvae\n\n  attacked by yearling herring, Clupea harengus L. J. Fish Biol. 39, 93–102. doi:10.1111/J.1095-\n\n  8649.1991.TB04344.X\n\n\nFuiman, L. A. and Batty, R. S. (1994). Susceptibility of Atlantic herring and plaice larvae to\n\n  predation by juvenile cod and herring at two constant temperatures. J. Fish Biol. 44, 23–34.\n\n  doi:10.1111/J.1095-8649.1994.TB01582.X\n\n\nGalarowicz, T. L. and Wahl, D. H. (2005). Foraging by a young-of-the-year piscivore: the role of\n\n  predator size, prey type, and density. Can. J. Fish. Aquat. Sci. 62, 2330–2342. doi:10.1139/F05-\n\n  148\n\n\nGresens, S. E., Cothran, M. L., and Thorp, J. H. (1982). The influence of temperature on the\n\n  functional response of the dragonfly Celithemis fasciata (Odonata: Libellulidae). Oecologia\n\n  53, 281–284. doi:10.1007/BF00388999\n\n\nHirt, M. R., Jetz, W., Rall, B. C., and Brose, U. (2017). A general scaling law reveals why the largest\n\n  animals are not the fastest. Nature Ecol. Evol. 1, 1116–1122. doi:10.1038/s41559-017-0241-4\n\n\n\n\n                                                                                             5\n\fHoude, E. D. and Schekter, R. C. (1980). Feeding by marine fish larvae: developmental and\n\n  functional responses. Environ.l Biol. Fish. 5, 315–334. doi:10.1007/BF00005186\n\n\nKoski, M. L. and Johnson, B. M. (2002). Functional response of kokanee salmon (Oncorhynchus\n\n  nerka) to Daphnia at different light levels. Can. J. Fish. Aquat. Sci. 59, 707–716. doi:\n\n  10.1139/F02-045\n\n\nLjunggren, L. and Sandström, A. (2007). Influence of visual conditions on foraging and growth\n\n  of juvenile fishes with dissimilar sensory physiology. J. Fish Biol. 70, 1319–1334. doi:\n\n  10.1111/J.1095-8649.2007.01412.X\n\n\nMckee, M. H., Wrona, F. J., Scrimgeour, G. J., and Culp, J. M. (1997). Importance of consumptive\n\n  and non-consumptive prey mortality in a coupled predatorprey system. Freshwater Biol. 38,\n\n  193–201. doi:10.1046/J.1365-2427.1997.00205.X\n\n\nMiller, T. J., Crowder, L. B., Rice, J. A., and Binkowski, F. P. (1992). Body Size and the Ontogeny of\n\n  the Functional Response in Fishes. Can. J. Fish. Aquat. Sci. 49, 805–812. doi:10.1139/F92-091\n\n\nMoss, J. H. and Beauchamp, D. A. (2007). Functional response of juvenile pink and chum\n\n  salmon: effects of consumer size and two types of zooplankton prey. J. Fish Biol. 70, 610–622.\n\n  doi:10.1111/J.1095-8649.2007.01340.X\n\n\nPersson, L. (1986). Temperature-Induced Shift in Foraging Ability in Two Fish Species, Roach (Ru-\n\n  tilus rutilus) and Perch (Perca fluviatilis): Implications for Coexistence between Poikilotherms.\n\n  J. Anim. Ecol. 55, 829–839. doi:10.2307/4419\n\n\n\n\n                                                                                            6\n\fSpitze, K. (1985). Functional Response of an Ambush Predator: Chaoborus americanus Predation\n\n  on Daphnia pulex. Ecology 66, 938–949. doi:10.2307/1940556\n\n\nTaylor, D. L. and Collie, J. S. (2003). Effect of temperature on the functional response and foraging\n\n  behavior of the sand shrimp Crangon septemspinosa preying on juvenile winter flounder Pseu-\n\n  dopleuronecte",
+  "source_rows": 482,
+  "trait_units": {
+    "attack.rate": {
+      "m3.s-1": 203
+    },
+    "capture.probability": {
+      "dimensionless": 76
+    },
+    "handling.time": {
+      "s": 203
+    }
+  },
+  "endpoint_overlap": {
+    "keys": 172,
+    "trait_keys": {
+      "attack.rate": 146,
+      "capture.probability": 26,
+      "handling.time": 146
+    },
+    "shared": {
+      "attack.rate|capture.probability": {
+        "keys": 0,
+        "both_unique": 0,
+        "references": 0
+      },
+      "attack.rate|handling.time": {
+        "keys": 146,
+        "both_unique": 124,
+        "references": 23
+      },
+      "capture.probability|handling.time": {
+        "keys": 0,
+        "both_unique": 0,
+        "references": 0
+      }
+    }
+  },
+  "speeds_schema": {
+    "header": [
+      "species.name",
+      "taxonomic.group",
+      "locomotion.mode",
+      "body.mass.kg",
+      "speed.m.s-1",
+      "references"
+    ],
+    "rows": 109
+  },
+  "capture_note": "No fit unless dimensionless proportion explicitly documented.",
+  "panels": {
+    "attack": {
+      "raw_trait_rows": 203,
+      "admitted": 203,
+      "exclusions": {},
+      "reference_count": 23,
+      "varying_references": 10,
+      "reference_rows": {
+        "Anderson_et_al.1978": 2,
+        "Bailey.1989": 4,
+        "Barnhinsel_and_Kerfoot.2004": 1,
+        "Bergstrom_and_Englund.2004": 2,
+        "Buckel_and_Stoner.2000": 4,
+        "Butler_and_Burns.1993": 45,
+        "Colton.1987": 2,
+        "Cothran_and_Thorp.1985": 1,
+        "DeBlois_and_Leggett.1991": 3,
+        "Fox_and_Murdoch.1978": 6,
+        "Galarowicz_and_Wahl.2005": 29,
+        "Gresens_et_al.1982": 4,
+        "Houde_and_Schekter.1980": 18,
+        "Koski_and_Johnson.2002": 1,
+        "Ljunggren_and_Sandstrom.2007": 4,
+        "McKee_et_al.1997": 4,
+        "Miller_et_al.1992": 14,
+        "Moss_and_Beauchamp.2007": 5,
+        "Spitze.1985": 14,
+        "Taylor_and_Collie.2003": 1,
+        "Thompson.1975": 22,
+        "Thompson.1978": 6,
+        "Vinyard_and_Menger.1980": 11
+      },
+      "predator_labels": 26,
+      "prey_labels": 32,
+      "habitats": {
+        "freshwater": 169,
+        "marine": 34
+      },
+      "mass_ranges": {
+        "pred": [
+          4.000000000000001e-8,
+          0.140407
+        ],
+        "prey": [
+          2.298820000000001e-10,
+          0.0103546
+        ]
+      },
+      "status": "COMPLETE",
+      "gate": false,
+      "max_solver_residual": 4.440892098500626e-16,
+      "results": {
+        "0.001": {
+          "mse": {
+            "I": 4.515665465938624,
+            "B": 2.417322079051348,
+            "BP": 2.4625036220075076
+          },
+          "gains": {
+            "I-B": {
+              "mean": 2.098343386887276,
+              "positive": 17,
+              "negative": 6,
+              "zero": 0,
+              "omission_range": [
+                1.6595357447343664,
+                2.3733855131502666
+              ],
+              "by_group": {
+                "Anderson_et_al.1978": 0.36260445610216485,
+                "Bailey.1989": -1.1836593886966527,
+                "Barnhinsel_and_Kerfoot.2004": -2.2395030481942295,
+                "Bergstrom_and_Englund.2004": -2.4145227845320294,
+                "Buckel_and_Stoner.2000": 11.75211151425128,
+                "Butler_and_Burns.1993": -2.2024163094134477,
+                "Colton.1987": -0.04954521213218366,
+                "Cothran_and_Thorp.1985": 0.08157664607295412,
+                "DeBlois_and_Leggett.1991": 6.46134693425496,
+                "Fox_and_Murdoch.1978": -3.9525833908985177,
+                "Galarowicz_and_Wahl.2005": 5.7748736648172585,
+                "Gresens_et_al.1982": 0.08338775872523918,
+                "Houde_and_Schekter.1980": 0.990560658073051,
+                "Koski_and_Johnson.2002": 5.407767580326119,
+                "Ljunggren_and_Sandstrom.2007": 6.515588518687392,
+                "McKee_et_al.1997": 4.911580104978361,
+                "Miller_et_al.1992": 1.6243048047331867,
+                "Moss_and_Beauchamp.2007": 1.3762683512803249,
+                "Spitze.1985": 1.5752589946906024,
+                "Taylor_and_Collie.2003": 7.602170438703526,
+                "Thompson.1975": 2.6567375093795995,
+                "Thompson.1978": 1.4753467003490646,
+                "Vinyard_and_Menger.1980": 1.6526433968493186
+              }
+            },
+            "B-BP": {
+              "mean": -0.04518154295615919,
+              "positive": 13,
+              "negative": 10,
+              "zero": 0,
+              "omission_range": [
+                -0.09082808083663219,
+                0.04289818309444598
+              ],
+              "by_group": {
+                "Anderson_et_al.1978": -0.01903662441790509,
+                "Bailey.1989": -0.4579787129809174,
+                "Barnhinsel_and_Kerfoot.2004": 0.5304044718605301,
+                "Bergstrom_and_Englund.2004": -0.32949733692174377,
+                "Buckel_and_Stoner.2000": 0.6555009258860232,
+                "Butler_and_Burns.1993": 0.2569052857124694,
+                "Colton.1987": -0.2470446308339591,
+                "Cothran_and_Thorp.1985": 0.2123956039493171,
+                "DeBlois_and_Leggett.1991": -0.751588235073271,
+                "Fox_and_Murdoch.1978": 0.5384296723481796,
+                "Galarowicz_and_Wahl.2005": 0.33891153971168064,
+                "Gresens_et_al.1982": -1.9829355160694728,
+                "Houde_and_Schekter.1980": -0.7714213170021766,
+                "Koski_and_Johnson.2002": -1.5691991834179646,
+                "Ljunggren_and_Sandstrom.2007": 0.3583878601245569,
+                "McKee_et_al.1997": -0.3078969215349676,
+                "Miller_et_al.1992": -0.1318682885524356,
+                "Moss_and_Beauchamp.2007": 0.9590422904142468,
+                "Spitze.1985": 0.22990033470078042,
+                "Taylor_and_Collie.2003": 0.88019164783196,
+                "Thompson.1975": 0.15509273236233057,
+                "Thompson.1978": 0.13198576718399702,
+                "Vinyard_and_Menger.1980": 0.2821431467270805
+              }
+            },
+            "I-BP": {
+              "mean": 2.0531618439311163,
+              "positive": 16,
+              "negative": 7,
+              "zero": 0,
+              "omission_range": [
+                1.5825049986490172,
+                2.3016761876802736
+              ],
+              "by_group": {
+                "Anderson_et_al.1978": 0.34356783168425975,
+                "Bailey.1989": -1.64163810167757,
+                "Barnhinsel_and_Kerfoot.2004": -1.7090985763336997,
+                "Bergstrom_and_Englund.2004": -2.744020121453773,
+                "Buckel_and_Stoner.2000": 12.407612440137303,
+                "Butler_and_Burns.1993": -1.9455110237009783,
+                "Colton.1987": -0.29658984296614277,
+                "Cothran_and_Thorp.1985": 0.29397225002227123,
+                "DeBlois_and_Leggett.1991": 5.709758699181689,
+                "Fox_and_Murdoch.1978": -3.414153718550338,
+                "Galarowicz_and_Wahl.2005": 6.11378520452894,
+                "Gresens_et_al.1982": -1.8995477573442336,
+                "Houde_and_Schekter.1980": 0.2191393410708744,
+                "Koski_and_Johnson.2002": 3.8385683969081548,
+                "Ljunggren_and_Sandstrom.2007": 6.873976378811949,
+                "McKee_et_al.1997": 4.603683183443393,
+                "Miller_et_al.1992": 1.4924365161807511,
+                "Moss_and_Beauchamp.2007": 2.335310641694572,
+                "Spitze.1985": 1.8051593293913828,
+                "Taylor_and_Collie.2003": 8.482362086535485,
+                "Thompson.1975": 2.81183024174193,
+                "Thompson.1978": 1.6073324675330616,
+                "Vinyard_and_Menger.1980": 1.9347865435763991
+              }
+            }
+          },
+          "prey_coef": {
+            "Anderson_et_al.1978": 0.30720575905119724,
+            "Bailey.1989": 0.3392153224988055,
+            "Barnhinsel_and_Kerfoot.2004": 0.2452000918263043,
+            "Bergstrom_and_Englund.2004": 0.3242602255739345,
+            "Buckel_and_Stoner.2000": 0.23008720436480956,
+            "Butler_and_Burns.1993": 0.273532607745107,
+            "Colton.1987": 0.3236801869584108,
+            "Cothran_and_Thorp.1985": 0.2783949635233438,
+            "DeBlois_and_Leggett.1991": 0.3560885936073139,
+            "Fox_and_Murdoch.1978": 0.23267919354914318,
+            "Galarowicz_and_Wahl.2005": 0.25948542055284013,
+            "Gresens_et_al.1982": 0.4413994940747233,
+            "Houde_and_Schekter.1980": 0.3302112883713169,
+            "Koski_and_Johnson.2002": 0.4231965947576473,
+            "Ljunggren_and_Sandstrom.2007": 0.2563891877543162,
+            "McKee_et_al.1997": 0.3383559235362984,
+            "Miller_et_al.1992": 0.3151474177004001,
+            "Moss_and_Beauchamp.2007": 0.20930980725744716,
+            "Spitze.1985": 0.2756760468183919,
+            "Taylor_and_Collie.2003": 0.14383081513036794,
+            "Thompson.1975": 0.28447135040197113,
+            "Thompson.1978": 0.2871030305483805,
+            "Vinyard_and_Menger.1980": 0.26921257656721737
+          }
+        },
+        "0.01": {
+          "mse": {
+            "I": 4.515665465938624,
+            "B": 2.4113144702082203,
+            "BP": 2.452907993171649
+          },
+          "gains": {
+            "I-B": {
+              "mean": 2.1043509957304036,
+              "positive": 17,
+              "negative": 6,
+              "zero": 0,
+              "omission_range": [
+                1.6677686859005598,
+                2.3775414250839986
+              ],
+              "by_group": {
+                "Anderson_et_al.1978": 0.3633952924623478,
+                "Bailey.1989": -1.1656226138494332,
+                "Barnhinsel_and_Kerfoot.2004": -2.1905991370119047,
+                "Bergstrom_and_Englund.2004": -2.368331544295142,
+                "Buckel_and_Stoner.2000": 11.709161811986961,
+                "Butler_and_Burns.1993": -2.068270545045197,
+                "Colton.1987": -0.04281601590065434,
+                "Cothran_and_Thorp.1985": 0.08241294448518799,
+                "DeBlois_and_Leggett.1991": 6.394114592284488,
+                "Fox_and_Murdoch.1978": -3.9058384500486936,
+                "Galarowicz_and_Wahl.2005": 5.745947836806922,
+                "Gresens_et_al.1982": 0.08468086358093574,
+                "Houde_and_Schekter.1980": 1.1028480233100124,
+                "Koski_and_Johnson.2002": 5.370240452116684,
+                "Ljunggren_and_Sandstrom.2007": 6.473214419254835,
+                "McKee_et_al.1997": 4.904963580048264,
+                "Miller_et_al.1992": 1.6127127080545443,
+                "Moss_and_Beauchamp.2007": 1.431364192632186,
+                "Spitze.1985": 1.5658898409195712,
+                "Taylor_and_Collie.2003": 7.553252669541143,
+                "Thompson.1975": 2.639916809556898,
+                "Thompson.1978": 1.465694730138814,
+                "Vinyard_and_Menger.1980": 1.6417404407705085
+              }
+            },
+            "B-BP": {
+              "mean": -0.041593522963428706,
+              "positive": 13,
+              "negative": 10,
+              "zero": 0,
+              "omission_range": [
+                -0.08760072368404981,
+                0.04759575748232931
+              ],
+              "by_group": {
+                "Anderson_et_al.1978": -0.022871085457726745,
+                "Bailey.1989": -0.46564373126717684,
+                "Barnhinsel_and_Kerfoot.2004": 0.5366369328149572,
+                "Bergstrom_and_Englund.2004": -0.33904063591351763,
+                "Buckel_and_Stoner.2000": 0.6897783929866401,
+                "Butler_and_Burns.1993": 0.24637021052435681,
+                "Colton.1987": -0.24937618862880492,
+                "Cothran_and_Thorp.1985": 0.21635046354887866,
+                "DeBlois_and_Leggett.1991": -0.7401190695684434,
+                "Fox_and_Murdoch.1978": 0.5496675840662029,
+                "Galarowicz_and_Wahl.2005": 0.3499124549078041,
+                "Gresens_et_al.1982": -2.003757692770105,
+                "Houde_and_Schekter.1980": -0.7785448088089284,
+                "Koski_and_Johnson.2002": -1.582704754446521,
+                "Ljunggren_and_Sandstrom.2007": 0.37332969699864993,
+                "McKee_et_al.1997": -0.32459143027287113,
+                "Miller_et_al.1992": -0.13311486340641698,
+                "Moss_and_Beauchamp.2007": 0.9705648928902355,
+                "Spitze.1985": 0.236189468857826,
+                "Taylor_and_Collie.2003": 0.9294864400403839,
+                "Thompson.1975": 0.1597213607946344,
+                "Thompson.1978": 0.13545669042594133,
+                "Vinyard_and_Menger.1980": 0.2896486435251411
+              }
+            },
+            "I-BP": {
+              "mean": 2.062757472766975,
+              "positive": 16,
+              "negative": 7,
+              "zero": 0,
+              "omission_range": [
+                1.5929309849394007,
+                2.3090723972555867
+              ],
+              "by_group": {
+                "Anderson_et_al.1978": 0.3405242070046211,
+                "Bailey.1989": -1.63126634511661,
+                "Barnhinsel_and_Kerfoot.2004": -1.6539622041969477,
+                "Bergstrom_and_Englund.2004": -2.7073721802086594,
+                "Buckel_and_Stoner.2000": 12.398940204973602,
+                "Butler_and_Burns.1993": -1.8219003345208402,
+                "Colton.1987": -0.29219220452945927,
+                "Cothran_and_Thorp.1985": 0.29876340803406665,
+                "DeBlois_and_Leggett.1991": 5.653995522716045,
+                "Fox_and_Murdoch.1978": -3.3561708659824907,
+                "Galarowicz_and_Wahl.2005": 6.095860291714726,
+                "Gresens_et_al.1982": -1.9190768291891693,
+                "Houde_and_Schekter.1980": 0.324303214501084,
+                "Koski_and_Johnson.2002": 3.7875356976701635,
+                "Ljunggren_and_Sandstrom.2007": 6.846544116253485,
+                "McKee_et_al.1997": 4.580372149775393,
+                "Miller_et_al.1992": 1.4795978446481273,
+                "Moss_and_Beauchamp.2007": 2.4019290855224216,
+                "Spitze.1985": 1.802079309777397,
+                "Taylor_and_Collie.2003": 8.482739109581527,
+                "Thompson.1975": 2.7996381703515323,
+                "Thompson.1978": 1.6011514205647552,
+                "Vinyard_and_Menger.1980": 1.9313890842956496
+              }
+            }
+          },
+          "prey_coef": {
+            "Anderson_et_al.1978": 0.3131625575021886,
+            "Bailey.1989": 0.34435877424744626,
+            "Barnhinsel_and_Kerfoot.2004": 0.2527365617286514,
+            "Bergstrom_and_Englund.2004": 0.32972981827512016,
+            "Buckel_and_Stoner.2000": 0.23397583187262222,
+            "Butler_and_Burns.1993": 0.2794198628544146,
+            "Colton.1987": 0.3289203151716106,
+            "Cothran_and_Thorp.1985": 0.2846865173579278,
+            "DeBlois_and_Leggett.1991": 0.35919921872171723,
+            "Fox_and_Murdoch.1978": 0.24026348086614036,
+            "Galarowicz_and_Wahl.2005": 0.26504578020760616,
+            "Gresens_et_al.1982": 0.4452690246251867,
+            "Houde_and_Schekter.1980": 0.33391921732387725,
+            "Koski_and_Johnson.2002": 0.4266368756871186,
+            "Ljunggren_and_Sandstrom.2007": 0.26158311225517233,
+            "McKee_et_al.1997": 0.34391338853725967,
+            "Miller_et_al.1992": 0.32050367034826627,
+            "Moss_and_Beauchamp.2007": 0.2223560919705086,
+            "Spitze.1985": 0.2817547885339762,
+            "Taylor_and_Collie.2003": 0.15120118540811925,
+            "Thompson.1975": 0.29033402413299003,
+            "Thompson.1978": 0.2930502155681422,
+            "Vinyard_and_Menger.1980": 0.27544161441930826
+          }
+        },
+        "0.1": {
+          "mse": {
+            "I": 4.515665465938624,
+            "B": 2.3797309096981882,
+            "BP": 2.395948355360153
+          },
+          "gains": {
+            "I-B": {
+              "mean": 2.1359345562404357,
+              "positive": 18,
+              "negative": 5,
+              "zero": 0,
+              "omission_range": [
+                1.7210726081472967,
+                2.3916170093613722
+              ],
+              "by_group": {
+                "Anderson_et_al.1978": 0.3664585453460932,
+                "Bailey.1989": -1.0088088551423429,
+                "Barnhinsel_and_Kerfoot.2004": -1.7686888608856168,
+                "Bergstrom_and_Englund.2004": -1.976293408709215,
+                "Buckel_and_Stoner.2000": 11.262897414289494,
+                "Butler_and_Burns.1993": -0.9412972585164026,
+                "Colton.1987": 0.01391233071799819,
+                "Cothran_and_Thorp.1985": 0.08872334353265754,
+                "DeBlois_and_Leggett.1991": 5.787855358178552,
+                "Fox_and_Murdoch.1978": -3.489079412420173,
+                "Galarowicz_and_Wahl.2005": 5.462439877193162,
+                "Gresens_et_al.1982": 0.09474666570886603,
+                "Houde_and_Schekter.1980": 1.9807586777933814,
+                "Koski_and_Johnson.2002": 5.018801821895709,
+                "Ljunggren_and_Sandstrom.2007": 6.073308859583388,
+                "McKee_et_al.1997": 4.8151575283285935,
+                "Miller_et_al.1992": 1.5044245516094894,
+                "Moss_and_Beauchamp.2007": 1.8739336167939404,
+                "Spitze.1985": 1.4772897040077138,
+                "Taylor_and_Collie.2003": 7.09301052111603,
+                "Thompson.1975": 2.4817637409009348,
+                "Thompson.1978": 1.375380764969298,
+                "Vinyard_and_Menger.1980": 1.539799267238469
+              }
+            },
+            "B-BP": {
+              "mean": -0.01621744566196505,
+              "positive": 13,
+              "negative": 10,
+              "zero": 0,
+              "omission_range": [
+                -0.07727256123148696,
+                0.08042090063140798
+              ],
+              "by_group": {
+                "Anderson_et_al.1978": -0.05724432249177033,
+                "Bailey.1989": -0.5193921302647351,
+                "Barnhinsel_and_Kerfoot.2004": 0.5486556614372198,
+                "Bergstrom_and_Englund.2004": -0.4135720680946111,
+                "Buckel_and_Stoner.2000": 1.0225317092852517,
+                "Butler_and_Burns.1993": 0.13534783641964898,
+                "Colton.1987": -0.2580778656813039,
+                "Cothran_and_Thorp.1985": 0.24269852789716095,
+                "DeBlois_and_Leggett.1991": -0.6060351224292102,
+                "Fox_and_Murdoch.1978": 0.6091286427217693,
+                "Galarowicz_and_Wahl.2005": 0.45022046632082713,
+                "Gresens_et_al.1982": -2.142261064116172,
+                "Houde_and_Schekter.1980": -0.7967967064881483,
+                "Koski_and_Johnson.2002": -1.6591511894742523,
+                "Ljunggren_and_Sandstrom.2007": 0.5106866831249719,
+                "McKee_et_al.1997": -0.46389277807341794,
+                "Miller_et_al.1992": -0.13717097887302665,
+                "Moss_and_Beauchamp.2007": 0.8368418942232942,
+                "Spitze.1985": 0.2870158721398316,
+                "Taylor_and_Collie.2003": 1.3269950968675168,
+                "Thompson.1975": 0.19885822168035716,
+                "Thompson.1978": 0.1632758717533187,
+                "Vinyard_and_Menger.1980": 0.3483364918902834
+              }
+            },
+            "I-BP": {
+              "mean": 2.1197171105784705,
+              "positive": 16,
+              "negative": 7,
+              "zero": 0,
+              "omission_range": [
+                1.6576392918059126,
+                2.346974741500147
+              ],
+              "by_group": {
+                "Anderson_et_al.1978": 0.3092142228543229,
+                "Bailey.1989": -1.528200985407078,
+                "Barnhinsel_and_Kerfoot.2004": -1.220033199448397,
+                "Bergstrom_and_Englund.2004": -2.389865476803826,
+                "Buckel_and_Stoner.2000": 12.285429123574746,
+                "Butler_and_Burns.1993": -0.8059494220967536,
+                "Colton.1987": -0.24416553496330573,
+                "Cothran_and_Thorp.1985": 0.3314218714298185,
+                "DeBlois_and_Leggett.1991": 5.181820235749342,
+                "Fox_and_Murdoch.1978": -2.8799507696984037,
+                "Galarowicz_and_Wahl.2005": 5.9126603435139895,
+                "Gresens_et_al.1982": -2.047514398407306,
+                "Houde_and_Schekter.1980": 1.1839619713052332,
+                "Koski_and_Johnson.2002": 3.359650632421457,
+                "Ljunggren_and_Sandstrom.2007": 6.58399554270836,
+                "McKee_et_al.1997": 4.351264750255176,
+                "Miller_et_al.1992": 1.3672535727364628,
+                "Moss_and_Beauchamp.2007": 2.7107755110172347,
+                "Spitze.1985": 1.7643055761475455,
+                "Taylor_and_Collie.2003": 8.420005617983547,
+                "Thompson.1975": 2.680621962581292,
+                "Thompson.1978": 1.5386566367226167,
+                "Vinyard_and_Menger.1980": 1.8881357591287524
+              }
+            }
+          },
+          "prey_coef": {
+            "Anderson_et_al.1978": 0.3553386071073552,
+            "Bailey.1989": 0.38054741158655414,
+            "Barnhinsel_and_Kerfoot.2004": 0.3075935856278156,
+            "Bergstrom_and_Englund.2004": 0.3685894219223488,
+            "Buckel_and_Stoner.2000": 0.26215281075137614,
+            "Butler_and_Burns.1993": 0.32217946901510464,
+            "Colton.1987": 0.36588175987521515,
+            "Cothran_and_Thorp.1985": 0.3300014011432357,
+            "DeBlois_and_Leggett.1991": 0.37958443561634414,
+            "Fox_and_Murdoch.1978": 0.29579911283239424,
+            "Galarowicz_and_Wahl.2005": 0.30523439663430835,
+            "Gresens_et_al.1982": 0.4702633898974831,
+            "Houde_and_Schekter.1980": 0.3598055435099851,
+            "Koski_and_Johnson.2002": 0.4482042030913461,
+            "Ljunggren_and_Sandstrom.2007": 0.2992582595420201,
+            "McKee_et_al.1997": 0.3823817768570438,
+            "Miller_et_al.1992": 0.3583337897088958,
+            "Moss_and_Beauchamp.2007": 0.31232701310470834,
+            "Spitze.1985": 0.325552232022097,
+            "Taylor_and_Collie.2003": 0.20622228806763301,
+            "Thompson.1975": 0.33240463093252354,
+            "Thompson.1978": 0.3357247076463995,
+            "Vinyard_and_Menger.1980": 0.32043262628722124
+          }
+        }
+      }
+    },
+    "handling": {
+      "raw_trait_rows": 203,
+      "admitted": 203,
+      "exclusions": {},
+      "reference_count": 23,
+      "varying_references": 10,
+      "reference_rows": {
+        "Anderson_et_al.1978": 2,
+        "Bailey.1989": 4,
+        "Barnhinsel_and_Kerfoot.2004": 1,
+        "Bergstrom_and_Englund.2004": 2,
+        "Buckel_and_Stoner.2000": 4,
+        "Butler_and_Burns.1993": 45,
+        "Colton.1987": 2,
+        "Cothran_and_Thorp.1985": 1,
+        "DeBlois_and_Leggett.1991": 3,
+        "Fox_and_Murdoch.1978": 6,
+        "Galarowicz_and_Wahl.2005": 29,
+        "Gresens_et_al.1982": 4,
+        "Houde_and_Schekter.1980": 18,
+        "Koski_and_Johnson.2002": 1,
+        "Ljunggren_and_Sandstrom.2007": 4,
+        "McKee_et_al.1997": 4,
+        "Miller_et_al.1992": 14,
+        "Moss_and_Beauchamp.2007": 5,
+        "Spitze.1985": 14,
+        "Taylor_and_Collie.2003": 1,
+        "Thompson.1975": 22,
+        "Thompson.1978": 6,
+        "Vinyard_and_Menger.1980": 11
+      },
+      "predator_labels": 26,
+      "prey_labels": 32,
+      "habitats": {
+        "freshwater": 169,
+        "marine": 34
+      },
+      "mass_ranges": {
+        "pred": [
+          4.000000000000001e-8,
+          0.140407
+        ],
+        "prey": [
+          2.298820000000001e-10,
+          0.0103546
+        ]
+      },
+      "status": "COMPLETE",
+      "gate": true,
+      "max_solver_residual": 4.440892098500626e-16,
+      "results": {
+        "0.001": {
+          "mse": {
+            "I": 4.23386959313989,
+            "B": 2.3295835711493793,
+            "BP": 1.3856425590715478
+          },
+          "gains": {
+            "I-B": {
+              "mean": 1.9042860219905111,
+              "positive": 19,
+              "negative": 4,
+              "zero": 0,
+              "omission_range": [
+                1.482122968562951,
+                2.349099115120209
+              ],
+              "by_group": {
+                "Anderson_et_al.1978": 0.8846970695591986,
+                "Bailey.1989": 0.22239644470304826,
+                "Barnhinsel_and_Kerfoot.2004": -4.146085301482036,
+                "Bergstrom_and_Englund.2004": 0.6570603350641738,
+                "Buckel_and_Stoner.2000": 11.191873197396834,
+                "Butler_and_Burns.1993": 7.278964112422715,
+                "Colton.1987": 2.131969674061496,
+                "Cothran_and_Thorp.1985": -0.07331959231680962,
+                "DeBlois_and_Leggett.1991": 2.602206569576419,
+                "Fox_and_Murdoch.1978": -0.8658606583762777,
+                "Galarowicz_and_Wahl.2005": 5.5722958143680685,
+                "Gresens_et_al.1982": 0.4440973499671248,
+                "Houde_and_Schekter.1980": 2.658142050155957,
+                "Koski_and_Johnson.2002": 5.339834429130474,
+                "Ljunggren_and_Sandstrom.2007": 5.499633535137583,
+                "McKee_et_al.1997": 1.2067738025644879,
+                "Miller_et_al.1992": 2.901380651331286,
+                "Moss_and_Beauchamp.2007": -7.8816020268628435,
+                "Spitze.1985": 1.51971875469847,
+                "Taylor_and_Collie.2003": 3.37348441762862,
+                "Thompson.1975": 1.6157996889159838,
+                "Thompson.1978": 0.6765478955655475,
+                "Vinyard_and_Menger.1980": 0.9885702925722333
+              }
+            },
+            "B-BP": {
+              "mean": 0.9439410120778315,
+              "positive": 17,
+              "negative": 6,
+              "zero": 0,
+              "omission_range": [
+                0.49247396820140343,
+                1.2070412581828966
+              ],
+              "by_group": {
+                "Anderson_et_al.1978": -0.8348992509898004,
+                "Bailey.1989": -0.8253954473627805,
+                "Barnhinsel_and_Kerfoot.2004": 2.8498369979130374,
+                "Bergstrom_and_Englund.2004": -0.5051424125406442,
+                "Buckel_and_Stoner.2000": 4.076375772507835,
+                "Butler_and_Burns.1993": 0.2598709112152665,
+                "Colton.1987": 1.6655170708369726,
+                "Cothran_and_Thorp.1985": 0.09986669743951547,
+                "DeBlois_and_Leggett.1991": 0.04195028680332398,
+                "Fox_and_Murdoch.1978": 0.7595519517358825,
+                "Galarowicz_and_Wahl.2005": 1.8116651376655621,
+                "Gresens_et_al.1982": 4.152889312709444,
+                "Houde_and_Schekter.1980": -2.803364010010029,
+                "Koski_and_Johnson.2002": -4.8442644022336,
+                "Ljunggren_and_Sandstrom.2007": 0.635410842919897,
+                "McKee_et_al.1997": 0.4943718172127362,
+                "Miller_et_al.1992": -0.7665940990641746,
+                "Moss_and_Beauchamp.2007": 10.87621597735925,
+                "Spitze.1985": 1.5058941777329609,
+                "Taylor_and_Collie.2003": 0.8566053478896929,
+                "Thompson.1975": 0.5422554638846684,
+                "Thompson.1978": 0.43501975904340484,
+                "Vinyard_and_Menger.1980": 1.227005375121704
+              }
+            },
+            "I-BP": {
+              "mean": 2.8482270340683424,
+              "positive": 19,
+              "negative": 4,
+              "zero": 0,
+              "omission_range": [
+                2.2836805824394184,
+                3.0366122766882215
+              ],
+              "by_group": {
+                "Anderson_et_al.1978": 0.04979781856939813,
+                "Bailey.1989": -0.6029990026597323,
+                "Barnhinsel_and_Kerfoot.2004": -1.2962483035689987,
+                "Bergstrom_and_Englund.2004": 0.15191792252352965,
+                "Buckel_and_Stoner.2000": 15.268248969904668,
+                "Butler_and_Burns.1993": 7.538835023637981,
+                "Colton.1987": 3.797486744898469,
+                "Cothran_and_Thorp.1985": 0.026547105122705847,
+                "DeBlois_and_Leggett.1991": 2.644156856379743,
+                "Fox_and_Murdoch.1978": -0.10630870664039513,
+                "Galarowicz_and_Wahl.2005": 7.383960952033631,
+                "Gresens_et_al.1982": 4.596986662676569,
+                "Houde_and_Schekter.1980": -0.14522195985407205,
+                "Koski_and_Johnson.2002": 0.4955700268968739,
+                "Ljunggren_and_Sandstrom.2007": 6.135044378057481,
+                "McKee_et_al.1997": 1.701145619777224,
+                "Miller_et_al.1992": 2.1347865522671112,
+                "Moss_and_Beauchamp.2007": 2.9946139504964053,
+                "Spitze.1985": 3.025612932431431,
+                "Taylor_and_Collie.2003": 4.230089765518313,
+                "Thompson.1975": 2.158055152800652,
+                "Thompson.1978": 1.1115676546089523,
+                "Vinyard_and_Menger.1980": 2.2155756676939373
+              }
+            }
+          },
+          "prey_coef": {
+            "Anderson_et_al.1978": -1.1609685566941899,
+            "Bailey.1989": -1.1367927231167403,
+            "Barnhinsel_and_Kerfoot.2004": -1.0658490772846134,
+            "Bergstrom_and_Englund.2004": -1.1215631581912409,
+            "Buckel_and_Stoner.2000": -0.9939115762881506,
+            "Butler_and_Burns.1993": -1.100203897137811,
+            "Colton.1987": -1.074255987508587,
+            "Cothran_and_Thorp.1985": -1.124186040678606,
+            "DeBlois_and_Leggett.1991": -1.1214702572734563,
+            "Fox_and_Murdoch.1978": -1.112884312915785,
+            "Galarowicz_and_Wahl.2005": -1.061696469677881,
+            "Gresens_et_al.1982": -1.0125143047251097,
+            "Houde_and_Schekter.1980": -1.1101903589304287,
+            "Koski_and_Johnson.2002": -1.2727163403380966,
+            "Ljunggren_and_Sandstrom.2007": -1.0861094814991192,
+            "McKee_et_al.1997": -1.1427365303301764,
+            "Miller_et_al.1992": -1.1472154874659741,
+            "Moss_and_Beauchamp.2007": -0.9174549026205656,
+            "Spitze.1985": -1.0811399231412306,
+            "Taylor_and_Collie.2003": -1.1011735014233714,
+            "Thompson.1975": -1.108290369079598,
+            "Thompson.1978": -1.111891733653527,
+            "Vinyard_and_Menger.1980": -1.0898772980206013
+          }
+        },
+        "0.01": {
+          "mse": {
+            "I": 4.23386959313989,
+            "B": 2.323826410464486,
+            "BP": 1.3783497113907193
+          },
+          "gains": {
+            "I-B": {
+              "mean": 1.9100431826754045,
+              "positive": 19,
+              "negative": 4,
+              "zero": 0,
+              "omission_range": [
+                1.4913836477120053,
+                2.349215301022247
+              ],
+              "by_group": {
+                "Anderson_et_al.1978": 0.8827491521743284,
+                "Bailey.1989": 0.22883340066590568,
+                "Barnhinsel_and_Kerfoot.2004": -4.0927860486453325,
+                "Bergstrom_and_Englund.2004": 0.6755430465095816,
+                "Buckel_and_Stoner.2000": 11.12055295187019,
+                "Butler_and_Burns.1993": 7.2905531849413165,
+                "Colton.1987": 2.1174004512016302,
+                "Cothran_and_Thorp.1985": -0.0720555797256185,
+                "DeBlois_and_Leggett.1991": 2.6119080446141236,
+                "Fox_and_Murdoch.1978": -0.8506934987039075,
+                "Galarowicz_and_Wahl.2005": 5.550352794843128,
+                "Gresens_et_al.1982": 0.4372941188214563,
+                "Houde_and_Schekter.1980": 2.77795605202626,
+                "Koski_and_Johnson.2002": 5.306825372785381,
+                "Ljunggren_and_Sandstrom.2007": 5.471923545052949,
+                "McKee_et_al.1997": 1.2254851781448504,
+                "Miller_et_al.1992": 2.8782576003737272,
+                "Moss_and_Beauchamp.2007": -7.7517434209551315,
+                "Spitze.1985": 1.5094850462873755,
+                "Taylor_and_Collie.2003": 3.3529840654062535,
+                "Thompson.1975": 1.6055977426093295,
+                "Thompson.1978": 0.6723921107439559,
+                "Vinyard_and_Menger.1980": 0.9821778904925509
+              }
+            },
+            "B-BP": {
+              "mean": 0.9454766990737664,
+              "positive": 17,
+              "negative": 6,
+              "zero": 0,
+              "omission_range": [
+                0.500377581521222,
+                1.205560458103083
+              ],
+              "by_group": {
+                "Anderson_et_al.1978": -0.8287132924320093,
+                "Bailey.1989": -0.8124731241568095,
+                "Barnhinsel_and_Kerfoot.2004": 2.802798168080339,
+                "Bergstrom_and_Englund.2004": -0.5009194272360217,
+                "Buckel_and_Stoner.2000": 4.1664363266045354,
+                "Butler_and_Burns.1993": 0.24745909261980314,
+                "Colton.1987": 1.667117892311751,
+                "Cothran_and_Thorp.1985": 0.09882525805429793,
+                "DeBlois_and_Leggett.1991": 0.030200940837882523,
+                "Fox_and_Murdoch.1978": 0.7446076813774349,
+                "Galarowicz_and_Wahl.2005": 1.8204861907097305,
+                "Gresens_et_al.1982": 4.140937675770776,
+                "Houde_and_Schekter.1980": -2.778950867007763,
+                "Koski_and_Johnson.2002": -4.776365999571198,
+                "Ljunggren_and_Sandstrom.2007": 0.6534083801235604,
+                "McKee_et_al.1997": 0.4751678850614899,
+                "Miller_et_al.1992": -0.750343106214368,
+                "Moss_and_Beauchamp.2007": 10.737657285229744,
+                "Spitze.1985": 1.5023204751971044,
+                "Taylor_and_Collie.2003": 0.9057088350878544,
+                "Thompson.1975": 0.5435430404296311,
+                "Thompson.1978": 0.43399201401187315,
+                "Vinyard_and_Menger.1980": 1.223062753806989
+              }
+            },
+            "I-BP": {
+              "mean": 2.855519881749171,
+              "positive": 19,
+              "negative": 4,
+              "zero": 0,
+              "omission_range": [
+                2.2904530909889185,
+                3.0439520527634514
+              ],
+              "by_group": {
+                "Anderson_et_al.1978": 0.05403585974231906,
+                "Bailey.1989": -0.5836397234909039,
+                "Barnhinsel_and_Kerfoot.2004": -1.2899878805649938,
+                "Bergstrom_and_Englund.2004": 0.17462361927355996,
+                "Buckel_and_Stoner.2000": 15.286989278474726,
+                "Butler_and_Burns.1993": 7.538012277561119,
+                "Colton.1987": 3.784518343513381,
+                "Cothran_and_Thorp.1985": 0.026769678328679426,
+                "DeBlois_and_Leggett.1991": 2.642108985452006,
+                "Fox_and_Murdoch.1978": -0.10608581732647254,
+                "Galarowicz_and_Wahl.2005": 7.37083898555286,
+                "Gresens_et_al.1982": 4.578231794592233,
+                "Houde_and_Schekter.1980": -0.0009948149815031115,
+                "Koski_and_Johnson.2002": 0.5304593732141836,
+                "Ljunggren_and_Sandstrom.2007": 6.125331925176509,
+                "McKee_et_al.1997": 1.7006530632063401,
+                "Miller_et_al.1992": 2.1279144941593593,
+                "Moss_and_Beauchamp.2007": 2.985913864274613,
+                "Spitze.1985": 3.01180552148448,
+                "Taylor_and_Collie.2003": 4.258692900494108,
+                "Thompson.1975": 2.149140783038961,
+                "Thompson.1978": 1.106384124755829,
+                "Vinyard_and_Menger.1980": 2.20524064429954
+              }
+            }
+          },
+          "prey_coef": {
+            "Anderson_et_al.1978": -1.1516275732950858,
+            "Bailey.1989": -1.1282834076673884,
+            "Barnhinsel_and_Kerfoot.2004": -1.0585989089631587,
+            "Bergstrom_and_Englund.2004": -1.113377062198017,
+            "Buckel_and_Stoner.2000": -0.9863507528666832,
+            "Butler_and_Burns.1993": -1.091574179688669,
+            "Colton.1987": -1.066498994513009,
+            "Cothran_and_Thorp.1985": -1.1157586368609733,
+            "DeBlois_and_Leggett.1991": -1.112931456025179,
+            "Fox_and_Murdoch.1978": -1.1046264748336763,
+            "Galarowicz_and_Wahl.2005": -1.0538474700637253,
+            "Gresens_et_al.1982": -1.005810949040048,
+            "Houde_and_Schekter.1980": -1.1025022102073587,
+            "Koski_and_Johnson.2002": -1.2604017407824095,
+            "Ljunggren_and_Sandstrom.2007": -1.0780004372898857,
+            "McKee_et_al.1997": -1.133392467006503,
+            "Miller_et_al.1992": -1.1380130023310857,
+            "Moss_and_Beauchamp.2007": -0.912712859997079,
+            "Spitze.1985": -1.0733208838216457,
+            "Taylor_and_Collie.2003": -1.0925791537112657,
+            "Thompson.1975": -1.1000008457653219,
+            "Thompson.1978": -1.103637883770777,
+            "Vinyard_and_Menger.1980": -1.08196069822398
+          }
+        },
+        "0.1": {
+          "mse": {
+            "I": 4.23386959313989,
+            "B": 2.294132529292317,
+            "BP": 1.3302773449331855
+          },
+          "gains": {
+            "I-B": {
+              "mean": 1.9397370638475735,
+              "positive": 19,
+              "negative": 4,
+              "zero": 0,
+              "omission_range": [
+                1.5530835547314885,
+                2.3289083379948514
+              ],
+              "by_group": {
+                "Anderson_et_al.1978": 0.8590053778259696,
+                "Bailey.1989": 0.279084676911706,
+                "Barnhinsel_and_Kerfoot.2004": -3.6207221457965693,
+                "Bergstrom_and_Englund.2004": 0.8147019036420777,
+                "Buckel_and_Stoner.2000": 10.446114264401439,
+                "Butler_and_Burns.1993": 7.333158395967487,
+                "Colton.1987": 1.9815717162550257,
+                "Cothran_and_Thorp.1985": -0.061241405698716306,
+                "DeBlois_and_Leggett.1991": 2.660467783485867,
+                "Fox_and_Murdoch.1978": -0.7182718645255981,
+                "Galarowicz_and_Wahl.2005": 5.324753010075829,
+                "Gresens_et_al.1982": 0.3776492747762408,
+                "Houde_and_Schekter.1980": 3.6928524860255676,
+                "Koski_and_Johnson.2002": 4.992468356732584,
+                "Ljunggren_and_Sandstrom.2007": 5.199594421712679,
+                "McKee_et_al.1997": 1.3720802816733104,
+                "Miller_et_al.1992": 2.6649549612434966,
+                "Moss_and_Beauchamp.2007": -6.62203096739254,
+                "Spitze.1985": 1.4138949070980993,
+                "Taylor_and_Collie.2003": 3.1588248703550876,
+                "Thompson.1975": 1.509610893690168,
+                "Thompson.1978": 0.6332138654283281,
+                "Vinyard_and_Menger.1980": 0.9222174046066489
+              }
+            },
+            "B-BP": {
+              "mean": 0.9638551843591314,
+              "positive": 16,
+              "negative": 7,
+              "zero": 0,
+              "omission_range": [
+                0.5748913822819299,
+                1.198966654525343
+              ],
+              "by_group": {
+                "Anderson_et_al.1978": -0.7740582094066236,
+                "Bailey.1989": -0.692546291262396,
+                "Barnhinsel_and_Kerfoot.2004": 2.395198096266692,
+                "Bergstrom_and_Englund.2004": -0.44428859221108413,
+                "Buckel_and_Stoner.2000": 4.923359842316909,
+                "Butler_and_Burns.1993": 0.17840029428557697,
+                "Colton.1987": 1.6766541140116407,
+                "Cothran_and_Thorp.1985": 0.08964275801479164,
+                "DeBlois_and_Leggett.1991": -0.045263750507954295,
+                "Fox_and_Murdoch.1978": 0.6161244421840992,
+                "Galarowicz_and_Wahl.2005": 1.9049081151268705,
+                "Gresens_et_al.1982": 4.020995593932643,
+                "Houde_and_Schekter.1980": -2.466021227836272,
+                "Koski_and_Johnson.2002": -4.208597159297526,
+                "Ljunggren_and_Sandstrom.2007": 0.818767929032255,
+                "McKee_et_al.1997": 0.3143873859435343,
+                "Miller_et_al.1992": -0.6097079014523579,
+                "Moss_and_Beauchamp.2007": 9.521058830057564,
+                "Spitze.1985": 1.4673619820524286,
+                "Taylor_and_Collie.2003": 1.3184400481259257,
+                "Thompson.1975": 0.5539655975847677,
+                "Thompson.1978": 0.42423609705238197,
+                "Vinyard_and_Menger.1980": 1.185651246246156
+              }
+            },
+            "I-BP": {
+              "mean": 2.9035922482067047,
+              "positive": 20,
+              "negative": 3,
+              "zero": 0,
+              "omission_range": [
+                2.336961254637994,
+                3.0912793526492766
+              ],
+              "by_group": {
+                "Anderson_et_al.1978": 0.08494716841934602,
+                "Bailey.1989": -0.4134616143506899,
+                "Barnhinsel_and_Kerfoot.2004": -1.2255240495298771,
+                "Bergstrom_and_Englund.2004": 0.37041331143099354,
+                "Buckel_and_Stoner.2000": 15.369474106718348,
+                "Butler_and_Burns.1993": 7.511558690253064,
+                "Colton.1987": 3.6582258302666664,
+                "Cothran_and_Thorp.1985": 0.028401352316075344,
+                "DeBlois_and_Leggett.1991": 2.6152040329779127,
+                "Fox_and_Murdoch.1978": -0.10214742234149878,
+                "Galarowicz_and_Wahl.2005": 7.2296611252027,
+                "Gresens_et_al.1982": 4.3986448687088835,
+                "Houde_and_Schekter.1980": 1.2268312581892955,
+                "Koski_and_Johnson.2002": 0.7838711974350572,
+                "Ljunggren_and_Sandstrom.2007": 6.018362350744934,
+                "McKee_et_al.1997": 1.6864676676168446,
+                "Miller_et_al.1992": 2.0552470597911388,
+                "Moss_and_Beauchamp.2007": 2.8990278626650237,
+                "Spitze.1985": 2.881256889150528,
+                "Taylor_and_Collie.2003": 4.477264918481013,
+                "Thompson.1975": 2.0635764912749357,
+                "Thompson.1978": 1.05744996248071,
+                "Vinyard_and_Menger.1980": 2.107868650852805
+              }
+            }
+          },
+          "prey_coef": {
+            "Anderson_et_al.1978": -1.0686698073237446,
+            "Bailey.1989": -1.0515888200454493,
+            "Barnhinsel_and_Kerfoot.2004": -0.992565644717378,
+            "Bergstrom_and_Englund.2004": -1.039177275149391,
+            "Buckel_and_Stoner.2000": -0.9181071592756039,
+            "Butler_and_Burns.1993": -1.0142702667404098,
+            "Colton.1987": -0.9962948493155812,
+            "Cothran_and_Thorp.1985": -1.0399811430350272,
+            "DeBlois_and_Leggett.1991": -1.0361978271684131,
+            "Fox_and_Murdoch.1978": -1.0303507644235246,
+            "Galarowicz_and_Wahl.2005": -0.9829739255719399,
+            "Gresens_et_al.1982": -0.9444337322712011,
+            "Houde_and_Schekter.1980": -1.031530983329587,
+            "Koski_and_Johnson.2002": -1.1541429387065885,
+            "Ljunggren_and_Sandstrom.2007": -1.0047491176228034,
+            "McKee_et_al.1997": -1.0508727024127593,
+            "Miller_et_al.1992": -1.0560903894992208,
+            "Moss_and_Beauchamp.2007": -0.8676784297517275,
+            "Spitze.1985": -1.0025894780352598,
+            "Taylor_and_Collie.2003": -1.0157449502827864,
+            "Thompson.1975": -1.0253929945400202,
+            "Thompson.1978": -1.0292730920821984,
+            "Vinyard_and_Menger.1980": -1.0104024557650781
+          }
+        }
+      }
+    }
+  },
+  "execution": {
+    "protocol_commit": "0e6ce36e86044d9e0e82b2c2495239cd296a9074",
+    "original_implementation": "839ee4b4927615fc9f5059310a2921058ae72a2f",
+    "initial_run": 47966612147,
+    "initial_stop": "pdftotext absent, no fit; Hansen 401 retained",
+    "repair_commit": "cf264ace083918983a926fff4841f0b4cdda8598",
+    "workflow_commit": "c9916f0f47a399ab79dafd54fff825f2679689c1",
+    "run": 48057434066,
+    "job": 147446474960,
+    "arithmetic_checks": 126,
+    "audit": "PASS",
+    "derived": {
+      "attack": {
+        "predator_habitat_reduction": 46.601126934742815,
+        "prey_increment_reduction": -1.7249315042611226,
+        "prey_coef_range": [
+          0.15120118540811925,
+          0.4452690246251867
+        ],
+        "positive_prey_coef": 23
+      },
+      "handling": {
+        "predator_habitat_reduction": 45.113415532926055,
+        "prey_increment_reduction": 40.686201637788635,
+        "prey_coef_range": [
+          -1.2604017407824095,
+          -0.912712859997079
+        ],
+        "positive_prey_coef": 0
+      }
+    },
+    "no_prior_model_refits": true
+  }
+}

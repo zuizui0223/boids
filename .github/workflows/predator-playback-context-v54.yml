@@ -1,0 +1,20 @@
+name: Penguin paired acoustic information v54
+'on':
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-playback-context-v54.yml']
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 validation_predator_feedback_v1/playback_v54.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: predator-v54-result
+          path: predator_v54_results/
+          if-no-files-found: warn

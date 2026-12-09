@@ -1,0 +1,2 @@
+# V34b execution repair
+Run 47729723312, job146336075947, selected ubuntu-26.04 and stopped at command -v Rscript. No source download, field profile, outcome read or new ecological calculation took place. Pin ubuntu-24.04 and setup-r 4.4.3 explicitly. Original extraction and profiling code unchanged. All prior successful results preserved. The invalid superseded v33b workflow has been archived with exact original blob identity outside .github/workflows, rather than retriggering any successful model.

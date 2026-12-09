@@ -1,0 +1,20 @@
+name: Sustained consumer access and disturbance legacy v89
+'on':
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-moorea-disturbance-v89.yml']
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 validation_predator_feedback_v1/moorea_disturbance_v89.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: predator-v89-results
+          path: predator_v89_results/
+          if-no-files-found: warn

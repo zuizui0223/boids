@@ -1,0 +1,20 @@
+name: Petrovski exact school labels v35c
+'on':
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-petrovski-matched-v35c.yml']
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 validation_predator_feedback_v1/petrovski_v35c.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: petrovski-v35c-matched
+          path: petrovski_v35c_results/
+          if-no-files-found: warn

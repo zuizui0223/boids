@@ -1,0 +1,2 @@
+# V82 initial support stops
+2026-12-08 JST. Frozen commit 3e27e8b3faa4ed4cdac46f23a3235463d3189966; run 47861262062/job 146775660246. Both source hashes previously verified in V81. Galapagos assertion stop; tidepool mean(empty) stop. No returned endpoint score and no successful analysis rerun. V82b diagnoses source keys, treatment cell counts, numeric admissibility and baseline cells without scoring biological responses. No imputation or guessed mapping. Original gates remain recorded; any subsequent changed estimand must be explicitly frozen before outcome scores.

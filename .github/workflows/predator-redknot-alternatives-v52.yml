@@ -1,0 +1,20 @@
+name: Red knot alternative patch history v52
+'on':
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-redknot-alternatives-v52.yml']
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 validation_predator_feedback_v1/redknot_alternatives_v52.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: predator-v52-result
+          path: predator_v52_results/
+          if-no-files-found: warn

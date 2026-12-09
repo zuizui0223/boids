@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "analysis_id": "cury_v27_report_review",
+  "review_date": "2026-12-06",
+  "timezone": "Asia/Tokyo",
+  "scope": "Result report, latest v27 README section, figure and caption, checked against frozen saved outputs and independent audit",
+  "file_sha256": {
+    "validation_predator_feedback_v1/V27_FISH_SEABIRD_MACRO_RESULT.md": "8c3a87fbdbb540cde1eeedf4daeb6785ca77702ce1592195c64d9063e9967137",
+    "README.md": "6530e3e8531a60aa7b316b8d2ac04c5bea0bbedc6c32f44d15a9f28be7c6b970",
+    "validation_predator_feedback_v1/cury_v27_results/cury_v27_figure_caption.md": "aabd616683dd74b45ee11862afe3bd7bac08db05839d425978f8191fb0499cbd",
+    "validation_predator_feedback_v1/cury_v27_results/cury_v27_overview.png": "ec9323c2071f53469742199d620571e4137c40d89478471eb98d080bce25172d",
+    "validation_predator_feedback_v1/cury_v27_results/cury_v27_overview.pdf": "48cb39b05697908408e0da300e681e653d9a374c60bcbc22e5f5c5b74f821ba2",
+    "validation_predator_feedback_v1/cury_v27_results/cury_v27_overview.svg": "72b7c2bbe89bcd18a9b159b927773e7ca7d9a7ed3a63509976bee6b8828a2b79",
+    "validation_predator_feedback_v1/cury_v27_results/cury_v27_summary.json": "49401a7d8347a8d04a9b36b84f8e822a16739fde1b8883bca67c25abf29f9410",
+    "validation_predator_feedback_v1/cury_v27_results/cury_v27_independent_audit.json": "6ca3e1308a78fcafc4a7b15075d3c78df8cfdb252e2a5efc14a6df894f1936f1",
+    "validation_predator_feedback_v1/cury_v27_results/cury_v27_execution_receipt.json": "72265e92502ab14f7e3201f3cfa83d2e5f96664a4f2b0081ac2505deac9ad5a1"
+  },
+  "numeric_checks": {
+    "series_table_rows": 19,
+    "family_table_rows": 10,
+    "fish_ecosystem_and_mean_rows": 6,
+    "scope_table_rows": 4,
+    "leave_one_ecosystem_out_values": 24,
+    "inapplicable_fish_omission_cells": 4,
+    "caption_table_numeric_values": 12,
+    "report_rounding_decimal_places": 6,
+    "caption_rounding_decimal_places": 8,
+    "all_values_match_saved_outputs": true
+  },
+  "scientific_checks": {
+    "primary_five_fish_ecosystems_and_401_pairs_correct": true,
+    "all_seven_ecosystem_context_distinct_from_primary": true,
+    "equal_series_then_equal_ecosystem_weights_correct": true,
+    "eight_fish_families_and_189_observed_response_groups_correct": true,
+    "negative_cape_gannet_series_id_3_retained_and_visible": true,
+    "source_series_sd_units_not_percent_or_chick_count": true,
+    "known_prior_hypothesis_and_same_source_reanalysis_explicit": true,
+    "no_independent_replication_or_new_discovery_claim": true,
+    "no_physical_one_third_threshold_reconstruction_claim": true,
+    "noncausal_nonprospective_and_nonrepresentative_scope_clear": true,
+    "shared_prey_missingness_and_temporal_dependencies_disclosed": true,
+    "no_confidence_interval_p_value_or_independence_claim_for_omissions": true,
+    "alaska_missing_colony_ids_and_scotia_repeated_year_retained": true,
+    "latest_japanese_scope_missing_response_and_predation_direction_clarifications_checked": true
+  },
+  "figure_review": {
+    "png_visually_inspected": true,
+    "all_19_series_visible": true,
+    "negative_id3_left_of_zero": true,
+    "five_ecosystem_values_and_equal_weight_means_match": true,
+    "two_krill_contexts_separately_marked": true,
+    "no_uncertainty_bars": true
+  },
+  "provenance_review": {
+    "single_execution_timestamp_matches_receipt": true,
+    "summary_hash_matches_audit_and_receipt": true,
+    "12745_audited_fields_and_max_difference_match": true,
+    "commit_mapping_claims_checked_against_execution_receipt": true,
+    "independent_remote_commit_verification_performed": false
+  },
+  "reproduction_commands_checked_not_executed": 3,
+  "factual_statistical_or_source_meaning_discrepancies": [],
+  "analysis_rerun": false,
+  "model_fit": false,
+  "source_data_or_estimates_modified": false,
+  "review_action": "Read saved artifacts and compare their reported values only; new review receipt is the sole file written."
+}

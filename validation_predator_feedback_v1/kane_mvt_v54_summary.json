@@ -1,0 +1,1210 @@
+{
+  "status": "COMPLETE_DESCRIPTIVE",
+  "synthetic": "PASS",
+  "sha256": "88b80bc1e6939a2968d59cd9ee91c0dce850e8e22fec33d41917e6446a94e14b",
+  "audit": {
+    "source_rows": 102909,
+    "travel_rows": 22496,
+    "explicit_leave_rows": 2615,
+    "nonleave_rows": 19881,
+    "volume_conversion_to_microlitre": 1000,
+    "source_volume_values": [
+      0.06,
+      0.09,
+      0.12
+    ],
+    "counts": {
+      "391": {
+        "10": {
+          "60": 68,
+          "90": 68,
+          "120": 70
+        },
+        "30": {
+          "60": 44,
+          "90": 43,
+          "120": 44
+        }
+      },
+      "392": {
+        "10": {
+          "60": 59,
+          "90": 58,
+          "120": 59
+        },
+        "30": {
+          "60": 33,
+          "90": 32,
+          "120": 30
+        }
+      },
+      "401": {
+        "10": {
+          "60": 73,
+          "90": 64,
+          "120": 66
+        },
+        "30": {
+          "60": 33,
+          "90": 28,
+          "120": 26
+        }
+      },
+      "402": {
+        "10": {
+          "60": 70,
+          "90": 67,
+          "120": 66
+        },
+        "30": {
+          "60": 40,
+          "90": 38,
+          "120": 35
+        }
+      },
+      "411": {
+        "10": {
+          "60": 72,
+          "90": 72,
+          "120": 70
+        },
+        "30": {
+          "60": 43,
+          "90": 45,
+          "120": 45
+        }
+      },
+      "412": {
+        "10": {
+          "60": 68,
+          "90": 65,
+          "120": 67
+        },
+        "30": {
+          "60": 50,
+          "90": 49,
+          "120": 50
+        }
+      },
+      "421": {
+        "10": {
+          "60": 63,
+          "90": 65,
+          "120": 63
+        },
+        "30": {
+          "60": 43,
+          "90": 43,
+          "120": 43
+        }
+      },
+      "422": {
+        "10": {
+          "60": 78,
+          "90": 79,
+          "120": 79
+        },
+        "30": {
+          "60": 49,
+          "90": 50,
+          "120": 50
+        }
+      }
+    },
+    "source_subjects": 8
+  },
+  "analysis": {
+    "status": "COMPLETE_DESCRIPTIVE",
+    "optima": {
+      "10": {
+        "0": {
+          "rate": 7.061538461538461,
+          "rate_exact": "459/65",
+          "policies": [
+            [
+              0,
+              3,
+              7
+            ]
+          ],
+          "policy": [
+            0,
+            3,
+            7
+          ]
+        },
+        "1": {
+          "rate": 6.985714285714286,
+          "rate_exact": "489/70",
+          "policies": [
+            [
+              1,
+              3,
+              7
+            ]
+          ],
+          "policy": [
+            1,
+            3,
+            7
+          ]
+        }
+      },
+      "30": {
+        "0": {
+          "rate": 5.096,
+          "rate_exact": "637/125",
+          "policies": [
+            [
+              2,
+              5,
+              9
+            ]
+          ],
+          "policy": [
+            2,
+            5,
+            9
+          ]
+        },
+        "1": {
+          "rate": 5.096,
+          "rate_exact": "637/125",
+          "policies": [
+            [
+              2,
+              5,
+              9
+            ]
+          ],
+          "policy": [
+            2,
+            5,
+            9
+          ]
+        }
+      }
+    },
+    "cells": [
+      {
+        "rat": "391",
+        "travel": 10,
+        "quality": 60,
+        "n": 68,
+        "mean_harvests": 3.588235294117647,
+        "min_harvests": 1,
+        "max_harvests": 7,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 0,
+        "mean_signed_deviation": 3.588235294117647,
+        "mean_nominal_reward": 171.41176470588235,
+        "mean_nominal_time": 45.88235294117647
+      },
+      {
+        "rat": "391",
+        "travel": 10,
+        "quality": 90,
+        "n": 68,
+        "mean_harvests": 6.1911764705882355,
+        "min_harvests": 2,
+        "max_harvests": 11,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 3,
+        "mean_signed_deviation": 3.1911764705882355,
+        "mean_nominal_reward": 417.0882352941176,
+        "mean_nominal_time": 71.91176470588235
+      },
+      {
+        "rat": "391",
+        "travel": 10,
+        "quality": 120,
+        "n": 70,
+        "mean_harvests": 10.414285714285715,
+        "min_harvests": 6,
+        "max_harvests": 14,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 7,
+        "mean_signed_deviation": 3.4142857142857146,
+        "mean_nominal_reward": 843.5428571428571,
+        "mean_nominal_time": 114.14285714285714
+      },
+      {
+        "rat": "391",
+        "travel": 30,
+        "quality": 60,
+        "n": 44,
+        "mean_harvests": 5.5,
+        "min_harvests": 3,
+        "max_harvests": 8,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 2,
+        "mean_signed_deviation": 3.5,
+        "mean_nominal_reward": 224.9090909090909,
+        "mean_nominal_time": 85
+      },
+      {
+        "rat": "391",
+        "travel": 30,
+        "quality": 90,
+        "n": 43,
+        "mean_harvests": 8.86046511627907,
+        "min_harvests": 4,
+        "max_harvests": 14,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 2,
+        "oracle_harvests": 5,
+        "mean_signed_deviation": 3.8604651162790695,
+        "mean_nominal_reward": 498.83720930232556,
+        "mean_nominal_time": 118.6046511627907
+      },
+      {
+        "rat": "391",
+        "travel": 30,
+        "quality": 120,
+        "n": 44,
+        "mean_harvests": 12.045454545454545,
+        "min_harvests": 8,
+        "max_harvests": 16,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 2,
+        "oracle_harvests": 9,
+        "mean_signed_deviation": 3.045454545454545,
+        "mean_nominal_reward": 901.4545454545455,
+        "mean_nominal_time": 150.45454545454547
+      },
+      {
+        "rat": "392",
+        "travel": 10,
+        "quality": 60,
+        "n": 59,
+        "mean_harvests": 4.169491525423729,
+        "min_harvests": 1,
+        "max_harvests": 9,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 1,
+        "oracle_harvests": 0,
+        "mean_signed_deviation": 4.169491525423729,
+        "mean_nominal_reward": 185.15254237288136,
+        "mean_nominal_time": 51.69491525423729
+      },
+      {
+        "rat": "392",
+        "travel": 10,
+        "quality": 90,
+        "n": 58,
+        "mean_harvests": 7.120689655172414,
+        "min_harvests": 3,
+        "max_harvests": 12,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 3,
+        "mean_signed_deviation": 4.120689655172414,
+        "mean_nominal_reward": 448.44827586206895,
+        "mean_nominal_time": 81.20689655172414
+      },
+      {
+        "rat": "392",
+        "travel": 10,
+        "quality": 120,
+        "n": 59,
+        "mean_harvests": 10.94915254237288,
+        "min_harvests": 5,
+        "max_harvests": 17,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 1,
+        "oracle_harvests": 7,
+        "mean_signed_deviation": 3.9491525423728806,
+        "mean_nominal_reward": 858.8474576271186,
+        "mean_nominal_time": 119.49152542372882
+      },
+      {
+        "rat": "392",
+        "travel": 30,
+        "quality": 60,
+        "n": 33,
+        "mean_harvests": 5.666666666666667,
+        "min_harvests": 2,
+        "max_harvests": 10,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 3,
+        "oracle_harvests": 2,
+        "mean_signed_deviation": 3.666666666666667,
+        "mean_nominal_reward": 221.21212121212122,
+        "mean_nominal_time": 86.66666666666667
+      },
+      {
+        "rat": "392",
+        "travel": 30,
+        "quality": 90,
+        "n": 32,
+        "mean_harvests": 9.375,
+        "min_harvests": 5,
+        "max_harvests": 13,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 1,
+        "oracle_harvests": 5,
+        "mean_signed_deviation": 4.375,
+        "mean_nominal_reward": 513.6875,
+        "mean_nominal_time": 123.75
+      },
+      {
+        "rat": "392",
+        "travel": 30,
+        "quality": 120,
+        "n": 30,
+        "mean_harvests": 13.3,
+        "min_harvests": 9,
+        "max_harvests": 18,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 3,
+        "oracle_harvests": 9,
+        "mean_signed_deviation": 4.300000000000001,
+        "mean_nominal_reward": 928.5333333333333,
+        "mean_nominal_time": 163
+      },
+      {
+        "rat": "401",
+        "travel": 10,
+        "quality": 60,
+        "n": 73,
+        "mean_harvests": 2.9452054794520546,
+        "min_harvests": 1,
+        "max_harvests": 9,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 1,
+        "oracle_harvests": 0,
+        "mean_signed_deviation": 2.9452054794520546,
+        "mean_nominal_reward": 138.63013698630138,
+        "mean_nominal_time": 39.45205479452055
+      },
+      {
+        "rat": "401",
+        "travel": 10,
+        "quality": 90,
+        "n": 64,
+        "mean_harvests": 5.828125,
+        "min_harvests": 1,
+        "max_harvests": 13,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 1,
+        "oracle_harvests": 3,
+        "mean_signed_deviation": 2.828125,
+        "mean_nominal_reward": 391.75,
+        "mean_nominal_time": 68.28125
+      },
+      {
+        "rat": "401",
+        "travel": 10,
+        "quality": 120,
+        "n": 66,
+        "mean_harvests": 10.106060606060606,
+        "min_harvests": 6,
+        "max_harvests": 15,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 7,
+        "mean_signed_deviation": 3.1060606060606055,
+        "mean_nominal_reward": 832.1212121212121,
+        "mean_nominal_time": 111.06060606060606
+      },
+      {
+        "rat": "401",
+        "travel": 30,
+        "quality": 60,
+        "n": 33,
+        "mean_harvests": 4.424242424242424,
+        "min_harvests": 2,
+        "max_harvests": 8,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 2,
+        "mean_signed_deviation": 2.424242424242424,
+        "mean_nominal_reward": 196.84848484848484,
+        "mean_nominal_time": 74.24242424242425
+      },
+      {
+        "rat": "401",
+        "travel": 30,
+        "quality": 90,
+        "n": 28,
+        "mean_harvests": 7.892857142857143,
+        "min_harvests": 4,
+        "max_harvests": 13,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 2,
+        "oracle_harvests": 5,
+        "mean_signed_deviation": 2.8928571428571432,
+        "mean_nominal_reward": 472.5,
+        "mean_nominal_time": 108.92857142857143
+      },
+      {
+        "rat": "401",
+        "travel": 30,
+        "quality": 120,
+        "n": 26,
+        "mean_harvests": 12.076923076923077,
+        "min_harvests": 9,
+        "max_harvests": 19,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 2,
+        "oracle_harvests": 9,
+        "mean_signed_deviation": 3.0769230769230766,
+        "mean_nominal_reward": 897.8461538461538,
+        "mean_nominal_time": 150.76923076923077
+      },
+      {
+        "rat": "402",
+        "travel": 10,
+        "quality": 60,
+        "n": 70,
+        "mean_harvests": 4.1,
+        "min_harvests": 1,
+        "max_harvests": 8,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 0,
+        "mean_signed_deviation": 4.1,
+        "mean_nominal_reward": 182.9142857142857,
+        "mean_nominal_time": 51
+      },
+      {
+        "rat": "402",
+        "travel": 10,
+        "quality": 90,
+        "n": 67,
+        "mean_harvests": 6.865671641791045,
+        "min_harvests": 2,
+        "max_harvests": 12,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 3,
+        "mean_signed_deviation": 3.865671641791045,
+        "mean_nominal_reward": 439.64179104477614,
+        "mean_nominal_time": 78.65671641791045
+      },
+      {
+        "rat": "402",
+        "travel": 10,
+        "quality": 120,
+        "n": 66,
+        "mean_harvests": 11.030303030303031,
+        "min_harvests": 6,
+        "max_harvests": 18,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 2,
+        "oracle_harvests": 7,
+        "mean_signed_deviation": 4.030303030303031,
+        "mean_nominal_reward": 862.4242424242424,
+        "mean_nominal_time": 120.3030303030303
+      },
+      {
+        "rat": "402",
+        "travel": 30,
+        "quality": 60,
+        "n": 40,
+        "mean_harvests": 6.025,
+        "min_harvests": 3,
+        "max_harvests": 9,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 2,
+        "oracle_harvests": 2,
+        "mean_signed_deviation": 4.025,
+        "mean_nominal_reward": 232.3,
+        "mean_nominal_time": 90.25
+      },
+      {
+        "rat": "402",
+        "travel": 30,
+        "quality": 90,
+        "n": 38,
+        "mean_harvests": 9.421052631578947,
+        "min_harvests": 5,
+        "max_harvests": 13,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 2,
+        "oracle_harvests": 5,
+        "mean_signed_deviation": 4.421052631578947,
+        "mean_nominal_reward": 513.2631578947369,
+        "mean_nominal_time": 124.21052631578948
+      },
+      {
+        "rat": "402",
+        "travel": 30,
+        "quality": 120,
+        "n": 35,
+        "mean_harvests": 13.542857142857143,
+        "min_harvests": 9,
+        "max_harvests": 20,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 6,
+        "oracle_harvests": 9,
+        "mean_signed_deviation": 4.542857142857143,
+        "mean_nominal_reward": 928.4571428571429,
+        "mean_nominal_time": 165.42857142857142
+      },
+      {
+        "rat": "411",
+        "travel": 10,
+        "quality": 60,
+        "n": 72,
+        "mean_harvests": 3.4166666666666665,
+        "min_harvests": 1,
+        "max_harvests": 8,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 0,
+        "mean_signed_deviation": 3.4166666666666665,
+        "mean_nominal_reward": 164.33333333333334,
+        "mean_nominal_time": 44.166666666666664
+      },
+      {
+        "rat": "411",
+        "travel": 10,
+        "quality": 90,
+        "n": 72,
+        "mean_harvests": 6.625,
+        "min_harvests": 1,
+        "max_harvests": 10,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 3,
+        "mean_signed_deviation": 3.625,
+        "mean_nominal_reward": 432.9166666666667,
+        "mean_nominal_time": 76.25
+      },
+      {
+        "rat": "411",
+        "travel": 10,
+        "quality": 120,
+        "n": 70,
+        "mean_harvests": 10.8,
+        "min_harvests": 6,
+        "max_harvests": 14,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 7,
+        "mean_signed_deviation": 3.8000000000000007,
+        "mean_nominal_reward": 855.0857142857143,
+        "mean_nominal_time": 118
+      },
+      {
+        "rat": "411",
+        "travel": 30,
+        "quality": 60,
+        "n": 43,
+        "mean_harvests": 5.488372093023256,
+        "min_harvests": 3,
+        "max_harvests": 8,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 2,
+        "mean_signed_deviation": 3.488372093023256,
+        "mean_nominal_reward": 223.06976744186048,
+        "mean_nominal_time": 84.88372093023256
+      },
+      {
+        "rat": "411",
+        "travel": 30,
+        "quality": 90,
+        "n": 45,
+        "mean_harvests": 8.977777777777778,
+        "min_harvests": 4,
+        "max_harvests": 13,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 1,
+        "oracle_harvests": 5,
+        "mean_signed_deviation": 3.977777777777778,
+        "mean_nominal_reward": 510.53333333333336,
+        "mean_nominal_time": 119.77777777777777
+      },
+      {
+        "rat": "411",
+        "travel": 30,
+        "quality": 120,
+        "n": 45,
+        "mean_harvests": 12.177777777777777,
+        "min_harvests": 8,
+        "max_harvests": 17,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 1,
+        "oracle_harvests": 9,
+        "mean_signed_deviation": 3.177777777777777,
+        "mean_nominal_reward": 907.9111111111112,
+        "mean_nominal_time": 151.77777777777777
+      },
+      {
+        "rat": "412",
+        "travel": 10,
+        "quality": 60,
+        "n": 68,
+        "mean_harvests": 3.485294117647059,
+        "min_harvests": 1,
+        "max_harvests": 10,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 1,
+        "oracle_harvests": 0,
+        "mean_signed_deviation": 3.485294117647059,
+        "mean_nominal_reward": 166.1764705882353,
+        "mean_nominal_time": 44.85294117647059
+      },
+      {
+        "rat": "412",
+        "travel": 10,
+        "quality": 90,
+        "n": 65,
+        "mean_harvests": 6.892307692307693,
+        "min_harvests": 3,
+        "max_harvests": 10,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 3,
+        "mean_signed_deviation": 3.8923076923076927,
+        "mean_nominal_reward": 448.4923076923077,
+        "mean_nominal_time": 78.92307692307692
+      },
+      {
+        "rat": "412",
+        "travel": 10,
+        "quality": 120,
+        "n": 67,
+        "mean_harvests": 11.253731343283581,
+        "min_harvests": 8,
+        "max_harvests": 15,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 7,
+        "mean_signed_deviation": 4.253731343283581,
+        "mean_nominal_reward": 877.6119402985074,
+        "mean_nominal_time": 122.53731343283582
+      },
+      {
+        "rat": "412",
+        "travel": 30,
+        "quality": 60,
+        "n": 50,
+        "mean_harvests": 4.9,
+        "min_harvests": 3,
+        "max_harvests": 8,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 2,
+        "mean_signed_deviation": 2.9000000000000004,
+        "mean_nominal_reward": 212.88,
+        "mean_nominal_time": 79
+      },
+      {
+        "rat": "412",
+        "travel": 30,
+        "quality": 90,
+        "n": 49,
+        "mean_harvests": 8.244897959183673,
+        "min_harvests": 6,
+        "max_harvests": 12,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 5,
+        "mean_signed_deviation": 3.244897959183673,
+        "mean_nominal_reward": 497.9591836734694,
+        "mean_nominal_time": 112.44897959183673
+      },
+      {
+        "rat": "412",
+        "travel": 30,
+        "quality": 120,
+        "n": 50,
+        "mean_harvests": 12.06,
+        "min_harvests": 10,
+        "max_harvests": 16,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 1,
+        "oracle_harvests": 9,
+        "mean_signed_deviation": 3.0600000000000005,
+        "mean_nominal_reward": 905.92,
+        "mean_nominal_time": 150.6
+      },
+      {
+        "rat": "421",
+        "travel": 10,
+        "quality": 60,
+        "n": 63,
+        "mean_harvests": 3.9047619047619047,
+        "min_harvests": 1,
+        "max_harvests": 8,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 0,
+        "mean_signed_deviation": 3.9047619047619047,
+        "mean_nominal_reward": 175.87301587301587,
+        "mean_nominal_time": 49.04761904761905
+      },
+      {
+        "rat": "421",
+        "travel": 10,
+        "quality": 90,
+        "n": 65,
+        "mean_harvests": 7.2615384615384615,
+        "min_harvests": 2,
+        "max_harvests": 14,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 1,
+        "oracle_harvests": 3,
+        "mean_signed_deviation": 4.2615384615384615,
+        "mean_nominal_reward": 454.46153846153845,
+        "mean_nominal_time": 82.61538461538461
+      },
+      {
+        "rat": "421",
+        "travel": 10,
+        "quality": 120,
+        "n": 63,
+        "mean_harvests": 11.285714285714286,
+        "min_harvests": 5,
+        "max_harvests": 22,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 3,
+        "oracle_harvests": 7,
+        "mean_signed_deviation": 4.2857142857142865,
+        "mean_nominal_reward": 857.3968253968254,
+        "mean_nominal_time": 122.85714285714286
+      },
+      {
+        "rat": "421",
+        "travel": 30,
+        "quality": 60,
+        "n": 43,
+        "mean_harvests": 6,
+        "min_harvests": 3,
+        "max_harvests": 11,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 4,
+        "oracle_harvests": 2,
+        "mean_signed_deviation": 4,
+        "mean_nominal_reward": 228.8372093023256,
+        "mean_nominal_time": 90
+      },
+      {
+        "rat": "421",
+        "travel": 30,
+        "quality": 90,
+        "n": 43,
+        "mean_harvests": 8.837209302325581,
+        "min_harvests": 6,
+        "max_harvests": 11,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 5,
+        "mean_signed_deviation": 3.837209302325581,
+        "mean_nominal_reward": 511.8139534883721,
+        "mean_nominal_time": 118.37209302325581
+      },
+      {
+        "rat": "421",
+        "travel": 30,
+        "quality": 120,
+        "n": 43,
+        "mean_harvests": 12.767441860465116,
+        "min_harvests": 10,
+        "max_harvests": 15,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 9,
+        "mean_signed_deviation": 3.767441860465116,
+        "mean_nominal_reward": 925.5813953488372,
+        "mean_nominal_time": 157.67441860465115
+      },
+      {
+        "rat": "422",
+        "travel": 10,
+        "quality": 60,
+        "n": 78,
+        "mean_harvests": 2.858974358974359,
+        "min_harvests": 1,
+        "max_harvests": 7,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 0,
+        "mean_signed_deviation": 2.858974358974359,
+        "mean_nominal_reward": 141.5897435897436,
+        "mean_nominal_time": 38.58974358974359
+      },
+      {
+        "rat": "422",
+        "travel": 10,
+        "quality": 90,
+        "n": 79,
+        "mean_harvests": 5.531645569620253,
+        "min_harvests": 1,
+        "max_harvests": 10,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 3,
+        "mean_signed_deviation": 2.5316455696202533,
+        "mean_nominal_reward": 378.253164556962,
+        "mean_nominal_time": 65.31645569620254
+      },
+      {
+        "rat": "422",
+        "travel": 10,
+        "quality": 120,
+        "n": 79,
+        "mean_harvests": 9.405063291139241,
+        "min_harvests": 1,
+        "max_harvests": 14,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 7,
+        "mean_signed_deviation": 2.405063291139241,
+        "mean_nominal_reward": 798.0759493670886,
+        "mean_nominal_time": 104.0506329113924
+      },
+      {
+        "rat": "422",
+        "travel": 30,
+        "quality": 60,
+        "n": 49,
+        "mean_harvests": 4.877551020408164,
+        "min_harvests": 2,
+        "max_harvests": 10,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 1,
+        "oracle_harvests": 2,
+        "mean_signed_deviation": 2.8775510204081636,
+        "mean_nominal_reward": 207.26530612244898,
+        "mean_nominal_time": 78.77551020408163
+      },
+      {
+        "rat": "422",
+        "travel": 30,
+        "quality": 90,
+        "n": 50,
+        "mean_harvests": 8.52,
+        "min_harvests": 6,
+        "max_harvests": 12,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 0,
+        "oracle_harvests": 5,
+        "mean_signed_deviation": 3.5199999999999996,
+        "mean_nominal_reward": 505.36,
+        "mean_nominal_time": 115.2
+      },
+      {
+        "rat": "422",
+        "travel": 30,
+        "quality": 120,
+        "n": 50,
+        "mean_harvests": 12.34,
+        "min_harvests": 10,
+        "max_harvests": 16,
+        "zero_harvests": 0,
+        "beyond_positive_rewards": 1,
+        "oracle_harvests": 9,
+        "mean_signed_deviation": 3.34,
+        "mean_nominal_reward": 910.56,
+        "mean_nominal_time": 153.4
+      }
+    ],
+    "rates": [
+      {
+        "rat": "391",
+        "travel": 10,
+        "nominal_rate": 6.174275828336443,
+        "oracle_ratio": 0.8743527861478623,
+        "forced_first_ratio": 0.8838431656105337,
+        "mean_signed_deviation": 3.397899159663866,
+        "zero_harvests": 0
+      },
+      {
+        "rat": "391",
+        "travel": 30,
+        "nominal_rate": 4.590195258852331,
+        "oracle_ratio": 0.900744752522043,
+        "forced_first_ratio": 0.900744752522043,
+        "mean_signed_deviation": 3.4686398872445383,
+        "zero_harvests": 0
+      },
+      {
+        "rat": "392",
+        "travel": 10,
+        "nominal_rate": 5.913184128564646,
+        "oracle_ratio": 0.8373790160276733,
+        "forced_first_ratio": 0.8464680756636508,
+        "mean_signed_deviation": 4.079777907656341,
+        "zero_harvests": 0
+      },
+      {
+        "rat": "392",
+        "travel": 30,
+        "nominal_rate": 4.454629648414517,
+        "oracle_ratio": 0.8741423956857373,
+        "forced_first_ratio": 0.8741423956857373,
+        "mean_signed_deviation": 4.113888888888889,
+        "zero_harvests": 0
+      },
+      {
+        "rat": "401",
+        "travel": 10,
+        "nominal_rate": 6.227327551220964,
+        "oracle_ratio": 0.8818655573624459,
+        "forced_first_ratio": 0.8914374817698721,
+        "mean_signed_deviation": 2.95979702850422,
+        "zero_harvests": 0
+      },
+      {
+        "rat": "401",
+        "travel": 30,
+        "nominal_rate": 4.693039396303932,
+        "oracle_ratio": 0.9209260981758107,
+        "forced_first_ratio": 0.9209260981758107,
+        "mean_signed_deviation": 2.798007548007548,
+        "zero_harvests": 0
+      },
+      {
+        "rat": "402",
+        "travel": 10,
+        "nominal_rate": 5.940877835986773,
+        "oracle_ratio": 0.8413007828739438,
+        "forced_first_ratio": 0.8504324100594562,
+        "mean_signed_deviation": 3.9986582240313586,
+        "zero_harvests": 0
+      },
+      {
+        "rat": "402",
+        "travel": 30,
+        "nominal_rate": 4.406602639274422,
+        "oracle_ratio": 0.8647179433427045,
+        "forced_first_ratio": 0.8647179433427045,
+        "mean_signed_deviation": 4.329636591478697,
+        "zero_harvests": 0
+      },
+      {
+        "rat": "411",
+        "travel": 10,
+        "nominal_rate": 6.091586358416139,
+        "oracle_ratio": 0.862642948359584,
+        "forced_first_ratio": 0.8720062271761344,
+        "mean_signed_deviation": 3.613888888888889,
+        "zero_harvests": 0
+      },
+      {
+        "rat": "411",
+        "travel": 30,
+        "nominal_rate": 4.6053123776659755,
+        "oracle_ratio": 0.903711220107138,
+        "forced_first_ratio": 0.903711220107138,
+        "mean_signed_deviation": 3.5479758828596037,
+        "zero_harvests": 0
+      },
+      {
+        "rat": "412",
+        "travel": 10,
+        "nominal_rate": 6.058465083051574,
+        "oracle_ratio": 0.8579525716739701,
+        "forced_first_ratio": 0.8672649403141311,
+        "mean_signed_deviation": 3.8771110510794444,
+        "zero_harvests": 0
+      },
+      {
+        "rat": "412",
+        "travel": 30,
+        "nominal_rate": 4.7266891004987945,
+        "oracle_ratio": 0.9275292583396378,
+        "forced_first_ratio": 0.9275292583396378,
+        "mean_signed_deviation": 3.0682993197278914,
+        "zero_harvests": 0
+      },
+      {
+        "rat": "421",
+        "travel": 10,
+        "nominal_rate": 5.845240151209871,
+        "oracle_ratio": 0.8277573198881081,
+        "forced_first_ratio": 0.8367419439359733,
+        "mean_signed_deviation": 4.150671550671551,
+        "zero_harvests": 0
+      },
+      {
+        "rat": "421",
+        "travel": 30,
+        "nominal_rate": 4.551969504447268,
+        "oracle_ratio": 0.8932436233216773,
+        "forced_first_ratio": 0.8932436233216773,
+        "mean_signed_deviation": 3.8682170542635657,
+        "zero_harvests": 0
+      },
+      {
+        "rat": "422",
+        "travel": 10,
+        "nominal_rate": 6.337463614867764,
+        "oracle_ratio": 0.8974621676827989,
+        "forced_first_ratio": 0.9072033804514182,
+        "mean_signed_deviation": 2.5985610732446176,
+        "zero_harvests": 0
+      },
+      {
+        "rat": "422",
+        "travel": 30,
+        "nominal_rate": 4.672710822846534,
+        "oracle_ratio": 0.9169369746559133,
+        "forced_first_ratio": 0.9169369746559133,
+        "mean_signed_deviation": 3.2458503401360543,
+        "zero_harvests": 0
+      }
+    ],
+    "condition_summary": [
+      {
+        "travel": 10,
+        "mean_oracle_ratio": 0.8600891437520483,
+        "min_oracle_ratio": 0.8277573198881081,
+        "max_oracle_ratio": 0.8974621676827989,
+        "at_least_90_percent": 0,
+        "mean_signed_deviation": 3.584545610467536,
+        "zero_harvests": 0,
+        "forced_first_applicable": 8
+      },
+      {
+        "travel": 30,
+        "mean_oracle_ratio": 0.9002440332688327,
+        "min_oracle_ratio": 0.8647179433427045,
+        "max_oracle_ratio": 0.9275292583396378,
+        "at_least_90_percent": 5,
+        "mean_signed_deviation": 3.5550644390758483,
+        "zero_harvests": 0,
+        "forced_first_applicable": 8
+      }
+    ],
+    "transfer": [
+      {
+        "rat": "391",
+        "training_bias": 3.5893100963884765,
+        "mse": {
+          "N": 11.85739517226673,
+          "NB": 0.0944042119889432,
+          "E": 0.09844933385537098
+        }
+      },
+      {
+        "rat": "392",
+        "training_bias": 3.494515257128703,
+        "mse": {
+          "N": 16.839269677033315,
+          "NB": 0.4180129269824261,
+          "E": 0.4008034399376311
+        }
+      },
+      {
+        "rat": "401",
+        "training_bias": 3.668505415702522,
+        "mse": {
+          "N": 8.33886137035319,
+          "NB": 0.6742560839017363,
+          "E": 0.6609623657988404
+        }
+      },
+      {
+        "rat": "402",
+        "training_bias": 3.484898970059787,
+        "mse": {
+          "N": 17.396773691636092,
+          "NB": 0.5180284982346032,
+          "E": 0.5265601684893939
+        }
+      },
+      {
+        "rat": "411",
+        "training_bias": 3.5682154017570413,
+        "mse": {
+          "N": 12.890660604135924,
+          "NB": 0.06774557361794006,
+          "E": 0.052214581628485496
+        }
+      },
+      {
+        "rat": "412",
+        "training_bias": 3.5836764303956956,
+        "mse": {
+          "N": 12.28242122740839,
+          "NB": 0.23505453989394778,
+          "E": 0.2613208668328158
+        }
+      },
+      {
+        "rat": "421",
+        "training_bias": 3.5069994136722826,
+        "mse": {
+          "N": 16.115502655444292,
+          "NB": 0.29230990713122507,
+          "E": 0.3275983269324578
+        }
+      },
+      {
+        "rat": "422",
+        "training_bias": 3.6623192130690287,
+        "mse": {
+          "N": 8.698932164148047,
+          "NB": 0.7074139742586442,
+          "E": 0.7405802465356282
+        }
+      }
+    ],
+    "transfer_mse": {
+      "N": 13.052477070303247,
+      "NB": 0.37590321450118325,
+      "E": 0.38356116625132797
+    },
+    "transfer_contrasts": {
+      "N-NB": {
+        "mean": 12.676573855802063,
+        "positive": 8
+      },
+      "NB-E": {
+        "mean": -0.00765795175014472,
+        "positive": 3
+      }
+    }
+  },
+  "execution": {
+    "run": 47759673356,
+    "job": 146430980598,
+    "protocol_commit": "3c28612c6ea151cbe12f9eb80f1ff5795e4688b5",
+    "implementation_commit": "4c4df17e5e734c283867ac14f706b63b820f0add",
+    "workflow_commit": "ba3e17fbac3bfd888a15e40854429ae5ca963f88",
+    "saved_result_arithmetic_audit": "PASS",
+    "post_result_descriptive_aggregates": [
+      {
+        "travel": 10,
+        "mean_nominal_rate": 6.073552568956772,
+        "mean_oracle_ratio": 0.8600891437520483,
+        "mean_forced_first_ratio": 0.8694247031226462,
+        "mean_excess_harvests": 3.584545610467536,
+        "cell_mean_harvests": [
+          3.5585786683804272,
+          6.539519311377264,
+          10.655538851644918
+        ]
+      },
+      {
+        "travel": 30,
+        "mean_nominal_rate": 4.587643593537972,
+        "mean_oracle_ratio": 0.9002440332688327,
+        "mean_forced_first_ratio": 0.9002440332688326,
+        "mean_excess_harvests": 3.5550644390758483,
+        "cell_mean_harvests": [
+          5.360229025542564,
+          8.766157491250274,
+          12.538806800434708
+        ]
+      }
+    ],
+    "post_result_paired_descriptive": {
+      "mean_difference_pp": 4.015488951678445,
+      "positive": 8,
+      "total": 8,
+      "min_pp": 1.9474806973114434,
+      "max_pp": 6.957668666566774
+    },
+    "no_prior_refits": true
+  }
+}

@@ -1,0 +1,20 @@
+name: Guppy paired collective geometry v42
+'on':
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-kimbell-geometry-v42.yml','validation_predator_feedback_v1/kimbell_v42.py']
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 validation_predator_feedback_v1/kimbell_v42.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: predator-v42-result
+          path: predator_v42_results/
+          if-no-files-found: warn

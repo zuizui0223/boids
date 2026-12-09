@@ -1,0 +1,1619 @@
+{
+  "run": 47609374233,
+  "job": 145955282110,
+  "status": "SOURCE_GATE_ONLY",
+  "salmon": {
+    "persistentId": "https://doi.org/10.7910/DVN/RSNAJK",
+    "version": [
+      1,
+      0
+    ],
+    "files": [
+      {
+        "id": 5856960,
+        "name": "chum_rs_final.R",
+        "size": 789,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "e68b57e8118c2a009d6e5fcbb646e1cc"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856958,
+        "name": "chum_rs_model.csv",
+        "size": 5836,
+        "restricted": false,
+        "contentType": "text/csv",
+        "checksum": {
+          "type": "MD5",
+          "value": "83e8101f81d62077642269cd9984f85e"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856961,
+        "name": "chum_rs_model.R",
+        "size": 1783,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "6ddbb861eb462791014ba0b38e4a4f5a"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856962,
+        "name": "chum_rs_raw.csv",
+        "size": 344,
+        "restricted": false,
+        "contentType": "text/csv",
+        "checksum": {
+          "type": "MD5",
+          "value": "79c92ff6e033dd2a042a2227071555c3"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856959,
+        "name": "chum_rs_raw.R",
+        "size": 1950,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "8532a3ff5ab57645d39d1aa6b5f08160"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856977,
+        "name": "chum_sf_final.R",
+        "size": 757,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "4b975368ba8fd4c4ea041cc074051a47"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856980,
+        "name": "chum_sf_model.csv",
+        "size": 87824,
+        "restricted": false,
+        "contentType": "text/csv",
+        "checksum": {
+          "type": "MD5",
+          "value": "1f178eb89edffc0a0da7cb4364c181f4"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856978,
+        "name": "chum_sf_model.R",
+        "size": 1854,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "79ba0ffa5b7d342867900703a1d9add3"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856979,
+        "name": "chum_sf_raw.csv",
+        "size": 310,
+        "restricted": false,
+        "contentType": "text/csv",
+        "checksum": {
+          "type": "MD5",
+          "value": "b1d25f6b8603048dad99a5979665fc82"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856981,
+        "name": "chum_sf_raw.R",
+        "size": 1759,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "740ef2a41864684acb740a59351251e8"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856985,
+        "name": "coho_sf_final.R",
+        "size": 739,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "c13f9bfed647d50effc7f77886dc5a34"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856982,
+        "name": "coho_sf_model.csv",
+        "size": 18463,
+        "restricted": false,
+        "contentType": "text/csv",
+        "checksum": {
+          "type": "MD5",
+          "value": "12801760bea59970a02e639813174a56"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856983,
+        "name": "coho_sf_model.R",
+        "size": 1862,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "dcba943490bc139844141947ed0dd119"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856986,
+        "name": "coho_sf_raw.csv",
+        "size": 405,
+        "restricted": false,
+        "contentType": "text/csv",
+        "checksum": {
+          "type": "MD5",
+          "value": "7b6837d8a7953d59cd8a8422c0bf3dd4"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856984,
+        "name": "coho_sf_raw.R",
+        "size": 1969,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "60affc88fffeafddfab4b37a4b1f80e9"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856990,
+        "name": "pink_sf_final.R",
+        "size": 819,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "9a707533ab9e881dd1cb6c43550fcd5a"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856989,
+        "name": "pink_sf_model.csv",
+        "size": 78484,
+        "restricted": false,
+        "contentType": "text/csv",
+        "checksum": {
+          "type": "MD5",
+          "value": "9268e447cbb13c3430ca9a8c8f723341"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856991,
+        "name": "pink_sf_model.R",
+        "size": 1855,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "0392185ccfecb75150fd5cf0ccc15f5a"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856987,
+        "name": "pink_sf_raw.csv",
+        "size": 328,
+        "restricted": false,
+        "contentType": "text/csv",
+        "checksum": {
+          "type": "MD5",
+          "value": "f65512f7415ed3e86d21e41e1e8218ab"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856988,
+        "name": "pink_sf_raw.R",
+        "size": 1842,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "117d56f4ad86bbd89b27b1b057dd99a6"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856976,
+        "name": "Predator Data Preparation.R",
+        "size": 7034,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "726aa02f63044669f2a10cdfdd50e0df"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856968,
+        "name": "predator_injury_chum_final.R",
+        "size": 3362,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "7022fa3276b94f5db1919d75140139b6"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856975,
+        "name": "predator_injury_chum_totalsize.R",
+        "size": 3390,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "3a1ac8380e33f8aa78a6f8d4a13b9138"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856969,
+        "name": "predator_injury_coho_final.R",
+        "size": 3850,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "e3269726f96ce2fb88b6805cabbe3d49"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856973,
+        "name": "predator_injury_coho_totalsize.R",
+        "size": 3740,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "3d30d2e3ef93c581688b2e451348827c"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856971,
+        "name": "predator_injury_pink_final.R",
+        "size": 3303,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "bf84169139292ce070665d4b9f51c39b"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856972,
+        "name": "predator_injury_pink_totalsize.R",
+        "size": 3167,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "0ca3e2b2f08d652f543892dfb14512da"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856970,
+        "name": "predator_injury_sockeye_final.R",
+        "size": 3723,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "003bfbdcc2cc4d6e79a138e00746d60c"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856974,
+        "name": "predator_injury_sockeye_totalsize.R",
+        "size": 3411,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "3701d0f960e0c922e68d796e3a2f8230"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856966,
+        "name": "sockeye_rs_final.R",
+        "size": 805,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "46948e6e97a1d026a230382c4a23fcdc"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856964,
+        "name": "sockeye_rs_model.csv",
+        "size": 1244,
+        "restricted": false,
+        "contentType": "text/csv",
+        "checksum": {
+          "type": "MD5",
+          "value": "9dba9d8b0d2a7093b0555faae41ec303"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856963,
+        "name": "sockeye_rs_model.R",
+        "size": 1838,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "ea7aa2f09d79a7cb3758ef5460614526"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856967,
+        "name": "sockeye_rs_raw.csv",
+        "size": 350,
+        "restricted": false,
+        "contentType": "text/csv",
+        "checksum": {
+          "type": "MD5",
+          "value": "c0260a19b0c8a1634a46be8fd5f4be6d"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856965,
+        "name": "sockeye_rs_raw.R",
+        "size": 2010,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "d2aeba400c34f2b9100fe2f069593cff"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856995,
+        "name": "sockeye_sf_final.R",
+        "size": 757,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "c856f81b57d5708a296ba9492e1144a4"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856996,
+        "name": "sockeye_sf_model.csv",
+        "size": 93806,
+        "restricted": false,
+        "contentType": "text/csv",
+        "checksum": {
+          "type": "MD5",
+          "value": "f8010fabf190e0bf944b9a7bf2f89bd3"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856993,
+        "name": "sockeye_sf_model.R",
+        "size": 1842,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "3449cbf7805a5c2cb90b3c4d456b190a"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856992,
+        "name": "sockeye_sf_raw.csv",
+        "size": 151,
+        "restricted": false,
+        "contentType": "text/csv",
+        "checksum": {
+          "type": "MD5",
+          "value": "a36b4b023bd1b5beda1b4386088ce9c2"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856994,
+        "name": "sockeye_sf_raw.R",
+        "size": 2005,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "670efe8c0d28200641e8905e6ecf28c8"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856997,
+        "name": "Stomach Fullness Data preparation.R",
+        "size": 6837,
+        "restricted": false,
+        "contentType": "type/x-r-syntax",
+        "checksum": {
+          "type": "MD5",
+          "value": "516c73ca39af8128f66af4bfca49516d"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5857000,
+        "name": "USA_FRI_Catch_1956-1991.xls",
+        "size": 2645504,
+        "restricted": false,
+        "contentType": "application/vnd.ms-excel",
+        "checksum": {
+          "type": "MD5",
+          "value": "5d021914894aa654b30fab653b77c70f"
+        },
+        "description": null,
+        "originalFileName": null,
+        "originalFileSize": null
+      },
+      {
+        "id": 5856999,
+        "name": "USA_FRI_Specimen1956-1978.tab",
+        "size": 11298445,
+        "restricted": false,
+        "contentType": "text/tab-separated-values",
+        "checksum": {
+          "type": "MD5",
+          "value": "b20c7194739a8d0a237c3159da64f0b0"
+        },
+        "description": null,
+        "originalFileName": "USA_FRI_Specimen1956-1978.csv",
+        "originalFileSize": 9160607
+      },
+      {
+        "id": 5856998,
+        "name": "USA_FRI_Specimen1980-1991.tab",
+        "size": 836483,
+        "restricted": false,
+        "contentType": "text/tab-separated-values",
+        "checksum": {
+          "type": "MD5",
+          "value": "1bdd3785f19f8910251d6ad07e142e70"
+        },
+        "description": null,
+        "originalFileName": "USA_FRI_Specimen1980-1991.csv",
+        "originalFileSize": 692675
+      }
+    ],
+    "downloaded": [
+      {
+        "name": "chum_rs_final.R",
+        "id": 5856960,
+        "bytes": 789,
+        "sha256": "3174f651ae159f7f5352954791e51e23e15871d4989ee4fd9cda8dd7b29d17cb",
+        "status": "VERIFIED",
+        "lines": 17,
+        "schema_lines": [
+          {
+            "line": 1,
+            "text": "raw <- read.csv(\"chum_rs_raw.csv\", header=TRUE)"
+          },
+          {
+            "line": 2,
+            "text": "model <- read.csv(\"chum_rs_model.csv\", header=TRUE)"
+          }
+        ]
+      },
+      {
+        "name": "chum_rs_model.csv",
+        "id": 5856958,
+        "bytes": 5836,
+        "sha256": "24646228461db76ab54262f09a2d653539bbfbd0e915726cb6aca42de08868ac",
+        "status": "VERIFIED",
+        "header": "\"\",\"x\",\"y\",\"ymin\",\"ymax\"",
+        "lines": 86,
+        "delimiter_counts": {
+          ",": 4,
+          ";": 0,
+          "\t": 0
+        }
+      },
+      {
+        "name": "chum_rs_model.R",
+        "id": 5856961,
+        "bytes": 1783,
+        "sha256": "55678a1fb72457908ffeb4c4c10e89c355247ca81a5a3f03e9ef758b810b6756",
+        "status": "VERIFIED",
+        "lines": 37,
+        "schema_lines": []
+      },
+      {
+        "name": "chum_rs_raw.csv",
+        "id": 5856962,
+        "bytes": 344,
+        "sha256": "0efee199ca6f8a0cfdb0e02950ec9d4621839ad3243e848851aed226dd131572",
+        "status": "VERIFIED",
+        "header": "\"\",\"x\",\"y\",\"ymin\",\"ymax\"",
+        "lines": 5,
+        "delimiter_counts": {
+          ",": 4,
+          ";": 0,
+          "\t": 0
+        }
+      },
+      {
+        "name": "chum_rs_raw.R",
+        "id": 5856959,
+        "bytes": 1950,
+        "sha256": "896e52287b799902d0b6a07f7b8a2d0b0fa672030b1fc2131e13506a65a904ca",
+        "status": "VERIFIED",
+        "lines": 62,
+        "schema_lines": [
+          {
+            "line": 2,
+            "text": "myvars <- c(\"ID_code\", \"Length_TSFT_mm\", \"Chum_total\", \"total\", \"Injury\",\"Sex\", \"Ocean_age\", \"Set_time\")"
+          }
+        ]
+      },
+      {
+        "name": "chum_sf_final.R",
+        "id": 5856977,
+        "bytes": 757,
+        "sha256": "c916ca3d1cb1e3df6fbce26098c85eba6ec7c208961018dcfa7c7a9f25dce199",
+        "status": "VERIFIED",
+        "lines": 15,
+        "schema_lines": [
+          {
+            "line": 1,
+            "text": "raw <- read.csv(\"chum_sf_raw.csv\", header=TRUE)"
+          },
+          {
+            "line": 2,
+            "text": "model <- read.csv(\"chum_sf_model.csv\", header=TRUE)"
+          }
+        ]
+      },
+      {
+        "name": "chum_sf_model.csv",
+        "id": 5856980,
+        "bytes": 87824,
+        "sha256": "a3c9385968264d0d1fee0acc89092e406c5a91ca0fb135f8a2c437ddefe28609",
+        "status": "VERIFIED",
+        "header": "\"\",\"x\",\"y\",\"ymin\",\"ymax\"",
+        "lines": 1131,
+        "delimiter_counts": {
+          ",": 4,
+          ";": 0,
+          "\t": 0
+        }
+      },
+      {
+        "name": "chum_sf_model.R",
+        "id": 5856978,
+        "bytes": 1854,
+        "sha256": "7199725532b2cb192841f88fd798d223b789280083b65f675514842c6f1efae6",
+        "status": "VERIFIED",
+        "lines": 45,
+        "schema_lines": []
+      },
+      {
+        "name": "chum_sf_raw.csv",
+        "id": 5856979,
+        "bytes": 310,
+        "sha256": "425d61c19675ef6f40c9390abe47b8d1c4f2159fd8a0fd4fd428e9cb43df4041",
+        "status": "VERIFIED",
+        "header": "\"\",\"x\",\"y\",\"ymin\",\"ymax\"",
+        "lines": 6,
+        "delimiter_counts": {
+          ",": 4,
+          ";": 0,
+          "\t": 0
+        }
+      },
+      {
+        "name": "chum_sf_raw.R",
+        "id": 5856981,
+        "bytes": 1759,
+        "sha256": "dc77d6f13f096c3c82dba9bdd19cb887b419ee963e0989929b71a5dbef620136",
+        "status": "VERIFIED",
+        "lines": 61,
+        "schema_lines": [
+          {
+            "line": 1,
+            "text": "final.fish <- read.csv(\"finalfish.csv\", header=TRUE)"
+          },
+          {
+            "line": 3,
+            "text": "myvars <- c(\"ID_code\", \"Sex\", \"Length_TSFT_mm\", \"Chum_total\", \"Stomach_volume\", \"Ocean_age\", \"Set_time\")"
+          }
+        ]
+      },
+      {
+        "name": "coho_sf_final.R",
+        "id": 5856985,
+        "bytes": 739,
+        "sha256": "a7c1020a437ff82bcc231ef86a28b13b95e7b196dc16ac1c8f10683b2ea9c48e",
+        "status": "VERIFIED",
+        "lines": 15,
+        "schema_lines": [
+          {
+            "line": 1,
+            "text": "raw <- read.csv(\"coho_sf_raw.csv\", header=TRUE)"
+          },
+          {
+            "line": 2,
+            "text": "model <- read.csv(\"coho_sf_model.csv\", header=TRUE)"
+          }
+        ]
+      },
+      {
+        "name": "coho_sf_model.csv",
+        "id": 5856982,
+        "bytes": 18463,
+        "sha256": "88ff7091b1fa0c5de4815c825b399487bce293d66073bc5b0014f9158b0219d3",
+        "status": "VERIFIED",
+        "header": "\"\",\"x\",\"y\",\"ymin\",\"ymax\",\"feature\"",
+        "lines": 210,
+        "delimiter_counts": {
+          ",": 5,
+          ";": 0,
+          "\t": 0
+        }
+      },
+      {
+        "name": "coho_sf_model.R",
+        "id": 5856983,
+        "bytes": 1862,
+        "sha256": "2c5e1df133830c047dba0ae7b82678e4086d9034fc7b6ec96d703f1cecbb2d39",
+        "status": "VERIFIED",
+        "lines": 45,
+        "schema_lines": []
+      },
+      {
+        "name": "coho_sf_raw.csv",
+        "id": 5856986,
+        "bytes": 405,
+        "sha256": "fc29b3566d867ea0d291ce9daebe1856351dc4bcb31eb205e97802fc05521513",
+        "status": "VERIFIED",
+        "header": "\"\",\"x\",\"y\",\"ymin\",\"ymax\"",
+        "lines": 6,
+        "delimiter_counts": {
+          ",": 4,
+          ";": 0,
+          "\t": 0
+        }
+      },
+      {
+        "name": "coho_sf_raw.R",
+        "id": 5856984,
+        "bytes": 1969,
+        "sha256": "2967a25264398ae02f99963d32f30cd2ce4bad255b59a12f2df5eed5843e43e0",
+        "status": "VERIFIED",
+        "lines": 73,
+        "schema_lines": [
+          {
+            "line": 4,
+            "text": "final.fish <- read.csv(\"finalfish.csv\", header=TRUE)"
+          },
+          {
+            "line": 6,
+            "text": "myvars <- c(\"ID_code\", \"Sex\", \"Length_TSFT_mm\", \"Coho_total\", \"Stomach_volume\", \"Ocean_age\",\"Set_time\")"
+          }
+        ]
+      },
+      {
+        "name": "pink_sf_final.R",
+        "id": 5856990,
+        "bytes": 819,
+        "sha256": "0a47c72d685a95b5e1df434ebd9f054d5799956f2c234076550827cddb918aa4",
+        "status": "VERIFIED",
+        "lines": 19,
+        "schema_lines": [
+          {
+            "line": 1,
+            "text": "raw <- read.csv(\"pink_sf_raw.csv\", header=TRUE)"
+          },
+          {
+            "line": 2,
+            "text": "model <- read.csv(\"pink_sf_model.csv\", header=TRUE)"
+          }
+        ]
+      },
+      {
+        "name": "pink_sf_model.csv",
+        "id": 5856989,
+        "bytes": 78484,
+        "sha256": "aa1aeb28a2e11c2189224effd37e4600b199ff6009423c4dd80e5866e17711b9",
+        "status": "VERIFIED",
+        "header": "\"\",\"x\",\"y\",\"ymin\",\"ymax\",\"feature\"",
+        "lines": 887,
+        "delimiter_counts": {
+          ",": 5,
+          ";": 0,
+          "\t": 0
+        }
+      },
+      {
+        "name": "pink_sf_model.R",
+        "id": 5856991,
+        "bytes": 1855,
+        "sha256": "2368c7e402b8175adef7d044bf8b2ecc5a657983a3863daa99371b0edf2657b1",
+        "status": "VERIFIED",
+        "lines": 45,
+        "schema_lines": []
+      },
+      {
+        "name": "pink_sf_raw.csv",
+        "id": 5856987,
+        "bytes": 328,
+        "sha256": "82818156262e39752563ed77321b9afe9e87c2576dc640deef790b5c1eb16dff",
+        "status": "VERIFIED",
+        "header": "\"\",\"x\",\"y\",\"ymin\",\"ymax\"",
+        "lines": 6,
+        "delimiter_counts": {
+          ",": 4,
+          ";": 0,
+          "\t": 0
+        }
+      },
+      {
+        "name": "pink_sf_raw.R",
+        "id": 5856988,
+        "bytes": 1842,
+        "sha256": "672b7c5346de2491c2bcf4672bd4ba7b486d2357c77a8085de68f13ac37d9412",
+        "status": "VERIFIED",
+        "lines": 62,
+        "schema_lines": [
+          {
+            "line": 1,
+            "text": "final.fish <- read.csv(\"finalfish.csv\", header=TRUE)"
+          },
+          {
+            "line": 3,
+            "text": "myvars <- c(\"ID_code\", \"Sex\", \"Length_TSFT_mm\", \"Pink_total\", \"Stomach_volume\",\"Ocean_age\", \"Set_time\")"
+          }
+        ]
+      },
+      {
+        "name": "Predator Data Preparation.R",
+        "id": 5856976,
+        "bytes": 7034,
+        "sha256": "e60d1f63588f286c89c45a1edb2ce5133796a93d24f66d2c0690fa10fe5b5ccf",
+        "status": "VERIFIED",
+        "lines": 166,
+        "schema_lines": [
+          {
+            "line": 10,
+            "text": "catch <- read.xlsx2(\"USA_FRI_Catch_1956-1991.xls\", sheetIndex=2, header=TRUE)"
+          },
+          {
+            "line": 11,
+            "text": "specimen_1956 <- read.csv(\"USA_FRI_Specimen1956-1978.csv\", header=TRUE)"
+          },
+          {
+            "line": 12,
+            "text": "specimen_1980 <- read.csv(\"USA_FRI_Specimen1980-1991.csv\", header=TRUE)"
+          },
+          {
+            "line": 51,
+            "text": "# add column to data frame that counts up TOTAL/catch (not by species)"
+          }
+        ]
+      },
+      {
+        "name": "predator_injury_chum_final.R",
+        "id": 5856968,
+        "bytes": 3362,
+        "sha256": "465850114c45620f66ca50dead441408233fcb0cb4e3fdb9bc6f19accded9211",
+        "status": "VERIFIED",
+        "lines": 100,
+        "schema_lines": [
+          {
+            "line": 2,
+            "text": "myvars <- c(\"ID_code\", \"Length_TSFT_mm\", \"Chum_total\", \"total\", \"Injury\",\"Sex\", \"Ocean_age\", \"Set_time\")"
+          }
+        ]
+      },
+      {
+        "name": "predator_injury_chum_totalsize.R",
+        "id": 5856975,
+        "bytes": 3390,
+        "sha256": "7cd39171b5ac4077ea90899ea478402315e0688e4c257bb6d5dd828c4e2b61f1",
+        "status": "VERIFIED",
+        "lines": 93,
+        "schema_lines": [
+          {
+            "line": 2,
+            "text": "  myvars <- c(\"ID_code\", \"Length_TSFT_mm\", \"Chum_total\", \"total\", \"Injury\",\"Sex\", \"Ocean_age\", \"Set_time\")"
+          }
+        ]
+      },
+      {
+        "name": "predator_injury_coho_final.R",
+        "id": 5856969,
+        "bytes": 3850,
+        "sha256": "54e7c23bca83e10cc07b0161708c64a852adfd03fbc23796fb8e2b52a6916488",
+        "status": "VERIFIED",
+        "lines": 104,
+        "schema_lines": [
+          {
+            "line": 2,
+            "text": "myvars <- c(\"ID_code\", \"Length_TSFT_mm\", \"Coho_total\", \"total\", \"Ocean_age\",\"Injury\", \"Sex\",\"Set_time\")"
+          },
+          {
+            "line": 61,
+            "text": "mod7 <- glm(Injury ~ Coho_total + Ocean_age + Sex + Set_time, coho, family = \"binomial\")"
+          },
+          {
+            "line": 62,
+            "text": "mod8 <- glm(Injury ~ Coho_total + Ocean_age + Set_time, coho, family = \"binomial\")"
+          }
+        ]
+      },
+      {
+        "name": "predator_injury_coho_totalsize.R",
+        "id": 5856973,
+        "bytes": 3740,
+        "sha256": "27efed0de3720c1626373cf8af71c9ee527718a70ca86ec1dd091708e7bb6f19",
+        "status": "VERIFIED",
+        "lines": 106,
+        "schema_lines": [
+          {
+            "line": 2,
+            "text": "myvars <- c(\"ID_code\", \"Length_TSFT_mm\", \"Coho_total\", \"total\", \"Ocean_age\",\"Injury\", \"Sex\",\"Set_time\")"
+          },
+          {
+            "line": 63,
+            "text": "mod7 <- glm(Injury ~ total + Ocean_age + Sex + Set_time, coho, family = \"binomial\")"
+          },
+          {
+            "line": 64,
+            "text": "mod8 <- glm(Injury ~ total + Ocean_age + Set_time, coho, family = \"binomial\")"
+          }
+        ]
+      },
+      {
+        "name": "predator_injury_pink_final.R",
+        "id": 5856971,
+        "bytes": 3303,
+        "sha256": "afbf51700549cfd7ba24253d75e7366e256dff12f716f1da7c4c6408f7a62ddb",
+        "status": "VERIFIED",
+        "lines": 95,
+        "schema_lines": [
+          {
+            "line": 2,
+            "text": "myvars <- c(\"ID_code\", \"Length_TSFT_mm\", \"Pink_total\", \"total\", \"Sex\", \"Injury\", \"Ocean_age\", \"Set_time\")"
+          }
+        ]
+      },
+      {
+        "name": "predator_injury_pink_totalsize.R",
+        "id": 5856972,
+        "bytes": 3167,
+        "sha256": "6f59632f3c1950c5d8a2d15ac599fba8c4b8a807c5c9be0dd1fdb0cd5909ce2a",
+        "status": "VERIFIED",
+        "lines": 91,
+        "schema_lines": [
+          {
+            "line": 2,
+            "text": "myvars <- c(\"ID_code\", \"Length_TSFT_mm\", \"Pink_total\", \"total\", \"Sex\", \"Injury\", \"Ocean_age\", \"Set_time\")"
+          }
+        ]
+      },
+      {
+        "name": "predator_injury_sockeye_final.R",
+        "id": 5856970,
+        "bytes": 3723,
+        "sha256": "6c846c76ce21f678d0e914607f0db142031353fc0aaa92b9997a48d1b8db551c",
+        "status": "VERIFIED",
+        "lines": 103,
+        "schema_lines": [
+          {
+            "line": 2,
+            "text": "myvars <- c(\"ID_code\", \"Length_TSFT_mm\", \"Sockeye_total\", \"total\", \"Injury\", \"Sex\", \"Ocean_age\", \"Set_time\", \"Year.x\")"
+          }
+        ]
+      },
+      {
+        "name": "predator_injury_sockeye_totalsize.R",
+        "id": 5856974,
+        "bytes": 3411,
+        "sha256": "d8e1ce77371012ca6f09fd43a9cbedf194b2b7eb23d38635eaea2cfad1a6f9e2",
+        "status": "VERIFIED",
+        "lines": 97,
+        "schema_lines": [
+          {
+            "line": 2,
+            "text": "myvars <- c(\"ID_code\", \"Length_TSFT_mm\", \"Sockeye_total\", \"total\", \"Injury\", \"Sex\", \"Ocean_age\", \"Set_time\", \"Year.x\")"
+          }
+        ]
+      },
+      {
+        "name": "sockeye_rs_final.R",
+        "id": 5856966,
+        "bytes": 805,
+        "sha256": "6d9e381a480438f6c2b5cc999f5f13f7693ef1f36e74e83c423d819864712f1f",
+        "status": "VERIFIED",
+        "lines": 17,
+        "schema_lines": [
+          {
+            "line": 1,
+            "text": "raw <- read.csv(\"sockeye_rs_raw.csv\", header=TRUE)"
+          },
+          {
+            "line": 2,
+            "text": "model <- read.csv(\"sockeye_rs_model.csv\", header=TRUE)"
+          }
+        ]
+      },
+      {
+        "name": "sockeye_rs_model.csv",
+        "id": 5856964,
+        "bytes": 1244,
+        "sha256": "4357717cd16af8356bebcfa36e6d5ab2fb4de1292b5b4137e5f64822da5d6363",
+        "status": "VERIFIED",
+        "header": "\"\",\"x\",\"y\",\"ymin\",\"ymax\"",
+        "lines": 19,
+        "delimiter_counts": {
+          ",": 4,
+          ";": 0,
+          "\t": 0
+        }
+      },
+      {
+        "name": "sockeye_rs_model.R",
+        "id": 5856963,
+        "bytes": 1838,
+        "sha256": "2d005afd1ee9a78d4d34ec2d97419f10d40b480d2ac01da3d1a68235cbd9a60d",
+        "status": "VERIFIED",
+        "lines": 40,
+        "schema_lines": []
+      },
+      {
+        "name": "sockeye_rs_raw.csv",
+        "id": 5856967,
+        "bytes": 350,
+        "sha256": "bc74f80a4218037bc8fdfa9557c02eced1f600c09bdb7853bfb377cb4b7a2bd7",
+        "status": "VERIFIED",
+        "header": "\"\",\"x\",\"y\",\"ymin\",\"ymax\"",
+        "lines": 5,
+        "delimiter_counts": {
+          ",": 4,
+          ";": 0,
+          "\t": 0
+        }
+      },
+      {
+        "name": "sockeye_rs_raw.R",
+        "id": 5856965,
+        "bytes": 2010,
+        "sha256": "349595600906d78c79e91c32c4054250e5c3b47d26a15d7e2bed37c92bdec6ac",
+        "status": "VERIFIED",
+        "lines": 67,
+        "schema_lines": [
+          {
+            "line": 2,
+            "text": "myvars <- c(\"ID_code\", \"Length_TSFT_mm\", \"Sockeye_total\", \"total\", \"Injury\", \"Sex\", \"Ocean_age\", \"Set_time\", \"Year.x\")"
+          }
+        ]
+      },
+      {
+        "name": "sockeye_sf_final.R",
+        "id": 5856995,
+        "bytes": 757,
+        "sha256": "02bf924dd386b9aec60b54af44c0e9787f92082bb3e6dcf4985fe2c67ac8ba50",
+        "status": "VERIFIED",
+        "lines": 15,
+        "schema_lines": [
+          {
+            "line": 1,
+            "text": "model <- read.csv(\"sockeye_sf_model.csv\", header=TRUE)"
+          },
+          {
+            "line": 2,
+            "text": "raw <- read.csv(\"sockeye_sf_raw.csv\", header=TRUE)"
+          }
+        ]
+      },
+      {
+        "name": "sockeye_sf_model.csv",
+        "id": 5856996,
+        "bytes": 93806,
+        "sha256": "5e5fe7ae210950d236389101ea34964b9ac47f3a8df0aa39f29fa012a0a14f1c",
+        "status": "VERIFIED",
+        "header": "\"\",\"x\",\"y\",\"ymin\",\"ymax\"",
+        "lines": 1207,
+        "delimiter_counts": {
+          ",": 4,
+          ";": 0,
+          "\t": 0
+        }
+      },
+      {
+        "name": "sockeye_sf_model.R",
+        "id": 5856993,
+        "bytes": 1842,
+        "sha256": "4fbcea5aaa7e055a3a4adcdf69589c3ceb291b2b17ec26a3ce66acaee447a63f",
+        "status": "VERIFIED",
+        "lines": 42,
+        "schema_lines": []
+      },
+      {
+        "name": "sockeye_sf_raw.csv",
+        "id": 5856992,
+        "bytes": 151,
+        "sha256": "5d82b659b73ac3b9aca6fb76040326212b510fbc9d40d0498be46e9dc28a35ed",
+        "status": "VERIFIED",
+        "header": ",x,y,ymin,ymax",
+        "lines": 5,
+        "delimiter_counts": {
+          ",": 4,
+          ";": 0,
+          "\t": 0
+        }
+      },
+      {
+        "name": "sockeye_sf_raw.R",
+        "id": 5856994,
+        "bytes": 2005,
+        "sha256": "e55d603c636b0d926307d98657289cbfdf6f5080350caf1d67c4c1e239d27882",
+        "status": "VERIFIED",
+        "lines": 62,
+        "schema_lines": [
+          {
+            "line": 4,
+            "text": "final.fish <- read.csv(\"finalfish.csv\", header=TRUE)"
+          },
+          {
+            "line": 6,
+            "text": "myvars <- c(\"ID_code\", \"Sex\", \"Length_TSFT_mm\", \"Sockeye_total\", \"Stomach_volume\",\"Ocean_age\",\"Set_time\")"
+          }
+        ]
+      },
+      {
+        "name": "Stomach Fullness Data preparation.R",
+        "id": 5856997,
+        "bytes": 6837,
+        "sha256": "94ecb412ab83264f7fdc030b075bba1185d50dca244a3993f544792acce64e5b",
+        "status": "VERIFIED",
+        "lines": 141,
+        "schema_lines": [
+          {
+            "line": 12,
+            "text": "catch <- read.xlsx2(\"USA_FRI_Catch_1956-1991.xls\", sheetIndex=2, header=TRUE)"
+          },
+          {
+            "line": 13,
+            "text": "specimen_1956 <- read.csv(\"USA_FRI_Specimen1956-1978.csv\", header=TRUE)"
+          },
+          {
+            "line": 14,
+            "text": "specimen_1980 <- read.csv(\"USA_FRI_Specimen1980-1991.csv\", header=TRUE)"
+          },
+          {
+            "line": 53,
+            "text": "# add column to data frame that counts up TOTAL/catch (not by species)"
+          }
+        ]
+      },
+      {
+        "name": "USA_FRI_Specimen1980-1991.tab",
+        "status": "SOURCE_STOP",
+        "reason": "AssertionError: "
+      }
+    ]
+  },
+  "new_zealand": {
+    "query": "Multi-predator feeding aggregations: understanding dynamic communities through functional niches and demographic analysis tools",
+    "returned": 50,
+    "candidates": [
+      {
+        "id": 35217766,
+        "title": "KINGS-OWL test results",
+        "doi": "10.6084/m9.figshare.35217766.v2"
+      },
+      {
+        "id": 35233879,
+        "title": "Strategi Politik Jalur Ganda dalam Pembentukan dan Penegakan Kedaulatan Republik Indonesia 1945–1949: Studi Kasus Maklumat X 1945, Pemerintah Darurat Republik Indonesia, dan Serangan Umum 1 Maret 1949",
+        "doi": "10.6084/m9.figshare.35233879.v1"
+      },
+      {
+        "id": 34557801,
+        "title": "Data file 8. <i>Streptococcus</i> sp. strain KHUD_018 355 unique gene clusters containing 367 genes",
+        "doi": "10.6084/m9.figshare.34557801.v3"
+      },
+      {
+        "id": 34557693,
+        "title": "Data file 7. UpSet plot of orthologous gene clusters among <i>Streptococcus</i> sp. strain KHUD_018 and three publicly available <i>Streptococcus downii</i> genome assemblies",
+        "doi": "10.6084/m9.figshare.34557693.v3"
+      },
+      {
+        "id": 31994331,
+        "title": "Data file 1. HiFi read length and quality distributions of<i> </i><i>Streptococcus</i> sp. strain KHUD_018",
+        "doi": "10.6084/m9.figshare.31994331.v4"
+      },
+      {
+        "id": 35233864,
+        "title": "Additional file 6 of ASO-mediated knockdown of FUS attenuates the degenerative motor phenotype in an adult zebrafish knock-in model of ALS",
+        "doi": "10.6084/m9.figshare.35233864.v1"
+      },
+      {
+        "id": 35233861,
+        "title": "Additional file 5 of ASO-mediated knockdown of FUS attenuates the degenerative motor phenotype in an adult zebrafish knock-in model of ALS",
+        "doi": "10.6084/m9.figshare.35233861.v1"
+      },
+      {
+        "id": 35233858,
+        "title": "Additional file 4 of ASO-mediated knockdown of FUS attenuates the degenerative motor phenotype in an adult zebrafish knock-in model of ALS",
+        "doi": "10.6084/m9.figshare.35233858.v1"
+      },
+      {
+        "id": 35233855,
+        "title": "Additional file 3 of ASO-mediated knockdown of FUS attenuates the degenerative motor phenotype in an adult zebrafish knock-in model of ALS",
+        "doi": "10.6084/m9.figshare.35233855.v1"
+      },
+      {
+        "id": 35233852,
+        "title": "Additional file 2 of ASO-mediated knockdown of FUS attenuates the degenerative motor phenotype in an adult zebrafish knock-in model of ALS",
+        "doi": "10.6084/m9.figshare.35233852.v1"
+      },
+      {
+        "id": 35233849,
+        "title": "Additional file 1 of ASO-mediated knockdown of FUS attenuates the degenerative motor phenotype in an adult zebrafish knock-in model of ALS",
+        "doi": "10.6084/m9.figshare.35233849.v1"
+      },
+      {
+        "id": 35233843,
+        "title": "Additional file 1 of Between trust and doubt: COVID-19 vaccination attitudes among people with a Turkish migration background in Munich, Germany – a qualitative study",
+        "doi": "10.6084/m9.figshare.35233843.v1"
+      },
+      {
+        "id": 35233842,
+        "title": "Additional file 1 of Women's agency and intimate partner violence experience in Tanzania: a longitudinal analysis",
+        "doi": "10.6084/m9.figshare.35233842.v1"
+      },
+      {
+        "id": 35233833,
+        "title": "Additional file 1 of National and subnational burden of HIV/AIDS in China, 1990–2023: long-term trends, regional disparities, and projections",
+        "doi": "10.6084/m9.figshare.35233833.v1"
+      },
+      {
+        "id": 35233830,
+        "title": "Additional file 3 of Online-offline integrated multimodal teaching combining PBL, CBL, and CTTM to enhance clinical self-efficacy in endocrine and metabolic critical illness among internal medicine residents: a convergent parallel mixed-methods randomized controlled trial",
+        "doi": "10.6084/m9.figshare.35233830.v1"
+      },
+      {
+        "id": 35233827,
+        "title": "Additional file 2 of Online-offline integrated multimodal teaching combining PBL, CBL, and CTTM to enhance clinical self-efficacy in endocrine and metabolic critical illness among internal medicine residents: a convergent parallel mixed-methods randomized controlled trial",
+        "doi": "10.6084/m9.figshare.35233827.v1"
+      },
+      {
+        "id": 35233824,
+        "title": "Additional file 1 of Online-offline integrated multimodal teaching combining PBL, CBL, and CTTM to enhance clinical self-efficacy in endocrine and metabolic critical illness among internal medicine residents: a convergent parallel mixed-methods randomized controlled trial",
+        "doi": "10.6084/m9.figshare.35233824.v1"
+      },
+      {
+        "id": 35233815,
+        "title": "Additional file 1 of Influence of the percutaneous myofasciotomy on the gait of patients with hereditary spastic paraplegia: a retrospective cohort study",
+        "doi": "10.6084/m9.figshare.35233815.v1"
+      },
+      {
+        "id": 35233812,
+        "title": "Additional file 1 of Ginger supplementation and lipid profile: A systematic review and meta-analysis of randomized controlled trials",
+        "doi": "10.6084/m9.figshare.35233812.v1"
+      },
+      {
+        "id": 35233804,
+        "title": "Additional file 2 of Salivary proteome changes during radiation therapy in patients with head and neck cancer: an exploratory pilot study",
+        "doi": "10.6084/m9.figshare.35233804.v1"
+      },
+      {
+        "id": 35233801,
+        "title": "Additional file 1 of Salivary proteome changes during radiation therapy in patients with head and neck cancer: an exploratory pilot study",
+        "doi": "10.6084/m9.figshare.35233801.v1"
+      },
+      {
+        "id": 35233793,
+        "title": "Identification and validation of a neddylation-related gene signature for predicting prognosis and treatment response in acute myeloid leukemia",
+        "doi": "10.6084/m9.figshare.35233793.v1"
+      },
+      {
+        "id": 35233790,
+        "title": "Preparation, Characterization and Application of a Mixed Fatty-Acid Modified Fiber-Based Mulch Film",
+        "doi": "10.6084/m9.figshare.35233790.v1"
+      },
+      {
+        "id": 35233781,
+        "title": "Understanding Environmental Drivers in Order to Control Soil Erosion by Water: The Case of Sierra De Las Nieves National Park (Spain)",
+        "doi": "10.6084/m9.figshare.35233781.v1"
+      },
+      {
+        "id": 35233726,
+        "title": "Double-Cut-Locus Equilibria, Exact Five-Mode Global Maximization, and Infinite-Degree Delsarte Collapse for Squared-Distance Energies on Non-Orthogonal Flat Tori",
+        "doi": "10.6084/m9.figshare.35233726.v1"
+      },
+      {
+        "id": 35233729,
+        "title": "Replication materials for “Running speed and heart rate on similar routes in warmer and cooler weather”",
+        "doi": "10.6084/m9.figshare.35233729.v1"
+      },
+      {
+        "id": 35135554,
+        "title": "LSP Luoshu Fractal Projection Theory:A Study of the Twin Prime Mechanism Based on Double-Layer Fractal Vortex Tube Projection",
+        "doi": "10.6084/m9.figshare.35135554.v7"
+      },
+      {
+        "id": 35233723,
+        "title": "Biotransformation of spironolactone by the gut-derived fungus <i>Syncephalastrum</i> sp. PYS2703: isolation and structural elucidation of metabolites",
+        "doi": "10.6084/m9.figshare.35233723.v1"
+      },
+      {
+        "id": 35233444,
+        "title": "The Premium Core Model: Integrating Brand Values and Service Standards. Methodological Guide with Implementation Toolkit.",
+        "doi": "10.6084/m9.figshare.35233444.v2"
+      },
+      {
+        "id": 34886559,
+        "title": "Microclimate and Thermal Comfort in Urban Outdoor Public Spaces: A Bibliometric Review of Knowledge Structure and Research Frontiers (2001–2025)",
+        "doi": "10.6084/m9.figshare.34886559.v2"
+      }
+    ],
+    "articles": []
+  },
+  "malaysia": {
+    "collection": 7305058,
+    "articles": [
+      {
+        "id": 26114818,
+        "title": "Association between Sailfish and Terns as seen from the Drone from Sailfish generate foraging opportunities for seabirds in multi-species predator aggregations",
+        "doi": "10.6084/m9.figshare.26114818.v1",
+        "files": [
+          {
+            "id": 47274211,
+            "name": "rsbl20240177_si_002.PNG",
+            "size": 2154542,
+            "downloadUrl": null,
+            "download_url": "https://ndownloader.figshare.com/files/47274211",
+            "computed_md5": "ea486d3dd44c136ba23676333e818383"
+          }
+        ],
+        "downloaded": []
+      },
+      {
+        "id": 26114815,
+        "title": "School Cohesion from Drone Footage from Sailfish generate foraging opportunities for seabirds in multi-species predator aggregations",
+        "doi": "10.6084/m9.figshare.26114815.v1",
+        "files": [
+          {
+            "id": 47274208,
+            "name": "rsbl20240177_si_003.xlsx",
+            "size": 23428,
+            "downloadUrl": null,
+            "download_url": "https://ndownloader.figshare.com/files/47274208",
+            "computed_md5": "c075bb556a09d0dd8377cba22bebaae5"
+          }
+        ],
+        "downloaded": [
+          {
+            "name": "rsbl20240177_si_003.xlsx",
+            "id": 47274208,
+            "bytes": 23428,
+            "sha256": "6b3983b0811f8e5469deba2e435609bb534d037bac2038db6ab57c7c712faca4",
+            "status": "VERIFIED",
+            "sheets": [
+              {
+                "sheet": "ReadME",
+                "max_row": 16,
+                "max_column": 2,
+                "headers": [
+                  "Column Headers ",
+                  null
+                ],
+                "first_rows_structure": [
+                  [
+                    "str",
+                    "str"
+                  ],
+                  [
+                    "str",
+                    "str"
+                  ],
+                  [
+                    "str",
+                    "str"
+                  ],
+                  [
+                    "NoneType",
+                    "NoneType"
+                  ]
+                ],
+                "categorical_examples": [
+                  {
+                    "1": "ID",
+                    "2": "The number of the individual attack (1-32)"
+                  },
+                  {
+                    "1": "Time",
+                    "2": "Time relative to tern attack at 0 in sheet H1; sailfish attacks at 0 in sheet H2 and H3"
+                  }
+                ]
+              },
+              {
+                "sheet": "H1",
+                "max_row": 257,
+                "max_column": 3,
+                "headers": [
+                  "ID",
+                  "time",
+                  "polygon"
+                ],
+                "first_rows_structure": [
+                  [
+                    "int",
+                    "int",
+                    "float"
+                  ],
+                  [
+                    "int",
+                    "float",
+                    "float"
+                  ],
+                  [
+                    "int",
+                    "int",
+                    "float"
+                  ],
+                  [
+                    "int",
+                    "float",
+                    "float"
+                  ]
+                ],
+                "categorical_examples": [
+                  {},
+                  {}
+                ]
+              },
+              {
+                "sheet": "H2",
+                "max_row": 161,
+                "max_column": 3,
+                "headers": [
+                  "ID",
+                  "time",
+                  "polygon"
+                ],
+                "first_rows_structure": [
+                  [
+                    "int",
+                    "int",
+                    "int"
+                  ],
+                  [
+                    "int",
+                    "int",
+                    "float"
+                  ],
+                  [
+                    "int",
+                    "int",
+                    "float"
+                  ],
+                  [
+                    "int",
+                    "int",
+                    "float"
+                  ]
+                ],
+                "categorical_examples": [
+                  {},
+                  {}
+                ]
+              },
+              {
+                "sheet": "H3",
+                "max_row": 32,
+                "max_column": 3,
+                "headers": [
+                  "ID",
+                  "Time",
+                  "Polygon"
+                ],
+                "first_rows_structure": [
+                  [
+                    "int",
+                    "float",
+                    "float"
+                  ],
+                  [
+                    "int",
+                    "float",
+                    "float"
+                  ],
+                  [
+                    "int",
+                    "float",
+                    "float"
+                  ],
+                  [
+                    "int",
+                    "float",
+                    "float"
+                  ]
+                ],
+                "categorical_examples": [
+                  {},
+                  {}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 26114812,
+        "title": "Datasets supporting the article from Sailfish generate foraging opportunities for seabirds in multi-species predator aggregations",
+        "doi": "10.6084/m9.figshare.26114812.v1",
+        "files": [
+          {
+            "id": 47274205,
+            "name": "rsbl20240177_si_001.mp4",
+            "size": 254198469,
+            "downloadUrl": null,
+            "download_url": "https://ndownloader.figshare.com/files/47274205",
+            "computed_md5": "e4935795e7cfc9600b397473e429905f"
+          }
+        ],
+        "downloaded": []
+      }
+    ]
+  },
+  "norwegian_sea": {
+    "collection": 8699414,
+    "articles": [
+      {
+        "id": 33465191,
+        "title": "Overview of major top-predator species of marine mammals, fish and seabirds versus dominant pelagic planktivorous prey species in the Norwegian Sea ecosystem. from Multi-predatory feeding aggregations in the Norwegian Sea: prevalence and ecological importance",
+        "doi": "10.6084/m9.figshare.33465191.v1",
+        "files": [
+          {
+            "id": 68306441,
+            "name": "rstb20250209_si_001.docx",
+            "size": 17748,
+            "downloadUrl": null,
+            "download_url": "https://ndownloader.figshare.com/files/68306441",
+            "computed_md5": "64c09e04799cad692892439f25383cfa"
+          }
+        ],
+        "downloaded": []
+      }
+    ]
+  }
+}

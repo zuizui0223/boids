@@ -1,0 +1,383 @@
+{
+  "status": "COMPLETE_DESCRIPTIVE",
+  "sha256": "b11a0832c6ab6408ac11cfd2156af28ea5f34d1beac56e024d8309154cec422b",
+  "bruv": {
+    "meta": {
+      "n": 54,
+      "unique_observation_ids": 23,
+      "duplicate_id_rows": 31,
+      "conditions": {
+        "Shark-blue runner": 11,
+        "Only blue runner": 23,
+        "Only shark": 20
+      }
+    },
+    "label_counts": {
+      "B": {
+        "2021": 17,
+        "2022": 32,
+        "2023": 5
+      },
+      "C": {
+        "BRUV": 54
+      },
+      "D": {
+        "Shark-blue runner": 11,
+        "Only blue runner": 23,
+        "Only shark": 20
+      },
+      "E": {
+        "Y": 11,
+        "N": 43
+      },
+      "F": {
+        "N": 44,
+        "Y": 10
+      },
+      "G": {
+        "N": 25,
+        "NA": 3,
+        "Y": 26
+      }
+    },
+    "eligible": 10,
+    "primary": {
+      "0": {
+        "n": 8,
+        "events": 8,
+        "fraction": 1
+      },
+      "1": {
+        "n": 2,
+        "events": 0,
+        "fraction": 0
+      },
+      "difference": -1
+    },
+    "by_year": {
+      "2021": {
+        "0": {
+          "n": 2,
+          "events": 2,
+          "fraction": 1
+        },
+        "1": {
+          "n": 0,
+          "events": 0,
+          "fraction": null
+        }
+      },
+      "2022": {
+        "0": {
+          "n": 5,
+          "events": 5,
+          "fraction": 1
+        },
+        "1": {
+          "n": 2,
+          "events": 0,
+          "fraction": 0
+        },
+        "difference": -1
+      },
+      "2023": {
+        "0": {
+          "n": 1,
+          "events": 1,
+          "fraction": 1
+        },
+        "1": {
+          "n": 0,
+          "events": 0,
+          "fraction": null
+        }
+      }
+    },
+    "equal_year_difference": -1,
+    "n_year_support": 1,
+    "attack_annotation": {
+      "0": {
+        "n": 43,
+        "events": 8,
+        "fraction": 0.18604651162790697
+      },
+      "1": {
+        "n": 11,
+        "events": 2,
+        "fraction": 0.18181818181818182
+      },
+      "difference": -0.004228329809725151
+    }
+  },
+  "dov_count": {
+    "meta": {
+      "n": 49,
+      "unique_observation_ids": 26,
+      "duplicate_id_rows": 23,
+      "conditions": {
+        "Only blue runner(s)": 26,
+        "Shark-blue runner(s)": 23
+      }
+    },
+    "label_counts": {
+      "B": {
+        "2021": 5,
+        "2022": 13,
+        "2023": 31
+      },
+      "C": {
+        "DOV": 49
+      },
+      "D": {
+        "Only blue runner(s)": 26,
+        "Shark-blue runner(s)": 23
+      },
+      "E": {
+        "N": 26,
+        "Y": 23
+      },
+      "F": {
+        "N": 33,
+        "Y": 16
+      }
+    },
+    "by_condition": {
+      "Only blue runner(s)": {
+        "n": 26,
+        "events": 207,
+        "seconds": 1483,
+        "rate_per_second": 0.13958192852326365,
+        "mean_row_rate": 0.1556413081189463,
+        "max_source_rate_error": 0,
+        "n_rate_error_gt_1e_4": 0
+      },
+      "Shark-blue runner(s)": {
+        "n": 23,
+        "events": 35,
+        "seconds": 625,
+        "rate_per_second": 0.056,
+        "mean_row_rate": 0.056106714204203774,
+        "max_source_rate_error": 0,
+        "n_rate_error_gt_1e_4": 0
+      }
+    },
+    "by_year": {
+      "2021": {
+        "Shark-blue runner(s)": {
+          "n": 5,
+          "events": 3,
+          "seconds": 62,
+          "rate_per_second": 0.04838709677419355,
+          "mean_row_rate": 0.05928571428571429,
+          "max_source_rate_error": 0,
+          "n_rate_error_gt_1e_4": 0
+        }
+      },
+      "2022": {
+        "Shark-blue runner(s)": {
+          "n": 13,
+          "events": 23,
+          "seconds": 447,
+          "rate_per_second": 0.05145413870246085,
+          "mean_row_rate": 0.05576631913110837,
+          "max_source_rate_error": 0,
+          "n_rate_error_gt_1e_4": 0
+        }
+      },
+      "2023": {
+        "Only blue runner(s)": {
+          "n": 26,
+          "events": 207,
+          "seconds": 1483,
+          "rate_per_second": 0.13958192852326365,
+          "mean_row_rate": 0.1556413081189463,
+          "max_source_rate_error": 0,
+          "n_rate_error_gt_1e_4": 0
+        },
+        "Shark-blue runner(s)": {
+          "n": 5,
+          "events": 9,
+          "seconds": 116,
+          "rate_per_second": 0.07758620689655173,
+          "mean_row_rate": 0.053812741312741316,
+          "max_source_rate_error": 0,
+          "n_rate_error_gt_1e_4": 0
+        }
+      }
+    }
+  },
+  "dov_latency": {
+    "n": 21,
+    "unique_observation_ids": 15,
+    "by_condition": {
+      "Only blue runner": {
+        "n": 15,
+        "mean": 5.776999999999995,
+        "median": 3.65300000000002,
+        "minimum": 0.26699999999993906,
+        "maximum": 18.101999999999975
+      },
+      "Shark-blue runner": {
+        "n": 6,
+        "mean": 0.1301666666666709,
+        "median": 0.10000000000000853,
+        "minimum": 0.040000000000020464,
+        "maximum": 0.2400000000000002
+      }
+    }
+  },
+  "li": {
+    "status": "METADATA_ONLY",
+    "url": "https://datadryad.org/api/v2/versions/169962/files",
+    "sha256": "5aeb8e277808097efcc23eab462ae7f96f4852a3ed7e9d73f9559fab8fffb6bc",
+    "metadata": {
+      "_links": {
+        "self": {
+          "href": "/api/v2/versions/169962/files"
+        },
+        "first": {
+          "href": "/api/v2/versions/169962/files"
+        },
+        "last": {
+          "href": "/api/v2/versions/169962/files?page=1"
+        }
+      },
+      "count": 4,
+      "total": 4,
+      "_embedded": {
+        "stash:files": [
+          {
+            "_links": {
+              "self": {
+                "href": "/api/v2/files/1404191"
+              },
+              "stash:dataset": {
+                "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.k6djh9w8j"
+              },
+              "stash:version": {
+                "href": "/api/v2/versions/169962"
+              },
+              "stash:files": {
+                "href": "/api/v2/versions/169962/files"
+              },
+              "stash:download": {
+                "href": "/api/v2/files/1404191/download"
+              },
+              "curies": [
+                {
+                  "name": "stash",
+                  "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+                  "templated": "true"
+                }
+              ]
+            },
+            "path": "Li_et_al_Exp_2_DNN.csv",
+            "size": 1522,
+            "mimeType": "text/csv",
+            "status": "created",
+            "digest": "e19cf2d7cf97ace00e91a8f75dce9880445512f045ad36a164ab4606fa9b57a8",
+            "digestType": "sha-256"
+          },
+          {
+            "_links": {
+              "self": {
+                "href": "/api/v2/files/1404192"
+              },
+              "stash:dataset": {
+                "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.k6djh9w8j"
+              },
+              "stash:version": {
+                "href": "/api/v2/versions/169962"
+              },
+              "stash:files": {
+                "href": "/api/v2/versions/169962/files"
+              },
+              "stash:download": {
+                "href": "/api/v2/files/1404192/download"
+              },
+              "curies": [
+                {
+                  "name": "stash",
+                  "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+                  "templated": "true"
+                }
+              ]
+            },
+            "path": "Li_et_al_Exp_2_max_shoal_size.csv",
+            "size": 837,
+            "mimeType": "text/csv",
+            "status": "created",
+            "digest": "0ff5d4c2ad08dada1f13fd0e2e988e28ce8e7cbd8ebd593e065843755536ebab",
+            "digestType": "sha-256"
+          },
+          {
+            "_links": {
+              "self": {
+                "href": "/api/v2/files/1404193"
+              },
+              "stash:dataset": {
+                "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.k6djh9w8j"
+              },
+              "stash:version": {
+                "href": "/api/v2/versions/169962"
+              },
+              "stash:files": {
+                "href": "/api/v2/versions/169962/files"
+              },
+              "stash:download": {
+                "href": "/api/v2/files/1404193/download"
+              },
+              "curies": [
+                {
+                  "name": "stash",
+                  "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+                  "templated": "true"
+                }
+              ]
+            },
+            "path": "Li_et_al_Exp1_rivulus_attack.csv",
+            "size": 2134,
+            "mimeType": "text/csv",
+            "status": "created",
+            "digest": "1c7e261efb0eada988198fcbc29aaac255477092beee0a828fe31e4b91f306d2",
+            "digestType": "sha-256"
+          },
+          {
+            "_links": {
+              "self": {
+                "href": "/api/v2/files/1404194"
+              },
+              "stash:dataset": {
+                "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.k6djh9w8j"
+              },
+              "stash:version": {
+                "href": "/api/v2/versions/169962"
+              },
+              "stash:files": {
+                "href": "/api/v2/versions/169962/files"
+              },
+              "stash:download": {
+                "href": "/api/v2/files/1404194/download"
+              },
+              "curies": [
+                {
+                  "name": "stash",
+                  "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+                  "templated": "true"
+                }
+              ]
+            },
+            "path": "README_for_Li_et_al_data.txt",
+            "size": 5318,
+            "mimeType": "text/plain",
+            "status": "created",
+            "digest": "0be9929f79d7902c0cd02294ec85dc5ca464337f55434d60a878663ac66aa32c",
+            "digestType": "sha-256"
+          }
+        ]
+      }
+    }
+  },
+  "run": 47732571017,
+  "job": 146345117110
+}

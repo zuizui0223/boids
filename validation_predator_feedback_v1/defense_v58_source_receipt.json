@@ -1,0 +1,397 @@
+{
+  "status": "SOURCE_ONLY",
+  "no_fit": true,
+  "schons": {
+    "status": "METADATA_VERIFIED",
+    "title": "Data from: Resource heterogeneity but not inbreeding affects growth and grouping behaviour in socially foraging juvenile cichlid fish",
+    "version": 4,
+    "files": [
+      {
+        "name": "SCHONS_et_al_2021_readme.txt",
+        "size": 10394,
+        "digest": "02753e07e7f12f84a9bb44b6c1c35f3fef5a775775ad25fefd48bf293c8b4bce",
+        "digestType": "sha-256",
+        "download": "/api/v2/files/1202617/download"
+      },
+      {
+        "name": "Schons_et_al_Data_FE.xlsx",
+        "size": 25271,
+        "digest": "1757bcd68cbc6d076d92019b824019dd09334469d4565bd79b8ffd5906a6f1f6",
+        "digestType": "sha-256",
+        "download": "/api/v2/files/1202616/download"
+      }
+    ],
+    "downloads": [
+      {
+        "name": "SCHONS_et_al_2021_readme.txt",
+        "status": "SOURCE_STOP",
+        "error": "HTTPError: HTTP Error 401: Unauthorized"
+      }
+    ]
+  },
+  "naman": {
+    "status": "METADATA_VERIFIED",
+    "title": "Data from: Predation risk and resource abundance mediate foraging behaviour and intraspecific resource partitioning among consumers in dominance hierarchies",
+    "version": 1,
+    "files": [
+      {
+        "name": "aggressive_interactions.csv",
+        "size": 863,
+        "digest": "e2f59e7d54ea2f795c3e9ce46b30313a",
+        "digestType": "md5",
+        "download": "/api/v2/files/81658/download"
+      },
+      {
+        "name": "behaviour_data_export.csv",
+        "size": 4492,
+        "digest": "a09f346680a2d09890973f0796d73b8e",
+        "digestType": "md5",
+        "download": "/api/v2/files/81657/download"
+      },
+      {
+        "name": "Drift_collection.csv",
+        "size": 876,
+        "digest": "5a82fd1eea293abe1bfddc570d25fc90",
+        "digestType": "md5",
+        "download": "/api/v2/files/81656/download"
+      },
+      {
+        "name": "drift_invertebrates.csv",
+        "size": 4674,
+        "digest": "933311e074ac55a55fefb65dfdfa40ec",
+        "digestType": "md5",
+        "download": "/api/v2/files/81654/download"
+      },
+      {
+        "name": "Pool_attributes.csv",
+        "size": 1037,
+        "digest": "efc13323726121b292bc60756510474e",
+        "digestType": "md5",
+        "download": "/api/v2/files/81655/download"
+      }
+    ],
+    "downloads": [
+      {
+        "name": "aggressive_interactions.csv",
+        "status": "SOURCE_STOP",
+        "error": "HTTPError: HTTP Error 401: Unauthorized"
+      }
+    ]
+  },
+  "dogs": {
+    "status": "REPOSITORY_BYTES_HASHED",
+    "url": "https://phaidra.vetmeduni.ac.at/api/object/o%3A3909/download",
+    "bytes": 751949,
+    "md5": "d4ce6afbe41897df0af6c388e49cb840",
+    "sha256": "7430b69719f1a26cd6c5867382670b82cef59549af911d78bf1488472a9598bd",
+    "schema": {
+      "sheets": {
+        "Publication information": {
+          "header": {
+            "A": "Title",
+            "B": "Cofeeding at rich clumped food patches in free-ranging dogs: Social tolerance or scramble competition?"
+          },
+          "n_rows": 3,
+          "nonempty": {
+            "A": 3,
+            "B": 3
+          },
+          "distinct": {
+            "A": 3,
+            "B": 3
+          }
+        },
+        "Description of variables": {
+          "header": {
+            "A": "Code",
+            "B": "Description"
+          },
+          "n_rows": 37,
+          "nonempty": {
+            "A": 37,
+            "B": 35
+          },
+          "distinct": {
+            "A": 37,
+            "B": 35
+          }
+        },
+        "Individual values - Model 1,2,3": {
+          "header": {
+            "A": "individual",
+            "B": "activity",
+            "C": "distance_to_mainfeedpatch",
+            "D": "NrCofeeders",
+            "E": "NrLowerCofeeders",
+            "F": "NrCofeedersRelated",
+            "G": "NrLowerCofeedersRelated",
+            "H": "NrCofeedersUnrelated",
+            "I": "NrLowerCofeedersUnrelated",
+            "J": "X0.4_NrCofeeders",
+            "K": "X0.4_NrLowerCofeeders",
+            "L": "X0.4_NrCofeedersRelated",
+            "M": "X0.4_NrLowerCofeedersRelated",
+            "N": "X0.4_NrCofeedersUnrelated",
+            "O": "X0.4_NrLowerCofeedersUnrelated",
+            "P": "rankDS",
+            "Q": "rankpresent_mainfeedingpatch",
+            "R": "groupsize",
+            "S": "feeding_groupsize_mainpatch",
+            "T": "number_additional_foodpatches",
+            "U": "AggDoBefore",
+            "V": "AggDoAfter",
+            "W": "AggDoBeforeAlpha",
+            "X": "AggDoAfterAlpha",
+            "Y": "date",
+            "Z": "scan",
+            "AA": "ABS_DSdistance_Average",
+            "AB": "CSIselect_Average",
+            "AC": "Familiarity_Average",
+            "AD": "relatedness_Average",
+            "AE": "feeding_groupsize_mainpatch_Cat2",
+            "AF": "CSIselect_IndivAverage",
+            "AG": "Familiarity_IndivAverage",
+            "AH": "relatedness_IndivAverage",
+            "AI": "CSIselect_IndivAverageDiff",
+            "AJ": "Familiarity_IndivAverageDiff",
+            "AK": "relatedness_IndivAverageDiff",
+            "AL": "wt_ff",
+            "AM": "feeding_at_mainfeedpatchF",
+            "AN": "sex"
+          },
+          "n_rows": 1032,
+          "nonempty": {
+            "A": 1032,
+            "B": 1032,
+            "C": 1032,
+            "D": 1032,
+            "E": 1032,
+            "F": 1032,
+            "G": 1032,
+            "H": 1032,
+            "I": 1032,
+            "J": 1032,
+            "K": 1032,
+            "L": 1032,
+            "M": 1032,
+            "N": 1032,
+            "O": 1032,
+            "P": 1032,
+            "Q": 1032,
+            "R": 1032,
+            "S": 1032,
+            "T": 1032,
+            "U": 1032,
+            "V": 1032,
+            "W": 1032,
+            "X": 1032,
+            "Y": 1032,
+            "Z": 1032,
+            "AA": 1032,
+            "AB": 1032,
+            "AC": 1032,
+            "AD": 1032,
+            "AE": 1032,
+            "AF": 1032,
+            "AG": 1032,
+            "AH": 1032,
+            "AI": 1032,
+            "AJ": 1032,
+            "AK": 1032,
+            "AL": 1032,
+            "AM": 1032,
+            "AN": 1032
+          },
+          "distinct": {
+            "A": 17,
+            "B": 2,
+            "C": 302,
+            "D": 9,
+            "E": 9,
+            "F": 7,
+            "G": 7,
+            "H": 5,
+            "I": 5,
+            "J": 5,
+            "K": 4,
+            "L": 4,
+            "M": 4,
+            "N": 4,
+            "O": 4,
+            "P": 17,
+            "Q": 10,
+            "R": 12,
+            "S": 9,
+            "T": 5,
+            "U": 5,
+            "V": 5,
+            "W": 4,
+            "X": 4,
+            "Y": 8,
+            "Z": 20,
+            "AA": 103,
+            "AB": 102,
+            "AC": 105,
+            "AD": 63,
+            "AE": 2,
+            "AF": 723,
+            "AG": 682,
+            "AH": 298,
+            "AI": 707,
+            "AJ": 671,
+            "AK": 298,
+            "AL": 2,
+            "AM": 3,
+            "AN": 2
+          }
+        },
+        "Dyadic values - Model 4": {
+          "header": {
+            "A": "individual1",
+            "B": "individual2",
+            "C": "dyad",
+            "D": "activity_individual1",
+            "E": "activity_individual2",
+            "F": "distanceclass",
+            "G": "distance(m)",
+            "H": "DSdistance",
+            "I": "ABS_DSdistance",
+            "J": "topds",
+            "K": "CSIselect",
+            "L": "Familiarity",
+            "M": "wt_ff",
+            "N": "date",
+            "O": "groupsize",
+            "P": "feeding_groupsize_mainpatch",
+            "Q": "number_additional_foodpatches",
+            "R": "relatedness",
+            "S": "scan",
+            "T": "AggDoBefore",
+            "U": "cofeeding",
+            "V": "N_scan_cofeed",
+            "W": "N_GS_cofeed",
+            "X": "N_feeding_groupsize_mainpatch_cofeed",
+            "Y": "N_number_additional_foodpatches_cofeed",
+            "Z": "N_topds_cofeed"
+          },
+          "n_rows": 3403,
+          "nonempty": {
+            "A": 3403,
+            "B": 3403,
+            "C": 3403,
+            "D": 3403,
+            "E": 3403,
+            "F": 3403,
+            "G": 3403,
+            "H": 3403,
+            "I": 3403,
+            "J": 3403,
+            "K": 3403,
+            "L": 3403,
+            "M": 3403,
+            "N": 3403,
+            "O": 3403,
+            "P": 3403,
+            "Q": 3403,
+            "R": 3403,
+            "S": 3403,
+            "T": 3403,
+            "U": 3403,
+            "V": 3403,
+            "W": 3403,
+            "X": 3403,
+            "Y": 3403,
+            "Z": 3403
+          },
+          "distinct": {
+            "A": 20,
+            "B": 20,
+            "C": 152,
+            "D": 2,
+            "E": 2,
+            "F": 2,
+            "G": 3024,
+            "H": 215,
+            "I": 123,
+            "J": 16,
+            "K": 80,
+            "L": 100,
+            "M": 2,
+            "N": 8,
+            "O": 12,
+            "P": 9,
+            "Q": 5,
+            "R": 46,
+            "S": 20,
+            "T": 5,
+            "U": 2,
+            "V": 36,
+            "W": 22,
+            "X": 16,
+            "Y": 10,
+            "Z": 30
+          }
+        },
+        "Per scan values - Model 5,6": {
+          "header": {
+            "A": "date",
+            "B": "scan",
+            "C": "groupsize",
+            "D": "feeding_groupsize_mainpatch",
+            "E": "number_additional_foodpatches",
+            "F": "AggDoBefore",
+            "G": "AggDoAfter",
+            "H": "AggDoBeforeAlpha",
+            "I": "AggDoAfterAlpha",
+            "J": "CSIselect_Average",
+            "K": "Familiarity_Average",
+            "L": "relatedness_Average",
+            "M": "feeding_groupsize_mainpatch_Cat2",
+            "N": "rankpresent_mainfeedingpatch_Average",
+            "O": "CSIselect_AverageAlpha",
+            "P": "Familiarity_AverageAlpha"
+          },
+          "n_rows": 160,
+          "nonempty": {
+            "A": 160,
+            "B": 160,
+            "C": 160,
+            "D": 160,
+            "E": 160,
+            "F": 160,
+            "G": 160,
+            "H": 160,
+            "I": 160,
+            "J": 160,
+            "K": 160,
+            "L": 160,
+            "M": 160,
+            "N": 160,
+            "O": 160,
+            "P": 160
+          },
+          "distinct": {
+            "A": 8,
+            "B": 20,
+            "C": 12,
+            "D": 9,
+            "E": 5,
+            "F": 5,
+            "G": 5,
+            "H": 4,
+            "I": 4,
+            "J": 102,
+            "K": 105,
+            "L": 63,
+            "M": 2,
+            "N": 57,
+            "O": 101,
+            "P": 108
+          }
+        }
+      }
+    }
+  },
+  "run": 47762161025,
+  "job": 146438918279
+}

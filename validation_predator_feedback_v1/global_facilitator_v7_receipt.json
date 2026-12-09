@@ -1,0 +1,1343 @@
+{
+  "run": 47609853562,
+  "job": 145956791643,
+  "status": "COMPLETED_DESCRIPTIVE",
+  "source_rows": 2103,
+  "primary": {
+    "habitats": [
+      "marine"
+    ],
+    "raw": 225,
+    "unique": 209,
+    "excluded": {
+      "NOT_BOTH_PISCIVORE": 59
+    },
+    "missing_realm": 0,
+    "species": {
+      "fish_species": 10,
+      "mammal_species": 79,
+      "both": 6,
+      "union": 83,
+      "jaccard": 0.07228915662650602,
+      "shared_same_realm": 6,
+      "shared_same_realm_distinct_citation": 1,
+      "shared_other_realm_distinct_citation": 1,
+      "shared_details": [
+        {
+          "name": "Ardenna pacifica",
+          "same_realms": [
+            "Oceanian"
+          ],
+          "distinct_citation_same_realms": [],
+          "distinct_citation_other_realm": []
+        },
+        {
+          "name": "Calonectris diomedea",
+          "same_realms": [
+            "Palearctic"
+          ],
+          "distinct_citation_same_realms": [
+            "Palearctic"
+          ],
+          "distinct_citation_other_realm": []
+        },
+        {
+          "name": "Fregata minor",
+          "same_realms": [
+            "Oceanian"
+          ],
+          "distinct_citation_same_realms": [],
+          "distinct_citation_other_realm": []
+        },
+        {
+          "name": "Gygis alba",
+          "same_realms": [
+            "Oceanian"
+          ],
+          "distinct_citation_same_realms": [],
+          "distinct_citation_other_realm": []
+        },
+        {
+          "name": "Sula leucogaster",
+          "same_realms": [
+            "Oceanian"
+          ],
+          "distinct_citation_same_realms": [],
+          "distinct_citation_other_realm": [
+            [
+              "Oceanian",
+              "Nearctic"
+            ]
+          ]
+        },
+        {
+          "name": "Sula sula",
+          "same_realms": [
+            "Oceanian"
+          ],
+          "distinct_citation_same_realms": [],
+          "distinct_citation_other_realm": []
+        }
+      ],
+      "guilds": {
+        "fish": {
+          "records": 17,
+          "citations": 2,
+          "facilitator_species": 4,
+          "bird_facilitator_pairs": 17
+        },
+        "mammal": {
+          "records": 192,
+          "citations": 36,
+          "facilitator_species": 31,
+          "bird_facilitator_pairs": 166
+        }
+      }
+    },
+    "families": {
+      "fish_species": 4,
+      "mammal_species": 13,
+      "both": 4,
+      "union": 13,
+      "jaccard": 0.3076923076923077,
+      "shared_same_realm": 4,
+      "shared_same_realm_distinct_citation": 1,
+      "shared_other_realm_distinct_citation": 3,
+      "shared_details": [
+        {
+          "name": "Fregatidae",
+          "same_realms": [
+            "Oceanian"
+          ],
+          "distinct_citation_same_realms": [],
+          "distinct_citation_other_realm": []
+        },
+        {
+          "name": "Laridae",
+          "same_realms": [
+            "Oceanian"
+          ],
+          "distinct_citation_same_realms": [],
+          "distinct_citation_other_realm": [
+            [
+              "Oceanian",
+              "Antarctic"
+            ],
+            [
+              "Oceanian",
+              "Australasian"
+            ],
+            [
+              "Oceanian",
+              "Nearctic"
+            ],
+            [
+              "Oceanian",
+              "Neotropical"
+            ],
+            [
+              "Oceanian",
+              "Palearctic"
+            ]
+          ]
+        },
+        {
+          "name": "Procellariidae",
+          "same_realms": [
+            "Oceanian",
+            "Palearctic"
+          ],
+          "distinct_citation_same_realms": [
+            "Palearctic"
+          ],
+          "distinct_citation_other_realm": [
+            [
+              "Oceanian",
+              "Afrotropical"
+            ],
+            [
+              "Oceanian",
+              "Antarctic"
+            ],
+            [
+              "Oceanian",
+              "Australasian"
+            ],
+            [
+              "Oceanian",
+              "Indomalayan"
+            ],
+            [
+              "Oceanian",
+              "Nearctic"
+            ],
+            [
+              "Oceanian",
+              "Neotropical"
+            ],
+            [
+              "Oceanian",
+              "Palearctic"
+            ],
+            [
+              "Palearctic",
+              "Afrotropical"
+            ],
+            [
+              "Palearctic",
+              "Antarctic"
+            ],
+            [
+              "Palearctic",
+              "Australasian"
+            ],
+            [
+              "Palearctic",
+              "Indomalayan"
+            ],
+            [
+              "Palearctic",
+              "Nearctic"
+            ],
+            [
+              "Palearctic",
+              "Neotropical"
+            ],
+            [
+              "Palearctic",
+              "Oceanian"
+            ]
+          ]
+        },
+        {
+          "name": "Sulidae",
+          "same_realms": [
+            "Oceanian"
+          ],
+          "distinct_citation_same_realms": [],
+          "distinct_citation_other_realm": [
+            [
+              "Oceanian",
+              "Australasian"
+            ],
+            [
+              "Oceanian",
+              "Nearctic"
+            ],
+            [
+              "Oceanian",
+              "Palearctic"
+            ]
+          ]
+        }
+      ],
+      "guilds": {
+        "fish": {
+          "records": 17,
+          "citations": 2,
+          "facilitator_species": 4,
+          "bird_facilitator_pairs": 11
+        },
+        "mammal": {
+          "records": 192,
+          "citations": 36,
+          "facilitator_species": 31,
+          "bird_facilitator_pairs": 76
+        }
+      }
+    },
+    "realms": {
+      "Afrotropical": {
+        "fish_species": 0,
+        "mammal_species": 11,
+        "both": 0,
+        "union": 11,
+        "jaccard": 0,
+        "shared_same_realm": 0,
+        "shared_same_realm_distinct_citation": 0,
+        "shared_other_realm_distinct_citation": 0,
+        "shared_details": [],
+        "guilds": {
+          "fish": {
+            "records": 0,
+            "citations": 0,
+            "facilitator_species": 0,
+            "bird_facilitator_pairs": 0
+          },
+          "mammal": {
+            "records": 13,
+            "citations": 3,
+            "facilitator_species": 3,
+            "bird_facilitator_pairs": 13
+          }
+        },
+        "rarefaction": {
+          "status": "SOURCE_SUPPORT_STOP",
+          "fish_citations": 0,
+          "mammal_citations": 3
+        }
+      },
+      "Antarctic": {
+        "fish_species": 0,
+        "mammal_species": 20,
+        "both": 0,
+        "union": 20,
+        "jaccard": 0,
+        "shared_same_realm": 0,
+        "shared_same_realm_distinct_citation": 0,
+        "shared_other_realm_distinct_citation": 0,
+        "shared_details": [],
+        "guilds": {
+          "fish": {
+            "records": 0,
+            "citations": 0,
+            "facilitator_species": 0,
+            "bird_facilitator_pairs": 0
+          },
+          "mammal": {
+            "records": 40,
+            "citations": 4,
+            "facilitator_species": 6,
+            "bird_facilitator_pairs": 38
+          }
+        },
+        "rarefaction": {
+          "status": "SOURCE_SUPPORT_STOP",
+          "fish_citations": 0,
+          "mammal_citations": 4
+        }
+      },
+      "Australasian": {
+        "fish_species": 0,
+        "mammal_species": 25,
+        "both": 0,
+        "union": 25,
+        "jaccard": 0,
+        "shared_same_realm": 0,
+        "shared_same_realm_distinct_citation": 0,
+        "shared_other_realm_distinct_citation": 0,
+        "shared_details": [],
+        "guilds": {
+          "fish": {
+            "records": 0,
+            "citations": 0,
+            "facilitator_species": 0,
+            "bird_facilitator_pairs": 0
+          },
+          "mammal": {
+            "records": 40,
+            "citations": 7,
+            "facilitator_species": 6,
+            "bird_facilitator_pairs": 36
+          }
+        },
+        "rarefaction": {
+          "status": "SOURCE_SUPPORT_STOP",
+          "fish_citations": 0,
+          "mammal_citations": 7
+        }
+      },
+      "Indomalayan": {
+        "fish_species": 0,
+        "mammal_species": 6,
+        "both": 0,
+        "union": 6,
+        "jaccard": 0,
+        "shared_same_realm": 0,
+        "shared_same_realm_distinct_citation": 0,
+        "shared_other_realm_distinct_citation": 0,
+        "shared_details": [],
+        "guilds": {
+          "fish": {
+            "records": 0,
+            "citations": 0,
+            "facilitator_species": 0,
+            "bird_facilitator_pairs": 0
+          },
+          "mammal": {
+            "records": 6,
+            "citations": 1,
+            "facilitator_species": 1,
+            "bird_facilitator_pairs": 6
+          }
+        },
+        "rarefaction": {
+          "status": "SOURCE_SUPPORT_STOP",
+          "fish_citations": 0,
+          "mammal_citations": 1
+        }
+      },
+      "Nearctic": {
+        "fish_species": 0,
+        "mammal_species": 14,
+        "both": 0,
+        "union": 14,
+        "jaccard": 0,
+        "shared_same_realm": 0,
+        "shared_same_realm_distinct_citation": 0,
+        "shared_other_realm_distinct_citation": 0,
+        "shared_details": [],
+        "guilds": {
+          "fish": {
+            "records": 0,
+            "citations": 0,
+            "facilitator_species": 0,
+            "bird_facilitator_pairs": 0
+          },
+          "mammal": {
+            "records": 16,
+            "citations": 4,
+            "facilitator_species": 4,
+            "bird_facilitator_pairs": 16
+          }
+        },
+        "rarefaction": {
+          "status": "SOURCE_SUPPORT_STOP",
+          "fish_citations": 0,
+          "mammal_citations": 4
+        }
+      },
+      "Neotropical": {
+        "fish_species": 0,
+        "mammal_species": 8,
+        "both": 0,
+        "union": 8,
+        "jaccard": 0,
+        "shared_same_realm": 0,
+        "shared_same_realm_distinct_citation": 0,
+        "shared_other_realm_distinct_citation": 0,
+        "shared_details": [],
+        "guilds": {
+          "fish": {
+            "records": 0,
+            "citations": 0,
+            "facilitator_species": 0,
+            "bird_facilitator_pairs": 0
+          },
+          "mammal": {
+            "records": 18,
+            "citations": 6,
+            "facilitator_species": 14,
+            "bird_facilitator_pairs": 18
+          }
+        },
+        "rarefaction": {
+          "status": "SOURCE_SUPPORT_STOP",
+          "fish_citations": 0,
+          "mammal_citations": 6
+        }
+      },
+      "Oceanian": {
+        "fish_species": 9,
+        "mammal_species": 5,
+        "both": 5,
+        "union": 9,
+        "jaccard": 0.5555555555555556,
+        "shared_same_realm": 5,
+        "shared_same_realm_distinct_citation": 0,
+        "shared_other_realm_distinct_citation": 0,
+        "shared_details": [
+          {
+            "name": "Ardenna pacifica",
+            "same_realms": [
+              "Oceanian"
+            ],
+            "distinct_citation_same_realms": [],
+            "distinct_citation_other_realm": []
+          },
+          {
+            "name": "Fregata minor",
+            "same_realms": [
+              "Oceanian"
+            ],
+            "distinct_citation_same_realms": [],
+            "distinct_citation_other_realm": []
+          },
+          {
+            "name": "Gygis alba",
+            "same_realms": [
+              "Oceanian"
+            ],
+            "distinct_citation_same_realms": [],
+            "distinct_citation_other_realm": []
+          },
+          {
+            "name": "Sula leucogaster",
+            "same_realms": [
+              "Oceanian"
+            ],
+            "distinct_citation_same_realms": [],
+            "distinct_citation_other_realm": []
+          },
+          {
+            "name": "Sula sula",
+            "same_realms": [
+              "Oceanian"
+            ],
+            "distinct_citation_same_realms": [],
+            "distinct_citation_other_realm": []
+          }
+        ],
+        "guilds": {
+          "fish": {
+            "records": 16,
+            "citations": 1,
+            "facilitator_species": 3,
+            "bird_facilitator_pairs": 16
+          },
+          "mammal": {
+            "records": 7,
+            "citations": 1,
+            "facilitator_species": 2,
+            "bird_facilitator_pairs": 7
+          }
+        },
+        "rarefaction": {
+          "status": "SOURCE_SUPPORT_STOP",
+          "fish_citations": 1,
+          "mammal_citations": 1
+        }
+      },
+      "Palearctic": {
+        "fish_species": 1,
+        "mammal_species": 19,
+        "both": 1,
+        "union": 19,
+        "jaccard": 0.05263157894736842,
+        "shared_same_realm": 1,
+        "shared_same_realm_distinct_citation": 1,
+        "shared_other_realm_distinct_citation": 0,
+        "shared_details": [
+          {
+            "name": "Calonectris diomedea",
+            "same_realms": [
+              "Palearctic"
+            ],
+            "distinct_citation_same_realms": [
+              "Palearctic"
+            ],
+            "distinct_citation_other_realm": []
+          }
+        ],
+        "guilds": {
+          "fish": {
+            "records": 1,
+            "citations": 1,
+            "facilitator_species": 1,
+            "bird_facilitator_pairs": 1
+          },
+          "mammal": {
+            "records": 52,
+            "citations": 12,
+            "facilitator_species": 13,
+            "bird_facilitator_pairs": 42
+          }
+        },
+        "rarefaction": {
+          "status": "SOURCE_SUPPORT_STOP",
+          "fish_citations": 1,
+          "mammal_citations": 12
+        }
+      }
+    },
+    "rarefaction_admitted_realms": 0
+  },
+  "coastal_sensitivity": {
+    "habitats": [
+      "marine",
+      "coastal"
+    ],
+    "raw": 298,
+    "unique": 280,
+    "excluded": {
+      "NOT_BOTH_PISCIVORE": 97
+    },
+    "missing_realm": 0,
+    "species": {
+      "fish_species": 14,
+      "mammal_species": 89,
+      "both": 9,
+      "union": 94,
+      "jaccard": 0.09574468085106383,
+      "shared_same_realm": 7,
+      "shared_same_realm_distinct_citation": 2,
+      "shared_other_realm_distinct_citation": 3,
+      "shared_details": [
+        {
+          "name": "Ardenna pacifica",
+          "same_realms": [
+            "Oceanian"
+          ],
+          "distinct_citation_same_realms": [],
+          "distinct_citation_other_realm": []
+        },
+        {
+          "name": "Calonectris diomedea",
+          "same_realms": [
+            "Palearctic"
+          ],
+          "distinct_citation_same_realms": [
+            "Palearctic"
+          ],
+          "distinct_citation_other_realm": []
+        },
+        {
+          "name": "Fregata minor",
+          "same_realms": [
+            "Oceanian"
+          ],
+          "distinct_citation_same_realms": [],
+          "distinct_citation_other_realm": []
+        },
+        {
+          "name": "Gygis alba",
+          "same_realms": [
+            "Oceanian"
+          ],
+          "distinct_citation_same_realms": [],
+          "distinct_citation_other_realm": []
+        },
+        {
+          "name": "Nannopterum auritum",
+          "same_realms": [
+            "Nearctic"
+          ],
+          "distinct_citation_same_realms": [
+            "Nearctic"
+          ],
+          "distinct_citation_other_realm": []
+        },
+        {
+          "name": "Sterna hirundo",
+          "same_realms": [],
+          "distinct_citation_same_realms": [],
+          "distinct_citation_other_realm": [
+            [
+              "Afrotropical",
+              "Antarctic"
+            ],
+            [
+              "Afrotropical",
+              "Palearctic"
+            ]
+          ]
+        },
+        {
+          "name": "Sula leucogaster",
+          "same_realms": [
+            "Oceanian"
+          ],
+          "distinct_citation_same_realms": [],
+          "distinct_citation_other_realm": [
+            [
+              "Oceanian",
+              "Nearctic"
+            ],
+            [
+              "Oceanian",
+              "Neotropical"
+            ]
+          ]
+        },
+        {
+          "name": "Sula sula",
+          "same_realms": [
+            "Oceanian"
+          ],
+          "distinct_citation_same_realms": [],
+          "distinct_citation_other_realm": []
+        },
+        {
+          "name": "Thalasseus sandvicensis",
+          "same_realms": [],
+          "distinct_citation_same_realms": [],
+          "distinct_citation_other_realm": [
+            [
+              "Afrotropical",
+              "Palearctic"
+            ]
+          ]
+        }
+      ],
+      "guilds": {
+        "fish": {
+          "records": 25,
+          "citations": 5,
+          "facilitator_species": 8,
+          "bird_facilitator_pairs": 25
+        },
+        "mammal": {
+          "records": 255,
+          "citations": 52,
+          "facilitator_species": 33,
+          "bird_facilitator_pairs": 191
+        }
+      }
+    },
+    "families": {
+      "fish_species": 5,
+      "mammal_species": 14,
+      "both": 5,
+      "union": 14,
+      "jaccard": 0.35714285714285715,
+      "shared_same_realm": 5,
+      "shared_same_realm_distinct_citation": 2,
+      "shared_other_realm_distinct_citation": 5,
+      "shared_details": [
+        {
+          "name": "Fregatidae",
+          "same_realms": [
+            "Oceanian"
+          ],
+          "distinct_citation_same_realms": [],
+          "distinct_citation_other_realm": [
+            [
+              "Oceanian",
+              "Neotropical"
+            ]
+          ]
+        },
+        {
+          "name": "Laridae",
+          "same_realms": [
+            "Oceanian"
+          ],
+          "distinct_citation_same_realms": [],
+          "distinct_citation_other_realm": [
+            [
+              "Afrotropical",
+              "Antarctic"
+            ],
+            [
+              "Afrotropical",
+              "Australasian"
+            ],
+            [
+              "Afrotropical",
+              "Nearctic"
+            ],
+            [
+              "Afrotropical",
+              "Neotropical"
+            ],
+            [
+              "Afrotropical",
+              "Oceanian"
+            ],
+            [
+              "Afrotropical",
+              "Palearctic"
+            ],
+            [
+              "Oceanian",
+              "Antarctic"
+            ],
+            [
+              "Oceanian",
+              "Australasian"
+            ],
+            [
+              "Oceanian",
+              "Nearctic"
+            ],
+            [
+              "Oceanian",
+              "Neotropical"
+            ],
+            [
+              "Oceanian",
+              "Palearctic"
+            ]
+          ]
+        },
+        {
+          "name": "Phalacrocoracidae",
+          "same_realms": [
+            "Nearctic"
+          ],
+          "distinct_citation_same_realms": [
+            "Nearctic"
+          ],
+          "distinct_citation_other_realm": [
+            [
+              "Nearctic",
+              "Afrotropical"
+            ],
+            [
+              "Nearctic",
+              "Australasian"
+            ],
+            [
+              "Nearctic",
+              "Neotropical"
+            ]
+          ]
+        },
+        {
+          "name": "Procellariidae",
+          "same_realms": [
+            "Oceanian",
+            "Palearctic"
+          ],
+          "distinct_citation_same_realms": [
+            "Palearctic"
+          ],
+          "distinct_citation_other_realm": [
+            [
+              "Oceanian",
+              "Afrotropical"
+            ],
+            [
+              "Oceanian",
+              "Antarctic"
+            ],
+            [
+              "Oceanian",
+              "Australasian"
+            ],
+            [
+              "Oceanian",
+              "Indomalayan"
+            ],
+            [
+              "Oceanian",
+              "Nearctic"
+            ],
+            [
+              "Oceanian",
+              "Neotropical"
+            ],
+            [
+              "Oceanian",
+              "Palearctic"
+            ],
+            [
+              "Palearctic",
+              "Afrotropical"
+            ],
+            [
+              "Palearctic",
+              "Antarctic"
+            ],
+            [
+              "Palearctic",
+              "Australasian"
+            ],
+            [
+              "Palearctic",
+              "Indomalayan"
+            ],
+            [
+              "Palearctic",
+              "Nearctic"
+            ],
+            [
+              "Palearctic",
+              "Neotropical"
+            ],
+            [
+              "Palearctic",
+              "Oceanian"
+            ]
+          ]
+        },
+        {
+          "name": "Sulidae",
+          "same_realms": [
+            "Oceanian"
+          ],
+          "distinct_citation_same_realms": [],
+          "distinct_citation_other_realm": [
+            [
+              "Oceanian",
+              "Australasian"
+            ],
+            [
+              "Oceanian",
+              "Nearctic"
+            ],
+            [
+              "Oceanian",
+              "Neotropical"
+            ],
+            [
+              "Oceanian",
+              "Palearctic"
+            ]
+          ]
+        }
+      ],
+      "guilds": {
+        "fish": {
+          "records": 25,
+          "citations": 5,
+          "facilitator_species": 8,
+          "bird_facilitator_pairs": 15
+        },
+        "mammal": {
+          "records": 255,
+          "citations": 52,
+          "facilitator_species": 33,
+          "bird_facilitator_pairs": 85
+        }
+      }
+    },
+    "realms": {
+      "Afrotropical": {
+        "fish_species": 3,
+        "mammal_species": 13,
+        "both": 0,
+        "union": 16,
+        "jaccard": 0,
+        "shared_same_realm": 0,
+        "shared_same_realm_distinct_citation": 0,
+        "shared_other_realm_distinct_citation": 0,
+        "shared_details": [],
+        "guilds": {
+          "fish": {
+            "records": 6,
+            "citations": 1,
+            "facilitator_species": 2,
+            "bird_facilitator_pairs": 6
+          },
+          "mammal": {
+            "records": 16,
+            "citations": 5,
+            "facilitator_species": 5,
+            "bird_facilitator_pairs": 16
+          }
+        },
+        "rarefaction": {
+          "status": "SOURCE_SUPPORT_STOP",
+          "fish_citations": 1,
+          "mammal_citations": 5
+        }
+      },
+      "Antarctic": {
+        "fish_species": 0,
+        "mammal_species": 20,
+        "both": 0,
+        "union": 20,
+        "jaccard": 0,
+        "shared_same_realm": 0,
+        "shared_same_realm_distinct_citation": 0,
+        "shared_other_realm_distinct_citation": 0,
+        "shared_details": [],
+        "guilds": {
+          "fish": {
+            "records": 0,
+            "citations": 0,
+            "facilitator_species": 0,
+            "bird_facilitator_pairs": 0
+          },
+          "mammal": {
+            "records": 40,
+            "citations": 4,
+            "facilitator_species": 6,
+            "bird_facilitator_pairs": 38
+          }
+        },
+        "rarefaction": {
+          "status": "SOURCE_SUPPORT_STOP",
+          "fish_citations": 0,
+          "mammal_citations": 4
+        }
+      },
+      "Australasian": {
+        "fish_species": 0,
+        "mammal_species": 25,
+        "both": 0,
+        "union": 25,
+        "jaccard": 0,
+        "shared_same_realm": 0,
+        "shared_same_realm_distinct_citation": 0,
+        "shared_other_realm_distinct_citation": 0,
+        "shared_details": [],
+        "guilds": {
+          "fish": {
+            "records": 0,
+            "citations": 0,
+            "facilitator_species": 0,
+            "bird_facilitator_pairs": 0
+          },
+          "mammal": {
+            "records": 64,
+            "citations": 12,
+            "facilitator_species": 6,
+            "bird_facilitator_pairs": 40
+          }
+        },
+        "rarefaction": {
+          "status": "SOURCE_SUPPORT_STOP",
+          "fish_citations": 0,
+          "mammal_citations": 12
+        }
+      },
+      "Indomalayan": {
+        "fish_species": 0,
+        "mammal_species": 6,
+        "both": 0,
+        "union": 6,
+        "jaccard": 0,
+        "shared_same_realm": 0,
+        "shared_same_realm_distinct_citation": 0,
+        "shared_other_realm_distinct_citation": 0,
+        "shared_details": [],
+        "guilds": {
+          "fish": {
+            "records": 0,
+            "citations": 0,
+            "facilitator_species": 0,
+            "bird_facilitator_pairs": 0
+          },
+          "mammal": {
+            "records": 6,
+            "citations": 1,
+            "facilitator_species": 1,
+            "bird_facilitator_pairs": 6
+          }
+        },
+        "rarefaction": {
+          "status": "SOURCE_SUPPORT_STOP",
+          "fish_citations": 0,
+          "mammal_citations": 1
+        }
+      },
+      "Nearctic": {
+        "fish_species": 1,
+        "mammal_species": 18,
+        "both": 1,
+        "union": 18,
+        "jaccard": 0.05555555555555555,
+        "shared_same_realm": 1,
+        "shared_same_realm_distinct_citation": 1,
+        "shared_other_realm_distinct_citation": 0,
+        "shared_details": [
+          {
+            "name": "Nannopterum auritum",
+            "same_realms": [
+              "Nearctic"
+            ],
+            "distinct_citation_same_realms": [
+              "Nearctic"
+            ],
+            "distinct_citation_other_realm": []
+          }
+        ],
+        "guilds": {
+          "fish": {
+            "records": 2,
+            "citations": 2,
+            "facilitator_species": 2,
+            "bird_facilitator_pairs": 2
+          },
+          "mammal": {
+            "records": 26,
+            "citations": 7,
+            "facilitator_species": 8,
+            "bird_facilitator_pairs": 24
+          }
+        },
+        "rarefaction": {
+          "status": "DESCRIPTIVE",
+          "citations_per_guild": 2,
+          "fish_citations": 2,
+          "mammal_citations": 7,
+          "means": {
+            "fish_breadth": 1,
+            "mammal_breadth": 5.3871,
+            "shared": 0.2876,
+            "Jaccard": 0.027154999999999735
+          },
+          "intervals": {
+            "fish_breadth": [
+              1,
+              1
+            ],
+            "mammal_breadth": [
+              1,
+              12
+            ],
+            "shared": [
+              0,
+              1
+            ],
+            "Jaccard": [
+              0,
+              0.1
+            ]
+          }
+        }
+      },
+      "Neotropical": {
+        "fish_species": 0,
+        "mammal_species": 14,
+        "both": 0,
+        "union": 14,
+        "jaccard": 0,
+        "shared_same_realm": 0,
+        "shared_same_realm_distinct_citation": 0,
+        "shared_other_realm_distinct_citation": 0,
+        "shared_details": [],
+        "guilds": {
+          "fish": {
+            "records": 0,
+            "citations": 0,
+            "facilitator_species": 0,
+            "bird_facilitator_pairs": 0
+          },
+          "mammal": {
+            "records": 29,
+            "citations": 10,
+            "facilitator_species": 16,
+            "bird_facilitator_pairs": 26
+          }
+        },
+        "rarefaction": {
+          "status": "SOURCE_SUPPORT_STOP",
+          "fish_citations": 0,
+          "mammal_citations": 10
+        }
+      },
+      "Oceanian": {
+        "fish_species": 9,
+        "mammal_species": 5,
+        "both": 5,
+        "union": 9,
+        "jaccard": 0.5555555555555556,
+        "shared_same_realm": 5,
+        "shared_same_realm_distinct_citation": 0,
+        "shared_other_realm_distinct_citation": 0,
+        "shared_details": [
+          {
+            "name": "Ardenna pacifica",
+            "same_realms": [
+              "Oceanian"
+            ],
+            "distinct_citation_same_realms": [],
+            "distinct_citation_other_realm": []
+          },
+          {
+            "name": "Fregata minor",
+            "same_realms": [
+              "Oceanian"
+            ],
+            "distinct_citation_same_realms": [],
+            "distinct_citation_other_realm": []
+          },
+          {
+            "name": "Gygis alba",
+            "same_realms": [
+              "Oceanian"
+            ],
+            "distinct_citation_same_realms": [],
+            "distinct_citation_other_realm": []
+          },
+          {
+            "name": "Sula leucogaster",
+            "same_realms": [
+              "Oceanian"
+            ],
+            "distinct_citation_same_realms": [],
+            "distinct_citation_other_realm": []
+          },
+          {
+            "name": "Sula sula",
+            "same_realms": [
+              "Oceanian"
+            ],
+            "distinct_citation_same_realms": [],
+            "distinct_citation_other_realm": []
+          }
+        ],
+        "guilds": {
+          "fish": {
+            "records": 16,
+            "citations": 1,
+            "facilitator_species": 3,
+            "bird_facilitator_pairs": 16
+          },
+          "mammal": {
+            "records": 7,
+            "citations": 1,
+            "facilitator_species": 2,
+            "bird_facilitator_pairs": 7
+          }
+        },
+        "rarefaction": {
+          "status": "SOURCE_SUPPORT_STOP",
+          "fish_citations": 1,
+          "mammal_citations": 1
+        }
+      },
+      "Palearctic": {
+        "fish_species": 1,
+        "mammal_species": 20,
+        "both": 1,
+        "union": 20,
+        "jaccard": 0.05,
+        "shared_same_realm": 1,
+        "shared_same_realm_distinct_citation": 1,
+        "shared_other_realm_distinct_citation": 0,
+        "shared_details": [
+          {
+            "name": "Calonectris diomedea",
+            "same_realms": [
+              "Palearctic"
+            ],
+            "distinct_citation_same_realms": [
+              "Palearctic"
+            ],
+            "distinct_citation_other_realm": []
+          }
+        ],
+        "guilds": {
+          "fish": {
+            "records": 1,
+            "citations": 1,
+            "facilitator_species": 1,
+            "bird_facilitator_pairs": 1
+          },
+          "mammal": {
+            "records": 67,
+            "citations": 14,
+            "facilitator_species": 13,
+            "bird_facilitator_pairs": 48
+          }
+        },
+        "rarefaction": {
+          "status": "SOURCE_SUPPORT_STOP",
+          "fish_citations": 1,
+          "mammal_citations": 14
+        }
+      }
+    },
+    "rarefaction_admitted_realms": 1
+  },
+  "inland_diagnostic": {
+    "habitats": [
+      "freshwater",
+      "wetland"
+    ],
+    "raw": 8,
+    "unique": 7,
+    "excluded": {
+      "NOT_BOTH_PISCIVORE": 20
+    },
+    "missing_realm": 0,
+    "species": {
+      "fish_species": 0,
+      "mammal_species": 7,
+      "both": 0,
+      "union": 7,
+      "jaccard": 0,
+      "shared_same_realm": 0,
+      "shared_same_realm_distinct_citation": 0,
+      "shared_other_realm_distinct_citation": 0,
+      "shared_details": [],
+      "guilds": {
+        "fish": {
+          "records": 0,
+          "citations": 0,
+          "facilitator_species": 0,
+          "bird_facilitator_pairs": 0
+        },
+        "mammal": {
+          "records": 7,
+          "citations": 2,
+          "facilitator_species": 2,
+          "bird_facilitator_pairs": 7
+        }
+      }
+    },
+    "families": {
+      "fish_species": 0,
+      "mammal_species": 5,
+      "both": 0,
+      "union": 5,
+      "jaccard": 0,
+      "shared_same_realm": 0,
+      "shared_same_realm_distinct_citation": 0,
+      "shared_other_realm_distinct_citation": 0,
+      "shared_details": [],
+      "guilds": {
+        "fish": {
+          "records": 0,
+          "citations": 0,
+          "facilitator_species": 0,
+          "bird_facilitator_pairs": 0
+        },
+        "mammal": {
+          "records": 7,
+          "citations": 2,
+          "facilitator_species": 2,
+          "bird_facilitator_pairs": 6
+        }
+      }
+    },
+    "realms": {
+      "Nearctic": {
+        "fish_species": 0,
+        "mammal_species": 5,
+        "both": 0,
+        "union": 5,
+        "jaccard": 0,
+        "shared_same_realm": 0,
+        "shared_same_realm_distinct_citation": 0,
+        "shared_other_realm_distinct_citation": 0,
+        "shared_details": [],
+        "guilds": {
+          "fish": {
+            "records": 0,
+            "citations": 0,
+            "facilitator_species": 0,
+            "bird_facilitator_pairs": 0
+          },
+          "mammal": {
+            "records": 5,
+            "citations": 1,
+            "facilitator_species": 1,
+            "bird_facilitator_pairs": 5
+          }
+        },
+        "rarefaction": {
+          "status": "SOURCE_SUPPORT_STOP",
+          "fish_citations": 0,
+          "mammal_citations": 1
+        }
+      },
+      "Palearctic": {
+        "fish_species": 0,
+        "mammal_species": 2,
+        "both": 0,
+        "union": 2,
+        "jaccard": 0,
+        "shared_same_realm": 0,
+        "shared_same_realm_distinct_citation": 0,
+        "shared_other_realm_distinct_citation": 0,
+        "shared_details": [],
+        "guilds": {
+          "fish": {
+            "records": 0,
+            "citations": 0,
+            "facilitator_species": 0,
+            "bird_facilitator_pairs": 0
+          },
+          "mammal": {
+            "records": 2,
+            "citations": 1,
+            "facilitator_species": 1,
+            "bird_facilitator_pairs": 2
+          }
+        },
+        "rarefaction": {
+          "status": "SOURCE_SUPPORT_STOP",
+          "fish_citations": 0,
+          "mammal_citations": 1
+        }
+      }
+    },
+    "rarefaction_admitted_realms": 0
+  },
+  "claim_limit": "Literature-recorded associations conditional on sampled citations and taxonomic labels, not species dependence, true absences, actual prey school observations or causal facilitation."
+}

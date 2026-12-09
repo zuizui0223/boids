@@ -1,0 +1,626 @@
+{
+  "run": 47630777587,
+  "job": 146022593118,
+  "status": "SOURCE_ONLY",
+  "resolution": {
+    "links": [
+      "HTTPError: HTTP Error 502: Bad Gateway"
+    ],
+    "candidates": [
+      {
+        "id": "5e434499e4b0edb47be84712",
+        "title": "North Pacific Pelagic Seabird Database (NPPSD) (ver 4.1, May 2023)",
+        "identifiers": [
+          {
+            "type": "DOI",
+            "scheme": "https://www.sciencebase.gov/vocab/category/item/identifier",
+            "key": "doi:10.5066/F7WQ01T3"
+          }
+        ],
+        "webLinks": [
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://doi.org/10.3133/ofr20151123",
+            "title": "Drew, G.S., Piatt, J.F., and Renner, M., 2015, User’s guide to the North Pacific Pelagic Seabird Database 2.0: U.S. Geological Survey Open-File Report 2015-1123, 52 p., https://doi.org/10.3133/ofr20151123",
+            "hidden": false
+          },
+          {
+            "type": "Related_Primary_Publication",
+            "typeLabel": "Related Primary Publication",
+            "uri": "https://doi.org/10.3389/fmars.2023.1078042",
+            "title": "Arimitsu, M.L., Piatt, J.F., Thorson, J.T., Kuletz, K.J., Drew, G., Schoen, S.K., Cushing, D., Kroeger, C., Sydeman, W.J., 2023, Joint spatiotemporal models to predict seabird densities at sea. Frontiers in Marine Science 10.  https://doi.org/10.3389/fmars.2023.1078042",
+            "hidden": false
+          }
+        ],
+        "files": [
+          {
+            "name": "versionHistory.txt",
+            "size": 17248,
+            "url": "https://www.sciencebase.gov/catalog/file/get/5e434499e4b0edb47be84712?f=__disk__d7%2F7e%2Fb4%2Fd77eb459050e8ff174e1aa7ed82f5f743f2d67d7",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/5e434499e4b0edb47be84712?f=__disk__d7%2F7e%2Fb4%2Fd77eb459050e8ff174e1aa7ed82f5f743f2d67d7",
+            "checksum": {
+              "value": "3b54c42ab3370ce832bc11299ea2ecaf",
+              "type": "MD5"
+            },
+            "contentType": "text/plain"
+          },
+          {
+            "name": "Dataset_Contributor_Information_NPPSDv4.1.csv",
+            "size": 559820,
+            "url": "https://www.sciencebase.gov/catalog/file/get/5e434499e4b0edb47be84712?f=__disk__06%2Fe7%2F0a%2F06e70a6e651cf7d650b758512cdb8ced2d7ffadc",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/5e434499e4b0edb47be84712?f=__disk__06%2Fe7%2F0a%2F06e70a6e651cf7d650b758512cdb8ced2d7ffadc",
+            "checksum": {
+              "value": "b958c30caaf6d8ac9eb1dcd729dbcdc9",
+              "type": "MD5"
+            },
+            "contentType": "text/csv"
+          },
+          {
+            "name": "Locations_NPPSDv4.1.csv",
+            "size": 136164732,
+            "url": "https://www.sciencebase.gov/catalog/file/get/5e434499e4b0edb47be84712?f=__disk__5e%2Fae%2F1f%2F5eae1f3166b9067b4bc76423eaa814757b2a59bc",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/5e434499e4b0edb47be84712?f=__disk__5e%2Fae%2F1f%2F5eae1f3166b9067b4bc76423eaa814757b2a59bc",
+            "checksum": {
+              "value": "56148da5f1965c4447bd1bb293fe1744",
+              "type": "MD5"
+            },
+            "contentType": "text/csv"
+          },
+          {
+            "name": "Observations_NPPSDv4.1.csv",
+            "size": 124508199,
+            "url": "https://www.sciencebase.gov/catalog/file/get/5e434499e4b0edb47be84712?f=__disk__6b%2F82%2Fa4%2F6b82a415b60834c596af98ce59cde544907933bd",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/5e434499e4b0edb47be84712?f=__disk__6b%2F82%2Fa4%2F6b82a415b60834c596af98ce59cde544907933bd",
+            "checksum": {
+              "value": "93efd1f706e57640c79538e5ac35cb9b",
+              "type": "MD5"
+            },
+            "contentType": "text/csv"
+          },
+          {
+            "name": "SpeciesTaxonomy_NPPSDv4.1.csv",
+            "size": 37279,
+            "url": "https://www.sciencebase.gov/catalog/file/get/5e434499e4b0edb47be84712?f=__disk__1f%2F4b%2F04%2F1f4b042ca4bba1f3debf8a6382de36ccfe3a4134",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/5e434499e4b0edb47be84712?f=__disk__1f%2F4b%2F04%2F1f4b042ca4bba1f3debf8a6382de36ccfe3a4134",
+            "checksum": {
+              "value": "dfb9ff4f52873f6c69d0e0d28ef7455e",
+              "type": "MD5"
+            },
+            "contentType": "text/csv"
+          },
+          {
+            "name": "NPPSD_longTermData.zip",
+            "size": 31637906,
+            "url": "https://www.sciencebase.gov/catalog/file/get/5e434499e4b0edb47be84712?f=__disk__48%2F6c%2F67%2F486c67779774d29815a14866337f2247010b6b50",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/5e434499e4b0edb47be84712?f=__disk__48%2F6c%2F67%2F486c67779774d29815a14866337f2247010b6b50",
+            "checksum": {
+              "value": "e950e76eace680a59b4e94535a7ffd2b",
+              "type": "MD5"
+            },
+            "contentType": "application/zip"
+          },
+          {
+            "name": "NPPSDv4.1_metadata.xml",
+            "size": 70388,
+            "url": "https://www.sciencebase.gov/catalog/file/get/5e434499e4b0edb47be84712?f=__disk__9c%2Fd9%2F31%2F9cd931fc02646e4cf1c5da068b91f645e0d03bed",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/5e434499e4b0edb47be84712?f=__disk__9c%2Fd9%2F31%2F9cd931fc02646e4cf1c5da068b91f645e0d03bed",
+            "checksum": {
+              "value": "6ef679f86c89f080487ef0dd7f2537ac",
+              "type": "MD5"
+            },
+            "contentType": "application/fgdc+xml"
+          },
+          {
+            "name": "NPPSDv4.1_metadata.html",
+            "size": 145908,
+            "url": "https://www.sciencebase.gov/catalog/file/get/5e434499e4b0edb47be84712?f=__disk__ec%2Fc6%2Fa8%2Fecc6a8f9bf2d76345ee925a982cd964a0fbfbfd6",
+            "downloadUri": "https://www.sciencebase.gov/catalog/file/get/5e434499e4b0edb47be84712?f=__disk__ec%2Fc6%2Fa8%2Fecc6a8f9bf2d76345ee925a982cd964a0fbfbfd6",
+            "checksum": {
+              "value": "17f0dc6bee179104c64989a3b67ea0b5",
+              "type": "MD5"
+            },
+            "contentType": "text/html"
+          }
+        ]
+      }
+    ]
+  },
+  "admission": {
+    "status": "VERIFIED_TABLES",
+    "sources": {
+      "Locations_NPPSDv4.1.csv": {
+        "bytes": 136164732,
+        "sha256": "fe2fd8bd125ab727400d0711c2e9fc67fdfbb9f3317afc434724b8671de40bed",
+        "checksum": {
+          "value": "56148da5f1965c4447bd1bb293fe1744",
+          "type": "MD5"
+        }
+      },
+      "Observations_NPPSDv4.1.csv": {
+        "bytes": 124508199,
+        "sha256": "0c551412d6f4117458a66bb9bd3e7d229772f5c46625141ce0b91fce3ed6ee6c",
+        "checksum": {
+          "value": "93efd1f706e57640c79538e5ac35cb9b",
+          "type": "MD5"
+        }
+      },
+      "SpeciesTaxonomy_NPPSDv4.1.csv": {
+        "bytes": 37279,
+        "sha256": "f1e9c24240d4991811e4a85729a8f411924733dbbad1390a03c4fa626b49837a",
+        "checksum": {
+          "value": "dfb9ff4f52873f6c69d0e0d28ef7455e",
+          "type": "MD5"
+        }
+      },
+      "Dataset_Contributor_Information_NPPSDv4.1.csv": {
+        "bytes": 559820,
+        "sha256": "a31a656e4c1c2736490dd17be4d4913b75d5f7ee2b1734c5d84de0be0b300bf3",
+        "checksum": {
+          "value": "b958c30caaf6d8ac9eb1dcd729dbcdc9",
+          "type": "MD5"
+        }
+      }
+    }
+  },
+  "audit": {
+    "rows": {
+      "Locations_NPPSDv4.1.csv": 486621,
+      "Observations_NPPSDv4.1.csv": 1327391,
+      "SpeciesTaxonomy_NPPSDv4.1.csv": 370,
+      "Dataset_Contributor_Information_NPPSDv4.1.csv": 1152
+    },
+    "headers": {
+      "Locations_NPPSDv4.1.csv": [
+        "location_id",
+        "master_key",
+        "survey_id",
+        "modified_platform_type",
+        "modified_survey_type",
+        "local_date_time",
+        "survey_target",
+        "fly_bird_method",
+        "loc_method",
+        "latitude",
+        "longitude",
+        "transect_width",
+        "sea_state",
+        "weather",
+        "sample_area",
+        "source",
+        "pi",
+        "organization",
+        "doi"
+      ],
+      "Observations_NPPSDv4.1.csv": [
+        "obs_id",
+        "location_id",
+        "master_key",
+        "species_code",
+        "primary_behavior",
+        "secondary_behavior",
+        "number",
+        "density",
+        "on_off_tx",
+        "obs_comments"
+      ],
+      "SpeciesTaxonomy_NPPSDv4.1.csv": [
+        "species_id",
+        "scientific_name",
+        "common_name",
+        "species_code",
+        "itis_tsn",
+        "species_comments",
+        "is_valid",
+        "species_alt_label",
+        "taxa"
+      ],
+      "Dataset_Contributor_Information_NPPSDv4.1.csv": [
+        "survey_id",
+        "dataset_title",
+        "survey_loc",
+        "survey_year",
+        "source",
+        "pi",
+        "organization",
+        "NPPSD_ver",
+        "survey_data_format",
+        "comments"
+      ]
+    },
+    "keys": {
+      "location_duplicate": 0,
+      "location_empty": 0,
+      "observation_duplicate": 0,
+      "observation_empty": 0,
+      "taxonomy_duplicate": 0,
+      "survey_duplicate": 1,
+      "orphan_observation_rows": 0,
+      "unmatched_species_rows": 0,
+      "unmatched_location_surveys": 0
+    },
+    "locations": {
+      "modified_platform_type": {
+        "Large Boat": 432054,
+        "Small Boat": 42397,
+        "Aircraft": 10399,
+        "Land": 1654,
+        "Fixed": 117
+      },
+      "modified_survey_type": {
+        "Pelagic Survey-Strip": 483011,
+        "Station": 3059,
+        "Pelagic Survey-Distance": 339,
+        "Off Transect Observation": 212
+      },
+      "survey_target": {
+        "All": 472004,
+        "Marine Birds": 12509,
+        "Kittlitz's Murrelet": 1817,
+        "Brachyramphus Murrelet": 291
+      },
+      "fly_bird_method": {
+        "Continuous": 261585,
+        "Snapshot": 220225,
+        "Not Specified": 4811
+      },
+      "loc_method": {
+        "Centroid": 417723,
+        "Start": 68898
+      },
+      "sea_state": {
+        "0": 19890,
+        "1": 30880,
+        "2": 48662,
+        "3": 42937,
+        "4": 21196,
+        "5": 8628,
+        "6": 174,
+        "": 314254
+      },
+      "weather": {
+        "": 374553,
+        ">50% Clouds": 61217,
+        "<50% Clouds": 26826,
+        "Fog": 11235,
+        "Rain": 9803,
+        "Snow/Hail/Sleet": 2987
+      },
+      "latitude": {
+        "finite": 486621,
+        "positive": 486620,
+        "min": 0,
+        "max": 88.453742980957
+      },
+      "longitude": {
+        "finite": 486621,
+        "positive": 21923,
+        "min": -180,
+        "max": 180
+      },
+      "sample_area": {
+        "finite": 482518,
+        "positive": 482518,
+        "min": 0.00004,
+        "max": 58.36684
+      },
+      "transect_width": {
+        "finite": 436451,
+        "positive": 436451,
+        "min": 50,
+        "max": 600
+      },
+      "time_example": [
+        "2002-11-21 12:00:00",
+        "2002-11-21 12:00:00",
+        "2002-11-21 12:00:00"
+      ],
+      "survey_target_by_type": [
+        {
+          "survey_target": "All",
+          "survey_type": "Off Transect Observation",
+          "platform": "Aircraft",
+          "locations": 1
+        },
+        {
+          "survey_target": "All",
+          "survey_type": "Off Transect Observation",
+          "platform": "Large Boat",
+          "locations": 131
+        },
+        {
+          "survey_target": "All",
+          "survey_type": "Off Transect Observation",
+          "platform": "Small Boat",
+          "locations": 80
+        },
+        {
+          "survey_target": "All",
+          "survey_type": "Pelagic Survey-Strip",
+          "platform": "Aircraft",
+          "locations": 10291
+        },
+        {
+          "survey_target": "All",
+          "survey_type": "Pelagic Survey-Strip",
+          "platform": "Fixed",
+          "locations": 117
+        },
+        {
+          "survey_target": "All",
+          "survey_type": "Pelagic Survey-Strip",
+          "platform": "Large Boat",
+          "locations": 417568
+        },
+        {
+          "survey_target": "All",
+          "survey_type": "Pelagic Survey-Strip",
+          "platform": "Small Boat",
+          "locations": 40757
+        },
+        {
+          "survey_target": "All",
+          "survey_type": "Station",
+          "platform": "Aircraft",
+          "locations": 107
+        },
+        {
+          "survey_target": "All",
+          "survey_type": "Station",
+          "platform": "Land",
+          "locations": 1654
+        },
+        {
+          "survey_target": "All",
+          "survey_type": "Station",
+          "platform": "Large Boat",
+          "locations": 1298
+        },
+        {
+          "survey_target": "Brachyramphus Murrelet",
+          "survey_type": "Pelagic Survey-Strip",
+          "platform": "Large Boat",
+          "locations": 143
+        },
+        {
+          "survey_target": "Brachyramphus Murrelet",
+          "survey_type": "Pelagic Survey-Strip",
+          "platform": "Small Boat",
+          "locations": 148
+        },
+        {
+          "survey_target": "Kittlitz's Murrelet",
+          "survey_type": "Pelagic Survey-Strip",
+          "platform": "Large Boat",
+          "locations": 1337
+        },
+        {
+          "survey_target": "Kittlitz's Murrelet",
+          "survey_type": "Pelagic Survey-Strip",
+          "platform": "Small Boat",
+          "locations": 480
+        },
+        {
+          "survey_target": "Marine Birds",
+          "survey_type": "Pelagic Survey-Distance",
+          "platform": "Large Boat",
+          "locations": 339
+        },
+        {
+          "survey_target": "Marine Birds",
+          "survey_type": "Pelagic Survey-Strip",
+          "platform": "Large Boat",
+          "locations": 11238
+        },
+        {
+          "survey_target": "Marine Birds",
+          "survey_type": "Pelagic Survey-Strip",
+          "platform": "Small Boat",
+          "locations": 932
+        }
+      ]
+    },
+    "observations": {
+      "primary_behavior": {
+        "Fly": 660092,
+        "Water": 597944,
+        "Unknown": 41188,
+        "Land": 28167
+      },
+      "secondary_behavior": {
+        "": 1316332,
+        "Feeding": 8768,
+        "Holding fish": 1378,
+        "On object": 656,
+        "Dead": 257
+      },
+      "on_off_tx": {
+        "ON": 1201098,
+        "OFF": 126293
+      },
+      "number": {
+        "finite": 1327383,
+        "positive": 1327383,
+        "zero": 0,
+        "negative": 0
+      }
+    },
+    "taxonomy": {
+      "is_valid": {
+        "0": 7,
+        "1": 363
+      },
+      "taxa": {
+        "Bird": 315,
+        "Mammal": 55
+      }
+    },
+    "surveys": 1151
+  },
+  "definitions": {
+    "Locations_NPPSDv4.1.csv": {
+      "modified_platform_type": {
+        "definition": "The platform used to conduct surveys. We recognize five different platform types, adopted from OCSEAP-U.S. Fish and Wildlife (FWS) protocols (Gould and Forsell 1989).",
+        "enumerated": [
+          {
+            "value": "Large Boat",
+            "definition": "Boat greater than 15m in length."
+          },
+          {
+            "value": "Small Boat",
+            "definition": "Skiff or boat less than 15m in length."
+          },
+          {
+            "value": "Fixed",
+            "definition": "Boat at anchor."
+          },
+          {
+            "value": "Land",
+            "definition": "Observations made from land."
+          },
+          {
+            "value": "Aircraft",
+            "definition": "Observations made from fixed-wing aicraft or helicopter."
+          }
+        ]
+      },
+      "modified_survey_type": {
+        "definition": "Type of survey methodology. Although most of the data were classified as \"Pelagic Survey-Strip\", some missing survey types were assumed to be pelagic surveys if they included transect duration and transect width. Surveys that were conducted using the distance sampling method were called \"Pelagic Survey-Distance\". During the OCSEAP data collection there also were \"Station\" surveys, where species were counted in a fixed area (from a non-moving platform) over a fixed time period. The survey type “Off Transect Observation” is used only on a few samples from the OCSEAP data. Survey types of “Station” and “Off Transect Observation” do not have a sample area, so they are automatically excluded from density calculations.",
+        "enumerated": [
+          {
+            "value": "Pelagic Survey-Strip",
+            "definition": "Offshore survey"
+          },
+          {
+            "value": "Station",
+            "definition": "Fixed observation point"
+          },
+          {
+            "value": "Off Transect Observation",
+            "definition": "Transects tagged as off transect by the contributing researcher."
+          },
+          {
+            "value": "Pelagic Survey-Distance",
+            "definition": "Surveys conducted using distance sampling methods."
+          }
+        ]
+      },
+      "local_date_time": {
+        "definition": "Local timezone date and time (format: YYYY-MM-DD HH:MM:SS).",
+        "enumerated": []
+      },
+      "survey_target": {
+        "definition": "Focus of the survey. A few surveys were taxa specific. These taxa specific surveys should be excluded from assessments of other species.",
+        "enumerated": [
+          {
+            "value": "All",
+            "definition": "All marine birds and mammals were recorded."
+          },
+          {
+            "value": "Marine Birds",
+            "definition": "Only marine birds were recorded."
+          },
+          {
+            "value": "Brachyramphus Murrelet",
+            "definition": "Only Marbled and Kittlitz's Murrelets were recorded."
+          },
+          {
+            "value": "Kittlitz's Murrelet",
+            "definition": "Only Kittlitz's Murrelets were recorded."
+          }
+        ]
+      },
+      "sample_area": {
+        "definition": "Area (length x width) of the transect segment in square kilometers.",
+        "enumerated": []
+      }
+    },
+    "Observations_NPPSDv4.1.csv": {
+      "primary_behavior": {
+        "definition": "Standardized behavior code for the observed species.",
+        "enumerated": [
+          {
+            "value": "Fly",
+            "definition": "Marine bird observed flying."
+          },
+          {
+            "value": "Land",
+            "definition": "Marine bird or mammal observed on land."
+          },
+          {
+            "value": "Water",
+            "definition": "Marine bird or mammal observed in the water."
+          },
+          {
+            "value": "Unknown",
+            "definition": "The primary behavior of the marine bird or mammal was unknown."
+          }
+        ]
+      },
+      "secondary_behavior": {
+        "definition": "Second type of observed behavior if the species showed multiple behaviors. Blank cells indicate that a secondary behavior was not recorded or did not occur.",
+        "enumerated": [
+          {
+            "value": "Feeding",
+            "definition": "Marine bird or mammal exhibiting foraging behavior indicative of active feeding."
+          },
+          {
+            "value": "On object",
+            "definition": "Marine bird or mammal on an object such as kelp, stick, boat, ice."
+          },
+          {
+            "value": "Dead",
+            "definition": "Marine bird or mammal is dead. These are treated as off-transect and are not used for calculating densities."
+          },
+          {
+            "value": "Holding fish",
+            "definition": "Marine bird or mammal is holding a fish."
+          }
+        ]
+      },
+      "on_off_tx": {
+        "definition": "Field to identify whether observation was on or off transect. Only observations observed on transect have densities calculated.",
+        "enumerated": [
+          {
+            "value": "ON",
+            "definition": "Observation observed on transect."
+          },
+          {
+            "value": "OFF",
+            "definition": "Observation observed off transect. We do not calculate densities for off transect observations."
+          }
+        ]
+      }
+    },
+    "SpeciesTaxonomy_NPPSDv4.1.csv": {
+      "is_valid": {
+        "definition": "Indicates whether a species scientific name is valid (1) or invalid (0)at the time of the data release.",
+        "enumerated": [
+          {
+            "value": "0",
+            "definition": "Species (or lowest identifiable taxonomic level) is invalid. An invalid name indicated that the hierarchical taxonomy of the species has changed since the date of data collection."
+          },
+          {
+            "value": "1",
+            "definition": "Species (or lowest identifiable taxonomic level) is valid. A valid name indicated that the hierarchical taxonomy of the species has remained the same since the date of data collection."
+          }
+        ]
+      },
+      "taxa": {
+        "definition": "An identifiable group of organisms.",
+        "enumerated": [
+          {
+            "value": "Bird",
+            "definition": "Class Aves"
+          },
+          {
+            "value": "Mammal",
+            "definition": "Class Mammalia"
+          }
+        ]
+      }
+    },
+    "Dataset_Contributor_Information_NPPSDv4.1.csv": {},
+    "NPPSDv4.1_Identifier_Updates.csv": {}
+  }
+}

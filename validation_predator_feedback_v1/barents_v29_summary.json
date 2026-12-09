@@ -1,0 +1,345 @@
+{
+  "status": "published_table_descriptive_reanalysis_not_raw_data",
+  "source": "Fauchald and Erikstad 2002, doi:10.3354/meps231279, Table 1 (p.282), Fig.5/8 captions",
+  "n_years": 9,
+  "fish_cell_records": 6747,
+  "bird_cell_records": 1475,
+  "fish_mean_range_ratio": 386.33333333333337,
+  "bird_mean_range_ratio": 14.333333333333334,
+  "loglog_slope": 0.08417519759697938,
+  "loglog_r2": 0.048118910774727956,
+  "analyses": [
+    {
+      "id": "fish_bird_mean",
+      "spearman": 0.12605487102240268,
+      "leave_one_year_out": [
+        {
+          "year": 1986,
+          "rho": 0.26507948099153394
+        },
+        {
+          "year": 1987,
+          "rho": -0.1317388888104585
+        },
+        {
+          "year": 1988,
+          "rho": -0.21688321172034594
+        },
+        {
+          "year": 1989,
+          "rho": 0.17964393928698885
+        },
+        {
+          "year": 1990,
+          "rho": 0.14458880781356395
+        },
+        {
+          "year": 1991,
+          "rho": 0.21688321172034594
+        },
+        {
+          "year": 1992,
+          "rho": 0.3473116159548451
+        },
+        {
+          "year": 1993,
+          "rho": 0.09639253854237598
+        },
+        {
+          "year": 1994,
+          "rho": 0.17964393928698885
+        }
+      ],
+      "tie_break_range": [
+        0.05,
+        0.2
+      ],
+      "sample_SD_convention": 0.12605487102240268
+    },
+    {
+      "id": "fish_mean_fish_effective_share",
+      "spearman": 0.46025507481564765,
+      "leave_one_year_out": [
+        {
+          "year": 1986,
+          "rho": 0.5628843430992317
+        },
+        {
+          "year": 1987,
+          "rho": 0.3712641411931103
+        },
+        {
+          "year": 1988,
+          "rho": 0.3712641411931103
+        },
+        {
+          "year": 1989,
+          "rho": 0.45509797952703845
+        },
+        {
+          "year": 1990,
+          "rho": 0.6227656561948947
+        },
+        {
+          "year": 1991,
+          "rho": 0.3353353533357125
+        },
+        {
+          "year": 1992,
+          "rho": 0.5
+        },
+        {
+          "year": 1993,
+          "rho": 0.3353353533357125
+        },
+        {
+          "year": 1994,
+          "rho": 0.5
+        }
+      ],
+      "tie_break_range": [
+        0.4166666666666667,
+        0.5
+      ],
+      "sample_SD_convention": 0.4166666666666667
+    },
+    {
+      "id": "fish_mean_bird_effective_share",
+      "spearman": 0.1596695032950434,
+      "leave_one_year_out": [
+        {
+          "year": 1986,
+          "rho": 0.20359646452525404
+        },
+        {
+          "year": 1987,
+          "rho": -0.1317388888104585
+        },
+        {
+          "year": 1988,
+          "rho": 0.48196269271187986
+        },
+        {
+          "year": 1989,
+          "rho": 0.19278507708475195
+        },
+        {
+          "year": 1990,
+          "rho": 0.19278507708475195
+        },
+        {
+          "year": 1991,
+          "rho": -0.012049067317796997
+        },
+        {
+          "year": 1992,
+          "rho": -0.012049067317796997
+        },
+        {
+          "year": 1993,
+          "rho": 0.2754540402400496
+        },
+        {
+          "year": 1994,
+          "rho": 0.20359646452525404
+        }
+      ],
+      "tie_break_range": [
+        0.1,
+        0.21666666666666667
+      ],
+      "sample_SD_convention": 0.2
+    },
+    {
+      "id": "fish_bird_effective_share",
+      "spearman": -0.029536127902039955,
+      "leave_one_year_out": [
+        {
+          "year": 1986,
+          "rho": -0.0963855421686747
+        },
+        {
+          "year": 1987,
+          "rho": -0.13855421686746988
+        },
+        {
+          "year": 1988,
+          "rho": 0.2727322816305988
+        },
+        {
+          "year": 1989,
+          "rho": -0.07878932580439521
+        },
+        {
+          "year": 1990,
+          "rho": -0.1636393689783593
+        },
+        {
+          "year": 1991,
+          "rho": -0.15151793423922155
+        },
+        {
+          "year": 1992,
+          "rho": -0.09639253854237598
+        },
+        {
+          "year": 1993,
+          "rho": 0.3192771084337349
+        },
+        {
+          "year": 1994,
+          "rho": -0.10778636357219332
+        }
+      ],
+      "tie_break_range": [
+        -0.1,
+        0.05
+      ],
+      "sample_SD_convention": 0.016666666666666666
+    }
+  ],
+  "annual": [
+    {
+      "year": 1986,
+      "fish_n": 311,
+      "fish_mean": 2.6,
+      "fish_cv": 3.8,
+      "bird_n": 96,
+      "bird_mean": 8.6,
+      "bird_cv": 2.6,
+      "fish_effective_share_pop_sd": 0.06476683937823835,
+      "bird_effective_share_pop_sd": 0.12886597938144329,
+      "fish_effective_share_sample_sd": 0.06496219242177383,
+      "bird_effective_share_sample_sd": 0.1300460579788675
+    },
+    {
+      "year": 1987,
+      "fish_n": 671,
+      "fish_mean": 0.6,
+      "fish_cv": 6.4,
+      "bird_n": 157,
+      "bird_mean": 1.7,
+      "bird_cv": 4.9,
+      "fish_effective_share_pop_sd": 0.02383222116301239,
+      "bird_effective_share_pop_sd": 0.03998400639744101,
+      "fish_effective_share_sample_sd": 0.02386694268376834,
+      "bird_effective_share_sample_sd": 0.040230002869911026
+    },
+    {
+      "year": 1988,
+      "fish_n": 1557,
+      "fish_mean": 1.6,
+      "fish_cv": 7.5,
+      "bird_n": 132,
+      "bird_mean": 0.6,
+      "bird_cv": 1.7,
+      "fish_effective_share_pop_sd": 0.017467248908296942,
+      "bird_effective_share_pop_sd": 0.25706940874035994,
+      "fish_effective_share_sample_sd": 0.017478278440088906,
+      "bird_effective_share_sample_sd": 0.25852445210442826
+    },
+    {
+      "year": 1989,
+      "fish_n": 664,
+      "fish_mean": 12,
+      "fish_cv": 5.2,
+      "bird_n": 165,
+      "bird_mean": 2.5,
+      "bird_cv": 4,
+      "fish_effective_share_pop_sd": 0.035663338088445073,
+      "bird_effective_share_pop_sd": 0.058823529411764705,
+      "fish_effective_share_sample_sd": 0.03571520779366076,
+      "bird_effective_share_sample_sd": 0.05916098960200789
+    },
+    {
+      "year": 1990,
+      "fish_n": 819,
+      "fish_mean": 14.7,
+      "fish_cv": 10.3,
+      "bird_n": 177,
+      "bird_mean": 1.8,
+      "bird_cv": 3.3,
+      "fish_effective_share_pop_sd": 0.009337940050424876,
+      "bird_effective_share_pop_sd": 0.08410428931875527,
+      "fish_effective_share_sample_sd": 0.00934924889801008,
+      "bird_effective_share_sample_sd": 0.08454175502951798
+    },
+    {
+      "year": 1991,
+      "fish_n": 644,
+      "fish_mean": 218.1,
+      "fish_cv": 3.3,
+      "bird_n": 135,
+      "bird_mean": 2.4,
+      "bird_cv": 1.9,
+      "fish_effective_share_pop_sd": 0.08410428931875527,
+      "bird_effective_share_pop_sd": 0.2169197396963124,
+      "fish_effective_share_sample_sd": 0.08422407265241746,
+      "bird_effective_share_sample_sd": 0.2181853444096066
+    },
+    {
+      "year": 1992,
+      "fish_n": 902,
+      "fish_mean": 231.8,
+      "fish_cv": 4.1,
+      "bird_n": 289,
+      "bird_mean": 1.7,
+      "bird_cv": 2.3,
+      "fish_effective_share_pop_sd": 0.05614823133071309,
+      "bird_effective_share_pop_sd": 0.15898251192368842,
+      "fish_effective_share_sample_sd": 0.0562070463197159,
+      "bird_effective_share_sample_sd": 0.15944651645223226
+    },
+    {
+      "year": 1993,
+      "fish_n": 552,
+      "fish_mean": 79.2,
+      "fish_cv": 1.9,
+      "bird_n": 151,
+      "bird_mean": 8.4,
+      "bird_cv": 4.9,
+      "fish_effective_share_pop_sd": 0.2169197396963124,
+      "bird_effective_share_pop_sd": 0.03998400639744101,
+      "fish_effective_share_sample_sd": 0.21722790434101635,
+      "bird_effective_share_sample_sd": 0.0402398401065956
+    },
+    {
+      "year": 1994,
+      "fish_n": 627,
+      "fish_mean": 4.9,
+      "fish_cv": 4.1,
+      "bird_n": 173,
+      "bird_mean": 2.5,
+      "bird_cv": 2.6,
+      "fish_effective_share_pop_sd": 0.05614823133071309,
+      "bird_effective_share_pop_sd": 0.12886597938144329,
+      "fish_effective_share_sample_sd": 0.05623288125803808,
+      "bird_effective_share_sample_sd": 0.12951816248914444
+    }
+  ],
+  "source_illustrative_years": [
+    {
+      "year": 1987,
+      "large": 0.09,
+      "nested_small": 0.26
+    },
+    {
+      "year": 1989,
+      "large": 0.69,
+      "nested_small": 0.55
+    },
+    {
+      "year": 1991,
+      "large": 0.68,
+      "nested_small": 0.04
+    }
+  ],
+  "limitations": [
+    "Printed one-decimal summaries only; PDF screenshot attempted but unavailable; no independent visual/table audit",
+    "Population SD convention primary, sample SD alternative; source CV convention not stated",
+    "Effective share is evenness of nonnegative observations, not area occupancy, spatial autocorrelation or individual school cohesion",
+    "9 years; no new p-values or confidence intervals; tie-break range handles equal printed values only, not all measurement uncertainty",
+    "Original study's 1993 data overlap 2000 article; not independent studies",
+    "USGS raw-data access failed; no synchronous join or independent test of v28 school-association fraction"
+  ]
+}

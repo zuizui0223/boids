@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "analysis_id": "cury_v27",
+  "status": "complete",
+  "implementation_version": "1.0.0",
+  "provenance": {
+    "protocol_sha256": "45d3ac4684c0c05961ab70c8bada67be337e80c35d864323532a58cbf1ab0b37",
+    "analysis_sha256": "31227af361b08552f3e666997e5b5df80d62889665d607ce497f3e86b8bd7659",
+    "tests_sha256": "1059720ea43d03f29ea2646e9fb7a81daa1f703e6cb370de1eb57f755adf4359",
+    "admission_prefit_sha256": "28c786dec5a656c4b74944eaea9c1c738f6ed9c82bdc8619e82c7311bf6d19dd",
+    "code_commit": "ad74812b185529677d5dca1c294da449b037a56d",
+    "protocol_freeze_commit": "0ba25f725dc3525b0d8ab8fb838c421dc9037aa4",
+    "git_tracked_files_clean": true,
+    "source_pdf_sha256": "5c1f8840d3538a3034b660da3face5ab697ffb33597e24fef469b81bdaa031f1",
+    "source_pdf_bytes": 1045144,
+    "source_filename": "cury2011_author_deposit.pdf",
+    "source_url": "https://archimer.ifremer.fr/doc/00056/16770/14307.pdf",
+    "paper_doi": "10.1126/science.1212928",
+    "canonical_field_rows_sha256": "b91bfd067a7ce04515eb383d57a9bf99a26fbd764a723be0d23b0996230f478a",
+    "extracted_text_sha256": "433492363d6d7aefddf8707efc84785211a2324b65c61797657c33715a601d1c",
+    "source_license": "No CC data license verified; author PDF states AAAS all rights reserved; original PDF and full table are not exported"
+  },
+  "software": {
+    "python_version": "3.12.16",
+    "python_implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "pdftotext_version": "pdftotext version 25.03.0"
+  },
+  "settings": {
+    "boundary": "supplied prey_z >= 0 versus supplied prey_z < 0",
+    "minimum_series_side_count": 5,
+    "fish_ecosystems": [
+      "Benguela current",
+      "California current",
+      "Gulf of Alaska",
+      "North Sea",
+      "Norwegian Sea"
+    ],
+    "all_ecosystems": [
+      "Benguela current",
+      "California current",
+      "Gulf of Alaska",
+      "New Zealand",
+      "North Sea",
+      "Norwegian Sea",
+      "Scotia Sea"
+    ],
+    "families": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5,
+        6,
+        7,
+        8
+      ],
+      [
+        9,
+        10,
+        11
+      ],
+      [
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        15,
+        16,
+        17
+      ],
+      [
+        18,
+        19
+      ]
+    ],
+    "weightings": [
+      "equal_series",
+      "shared_exposure"
+    ],
+    "contrast_units": "source breeding-series SD units",
+    "recentered": false,
+    "n_groups_definition": "complete-response exposure groups, including in equal-series metadata",
+    "exposure_key": "family, original integer year, exact printed prey token; no rounding",
+    "leave_one_out_definition": "arithmetic means over remaining ecosystems within the same scope and weighting",
+    "scope_sign_count_definition": "strict numeric >0, <0 or ==0 of ecosystem contrasts",
+    "inference": "descriptive only; no models, confidence intervals, resampling or p-values"
+  },
+  "scopes": [
+    {
+      "scope": "fish_primary",
+      "weighting": "equal_series",
+      "n_ecosystems": 5,
+      "n_series": 17,
+      "n_families": 8,
+      "n_records": 448,
+      "n_complete": 401,
+      "n_groups": 189,
+      "mean_contrast": 0.7746695722788435,
+      "min_ecosystem_contrast": 0.27196335088825946,
+      "max_ecosystem_contrast": 1.1656151396271217,
+      "positive_ecosystems": 5,
+      "negative_ecosystems": 0,
+      "zero_ecosystems": 0,
+      "leave_one_out_min": 0.676933180441774,
+      "leave_one_out_max": 0.9003461276264895
+    },
+    {
+      "scope": "fish_primary",
+      "weighting": "shared_exposure",
+      "n_ecosystems": 5,
+      "n_series": 17,
+      "n_families": 8,
+      "n_records": 448,
+      "n_complete": 401,
+      "n_groups": 189,
+      "mean_contrast": 0.7869206477721654,
+      "min_ecosystem_contrast": 0.27196335088825946,
+      "max_ecosystem_contrast": 1.1435633801809935,
+      "positive_ecosystems": 5,
+      "negative_ecosystems": 0,
+      "zero_ecosystems": 0,
+      "leave_one_out_min": 0.6977599646699585,
+      "leave_one_out_max": 0.915659971993142
+    },
+    {
+      "scope": "all_context",
+      "weighting": "equal_series",
+      "n_ecosystems": 7,
+      "n_series": 19,
+      "n_families": 10,
+      "n_records": 488,
+      "n_complete": 438,
+      "n_groups": 226,
+      "mean_contrast": 0.8079175092216111,
+      "min_ecosystem_contrast": 0.27196335088825946,
+      "max_ecosystem_contrast": 1.1656151396271217,
+      "positive_ecosystems": 7,
+      "negative_ecosystems": 0,
+      "zero_ecosystems": 0,
+      "leave_one_out_min": 0.7483012374873593,
+      "leave_one_out_max": 0.8972432022771697
+    },
+    {
+      "scope": "all_context",
+      "weighting": "shared_exposure",
+      "n_ecosystems": 7,
+      "n_series": 19,
+      "n_families": 10,
+      "n_records": 488,
+      "n_complete": 438,
+      "n_groups": 226,
+      "mean_contrast": 0.8166682774311268,
+      "min_ecosystem_contrast": 0.27196335088825946,
+      "max_ecosystem_contrast": 1.1435633801809935,
+      "positive_ecosystems": 7,
+      "negative_ecosystems": 0,
+      "zero_ecosystems": 0,
+      "leave_one_out_min": 0.7621857603061489,
+      "leave_one_out_max": 0.9074524318549381
+    }
+  ],
+  "output_files": {
+    "cury_v27_series.csv": {
+      "sha256": "c0f60fabe8793947eb22715b71e53f164847706120b3decbe36ee8966ef2b680",
+      "bytes": 2459,
+      "rows": 19
+    },
+    "cury_v27_families.csv": {
+      "sha256": "d6ab56bbb5fedfcc92dd3807326c9236b5633f126cc1a003a223d8cd6cde20cd",
+      "bytes": 1139,
+      "rows": 10
+    },
+    "cury_v27_ecosystems.csv": {
+      "sha256": "0702ff03fa3717751f2143fd139943897348ae91db44e5278fe00f81e8081def",
+      "bytes": 1015,
+      "rows": 14
+    },
+    "cury_v27_scopes.csv": {
+      "sha256": "035faf49d4af9c81e0ab9dac56e73ad3018f5712e79196f49eb82a4236535c72",
+      "bytes": 823,
+      "rows": 4
+    },
+    "cury_v27_leave_one_out.csv": {
+      "sha256": "0ebbeabfd237dd41d38b0ef9915f02e5a6f02a25576021ca737e17f16f9648bd",
+      "bytes": 1562,
+      "rows": 24
+    },
+    "cury_v27_membership.csv": {
+      "sha256": "a21ba490d80751890205cdd94fb54b351aae9c44c87733cd6c0232c5a8938a07",
+      "bytes": 48183,
+      "rows": 488
+    },
+    "cury_v27_exposure_groups.csv": {
+      "sha256": "59c84237885155a086ef775d1aa4f316992e12431de3c2b06c19011319628202",
+      "bytes": 34020,
+      "rows": 228
+    },
+    "cury_v27_admission.json": {
+      "sha256": "6800816a3c1200e1860a55fe5113f6f400ba8faeac617bd45a1344e601c7a46d",
+      "bytes": 14467
+    }
+  }
+}

@@ -1,0 +1,1143 @@
+{
+  "status": "COMPLETE_DESCRIPTIVE",
+  "sha256": "03a754d8e6d9084bd8944540189c65a20d63644063e127bf586feb5c4eacdfe0",
+  "counts": {
+    "2": 10,
+    "3": 12,
+    "5": 10,
+    "7": 12,
+    "10": 8
+  },
+  "excluded": [],
+  "panels": {
+    "2": {
+      "status": "COMPLETE",
+      "groups": 10,
+      "n_rows": 2399,
+      "gate": false,
+      "results": {
+        "0.001": {
+          "mse": {
+            "B": 0.05675043326950229,
+            "BL": 0.05496357560430002,
+            "BG": 0.05496357560430002,
+            "BLG": 0.05496361710147472
+          },
+          "contrasts": {
+            "BL-BLG": {
+              "mean": -4.1497174695093177e-8,
+              "positive": 5,
+              "negative": 5,
+              "zero": 0,
+              "omission_range": [
+                -2.0426301400928222e-7,
+                2.535059181031486e-7
+              ]
+            },
+            "B-BL": {
+              "mean": 0.0017868576652022672,
+              "positive": 9,
+              "negative": 1,
+              "zero": 0,
+              "omission_range": [
+                0.001500280918542803,
+                0.0022815526077403637
+              ]
+            },
+            "B-BG": {
+              "mean": 0.0017868576652022687,
+              "positive": 9,
+              "negative": 1,
+              "zero": 0,
+              "omission_range": [
+                0.0015002809185428044,
+                0.0022815526077403655
+              ]
+            },
+            "BL-BG": {
+              "mean": 1.3877787807814458e-18,
+              "positive": 0,
+              "negative": 0,
+              "zero": 10,
+              "omission_range": [
+                7.709882115452476e-19,
+                1.5419764230904951e-18
+              ]
+            },
+            "BG-BLG": {
+              "mean": -4.1497174696480954e-8,
+              "positive": 5,
+              "negative": 5,
+              "zero": 0,
+              "omission_range": [
+                -2.0426301401082419e-7,
+                2.5350591810160665e-7
+              ]
+            }
+          },
+          "primary_by_group": {
+            "data/2AB/identNogaps-2015-12-07T145550-orientation90formated.txt": 2.157566606209027e-7,
+            "data/2AB/identNogaps-2015-12-07T160946-orientation90formated.txt": -1.443602742623451e-7,
+            "data/2AB/identNogaps-2015-12-07T172158-orientation270formated.txt": 0.000001101985156307106,
+            "data/2AB/identNogaps-2015-12-08T114913-orientation90formated.txt": 0.0000013776251087602165,
+            "data/2AB/identNogaps-2015-12-08T134203-orientation270formated.txt": 6.112847674710764e-7,
+            "data/2AB/identNogaps-2015-12-14T131958-orientation0formated.txt": -8.493216986094065e-7,
+            "data/2AB/identNogaps-2015-12-14T150428-orientation0formated.txt": -9.762678901542587e-7,
+            "data/2AB/identNogaps-2015-12-14T163059-orientation180formated.txt": -0.0000026965250098792692,
+            "data/2AB/identNogaps-2015-12-15T150404-orientation0formated.txt": -4.785439463375618e-7,
+            "data/2AB/identNogaps-2015-12-15T162408-orientation180formated.txt": 0.0000014233953791326082
+          }
+        },
+        "0.01": {
+          "mse": {
+            "B": 0.05674785106704889,
+            "BL": 0.054959697984030456,
+            "BG": 0.054959697984030456,
+            "BLG": 0.054959934953724525
+          },
+          "contrasts": {
+            "BL-BLG": {
+              "mean": -2.369696940656557e-7,
+              "positive": 5,
+              "negative": 5,
+              "zero": 0,
+              "omission_range": [
+                -0.0000018233702574149536,
+                0.000002653327394832918
+              ]
+            },
+            "B-BL": {
+              "mean": 0.001788153083018432,
+              "positive": 9,
+              "negative": 1,
+              "zero": 0,
+              "omission_range": [
+                0.0015045069331236594,
+                0.002277168150112856
+              ]
+            },
+            "B-BG": {
+              "mean": 0.001788153083018433,
+              "positive": 9,
+              "negative": 1,
+              "zero": 0,
+              "omission_range": [
+                0.0015045069331236604,
+                0.0022771681501128575
+              ]
+            },
+            "BL-BG": {
+              "mean": 1.0408340855860842e-18,
+              "positive": 0,
+              "negative": 0,
+              "zero": 10,
+              "omission_range": [
+                -3.854941057726238e-19,
+                1.5419764230904951e-18
+              ]
+            },
+            "BG-BLG": {
+              "mean": -2.3696969406669655e-7,
+              "positive": 5,
+              "negative": 5,
+              "zero": 0,
+              "omission_range": [
+                -0.0000018233702574161102,
+                0.0000026533273948317615
+              ]
+            }
+          },
+          "primary_by_group": {
+            "data/2AB/identNogaps-2015-12-07T145550-orientation90formated.txt": 0.0000021815370763837716,
+            "data/2AB/identNogaps-2015-12-07T160946-orientation90formated.txt": -0.0000011485629794472096,
+            "data/2AB/identNogaps-2015-12-07T172158-orientation270formated.txt": 0.000011207846320471226,
+            "data/2AB/identNogaps-2015-12-08T114913-orientation90formated.txt": 0.000013676723513413036,
+            "data/2AB/identNogaps-2015-12-08T134203-orientation270formated.txt": 0.000006232172835456129,
+            "data/2AB/identNogaps-2015-12-14T131958-orientation0formated.txt": -0.00000826318715085872,
+            "data/2AB/identNogaps-2015-12-14T150428-orientation0formated.txt": -0.000009359510136169868,
+            "data/2AB/identNogaps-2015-12-14T163059-orientation180formated.txt": -0.00002624964349415282,
+            "data/2AB/identNogaps-2015-12-15T150404-orientation0formated.txt": -0.000004687708301830129,
+            "data/2AB/identNogaps-2015-12-15T162408-orientation180formated.txt": 0.000014040635376078026
+          }
+        },
+        "0.1": {
+          "mse": {
+            "B": 0.05674321223962541,
+            "BL": 0.05495713441006397,
+            "BG": 0.05495713441006397,
+            "BLG": 0.05494621987984096
+          },
+          "contrasts": {
+            "BL-BLG": {
+              "mean": 0.000010914530223010005,
+              "positive": 6,
+              "negative": 4,
+              "zero": 0,
+              "omission_range": [
+                -0.0000020784629035753042,
+                0.000034936706634975915
+              ]
+            },
+            "B-BL": {
+              "mean": 0.0017860778295614398,
+              "positive": 9,
+              "negative": 1,
+              "zero": 0,
+              "omission_range": [
+                0.0015266555990285319,
+                0.0022269966069109514
+              ]
+            },
+            "B-BG": {
+              "mean": 0.0017860778295614404,
+              "positive": 9,
+              "negative": 1,
+              "zero": 0,
+              "omission_range": [
+                0.0015266555990285325,
+                0.0022269966069109522
+              ]
+            },
+            "BL-BG": {
+              "mean": 6.938893903907229e-19,
+              "positive": 0,
+              "negative": 0,
+              "zero": 10,
+              "omission_range": [
+                0,
+                7.709882115452476e-19
+              ]
+            },
+            "BG-BLG": {
+              "mean": 0.000010914530223009312,
+              "positive": 6,
+              "negative": 4,
+              "zero": 0,
+              "omission_range": [
+                -0.000002078462903576075,
+                0.00003493670663497514
+              ]
+            }
+          },
+          "primary_by_group": {
+            "data/2AB/identNogaps-2015-12-07T145550-orientation90formated.txt": 0.000023415810701789275,
+            "data/2AB/identNogaps-2015-12-07T160946-orientation90formated.txt": 0.000010229556166960196,
+            "data/2AB/identNogaps-2015-12-07T172158-orientation270formated.txt": 0.0001231759055294046,
+            "data/2AB/identNogaps-2015-12-08T114913-orientation90formated.txt": 0.0001278514683622778,
+            "data/2AB/identNogaps-2015-12-08T134203-orientation270formated.txt": 0.00007035524704328278,
+            "data/2AB/identNogaps-2015-12-14T131958-orientation0formated.txt": -0.00006375569774846185,
+            "data/2AB/identNogaps-2015-12-14T150428-orientation0formated.txt": -0.00006162656609333406,
+            "data/2AB/identNogaps-2015-12-14T163059-orientation180formated.txt": -0.00020528505748468318,
+            "data/2AB/identNogaps-2015-12-15T150404-orientation0formated.txt": -0.000039036193418738596,
+            "data/2AB/identNogaps-2015-12-15T162408-orientation180formated.txt": 0.00012382082917160309
+          }
+        }
+      }
+    },
+    "3": {
+      "status": "COMPLETE",
+      "groups": 12,
+      "n_rows": 2877,
+      "gate": true,
+      "results": {
+        "0.001": {
+          "mse": {
+            "B": 0.059295115541864396,
+            "BL": 0.05753866869701377,
+            "BG": 0.05729131131445347,
+            "BLG": 0.05731856553881684
+          },
+          "contrasts": {
+            "BL-BLG": {
+              "mean": 0.00022010315819692936,
+              "positive": 10,
+              "negative": 2,
+              "zero": 0,
+              "omission_range": [
+                0.00015427751132988563,
+                0.0003569647556617756
+              ]
+            },
+            "B-BL": {
+              "mean": 0.0017564468448506253,
+              "positive": 10,
+              "negative": 2,
+              "zero": 0,
+              "omission_range": [
+                0.001150546660496657,
+                0.002025609288981697
+              ]
+            },
+            "B-BG": {
+              "mean": 0.002003804227410928,
+              "positive": 10,
+              "negative": 2,
+              "zero": 0,
+              "omission_range": [
+                0.0013649281555746448,
+                0.0023746345634222204
+              ]
+            },
+            "BL-BG": {
+              "mean": 0.0002473573825603024,
+              "positive": 10,
+              "negative": 2,
+              "zero": 0,
+              "omission_range": [
+                0.00019299594394394458,
+                0.0003490252744405236
+              ]
+            },
+            "BG-BLG": {
+              "mean": -0.00002725422436337307,
+              "positive": 7,
+              "negative": 5,
+              "zero": 0,
+              "omission_range": [
+                -0.00003940966782613376,
+                0.000007939481221251977
+              ]
+            }
+          },
+          "primary_by_group": {
+            "data/3AB/identNogaps-2016-04-22T103527-orientation90formated.txt": 0.0005015372009967572,
+            "data/3AB/identNogaps-2016-04-22T121700-orientation270formated.txt": 0.0002150783563033068,
+            "data/3AB/identNogaps-2016-04-22T140307-orientation270formated.txt": 0.0004706957050427396,
+            "data/3AB/identNogaps-2016-04-22T152041-orientation270formated.txt": 0.00006807593529396805,
+            "data/3AB/identNogaps-2016-04-22T164751-orientation90formated.txt": 0.0007745986406420199,
+            "data/3AB/identNogaps-2016-04-25T142259-orientation90formated.txt": -0.0012853744139163792,
+            "data/3AB/identNogaps-2016-04-26T143408-orientation0formated.txt": -0.0005106261351997335,
+            "data/3AB/identNogaps-2016-04-26T161045-orientation0formated.txt": 0.0004671550496417459,
+            "data/3AB/identNogaps-2016-04-26T174620-orientation180formated.txt": 0.00009754785168943764,
+            "data/3AB/identNogaps-2016-04-27T090854-orientation180formated.txt": 0.0009441852737344103,
+            "data/3AB/identNogaps-2016-04-27T102906-orientation0formated.txt": 0.00042448337374440676,
+            "data/3AB/identNogaps-2016-04-27T120014-orientation180formated.txt": 0.0004738810603904728
+          }
+        },
+        "0.01": {
+          "mse": {
+            "B": 0.05929343611208124,
+            "BL": 0.057539392001100566,
+            "BG": 0.05729234101959254,
+            "BLG": 0.057318488376757695
+          },
+          "contrasts": {
+            "BL-BLG": {
+              "mean": 0.000220903624342874,
+              "positive": 10,
+              "negative": 2,
+              "zero": 0,
+              "omission_range": [
+                0.00016934520644874514,
+                0.0003355595541942988
+              ]
+            },
+            "B-BL": {
+              "mean": 0.0017540441109806712,
+              "positive": 10,
+              "negative": 2,
+              "zero": 0,
+              "omission_range": [
+                0.0011526803234699408,
+                0.0020195058599299836
+              ]
+            },
+            "B-BG": {
+              "mean": 0.002001095092488699,
+              "positive": 10,
+              "negative": 2,
+              "zero": 0,
+              "omission_range": [
+                0.0013661714063927894,
+                0.002366737056827327
+              ]
+            },
+            "BL-BG": {
+              "mean": 0.000247050981508028,
+              "positive": 10,
+              "negative": 2,
+              "zero": 0,
+              "omission_range": [
+                0.00019380769237052305,
+                0.00034723119689734336
+              ]
+            },
+            "BG-BLG": {
+              "mean": -0.000026147357165154025,
+              "positive": 6,
+              "negative": 6,
+              "zero": 0,
+              "omission_range": [
+                -0.000031067387760835586,
+                -0.00001167164270304454
+              ]
+            }
+          },
+          "primary_by_group": {
+            "data/3AB/identNogaps-2016-04-22T103527-orientation90formated.txt": 0.0005408108503976161,
+            "data/3AB/identNogaps-2016-04-22T121700-orientation270formated.txt": 0.00021631117263466032,
+            "data/3AB/identNogaps-2016-04-22T140307-orientation270formated.txt": 0.0004045607697738679,
+            "data/3AB/identNogaps-2016-04-22T152041-orientation270formated.txt": 0.00010676215442328302,
+            "data/3AB/identNogaps-2016-04-22T164751-orientation90formated.txt": 0.0006876186634692111,
+            "data/3AB/identNogaps-2016-04-25T142259-orientation90formated.txt": -0.0010403116040227992,
+            "data/3AB/identNogaps-2016-04-26T143408-orientation0formated.txt": -0.00036198625572483184,
+            "data/3AB/identNogaps-2016-04-26T161045-orientation0formated.txt": 0.00041054406808443966,
+            "data/3AB/identNogaps-2016-04-26T174620-orientation180formated.txt": 0.00011204992715333623,
+            "data/3AB/identNogaps-2016-04-27T090854-orientation180formated.txt": 0.0007880462211782915,
+            "data/3AB/identNogaps-2016-04-27T102906-orientation0formated.txt": 0.0003759420479648168,
+            "data/3AB/identNogaps-2016-04-27T120014-orientation180formated.txt": 0.00041049547678259635
+          }
+        },
+        "0.1": {
+          "mse": {
+            "B": 0.05929097537868311,
+            "BL": 0.0575837272184747,
+            "BG": 0.05734186257146191,
+            "BLG": 0.05738392627002245
+          },
+          "contrasts": {
+            "BL-BLG": {
+              "mean": 0.000199800948452249,
+              "positive": 10,
+              "negative": 2,
+              "zero": 0,
+              "omission_range": [
+                0.00014213194130842567,
+                0.0002795375549515785
+              ]
+            },
+            "B-BL": {
+              "mean": 0.0017072481602084099,
+              "positive": 9,
+              "negative": 3,
+              "zero": 0,
+              "omission_range": [
+                0.0011458166054115716,
+                0.0019432993579883693
+              ]
+            },
+            "B-BG": {
+              "mean": 0.0019491128072212007,
+              "positive": 10,
+              "negative": 2,
+              "zero": 0,
+              "omission_range": [
+                0.0013499756409210727,
+                0.0022732660970042717
+              ]
+            },
+            "BL-BG": {
+              "mean": 0.00024186464701279076,
+              "positive": 10,
+              "negative": 2,
+              "zero": 0,
+              "omission_range": [
+                0.00019766798103910586,
+                0.00032996673901590246
+              ]
+            },
+            "BG-BLG": {
+              "mean": -0.000042063698560541755,
+              "positive": 5,
+              "negative": 7,
+              "zero": 0,
+              "omission_range": [
+                -0.00006202709420107546,
+                -0.000009202751238962904
+              ]
+            }
+          },
+          "primary_by_group": {
+            "data/3AB/identNogaps-2016-04-22T103527-orientation90formated.txt": 0.0008341600270343058,
+            "data/3AB/identNogaps-2016-04-22T121700-orientation270formated.txt": 0.0002564605336434142,
+            "data/3AB/identNogaps-2016-04-22T140307-orientation270formated.txt": 0.00019503199917680902,
+            "data/3AB/identNogaps-2016-04-22T152041-orientation270formated.txt": 0.0001948989429430073,
+            "data/3AB/identNogaps-2016-04-22T164751-orientation90formated.txt": 0.0005489048006574321,
+            "data/3AB/identNogaps-2016-04-25T142259-orientation90formated.txt": -0.0006773017230403758,
+            "data/3AB/identNogaps-2016-04-26T143408-orientation0formated.txt": -0.00010723736959227653,
+            "data/3AB/identNogaps-2016-04-26T161045-orientation0formated.txt": 0.0002571576197074321,
+            "data/3AB/identNogaps-2016-04-26T174620-orientation180formated.txt": 0.00010004872302239037,
+            "data/3AB/identNogaps-2016-04-27T090854-orientation180formated.txt": 0.0003244938536254155,
+            "data/3AB/identNogaps-2016-04-27T102906-orientation0formated.txt": 0.00026255501392438707,
+            "data/3AB/identNogaps-2016-04-27T120014-orientation180formated.txt": 0.00020843896032504694
+          }
+        }
+      }
+    },
+    "5": {
+      "status": "COMPLETE",
+      "groups": 10,
+      "n_rows": 2396,
+      "gate": true,
+      "results": {
+        "0.001": {
+          "mse": {
+            "B": 0.06541848766347472,
+            "BL": 0.06524448328736426,
+            "BG": 0.06486208309094857,
+            "BLG": 0.06488619237395463
+          },
+          "contrasts": {
+            "BL-BLG": {
+              "mean": 0.00035829091340964305,
+              "positive": 7,
+              "negative": 3,
+              "zero": 0,
+              "omission_range": [
+                0.0002483168106801796,
+                0.00044363357552654734
+              ]
+            },
+            "B-BL": {
+              "mean": 0.00017400437611044954,
+              "positive": 6,
+              "negative": 4,
+              "zero": 0,
+              "omission_range": [
+                0.00005739023907756152,
+                0.0003655756632673368
+              ]
+            },
+            "B-BG": {
+              "mean": 0.000556404572526141,
+              "positive": 8,
+              "negative": 2,
+              "zero": 0,
+              "omission_range": [
+                0.00033918713303196973,
+                0.0008353292948469713
+              ]
+            },
+            "BL-BG": {
+              "mean": 0.00038240019641569146,
+              "positive": 8,
+              "negative": 2,
+              "zero": 0,
+              "omission_range": [
+                0.00028179689395440823,
+                0.0004706108807313268
+              ]
+            },
+            "BG-BLG": {
+              "mean": -0.000024109283006048394,
+              "positive": 6,
+              "negative": 4,
+              "zero": 0,
+              "omission_range": [
+                -0.00004056483097131941,
+                0.000015752854188858583
+              ]
+            }
+          },
+          "primary_by_group": {
+            "data/5AB/identNogaps-2015-10-22T143715-orientation0formated.txt": 0.0005560203693961568,
+            "data/5AB/identNogaps-2015-10-22T162739-orientation0formated.txt": -0.0004097930456424953,
+            "data/5AB/identNogaps-2015-10-23T123332-orientation180formated.txt": -0.00027979007137840517,
+            "data/5AB/identNogaps-2015-10-24T112933-orientation0formated.txt": 0.0009615852347881898,
+            "data/5AB/identNogaps-2015-10-24T135452-orientation180formated.txt": 0.00011845128221960044,
+            "data/5AB/identNogaps-2015-11-30T111220-orientation90formated.txt": 0.0007712784102069242,
+            "data/5AB/identNogaps-2015-12-01T112547-orientation270formated.txt": 0.0001818876739182601,
+            "data/5AB/identNogaps-2015-12-01T143250-orientation90formated.txt": 0.0013480578379748143,
+            "data/5AB/identNogaps-2015-12-01T160728-orientation270formated.txt": 0.00034695044067505065,
+            "data/5AB/identNogaps-2015-12-01T172509-orientation90formated.txt": -0.000011738998061665284
+          }
+        },
+        "0.01": {
+          "mse": {
+            "B": 0.06541523230173024,
+            "BL": 0.06524090382053817,
+            "BG": 0.0648601432073743,
+            "BLG": 0.06488234666018676
+          },
+          "contrasts": {
+            "BL-BLG": {
+              "mean": 0.00035855716035139846,
+              "positive": 8,
+              "negative": 2,
+              "zero": 0,
+              "omission_range": [
+                0.0002502595731295511,
+                0.00044380457069738573
+              ]
+            },
+            "B-BL": {
+              "mean": 0.00017432848119208478,
+              "positive": 6,
+              "negative": 4,
+              "zero": 0,
+              "omission_range": [
+                0.00005905206906207167,
+                0.00036296641976464133
+              ]
+            },
+            "B-BG": {
+              "mean": 0.0005550890943559546,
+              "positive": 8,
+              "negative": 2,
+              "zero": 0,
+              "omission_range": [
+                0.000339592958316015,
+                0.0008308776891034016
+              ]
+            },
+            "BL-BG": {
+              "mean": 0.0003807606131638698,
+              "positive": 8,
+              "negative": 2,
+              "zero": 0,
+              "omission_range": [
+                0.0002805408892539433,
+                0.0004692317820601556
+              ]
+            },
+            "BG-BLG": {
+              "mean": -0.000022203452812471354,
+              "positive": 6,
+              "negative": 4,
+              "zero": 0,
+              "omission_range": [
+                -0.000037036786912948705,
+                0.00001399803394274948
+              ]
+            }
+          },
+          "primary_by_group": {
+            "data/5AB/identNogaps-2015-10-22T143715-orientation0formated.txt": 0.0005451696022964331,
+            "data/5AB/identNogaps-2015-10-22T162739-orientation0formated.txt": -0.0004086695327624873,
+            "data/5AB/identNogaps-2015-10-23T123332-orientation180formated.txt": -0.00029229873831831954,
+            "data/5AB/identNogaps-2015-10-24T112933-orientation0formated.txt": 0.0009294769858881613,
+            "data/5AB/identNogaps-2015-10-24T135452-orientation180formated.txt": 0.00013304128199242982,
+            "data/5AB/identNogaps-2015-11-30T111220-orientation90formated.txt": 0.0007506074130194315,
+            "data/5AB/identNogaps-2015-12-01T112547-orientation270formated.txt": 0.0002216422562638376,
+            "data/5AB/identNogaps-2015-12-01T143250-orientation90formated.txt": 0.0013332354453480244,
+            "data/5AB/identNogaps-2015-12-01T160728-orientation270formated.txt": 0.0003551089454512102,
+            "data/5AB/identNogaps-2015-12-01T172509-orientation90formated.txt": 0.000018257944335263454
+          }
+        },
+        "0.1": {
+          "mse": {
+            "B": 0.06540627127088329,
+            "BL": 0.06523646772786393,
+            "BG": 0.06487232289906565,
+            "BLG": 0.06489649735111193
+          },
+          "contrasts": {
+            "BL-BLG": {
+              "mean": 0.00033997037675199683,
+              "positive": 8,
+              "negative": 2,
+              "zero": 0,
+              "omission_range": [
+                0.00024079033278275811,
+                0.0004249939667856716
+              ]
+            },
+            "B-BL": {
+              "mean": 0.0001698035430193652,
+              "positive": 6,
+              "negative": 4,
+              "zero": 0,
+              "omission_range": [
+                0.00006560921687846083,
+                0.0003352795129294929
+              ]
+            },
+            "B-BG": {
+              "mean": 0.0005339483718176427,
+              "positive": 8,
+              "negative": 2,
+              "zero": 0,
+              "omission_range": [
+                0.00033336770359584933,
+                0.0007838640274051166
+              ]
+            },
+            "BL-BG": {
+              "mean": 0.0003641448287982775,
+              "positive": 8,
+              "negative": 2,
+              "zero": 0,
+              "omission_range": [
+                0.0002677584867173885,
+                0.00045344726684820824
+              ]
+            },
+            "BG-BLG": {
+              "mean": -0.000024174452046280687,
+              "positive": 5,
+              "negative": 5,
+              "zero": 0,
+              "omission_range": [
+                -0.00002845330006253659,
+                -0.000009201995599913046
+              ]
+            }
+          },
+          "primary_by_group": {
+            "data/5AB/identNogaps-2015-10-22T143715-orientation0formated.txt": 0.00046386966336632585,
+            "data/5AB/identNogaps-2015-10-22T162739-orientation0formated.txt": -0.00042524193355107653,
+            "data/5AB/identNogaps-2015-10-23T123332-orientation180formated.txt": -0.00039164815824377364,
+            "data/5AB/identNogaps-2015-10-24T112933-orientation0formated.txt": 0.0007042739829799943,
+            "data/5AB/identNogaps-2015-10-24T135452-orientation180formated.txt": 0.00017763159659103106,
+            "data/5AB/identNogaps-2015-11-30T111220-orientation90formated.txt": 0.000608411570256602,
+            "data/5AB/identNogaps-2015-12-01T112547-orientation270formated.txt": 0.00043928007167001737,
+            "data/5AB/identNogaps-2015-12-01T143250-orientation90formated.txt": 0.001232590772475145,
+            "data/5AB/identNogaps-2015-12-01T160728-orientation270formated.txt": 0.00040182118349685325,
+            "data/5AB/identNogaps-2015-12-01T172509-orientation90formated.txt": 0.00018871501847884942
+          }
+        }
+      }
+    },
+    "7": {
+      "status": "COMPLETE",
+      "groups": 12,
+      "n_rows": 2880,
+      "gate": true,
+      "results": {
+        "0.001": {
+          "mse": {
+            "B": 0.07067170749137439,
+            "BL": 0.0700749448130579,
+            "BG": 0.06918344286951565,
+            "BLG": 0.0691657605277514
+          },
+          "contrasts": {
+            "BL-BLG": {
+              "mean": 0.0009091842853064889,
+              "positive": 11,
+              "negative": 1,
+              "zero": 0,
+              "omission_range": [
+                0.0008300149810092582,
+                0.0011363698766933543
+              ]
+            },
+            "B-BL": {
+              "mean": 0.0005967626783164853,
+              "positive": 8,
+              "negative": 4,
+              "zero": 0,
+              "omission_range": [
+                0.00040913997451780135,
+                0.0007179130778778745
+              ]
+            },
+            "B-BG": {
+              "mean": 0.0014882646218587227,
+              "positive": 11,
+              "negative": 1,
+              "zero": 0,
+              "omission_range": [
+                0.0013033280802796567,
+                0.0017770308790587728
+              ]
+            },
+            "BL-BG": {
+              "mean": 0.0008915019435422373,
+              "positive": 11,
+              "negative": 1,
+              "zero": 0,
+              "omission_range": [
+                0.0008121890302553593,
+                0.0010929523589167359
+              ]
+            },
+            "BG-BLG": {
+              "mean": 0.000017682341764251503,
+              "positive": 8,
+              "negative": 4,
+              "zero": 0,
+              "omission_range": [
+                -0.000008413568765595272,
+                0.00007019857594781706
+              ]
+            }
+          },
+          "primary_by_group": {
+            "data/7AB/identNogaps-2016-04-25T153651-orientation90formated.txt": 0.0015528997335090972,
+            "data/7AB/identNogaps-2016-04-25T165621-orientation270formated.txt": -0.0015898572199490313,
+            "data/7AB/identNogaps-2016-04-25T180940-orientation270formated.txt": 0.0016019184719330698,
+            "data/7AB/identNogaps-2016-04-26T094144-orientation90formated.txt": 0.001509523815474187,
+            "data/7AB/identNogaps-2016-04-26T112149-orientation270formated.txt": 0.0005090396417613829,
+            "data/7AB/identNogaps-2016-04-26T123840-orientation90formated.txt": 0.001461290972885984,
+            "data/7AB/identNogaps-2016-04-27T140746-orientation180formated.txt": 0.0003019579248714696,
+            "data/7AB/identNogaps-2016-04-27T153316-orientation0formated.txt": 0.0006425858382451966,
+            "data/7AB/identNogaps-2016-04-27T170630-orientation0formated.txt": 0.0017800466325760267,
+            "data/7AB/identNogaps-2016-04-27T182043-orientation180formated.txt": 0.0002946752322642576,
+            "data/7AB/identNogaps-2016-04-28T102116-orientation0formated.txt": 0.0013251107211415675,
+            "data/7AB/identNogaps-2016-04-28T113531-orientation180formated.txt": 0.001521019658964659
+          }
+        },
+        "0.01": {
+          "mse": {
+            "B": 0.07067160014705366,
+            "BL": 0.07007511948457953,
+            "BG": 0.06918340478958465,
+            "BLG": 0.06916500342212588
+          },
+          "contrasts": {
+            "BL-BLG": {
+              "mean": 0.000910116062453646,
+              "positive": 11,
+              "negative": 1,
+              "zero": 0,
+              "omission_range": [
+                0.0008336719760977201,
+                0.0011334960861135793
+              ]
+            },
+            "B-BL": {
+              "mean": 0.0005964806624741345,
+              "positive": 8,
+              "negative": 4,
+              "zero": 0,
+              "omission_range": [
+                0.0004093911907002619,
+                0.0007170283729865616
+              ]
+            },
+            "B-BG": {
+              "mean": 0.0014881953574690122,
+              "positive": 11,
+              "negative": 1,
+              "zero": 0,
+              "omission_range": [
+                0.0013014633626711577,
+                0.001776584366976768
+              ]
+            },
+            "BL-BG": {
+              "mean": 0.0008917146949948777,
+              "positive": 11,
+              "negative": 1,
+              "zero": 0,
+              "omission_range": [
+                0.0008145191174601416,
+                0.0010925760835715497
+              ]
+            },
+            "BG-BLG": {
+              "mean": 0.00001840136745876834,
+              "positive": 8,
+              "negative": 4,
+              "zero": 0,
+              "omission_range": [
+                -0.000004848963888619652,
+                0.00006649116896703288
+              ]
+            }
+          },
+          "primary_by_group": {
+            "data/7AB/identNogaps-2016-04-25T153651-orientation90formated.txt": 0.0015363973614439946,
+            "data/7AB/identNogaps-2016-04-25T165621-orientation270formated.txt": -0.0015470641978056199,
+            "data/7AB/identNogaps-2016-04-25T180940-orientation270formated.txt": 0.0016116653297195416,
+            "data/7AB/identNogaps-2016-04-26T094144-orientation90formated.txt": 0.0014818844856901853,
+            "data/7AB/identNogaps-2016-04-26T112149-orientation270formated.txt": 0.0005337505853546254,
+            "data/7AB/identNogaps-2016-04-26T123840-orientation90formated.txt": 0.0014282857164193002,
+            "data/7AB/identNogaps-2016-04-27T140746-orientation180formated.txt": 0.0003771959991265353,
+            "data/7AB/identNogaps-2016-04-27T153316-orientation0formated.txt": 0.0006500806457704206,
+            "data/7AB/identNogaps-2016-04-27T170630-orientation0formated.txt": 0.0017510010123688302,
+            "data/7AB/identNogaps-2016-04-27T182043-orientation180formated.txt": 0.00028737489678988537,
+            "data/7AB/identNogaps-2016-04-28T102116-orientation0formated.txt": 0.0013131460917593096,
+            "data/7AB/identNogaps-2016-04-28T113531-orientation180formated.txt": 0.0014976748228067438
+          }
+        },
+        "0.1": {
+          "mse": {
+            "B": 0.07070862777054054,
+            "BL": 0.07011856073356007,
+            "BG": 0.06923306020034097,
+            "BLG": 0.06923862738297953
+          },
+          "contrasts": {
+            "BL-BLG": {
+              "mean": 0.0008799333505805385,
+              "positive": 11,
+              "negative": 1,
+              "zero": 0,
+              "omission_range": [
+                0.000811182468035173,
+                0.0010783809561454053
+              ]
+            },
+            "B-BL": {
+              "mean": 0.0005900670369804774,
+              "positive": 9,
+              "negative": 3,
+              "zero": 0,
+              "omission_range": [
+                0.00040869636614938106,
+                0.0007047083377991103
+              ]
+            },
+            "B-BG": {
+              "mean": 0.0014755675701995832,
+              "positive": 11,
+              "negative": 1,
+              "zero": 0,
+              "omission_range": [
+                0.001277310614274272,
+                0.0017589821631429415
+              ]
+            },
+            "BL-BG": {
+              "mean": 0.0008855005332191057,
+              "positive": 11,
+              "negative": 1,
+              "zero": 0,
+              "omission_range": [
+                0.00081860465811005,
+                0.0010800347360878744
+              ]
+            },
+            "BG-BLG": {
+              "mean": -0.000005567182638567189,
+              "positive": 7,
+              "negative": 5,
+              "zero": 0,
+              "omission_range": [
+                -0.000011034162852534533,
+                0.000015252974476488459
+              ]
+            }
+          },
+          "primary_by_group": {
+            "data/7AB/identNogaps-2016-04-25T153651-orientation90formated.txt": 0.0013954904801395523,
+            "data/7AB/identNogaps-2016-04-25T165621-orientation270formated.txt": -0.0013029903106329954,
+            "data/7AB/identNogaps-2016-04-25T180940-orientation270formated.txt": 0.001636193058579559,
+            "data/7AB/identNogaps-2016-04-26T094144-orientation90formated.txt": 0.001255603538059799,
+            "data/7AB/identNogaps-2016-04-26T112149-orientation270formated.txt": 0.0006396155757262892,
+            "data/7AB/identNogaps-2016-04-26T123840-orientation90formated.txt": 0.0011661207106096333,
+            "data/7AB/identNogaps-2016-04-27T140746-orientation180formated.txt": 0.0008366607583512875,
+            "data/7AB/identNogaps-2016-04-27T153316-orientation0formated.txt": 0.000685355667660939,
+            "data/7AB/identNogaps-2016-04-27T170630-orientation0formated.txt": 0.0015355509664742584,
+            "data/7AB/identNogaps-2016-04-27T182043-orientation180formated.txt": 0.00020405263786527073,
+            "data/7AB/identNogaps-2016-04-28T102116-orientation0formated.txt": 0.0012055537517975945,
+            "data/7AB/identNogaps-2016-04-28T113531-orientation180formated.txt": 0.001301993372335275
+          }
+        }
+      }
+    },
+    "10": {
+      "status": "COMPLETE",
+      "groups": 8,
+      "n_rows": 1916,
+      "gate": true,
+      "results": {
+        "0.001": {
+          "mse": {
+            "B": 0.06730836078373387,
+            "BL": 0.0670276201791593,
+            "BG": 0.06523961558222667,
+            "BLG": 0.06522946048763081
+          },
+          "contrasts": {
+            "BL-BLG": {
+              "mean": 0.0017981596915284748,
+              "positive": 8,
+              "negative": 0,
+              "zero": 0,
+              "omission_range": [
+                0.0016750645595820363,
+                0.002039996090854932
+              ]
+            },
+            "B-BL": {
+              "mean": 0.0002807406045745725,
+              "positive": 5,
+              "negative": 3,
+              "zero": 0,
+              "omission_range": [
+                0.00008411454088277925,
+                0.00047977549613418803
+              ]
+            },
+            "B-BG": {
+              "mean": 0.0020687452015071897,
+              "positive": 8,
+              "negative": 0,
+              "zero": 0,
+              "omission_range": [
+                0.0018668132342690366,
+                0.0022774965067221243
+              ]
+            },
+            "BL-BG": {
+              "mean": 0.0017880045969326172,
+              "positive": 8,
+              "negative": 0,
+              "zero": 0,
+              "omission_range": [
+                0.0017266448208960023,
+                0.0018488255707315804
+              ]
+            },
+            "BG-BLG": {
+              "mean": 0.000010155094595857596,
+              "positive": 5,
+              "negative": 3,
+              "zero": 0,
+              "omission_range": [
+                -0.00007305776974078934,
+                0.0002510461138729902
+              ]
+            }
+          },
+          "primary_by_group": {
+            "data/10AB/identNogaps-2015-10-27T095056formated.txt": 0.0022833087438337146,
+            "data/10AB/identNogaps-2015-10-27T112606formated.txt": 0.0018577630306485515,
+            "data/10AB/identNogaps-2015-10-27T140627formated.txt": 0.0026598256151535438,
+            "data/10AB/identNogaps-2015-10-27T165259formated.txt": 0.002206625043651933,
+            "data/10AB/identNogaps-2015-12-02T121958-orientation90formated.txt": 0.0013522978473667,
+            "data/10AB/identNogaps-2015-12-02T152638-orientation90formated.txt": 0.00010530489624327455,
+            "data/10AB/identNogaps-2016-02-03T114311-orientation0formated.txt": 0.002110521225564904,
+            "data/10AB/identNogaps-2016-02-10T125503-orientation0formated.txt": 0.0018096311297651768
+          }
+        },
+        "0.01": {
+          "mse": {
+            "B": 0.06730639468509735,
+            "BL": 0.06702495957907897,
+            "BG": 0.06523882601723045,
+            "BLG": 0.06522743177423637
+          },
+          "contrasts": {
+            "BL-BLG": {
+              "mean": 0.0017975278048426111,
+              "positive": 8,
+              "negative": 0,
+              "zero": 0,
+              "omission_range": [
+                0.0016756435854762047,
+                0.002024622050930559
+              ]
+            },
+            "B-BL": {
+              "mean": 0.00028143510601836425,
+              "positive": 5,
+              "negative": 3,
+              "zero": 0,
+              "omission_range": [
+                0.00008563711497082207,
+                0.000480119439802507
+              ]
+            },
+            "B-BG": {
+              "mean": 0.00206756866786689,
+              "positive": 8,
+              "negative": 0,
+              "zero": 0,
+              "omission_range": [
+                0.0018666662792411579,
+                0.0022780217723683102
+              ]
+            },
+            "BL-BG": {
+              "mean": 0.0017861335618485257,
+              "positive": 8,
+              "negative": 0,
+              "zero": 0,
+              "omission_range": [
+                0.0017223341112312504,
+                0.0018483423425616297
+              ]
+            },
+            "BG-BLG": {
+              "mean": 0.000011394242994085431,
+              "positive": 6,
+              "negative": 2,
+              "zero": 0,
+              "omission_range": [
+                -0.00006608465150184154,
+                0.00023831304503913405
+              ]
+            }
+          },
+          "primary_by_group": {
+            "data/10AB/identNogaps-2015-10-27T095056formated.txt": 0.0022264727009227367,
+            "data/10AB/identNogaps-2015-10-27T112606formated.txt": 0.0018687093591444187,
+            "data/10AB/identNogaps-2015-10-27T140627formated.txt": 0.002650717340407456,
+            "data/10AB/identNogaps-2015-10-27T165259formated.txt": 0.002156185768349375,
+            "data/10AB/identNogaps-2015-12-02T121958-orientation90formated.txt": 0.0013511842381938657,
+            "data/10AB/identNogaps-2015-12-02T152638-orientation90formated.txt": 0.00020786808222697517,
+            "data/10AB/identNogaps-2016-02-03T114311-orientation0formated.txt": 0.0020959792769643243,
+            "data/10AB/identNogaps-2016-02-10T125503-orientation0formated.txt": 0.0018231056725317371
+          }
+        },
+        "0.1": {
+          "mse": {
+            "B": 0.0673058337902047,
+            "BL": 0.06701670926238334,
+            "BG": 0.06526506878874458,
+            "BLG": 0.06528778549455758
+          },
+          "contrasts": {
+            "BL-BLG": {
+              "mean": 0.0017289237678257676,
+              "positive": 8,
+              "negative": 0,
+              "zero": 0,
+              "omission_range": [
+                0.001613684185346394,
+                0.0018533730474768265
+              ]
+            },
+            "B-BL": {
+              "mean": 0.0002891245278213517,
+              "positive": 5,
+              "negative": 3,
+              "zero": 0,
+              "omission_range": [
+                0.00010188464610732587,
+                0.0004833937296695407
+              ]
+            },
+            "B-BG": {
+              "mean": 0.0020407650014601193,
+              "positive": 8,
+              "negative": 0,
+              "zero": 0,
+              "omission_range": [
+                0.0018468845851328747,
+                0.002262735032411462
+              ]
+            },
+            "BL-BG": {
+              "mean": 0.0017516404736387676,
+              "positive": 8,
+              "negative": 0,
+              "zero": 0,
+              "omission_range": [
+                0.0016696848523958827,
+                0.0018234759431116226
+              ]
+            },
+            "BG-BLG": {
+              "mean": -0.000022716705812999942,
+              "positive": 6,
+              "negative": 2,
+              "zero": 0,
+              "omission_range": [
+                -0.00005849182848665904,
+                0.00010837310845127762
+              ]
+            }
+          },
+          "primary_by_group": {
+            "data/10AB/identNogaps-2015-10-27T095056formated.txt": 0.0017606154650379527,
+            "data/10AB/identNogaps-2015-10-27T112606formated.txt": 0.0018534885114684652,
+            "data/10AB/identNogaps-2015-10-27T140627formated.txt": 0.002535600845181382,
+            "data/10AB/identNogaps-2015-10-27T165259formated.txt": 0.0017159094195743768,
+            "data/10AB/identNogaps-2015-12-02T121958-orientation90formated.txt": 0.001280147357828755,
+            "data/10AB/identNogaps-2015-12-02T152638-orientation90formated.txt": 0.0008577788102683559,
+            "data/10AB/identNogaps-2016-02-03T114311-orientation0formated.txt": 0.001950393441097778,
+            "data/10AB/identNogaps-2016-02-10T125503-orientation0formated.txt": 0.0018774562921490753
+          }
+        }
+      }
+    }
+  },
+  "n_primary_sizes_passing": 4,
+  "run": 47756345440,
+  "job": 146420479504
+}

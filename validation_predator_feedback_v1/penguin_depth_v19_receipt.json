@@ -1,0 +1,2264 @@
+{
+  "run": 47630143957,
+  "job": 146020566628,
+  "status": "COMPLETED_EXPLORATORY",
+  "source_sha": "a0359a38d6036b0027526a0437540223d8948ba0188fefea29f47bac63a385b5",
+  "raw_rows": 811,
+  "admitted_rows": 811,
+  "row_stops": {},
+  "raw_survey_counts": {
+    "Bird Island|2012|April2012BI": 13,
+    "Bird Island|2012|June2012BI": 73,
+    "Bird Island|2012|May2012BI": 58,
+    "Bird Island|2013|April2013BI1": 36,
+    "Bird Island|2013|June2013BI2": 87,
+    "Bird Island|2013|March2013BI": 60,
+    "Bird Island|2013|May2013BI1": 96,
+    "Bird Island|2014|April2014BI": 26,
+    "St Croix|2012|July2012SC": 56,
+    "St Croix|2013|April2013SC2": 57,
+    "St Croix|2013|June2013SC": 122,
+    "St Croix|2013|March2013SC": 65,
+    "St Croix|2013|May2013SC2": 45,
+    "St Croix|2014|April2014SC": 17
+  },
+  "admitted_survey_counts": {
+    "Bird Island|2012|April2012BI": 13,
+    "Bird Island|2012|June2012BI": 73,
+    "Bird Island|2012|May2012BI": 58,
+    "Bird Island|2013|April2013BI1": 36,
+    "Bird Island|2013|June2013BI2": 87,
+    "Bird Island|2013|March2013BI": 60,
+    "Bird Island|2013|May2013BI1": 96,
+    "Bird Island|2014|April2014BI": 26,
+    "St Croix|2012|July2012SC": 56,
+    "St Croix|2013|April2013SC2": 57,
+    "St Croix|2013|June2013SC": 122,
+    "St Croix|2013|March2013SC": 65,
+    "St Croix|2013|May2013SC2": 45,
+    "St Croix|2014|April2014SC": 17
+  },
+  "depth_range": [
+    4.852130444,
+    85.6528830458736
+  ],
+  "abundance_range": [
+    269.799849820306,
+    24876232.4847494
+  ],
+  "responses": {
+    "count_69all": {
+      "folds": [
+        {
+          "survey": "Bird Island|2012|April2012BI",
+          "island": "Bird Island",
+          "n_test": 13,
+          "positive_test": 7,
+          "negative_test": 6,
+          "n_train": 436,
+          "train_surveys": 7,
+          "positive_train": 216,
+          "negative_train": 220,
+          "loss": {
+            "G": 1.2082421218626396,
+            "A": 1.199489246821029,
+            "Z": 1.209280070612467,
+            "AZ": 1.204291575811653
+          },
+          "gains": {
+            "depth_after_abundance": -0.00480232899062405,
+            "abundance_after_depth": 0.00498849480081387,
+            "abundance_after_geo": 0.008752875041610597,
+            "depth_after_geo": -0.001037948749827322
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.16891875066312975,
+            "AZ_depth_per_10m": -0.16478092718167847
+          }
+        },
+        {
+          "survey": "Bird Island|2012|June2012BI",
+          "island": "Bird Island",
+          "n_test": 73,
+          "positive_test": 37,
+          "negative_test": 36,
+          "n_train": 376,
+          "train_surveys": 7,
+          "positive_train": 186,
+          "negative_train": 190,
+          "loss": {
+            "G": 0.40343700179382425,
+            "A": 0.3958189502134184,
+            "Z": 0.3882656327792493,
+            "AZ": 0.3836049939746221
+          },
+          "gains": {
+            "depth_after_abundance": 0.012213956238796286,
+            "abundance_after_depth": 0.004660638804627193,
+            "abundance_after_geo": 0.007618051580405849,
+            "depth_after_geo": 0.015171369014574942
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.1433831033014521,
+            "AZ_depth_per_10m": -0.14004409933111248
+          }
+        },
+        {
+          "survey": "Bird Island|2012|May2012BI",
+          "island": "Bird Island",
+          "n_test": 58,
+          "positive_test": 37,
+          "negative_test": 21,
+          "n_train": 391,
+          "train_surveys": 7,
+          "positive_train": 186,
+          "negative_train": 205,
+          "loss": {
+            "G": 0.5980716137902106,
+            "A": 0.5939558712523902,
+            "Z": 0.6031728633438505,
+            "AZ": 0.6080867610583574
+          },
+          "gains": {
+            "depth_after_abundance": -0.014130889805967106,
+            "abundance_after_depth": -0.0049138977145068985,
+            "abundance_after_geo": 0.004115742537820322,
+            "depth_after_geo": -0.005101249553639886
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.16803982156956423,
+            "AZ_depth_per_10m": -0.1711804084410141
+          }
+        },
+        {
+          "survey": "Bird Island|2013|April2013BI1",
+          "island": "Bird Island",
+          "n_test": 36,
+          "positive_test": 17,
+          "negative_test": 19,
+          "n_train": 413,
+          "train_surveys": 7,
+          "positive_train": 206,
+          "negative_train": 207,
+          "loss": {
+            "G": 0.5677649830229954,
+            "A": 0.5634425261914595,
+            "Z": 0.5516091934272017,
+            "AZ": 0.5499268382945254
+          },
+          "gains": {
+            "depth_after_abundance": 0.013515687896934137,
+            "abundance_after_depth": 0.0016823551326763386,
+            "abundance_after_geo": 0.00432245683153587,
+            "depth_after_geo": 0.016155789595793668
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.06264691494288024,
+            "AZ_depth_per_10m": -0.053288412842876436
+          }
+        },
+        {
+          "survey": "Bird Island|2013|June2013BI2",
+          "island": "Bird Island",
+          "n_test": 87,
+          "positive_test": 39,
+          "negative_test": 48,
+          "n_train": 362,
+          "train_surveys": 7,
+          "positive_train": 184,
+          "negative_train": 178,
+          "loss": {
+            "G": 0.4065572440259494,
+            "A": 0.4093034558850874,
+            "Z": 0.3971198899325955,
+            "AZ": 0.400476425444603
+          },
+          "gains": {
+            "depth_after_abundance": 0.008827030440484385,
+            "abundance_after_depth": -0.003356535512007486,
+            "abundance_after_geo": -0.0027462118591379814,
+            "depth_after_geo": 0.009437354093353889
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.1305783182221464,
+            "AZ_depth_per_10m": -0.12072242254191744
+          }
+        },
+        {
+          "survey": "Bird Island|2013|March2013BI",
+          "island": "Bird Island",
+          "n_test": 60,
+          "positive_test": 28,
+          "negative_test": 32,
+          "n_train": 389,
+          "train_surveys": 7,
+          "positive_train": 195,
+          "negative_train": 194,
+          "loss": {
+            "G": 0.7182232696322225,
+            "A": 0.727709221699459,
+            "Z": 0.772083473576881,
+            "AZ": 0.7780320583286892
+          },
+          "gains": {
+            "depth_after_abundance": -0.050322836629230205,
+            "abundance_after_depth": -0.00594858475180815,
+            "abundance_after_geo": -0.009485952067236458,
+            "depth_after_geo": -0.05386020394465851
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.2673482383380067,
+            "AZ_depth_per_10m": -0.25499086374354535
+          }
+        },
+        {
+          "survey": "Bird Island|2013|May2013BI1",
+          "island": "Bird Island",
+          "n_test": 96,
+          "positive_test": 46,
+          "negative_test": 50,
+          "n_train": 353,
+          "train_surveys": 7,
+          "positive_train": 177,
+          "negative_train": 176,
+          "loss": {
+            "G": 0.5055733539239116,
+            "A": 0.518813676884795,
+            "Z": 0.49726872307661446,
+            "AZ": 0.5108705345239576
+          },
+          "gains": {
+            "depth_after_abundance": 0.007943142360837374,
+            "abundance_after_depth": -0.013601811447343126,
+            "abundance_after_geo": -0.0132403229608834,
+            "depth_after_geo": 0.008304630847297101
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.13151999919901455,
+            "AZ_depth_per_10m": -0.11924029142496963
+          }
+        },
+        {
+          "survey": "Bird Island|2014|April2014BI",
+          "island": "Bird Island",
+          "n_test": 26,
+          "positive_test": 12,
+          "negative_test": 14,
+          "n_train": 423,
+          "train_surveys": 7,
+          "positive_train": 211,
+          "negative_train": 212,
+          "loss": {
+            "G": 0.8516903567131404,
+            "A": 0.8632936247549169,
+            "Z": 0.850404574300837,
+            "AZ": 0.8600334567716141
+          },
+          "gains": {
+            "depth_after_abundance": 0.003260167983302753,
+            "abundance_after_depth": -0.00962888247077709,
+            "abundance_after_geo": -0.011603268041776471,
+            "depth_after_geo": 0.0012857824123033712
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.17503773366028652,
+            "AZ_depth_per_10m": -0.16199101876914446
+          }
+        },
+        {
+          "survey": "St Croix|2012|July2012SC",
+          "island": "St Croix",
+          "n_test": 56,
+          "positive_test": 13,
+          "negative_test": 43,
+          "n_train": 306,
+          "train_surveys": 5,
+          "positive_train": 172,
+          "negative_train": 134,
+          "loss": {
+            "G": 1.5575991194274381,
+            "A": 1.6237227900036775,
+            "Z": 1.5798782632987052,
+            "AZ": 1.6381398977121313
+          },
+          "gains": {
+            "depth_after_abundance": -0.014417107708453836,
+            "abundance_after_depth": -0.05826163441342613,
+            "abundance_after_geo": -0.06612367057623936,
+            "depth_after_geo": -0.02227914387126706
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.12846844893916254,
+            "AZ_depth_per_10m": -0.10047007668073228
+          }
+        },
+        {
+          "survey": "St Croix|2013|April2013SC2",
+          "island": "St Croix",
+          "n_test": 57,
+          "positive_test": 27,
+          "negative_test": 30,
+          "n_train": 305,
+          "train_surveys": 5,
+          "positive_train": 158,
+          "negative_train": 147,
+          "loss": {
+            "G": 0.6633883207760596,
+            "A": 0.6764119446903717,
+            "Z": 0.6670051926259554,
+            "AZ": 0.6786368335852226
+          },
+          "gains": {
+            "depth_after_abundance": -0.0022248888948509515,
+            "abundance_after_depth": -0.011631640959267275,
+            "abundance_after_geo": -0.01302362391431211,
+            "depth_after_geo": -0.0036168718498957864
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.0951210087822462,
+            "AZ_depth_per_10m": -0.07326056347492653
+          }
+        },
+        {
+          "survey": "St Croix|2013|June2013SC",
+          "island": "St Croix",
+          "n_test": 122,
+          "positive_test": 65,
+          "negative_test": 57,
+          "n_train": 240,
+          "train_surveys": 5,
+          "positive_train": 120,
+          "negative_train": 120,
+          "loss": {
+            "G": 0.5925890180342575,
+            "A": 0.5958591702599777,
+            "Z": 0.5944931139723572,
+            "AZ": 0.5971486214753132
+          },
+          "gains": {
+            "depth_after_abundance": -0.0012894512153355242,
+            "abundance_after_depth": -0.002655507502956067,
+            "abundance_after_geo": -0.0032701522257202464,
+            "depth_after_geo": -0.0019040959380997036
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.07583341602668191,
+            "AZ_depth_per_10m": -0.05832301460103433
+          }
+        },
+        {
+          "survey": "St Croix|2013|March2013SC",
+          "island": "St Croix",
+          "n_test": 65,
+          "positive_test": 43,
+          "negative_test": 22,
+          "n_train": 297,
+          "train_surveys": 5,
+          "positive_train": 142,
+          "negative_train": 155,
+          "loss": {
+            "G": 1.0379864452502245,
+            "A": 1.0713954274250947,
+            "Z": 1.0371195898487633,
+            "AZ": 1.0776501928574194
+          },
+          "gains": {
+            "depth_after_abundance": -0.006254765432324616,
+            "abundance_after_depth": -0.040530603008656074,
+            "abundance_after_geo": -0.033408982174870205,
+            "depth_after_geo": 0.0008668554014612528
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.009873487276326845,
+            "AZ_depth_per_10m": 0.04599616834629688
+          }
+        },
+        {
+          "survey": "St Croix|2013|May2013SC2",
+          "island": "St Croix",
+          "n_test": 45,
+          "positive_test": 31,
+          "negative_test": 14,
+          "n_train": 317,
+          "train_surveys": 5,
+          "positive_train": 154,
+          "negative_train": 163,
+          "loss": {
+            "G": 0.8453997582697192,
+            "A": 0.8498116791362816,
+            "Z": 0.8806501724999523,
+            "AZ": 0.8930496669145139
+          },
+          "gains": {
+            "depth_after_abundance": -0.04323798777823229,
+            "abundance_after_depth": -0.012399494414561674,
+            "abundance_after_geo": -0.004411920866562391,
+            "depth_after_geo": -0.03525041423023301
+          },
+          "coefficients": {
+            "Z_depth_per_10m": 0.1389301755893483,
+            "AZ_depth_per_10m": 0.16763019326144313
+          }
+        },
+        {
+          "survey": "St Croix|2014|April2014SC",
+          "island": "St Croix",
+          "n_test": 17,
+          "positive_test": 6,
+          "negative_test": 11,
+          "n_train": 345,
+          "train_surveys": 5,
+          "positive_train": 179,
+          "negative_train": 166,
+          "loss": {
+            "G": 1.570781034966284,
+            "A": 1.643040902965977,
+            "Z": 1.6080300797737461,
+            "AZ": 1.696193862087886
+          },
+          "gains": {
+            "depth_after_abundance": -0.053152959121909094,
+            "abundance_after_depth": -0.0881637823141399,
+            "abundance_after_geo": -0.07225986799969286,
+            "depth_after_geo": -0.03724904480746205
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.14573029461229461,
+            "AZ_depth_per_10m": -0.17183962294948263
+          }
+        }
+      ],
+      "stops": [],
+      "summary": {
+        "depth_after_abundance": {
+          "n": 14,
+          "mean": -0.010290945046898052,
+          "median": -0.0035136089427375006,
+          "interval": [
+            -0.022730119381325197,
+            0.0003086447266067043
+          ],
+          "positive": 5,
+          "negative": 9
+        },
+        "abundance_after_depth": {
+          "n": 14,
+          "mean": -0.017125777555095176,
+          "median": -0.00778873361129262,
+          "interval": [
+            -0.031660021431300416,
+            -0.005310368548544949
+          ],
+          "positive": 3,
+          "negative": 11
+        },
+        "abundance_after_geo": {
+          "n": 14,
+          "mean": -0.014626060478218489,
+          "median": -0.006948936466899425,
+          "interval": [
+            -0.02856537699055218,
+            -0.00296470603046609
+          ],
+          "positive": 4,
+          "negative": 10
+        },
+        "depth_after_geo": {
+          "n": 14,
+          "mean": -0.007791227970021365,
+          "median": -0.0014710223439635128,
+          "interval": [
+            -0.01936661378172668,
+            0.0021448110674522503
+          ],
+          "positive": 6,
+          "negative": 8
+        }
+      },
+      "islands": {
+        "Bird Island": {
+          "depth_after_abundance": {
+            "n": 8,
+            "mean": -0.0029370088131833033,
+            "median": 0.005601655172070064,
+            "interval": [
+              -0.018200071752712293,
+              0.008498628965449895
+            ],
+            "positive": 5,
+            "negative": 3
+          },
+          "abundance_after_depth": {
+            "n": 8,
+            "mean": -0.0032647778947906686,
+            "median": -0.004135216613257192,
+            "interval": [
+              -0.007676702181994156,
+              0.001085411234303843
+            ],
+            "positive": 3,
+            "negative": 5
+          },
+          "abundance_after_geo": {
+            "n": 8,
+            "mean": -0.001533328617207709,
+            "median": 0.0006847653393411701,
+            "interval": [
+              -0.007348818268130636,
+              0.004148786956441344
+            ],
+            "positive": 4,
+            "negative": 4
+          },
+          "depth_after_geo": {
+            "n": 8,
+            "mean": -0.0012055595356003437,
+            "median": 0.004795206629800236,
+            "interval": [
+              -0.01778812635231814,
+              0.010203569550635373
+            ],
+            "positive": 5,
+            "negative": 3
+          }
+        },
+        "St Croix": {
+          "depth_after_abundance": {
+            "n": 6,
+            "mean": -0.020096193358517717,
+            "median": -0.010335936570389226,
+            "interval": [
+              -0.037077967528752885,
+              -0.004616758893525234
+            ],
+            "positive": 0,
+            "negative": 6
+          },
+          "abundance_after_depth": {
+            "n": 6,
+            "mean": -0.03560711043550119,
+            "median": -0.026465048711608874,
+            "interval": [
+              -0.061285021862346224,
+              -0.013584065724610739
+            ],
+            "positive": 0,
+            "negative": 6
+          },
+          "abundance_after_geo": {
+            "n": 6,
+            "mean": -0.032083036292899526,
+            "median": -0.023216303044591158,
+            "interval": [
+              -0.054889313444083376,
+              -0.010299458712291265
+            ],
+            "positive": 0,
+            "negative": 6
+          },
+          "depth_after_geo": {
+            "n": 6,
+            "mean": -0.01657211921591606,
+            "median": -0.012948007860581423,
+            "interval": [
+              -0.029430989243159716,
+              -0.004661749465739958
+            ],
+            "positive": 1,
+            "negative": 5
+          }
+        }
+      },
+      "positive_gate": false,
+      "prevalence": 0.5030826140567201
+    },
+    "count_6995": {
+      "folds": [
+        {
+          "survey": "Bird Island|2012|April2012BI",
+          "island": "Bird Island",
+          "n_test": 13,
+          "positive_test": 7,
+          "negative_test": 6,
+          "n_train": 436,
+          "train_surveys": 7,
+          "positive_train": 216,
+          "negative_train": 220,
+          "loss": {
+            "G": 1.198939345772364,
+            "A": 1.1839701575724904,
+            "Z": 1.202527876561614,
+            "AZ": 1.191667535370016
+          },
+          "gains": {
+            "depth_after_abundance": -0.007697377797525551,
+            "abundance_after_depth": 0.010860341191598177,
+            "abundance_after_geo": 0.014969188199873695,
+            "depth_after_geo": -0.003588530789250033
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.19454329171886872,
+            "AZ_depth_per_10m": -0.1868138302361141
+          }
+        },
+        {
+          "survey": "Bird Island|2012|June2012BI",
+          "island": "Bird Island",
+          "n_test": 73,
+          "positive_test": 37,
+          "negative_test": 36,
+          "n_train": 376,
+          "train_surveys": 7,
+          "positive_train": 186,
+          "negative_train": 190,
+          "loss": {
+            "G": 0.3987440717970272,
+            "A": 0.38669494300746,
+            "Z": 0.38711583327169224,
+            "AZ": 0.3793818480032851
+          },
+          "gains": {
+            "depth_after_abundance": 0.007313095004174874,
+            "abundance_after_depth": 0.007733985268407129,
+            "abundance_after_geo": 0.01204912878956721,
+            "depth_after_geo": 0.011628238525334955
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.1763167883966966,
+            "AZ_depth_per_10m": -0.17119786214698254
+          }
+        },
+        {
+          "survey": "Bird Island|2012|May2012BI",
+          "island": "Bird Island",
+          "n_test": 58,
+          "positive_test": 39,
+          "negative_test": 19,
+          "n_train": 391,
+          "train_surveys": 7,
+          "positive_train": 184,
+          "negative_train": 207,
+          "loss": {
+            "G": 0.6046730177759547,
+            "A": 0.5962944410792613,
+            "Z": 0.6128130674956673,
+            "AZ": 0.6193256159638832
+          },
+          "gains": {
+            "depth_after_abundance": -0.02303117488462192,
+            "abundance_after_depth": -0.006512548468215917,
+            "abundance_after_geo": 0.008378576696693396,
+            "depth_after_geo": -0.008140049719712605
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.18918494948636083,
+            "AZ_depth_per_10m": -0.19265331525627524
+          }
+        },
+        {
+          "survey": "Bird Island|2013|April2013BI1",
+          "island": "Bird Island",
+          "n_test": 36,
+          "positive_test": 15,
+          "negative_test": 21,
+          "n_train": 413,
+          "train_surveys": 7,
+          "positive_train": 208,
+          "negative_train": 205,
+          "loss": {
+            "G": 0.6659290503573456,
+            "A": 0.6596083771102494,
+            "Z": 0.6547791897528721,
+            "AZ": 0.6541851281910034
+          },
+          "gains": {
+            "depth_after_abundance": 0.00542324891924606,
+            "abundance_after_depth": 0.0005940615618686973,
+            "abundance_after_geo": 0.006320673247096176,
+            "depth_after_geo": 0.011149860604473538
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.02771271342196473,
+            "AZ_depth_per_10m": -0.013501303973088227
+          }
+        },
+        {
+          "survey": "Bird Island|2013|June2013BI2",
+          "island": "Bird Island",
+          "n_test": 87,
+          "positive_test": 39,
+          "negative_test": 48,
+          "n_train": 362,
+          "train_surveys": 7,
+          "positive_train": 184,
+          "negative_train": 178,
+          "loss": {
+            "G": 0.4149508589301904,
+            "A": 0.42028471930092287,
+            "Z": 0.4044704469972723,
+            "AZ": 0.41064999689518267
+          },
+          "gains": {
+            "depth_after_abundance": 0.009634722405740204,
+            "abundance_after_depth": -0.006179549897910364,
+            "abundance_after_geo": -0.005333860370732468,
+            "depth_after_geo": 0.010480411932918099
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.15102259817494,
+            "AZ_depth_per_10m": -0.137416622444334
+          }
+        },
+        {
+          "survey": "Bird Island|2013|March2013BI",
+          "island": "Bird Island",
+          "n_test": 60,
+          "positive_test": 28,
+          "negative_test": 32,
+          "n_train": 389,
+          "train_surveys": 7,
+          "positive_train": 195,
+          "negative_train": 194,
+          "loss": {
+            "G": 0.7178762436998551,
+            "A": 0.7317825655818333,
+            "Z": 0.787593252637287,
+            "AZ": 0.7960557238168645
+          },
+          "gains": {
+            "depth_after_abundance": -0.06427315823503121,
+            "abundance_after_depth": -0.008462471179577546,
+            "abundance_after_geo": -0.013906321881978156,
+            "depth_after_geo": -0.06971700893743182
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.30311587557574826,
+            "AZ_depth_per_10m": -0.2866828888291878
+          }
+        },
+        {
+          "survey": "Bird Island|2013|May2013BI1",
+          "island": "Bird Island",
+          "n_test": 96,
+          "positive_test": 45,
+          "negative_test": 51,
+          "n_train": 353,
+          "train_surveys": 7,
+          "positive_train": 178,
+          "negative_train": 175,
+          "loss": {
+            "G": 0.4771539793118114,
+            "A": 0.4904853717074828,
+            "Z": 0.46764118091734225,
+            "AZ": 0.4816740582341317
+          },
+          "gains": {
+            "depth_after_abundance": 0.008811313473351123,
+            "abundance_after_depth": -0.014032877316789427,
+            "abundance_after_geo": -0.013331392395671382,
+            "depth_after_geo": 0.009512798394469169
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.15007795867896012,
+            "AZ_depth_per_10m": -0.13463897318879733
+          }
+        },
+        {
+          "survey": "Bird Island|2014|April2014BI",
+          "island": "Bird Island",
+          "n_test": 26,
+          "positive_test": 13,
+          "negative_test": 13,
+          "n_train": 423,
+          "train_surveys": 7,
+          "positive_train": 210,
+          "negative_train": 213,
+          "loss": {
+            "G": 0.9196260539024759,
+            "A": 0.9297530969109403,
+            "Z": 0.9205199861330663,
+            "AZ": 0.928851616996407
+          },
+          "gains": {
+            "depth_after_abundance": 0.0009014799145333763,
+            "abundance_after_depth": -0.008331630863340656,
+            "abundance_after_geo": -0.010127043008464454,
+            "depth_after_geo": -0.0008939322305904218
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.2040312521498442,
+            "AZ_depth_per_10m": -0.18810455675251855
+          }
+        },
+        {
+          "survey": "St Croix|2012|July2012SC",
+          "island": "St Croix",
+          "n_test": 56,
+          "positive_test": 15,
+          "negative_test": 41,
+          "n_train": 306,
+          "train_surveys": 5,
+          "positive_train": 170,
+          "negative_train": 136,
+          "loss": {
+            "G": 1.3958041537723713,
+            "A": 1.4566952950888243,
+            "Z": 1.4336996309829952,
+            "AZ": 1.4836512121374794
+          },
+          "gains": {
+            "depth_after_abundance": -0.026955917048655076,
+            "abundance_after_depth": -0.04995158115448417,
+            "abundance_after_geo": -0.06089114131645301,
+            "depth_after_geo": -0.03789547721062392
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.2188110429362245,
+            "AZ_depth_per_10m": -0.19128634436507644
+          }
+        },
+        {
+          "survey": "St Croix|2013|April2013SC2",
+          "island": "St Croix",
+          "n_test": 57,
+          "positive_test": 25,
+          "negative_test": 32,
+          "n_train": 305,
+          "train_surveys": 5,
+          "positive_train": 160,
+          "negative_train": 145,
+          "loss": {
+            "G": 0.6101784933421887,
+            "A": 0.6270741816481007,
+            "Z": 0.6095702427671456,
+            "AZ": 0.6256618963592442
+          },
+          "gains": {
+            "depth_after_abundance": 0.0014122852888565074,
+            "abundance_after_depth": -0.01609165359209863,
+            "abundance_after_geo": -0.016895688305912038,
+            "depth_after_geo": 0.0006082505750431011
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.15998419301554587,
+            "AZ_depth_per_10m": -0.13619943753237893
+          }
+        },
+        {
+          "survey": "St Croix|2013|June2013SC",
+          "island": "St Croix",
+          "n_test": 122,
+          "positive_test": 66,
+          "negative_test": 56,
+          "n_train": 240,
+          "train_surveys": 5,
+          "positive_train": 119,
+          "negative_train": 121,
+          "loss": {
+            "G": 0.5798840498216883,
+            "A": 0.5819807578968492,
+            "Z": 0.5845202964002076,
+            "AZ": 0.5853134856679747
+          },
+          "gains": {
+            "depth_after_abundance": -0.0033327277711254766,
+            "abundance_after_depth": -0.0007931892677670582,
+            "abundance_after_geo": -0.0020967080751609357,
+            "depth_after_geo": -0.004636246578519354
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.16962107329907905,
+            "AZ_depth_per_10m": -0.1519298956333148
+          }
+        },
+        {
+          "survey": "St Croix|2013|March2013SC",
+          "island": "St Croix",
+          "n_test": 65,
+          "positive_test": 41,
+          "negative_test": 24,
+          "n_train": 297,
+          "train_surveys": 5,
+          "positive_train": 144,
+          "negative_train": 153,
+          "loss": {
+            "G": 1.0907976302150955,
+            "A": 1.1256100703395908,
+            "Z": 1.079198703741098,
+            "AZ": 1.1163265874348045
+          },
+          "gains": {
+            "depth_after_abundance": 0.009283482904786311,
+            "abundance_after_depth": -0.037127883693706565,
+            "abundance_after_geo": -0.03481244012449536,
+            "depth_after_geo": 0.011598926473997517
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.11749654458923904,
+            "AZ_depth_per_10m": -0.06103180385352553
+          }
+        },
+        {
+          "survey": "St Croix|2013|May2013SC2",
+          "island": "St Croix",
+          "n_test": 45,
+          "positive_test": 32,
+          "negative_test": 13,
+          "n_train": 317,
+          "train_surveys": 5,
+          "positive_train": 153,
+          "negative_train": 164,
+          "loss": {
+            "G": 0.8940396785496549,
+            "A": 0.9020254373339259,
+            "Z": 0.9076134370040191,
+            "AZ": 0.9248623214171527
+          },
+          "gains": {
+            "depth_after_abundance": -0.022836884083226816,
+            "abundance_after_depth": -0.01724888441313366,
+            "abundance_after_geo": -0.007985758784270991,
+            "depth_after_geo": -0.013573758454364149
+          },
+          "coefficients": {
+            "Z_depth_per_10m": 0.049528846039241195,
+            "AZ_depth_per_10m": 0.08148351433635588
+          }
+        },
+        {
+          "survey": "St Croix|2014|April2014SC",
+          "island": "St Croix",
+          "n_test": 17,
+          "positive_test": 6,
+          "negative_test": 11,
+          "n_train": 345,
+          "train_surveys": 5,
+          "positive_train": 179,
+          "negative_train": 166,
+          "loss": {
+            "G": 1.4316989644532239,
+            "A": 1.4744435374956322,
+            "Z": 1.5046209736811045,
+            "AZ": 1.5673903147262116
+          },
+          "gains": {
+            "depth_after_abundance": -0.09294677723057942,
+            "abundance_after_depth": -0.06276934104510712,
+            "abundance_after_geo": -0.04274457304240831,
+            "depth_after_geo": -0.07292200922788061
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.25913152436547815,
+            "AZ_depth_per_10m": -0.2793174607178824
+          }
+        }
+      ],
+      "stops": [],
+      "summary": {
+        "depth_after_abundance": {
+          "n": 14,
+          "mean": -0.01416388493857693,
+          "median": -0.0012156239282960501,
+          "interval": [
+            -0.03100362877007896,
+            -0.0007018951829057676
+          ],
+          "positive": 7,
+          "negative": 7
+        },
+        "abundance_after_depth": {
+          "n": 14,
+          "mean": -0.014879515919304078,
+          "median": -0.008397051021459101,
+          "interval": [
+            -0.02641529797831322,
+            -0.005039061580417284
+          ],
+          "positive": 3,
+          "negative": 11
+        },
+        "abundance_after_geo": {
+          "n": 14,
+          "mean": -0.011886240026594044,
+          "median": -0.009056400896367722,
+          "interval": [
+            -0.023376768512117663,
+            -0.001499859728163284
+          ],
+          "positive": 4,
+          "negative": 10
+        },
+        "depth_after_geo": {
+          "n": 14,
+          "mean": -0.011170609045866895,
+          "median": -0.0022412315099202273,
+          "interval": [
+            -0.026923063060878535,
+            0.0019405716176934223
+          ],
+          "positive": 6,
+          "negative": 8
+        }
+      },
+      "islands": {
+        "Bird Island": {
+          "depth_after_abundance": {
+            "n": 8,
+            "mean": -0.00786473140001663,
+            "median": 0.003162364416889718,
+            "interval": [
+              -0.025673554318071765,
+              0.005715630396809825
+            ],
+            "positive": 5,
+            "negative": 3
+          },
+          "abundance_after_depth": {
+            "n": 8,
+            "mean": -0.0030413362129949884,
+            "median": -0.0063460491830631405,
+            "interval": [
+              -0.008271190026890151,
+              0.002849361671875448
+            ],
+            "positive": 3,
+            "negative": 5
+          },
+          "abundance_after_geo": {
+            "n": 8,
+            "mean": -0.00012263134045199797,
+            "median": 0.0004934064381818537,
+            "interval": [
+              -0.007575649264343148,
+              0.007493045457212818
+            ],
+            "positive": 4,
+            "negative": 4
+          },
+          "depth_after_geo": {
+            "n": 8,
+            "mean": -0.00494602652747364,
+            "median": 0.004309433081939373,
+            "interval": [
+              -0.024886242050460524,
+              0.008259625107823323
+            ],
+            "positive": 4,
+            "negative": 4
+          }
+        },
+        "St Croix": {
+          "depth_after_abundance": {
+            "n": 6,
+            "mean": -0.022562756323323996,
+            "median": -0.013084805927176146,
+            "interval": [
+              -0.053850302428222564,
+              -0.00017098513609418534
+            ],
+            "positive": 2,
+            "negative": 4
+          },
+          "abundance_after_depth": {
+            "n": 6,
+            "mean": -0.0306637555277162,
+            "median": -0.02718838405342011,
+            "interval": [
+              -0.048166406190317014,
+              -0.014278614493836272
+            ],
+            "positive": 0,
+            "negative": 6
+          },
+          "abundance_after_geo": {
+            "n": 6,
+            "mean": -0.027571051608116775,
+            "median": -0.025854064215203698,
+            "interval": [
+              -0.04448528167767383,
+              -0.011895780282042948
+            ],
+            "positive": 0,
+            "negative": 6
+          },
+          "depth_after_geo": {
+            "n": 6,
+            "mean": -0.01947005240372457,
+            "median": -0.009105002516441751,
+            "interval": [
+              -0.04324788384112238,
+              0.0010340581775329556
+            ],
+            "positive": 2,
+            "negative": 4
+          }
+        }
+      },
+      "positive_gate": false,
+      "prevalence": 0.5030826140567201
+    },
+    "count_50all": {
+      "folds": [
+        {
+          "survey": "Bird Island|2012|April2012BI",
+          "island": "Bird Island",
+          "n_test": 13,
+          "positive_test": 6,
+          "negative_test": 7,
+          "n_train": 436,
+          "train_surveys": 7,
+          "positive_train": 166,
+          "negative_train": 270,
+          "loss": {
+            "G": 0.5648467785421191,
+            "A": 0.5601186967303359,
+            "Z": 0.5631268588626187,
+            "AZ": 0.5622235708199986
+          },
+          "gains": {
+            "depth_after_abundance": -0.002104874089662756,
+            "abundance_after_depth": 0.0009032880426200762,
+            "abundance_after_geo": 0.004728081811783191,
+            "depth_after_geo": 0.001719919679500359
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.17065717491406027,
+            "AZ_depth_per_10m": -0.1700925193490058
+          }
+        },
+        {
+          "survey": "Bird Island|2012|June2012BI",
+          "island": "Bird Island",
+          "n_test": 73,
+          "positive_test": 33,
+          "negative_test": 40,
+          "n_train": 376,
+          "train_surveys": 7,
+          "positive_train": 139,
+          "negative_train": 237,
+          "loss": {
+            "G": 0.41575483861106305,
+            "A": 0.4099202143865233,
+            "Z": 0.39469519428699545,
+            "AZ": 0.3915485614646348
+          },
+          "gains": {
+            "depth_after_abundance": 0.018371652921888526,
+            "abundance_after_depth": 0.003146632822360662,
+            "abundance_after_geo": 0.005834624224539731,
+            "depth_after_geo": 0.021059644324067595
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.10397567281534349,
+            "AZ_depth_per_10m": -0.09936051784010418
+          }
+        },
+        {
+          "survey": "Bird Island|2012|May2012BI",
+          "island": "Bird Island",
+          "n_test": 58,
+          "positive_test": 29,
+          "negative_test": 29,
+          "n_train": 391,
+          "train_surveys": 7,
+          "positive_train": 143,
+          "negative_train": 248,
+          "loss": {
+            "G": 0.6050874377496491,
+            "A": 0.6095879857934882,
+            "Z": 0.6188789515911572,
+            "AZ": 0.6185260382561929
+          },
+          "gains": {
+            "depth_after_abundance": -0.008938052462704738,
+            "abundance_after_depth": 0.0003529133349643443,
+            "abundance_after_geo": -0.004500548043839037,
+            "depth_after_geo": -0.013791513841508118
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.18271553221222106,
+            "AZ_depth_per_10m": -0.1754268671982707
+          }
+        },
+        {
+          "survey": "Bird Island|2013|April2013BI1",
+          "island": "Bird Island",
+          "n_test": 36,
+          "positive_test": 9,
+          "negative_test": 27,
+          "n_train": 413,
+          "train_surveys": 7,
+          "positive_train": 163,
+          "negative_train": 250,
+          "loss": {
+            "G": 0.5797549378673843,
+            "A": 0.5817103053830553,
+            "Z": 0.5798386005152787,
+            "AZ": 0.5874468346098367
+          },
+          "gains": {
+            "depth_after_abundance": -0.005736529226781362,
+            "abundance_after_depth": -0.00760823409455802,
+            "abundance_after_geo": -0.001955367515671047,
+            "depth_after_geo": -0.00008366264789438915
+          },
+          "coefficients": {
+            "Z_depth_per_10m": 0.0003722065937323797,
+            "AZ_depth_per_10m": 0.015074827623376126
+          }
+        },
+        {
+          "survey": "Bird Island|2013|June2013BI2",
+          "island": "Bird Island",
+          "n_test": 87,
+          "positive_test": 35,
+          "negative_test": 52,
+          "n_train": 362,
+          "train_surveys": 7,
+          "positive_train": 137,
+          "negative_train": 225,
+          "loss": {
+            "G": 0.5135442217845821,
+            "A": 0.5173415028615541,
+            "Z": 0.5058799855758078,
+            "AZ": 0.5098839504079508
+          },
+          "gains": {
+            "depth_after_abundance": 0.0074575524536033555,
+            "abundance_after_depth": -0.004003964832142937,
+            "abundance_after_geo": -0.00379728107697197,
+            "depth_after_geo": 0.007664236208774322
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.13596201956217505,
+            "AZ_depth_per_10m": -0.1251141853784397
+          }
+        },
+        {
+          "survey": "Bird Island|2013|March2013BI",
+          "island": "Bird Island",
+          "n_test": 60,
+          "positive_test": 22,
+          "negative_test": 38,
+          "n_train": 389,
+          "train_surveys": 7,
+          "positive_train": 150,
+          "negative_train": 239,
+          "loss": {
+            "G": 0.5372767232307758,
+            "A": 0.5368307913512612,
+            "Z": 0.5672877175723825,
+            "AZ": 0.5663659118927425
+          },
+          "gains": {
+            "depth_after_abundance": -0.02953512054148133,
+            "abundance_after_depth": 0.0009218056796399532,
+            "abundance_after_geo": 0.0004459318795145828,
+            "depth_after_geo": -0.0300109943416067
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.21901011158540037,
+            "AZ_depth_per_10m": -0.21183708920670097
+          }
+        },
+        {
+          "survey": "Bird Island|2013|May2013BI1",
+          "island": "Bird Island",
+          "n_test": 96,
+          "positive_test": 33,
+          "negative_test": 63,
+          "n_train": 353,
+          "train_surveys": 7,
+          "positive_train": 139,
+          "negative_train": 214,
+          "loss": {
+            "G": 0.49590162083001266,
+            "A": 0.49681023563794585,
+            "Z": 0.48337528767858723,
+            "AZ": 0.4854488044555986
+          },
+          "gains": {
+            "depth_after_abundance": 0.011361431182347226,
+            "abundance_after_depth": -0.002073516777011397,
+            "abundance_after_geo": -0.0009086148079331946,
+            "depth_after_geo": 0.012526333151425428
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.09913897700064908,
+            "AZ_depth_per_10m": -0.09126483559600757
+          }
+        },
+        {
+          "survey": "Bird Island|2014|April2014BI",
+          "island": "Bird Island",
+          "n_test": 26,
+          "positive_test": 5,
+          "negative_test": 21,
+          "n_train": 423,
+          "train_surveys": 7,
+          "positive_train": 167,
+          "negative_train": 256,
+          "loss": {
+            "G": 0.5197075251029143,
+            "A": 0.5255895253169695,
+            "Z": 0.5365330913687425,
+            "AZ": 0.5404109552321056
+          },
+          "gains": {
+            "depth_after_abundance": -0.01482142991513613,
+            "abundance_after_depth": -0.0038778638633630846,
+            "abundance_after_geo": -0.005882000214055161,
+            "depth_after_geo": -0.016825566265828207
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.19025939957235602,
+            "AZ_depth_per_10m": -0.17963948946625272
+          }
+        },
+        {
+          "survey": "St Croix|2012|July2012SC",
+          "island": "St Croix",
+          "n_test": 56,
+          "positive_test": 6,
+          "negative_test": 50,
+          "n_train": 306,
+          "train_surveys": 5,
+          "positive_train": 116,
+          "negative_train": 190,
+          "loss": {
+            "G": 1.046198653067161,
+            "A": 1.05995863418094,
+            "Z": 1.0624082194949176,
+            "AZ": 1.070291195745021
+          },
+          "gains": {
+            "depth_after_abundance": -0.010332561564081022,
+            "abundance_after_depth": -0.007882976250103368,
+            "abundance_after_geo": -0.013759981113778963,
+            "depth_after_geo": -0.016209566427756616
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.15334672088448298,
+            "AZ_depth_per_10m": -0.14577434234664813
+          }
+        },
+        {
+          "survey": "St Croix|2013|April2013SC2",
+          "island": "St Croix",
+          "n_test": 57,
+          "positive_test": 18,
+          "negative_test": 39,
+          "n_train": 305,
+          "train_surveys": 5,
+          "positive_train": 104,
+          "negative_train": 201,
+          "loss": {
+            "G": 0.6485868417452935,
+            "A": 0.6494697486354516,
+            "Z": 0.643439027358934,
+            "AZ": 0.6437686575557084
+          },
+          "gains": {
+            "depth_after_abundance": 0.005701091079743148,
+            "abundance_after_depth": -0.00032963019677445526,
+            "abundance_after_geo": -0.0008829068901581305,
+            "depth_after_geo": 0.005147814386359473
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.12227924648605214,
+            "AZ_depth_per_10m": -0.12072235210980069
+          }
+        },
+        {
+          "survey": "St Croix|2013|June2013SC",
+          "island": "St Croix",
+          "n_test": 122,
+          "positive_test": 43,
+          "negative_test": 79,
+          "n_train": 240,
+          "train_surveys": 5,
+          "positive_train": 79,
+          "negative_train": 161,
+          "loss": {
+            "G": 0.5922369844313502,
+            "A": 0.5928130070223608,
+            "Z": 0.6002369151083867,
+            "AZ": 0.6001854174848782
+          },
+          "gains": {
+            "depth_after_abundance": -0.007372410462517354,
+            "abundance_after_depth": 0.00005149762350853404,
+            "abundance_after_geo": -0.0005760225910106387,
+            "depth_after_geo": -0.007999930677036526
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.1770074882404685,
+            "AZ_depth_per_10m": -0.1775230158356339
+          }
+        },
+        {
+          "survey": "St Croix|2013|March2013SC",
+          "island": "St Croix",
+          "n_test": 65,
+          "positive_test": 31,
+          "negative_test": 34,
+          "n_train": 297,
+          "train_surveys": 5,
+          "positive_train": 91,
+          "negative_train": 206,
+          "loss": {
+            "G": 1.160413749404847,
+            "A": 1.1923010798801867,
+            "Z": 1.1532075120338565,
+            "AZ": 1.1897982984865376
+          },
+          "gains": {
+            "depth_after_abundance": 0.0025027813936491228,
+            "abundance_after_depth": -0.0365907864526811,
+            "abundance_after_geo": -0.03188733047533976,
+            "depth_after_geo": 0.007206237370990465
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.04363853326880398,
+            "AZ_depth_per_10m": -0.012111904084819219
+          }
+        },
+        {
+          "survey": "St Croix|2013|May2013SC2",
+          "island": "St Croix",
+          "n_test": 45,
+          "positive_test": 20,
+          "negative_test": 25,
+          "n_train": 317,
+          "train_surveys": 5,
+          "positive_train": 102,
+          "negative_train": 215,
+          "loss": {
+            "G": 0.7748209483297097,
+            "A": 0.779715510934057,
+            "Z": 0.7765894053707031,
+            "AZ": 0.7833735783560497
+          },
+          "gains": {
+            "depth_after_abundance": -0.0036580674219927056,
+            "abundance_after_depth": -0.006784172985346615,
+            "abundance_after_geo": -0.004894562604347286,
+            "depth_after_geo": -0.0017684570409933764
+          },
+          "coefficients": {
+            "Z_depth_per_10m": 0.009078938911647974,
+            "AZ_depth_per_10m": 0.017537893427714644
+          }
+        },
+        {
+          "survey": "St Croix|2014|April2014SC",
+          "island": "St Croix",
+          "n_test": 17,
+          "positive_test": 4,
+          "negative_test": 13,
+          "n_train": 345,
+          "train_surveys": 5,
+          "positive_train": 118,
+          "negative_train": 227,
+          "loss": {
+            "G": 1.385936093095189,
+            "A": 1.4307839001681122,
+            "Z": 1.504395805129637,
+            "AZ": 1.5865364083901103
+          },
+          "gains": {
+            "depth_after_abundance": -0.15575250822199815,
+            "abundance_after_depth": -0.08214060326047323,
+            "abundance_after_geo": -0.04484780707292324,
+            "depth_after_geo": -0.11845971203444816
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.32829293790677533,
+            "AZ_depth_per_10m": -0.36929397188781315
+          }
+        }
+      ],
+      "stops": [],
+      "summary": {
+        "depth_after_abundance": {
+          "n": 14,
+          "mean": -0.013775503205366012,
+          "median": -0.004697298324387034,
+          "interval": [
+            -0.03853623286734848,
+            0.0017820291123367747
+          ],
+          "positive": 5,
+          "negative": 9
+        },
+        "abundance_after_depth": {
+          "n": 14,
+          "mean": -0.010422543657811475,
+          "median": -0.002975690320187241,
+          "interval": [
+            -0.023356098648096544,
+            -0.0014882150386460599
+          ],
+          "positive": 5,
+          "negative": 9
+        },
+        "abundance_after_geo": {
+          "n": 14,
+          "mean": -0.007348841749299352,
+          "median": -0.0028763242963215085,
+          "interval": [
+            -0.01530025044651918,
+            -0.0011641758499425147
+          ],
+          "positive": 3,
+          "negative": 11
+        },
+        "depth_after_geo": {
+          "n": 14,
+          "mean": -0.010701801296853889,
+          "median": -0.0009260598444438828,
+          "interval": [
+            -0.02997451716261758,
+            0.002784752437999985
+          ],
+          "positive": 6,
+          "negative": 8
+        }
+      },
+      "islands": {
+        "Bird Island": {
+          "depth_after_abundance": {
+            "n": 8,
+            "mean": -0.002993171209740901,
+            "median": -0.003920701658222059,
+            "interval": [
+              -0.013205411612557297,
+              0.006474729231729865
+            ],
+            "positive": 3,
+            "negative": 5
+          },
+          "abundance_after_depth": {
+            "n": 8,
+            "mean": -0.0015298674609363003,
+            "median": -0.0008603017210235264,
+            "interval": [
+              -0.0038876135679162104,
+              0.0006697759363109866
+            ],
+            "positive": 4,
+            "negative": 4
+          },
+          "abundance_after_geo": {
+            "n": 8,
+            "mean": -0.000754396717829113,
+            "median": -0.0014319911618021208,
+            "interval": [
+              -0.003378197811128955,
+              0.002127927489850745
+            ],
+            "positive": 3,
+            "negative": 5
+          },
+          "depth_after_geo": {
+            "n": 8,
+            "mean": -0.002217700466633714,
+            "median": 0.000818128515802985,
+            "interval": [
+              -0.01352992141835774,
+              0.00829401857248116
+            ],
+            "positive": 4,
+            "negative": 4
+          }
+        },
+        "St Croix": {
+          "depth_after_abundance": {
+            "n": 6,
+            "mean": -0.028151945866199495,
+            "median": -0.00551523894225503,
+            "interval": [
+              -0.07991659403289668,
+              0.0009359042744674732
+            ],
+            "positive": 2,
+            "negative": 4
+          },
+          "abundance_after_depth": {
+            "n": 6,
+            "mean": -0.02227944525364504,
+            "median": -0.007333574617724992,
+            "interval": [
+              -0.04847560050936711,
+              -0.002656848304409265
+            ],
+            "positive": 1,
+            "negative": 5
+          },
+          "abundance_after_geo": {
+            "n": 6,
+            "mean": -0.016141435124593,
+            "median": -0.009327271859063124,
+            "interval": [
+              -0.030178939949674428,
+              -0.0035954004467439646
+            ],
+            "positive": 0,
+            "negative": 6
+          },
+          "depth_after_geo": {
+            "n": 6,
+            "mean": -0.022013935737147456,
+            "median": -0.004884193859014951,
+            "interval": [
+              -0.06206373263952453,
+              0.0023786729916904607
+            ],
+            "positive": 2,
+            "negative": 4
+          }
+        }
+      },
+      "positive_gate": false,
+      "prevalence": 0.3625154130702836
+    },
+    "count_5095": {
+      "folds": [
+        {
+          "survey": "Bird Island|2012|April2012BI",
+          "island": "Bird Island",
+          "n_test": 13,
+          "positive_test": 6,
+          "negative_test": 7,
+          "n_train": 436,
+          "train_surveys": 7,
+          "positive_train": 168,
+          "negative_train": 268,
+          "loss": {
+            "G": 0.5699201351999905,
+            "A": 0.5591729317434592,
+            "Z": 0.5685884910889547,
+            "AZ": 0.5615602455924671
+          },
+          "gains": {
+            "depth_after_abundance": -0.0023873138490079215,
+            "abundance_after_depth": 0.007028245496487617,
+            "abundance_after_geo": 0.010747203456531351,
+            "depth_after_geo": 0.0013316441110358124
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.1350797543376565,
+            "AZ_depth_per_10m": -0.13041537384884078
+          }
+        },
+        {
+          "survey": "Bird Island|2012|June2012BI",
+          "island": "Bird Island",
+          "n_test": 73,
+          "positive_test": 33,
+          "negative_test": 40,
+          "n_train": 376,
+          "train_surveys": 7,
+          "positive_train": 141,
+          "negative_train": 235,
+          "loss": {
+            "G": 0.42102532878453475,
+            "A": 0.4122983266609156,
+            "Z": 0.4074013206539341,
+            "AZ": 0.40142927364793735
+          },
+          "gains": {
+            "depth_after_abundance": 0.010869053012978247,
+            "abundance_after_depth": 0.005972047005996739,
+            "abundance_after_geo": 0.008727002123619154,
+            "depth_after_geo": 0.013624008130600662
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.0617581730688103,
+            "AZ_depth_per_10m": -0.05506336701252515
+          }
+        },
+        {
+          "survey": "Bird Island|2012|May2012BI",
+          "island": "Bird Island",
+          "n_test": 58,
+          "positive_test": 31,
+          "negative_test": 27,
+          "n_train": 391,
+          "train_surveys": 7,
+          "positive_train": 143,
+          "negative_train": 248,
+          "loss": {
+            "G": 0.6195084927973886,
+            "A": 0.6135862548627277,
+            "Z": 0.6299016033852302,
+            "AZ": 0.6272391037070613
+          },
+          "gains": {
+            "depth_after_abundance": -0.013652848844333598,
+            "abundance_after_depth": 0.0026624996781688948,
+            "abundance_after_geo": 0.005922237934660957,
+            "depth_after_geo": -0.010393110587841536
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.14529268480850252,
+            "AZ_depth_per_10m": -0.14226040422225056
+          }
+        },
+        {
+          "survey": "Bird Island|2013|April2013BI1",
+          "island": "Bird Island",
+          "n_test": 36,
+          "positive_test": 9,
+          "negative_test": 27,
+          "n_train": 413,
+          "train_surveys": 7,
+          "positive_train": 165,
+          "negative_train": 248,
+          "loss": {
+            "G": 0.577958360319385,
+            "A": 0.5757835408705582,
+            "Z": 0.5805484915786236,
+            "AZ": 0.5832074477573852
+          },
+          "gains": {
+            "depth_after_abundance": -0.007423906886827036,
+            "abundance_after_depth": -0.002658956178761551,
+            "abundance_after_geo": 0.0021748194488268036,
+            "depth_after_geo": -0.0025901312592386816
+          },
+          "coefficients": {
+            "Z_depth_per_10m": 0.008090424050351583,
+            "AZ_depth_per_10m": 0.023207937069528013
+          }
+        },
+        {
+          "survey": "Bird Island|2013|June2013BI2",
+          "island": "Bird Island",
+          "n_test": 87,
+          "positive_test": 34,
+          "negative_test": 53,
+          "n_train": 362,
+          "train_surveys": 7,
+          "positive_train": 140,
+          "negative_train": 222,
+          "loss": {
+            "G": 0.5167121682527801,
+            "A": 0.521468705995161,
+            "Z": 0.5101505827606063,
+            "AZ": 0.5157079451869756
+          },
+          "gains": {
+            "depth_after_abundance": 0.005760760808185439,
+            "abundance_after_depth": -0.005557362426369283,
+            "abundance_after_geo": -0.00475653774238094,
+            "depth_after_geo": 0.006561585492173783
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.09613958335946995,
+            "AZ_depth_per_10m": -0.08156813258948847
+          }
+        },
+        {
+          "survey": "Bird Island|2013|March2013BI",
+          "island": "Bird Island",
+          "n_test": 60,
+          "positive_test": 22,
+          "negative_test": 38,
+          "n_train": 389,
+          "train_surveys": 7,
+          "positive_train": 152,
+          "negative_train": 237,
+          "loss": {
+            "G": 0.561527834682958,
+            "A": 0.5617416761650449,
+            "Z": 0.581738748932026,
+            "AZ": 0.5808416219936812
+          },
+          "gains": {
+            "depth_after_abundance": -0.019099945828636278,
+            "abundance_after_depth": 0.0008971269383448721,
+            "abundance_after_geo": -0.00021384148208691833,
+            "depth_after_geo": -0.020210914249068068
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.1721360851131269,
+            "AZ_depth_per_10m": -0.15986135221166162
+          }
+        },
+        {
+          "survey": "Bird Island|2013|May2013BI1",
+          "island": "Bird Island",
+          "n_test": 96,
+          "positive_test": 33,
+          "negative_test": 63,
+          "n_train": 353,
+          "train_surveys": 7,
+          "positive_train": 141,
+          "negative_train": 212,
+          "loss": {
+            "G": 0.44451503284899657,
+            "A": 0.4457936967376004,
+            "Z": 0.4367967113815694,
+            "AZ": 0.4396247745153308
+          },
+          "gains": {
+            "depth_after_abundance": 0.006168922222269613,
+            "abundance_after_depth": -0.0028280631337613826,
+            "abundance_after_geo": -0.0012786638886038149,
+            "depth_after_geo": 0.0077183214674271805
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.07632418061665197,
+            "AZ_depth_per_10m": -0.06462477425101533
+          }
+        },
+        {
+          "survey": "Bird Island|2014|April2014BI",
+          "island": "Bird Island",
+          "n_test": 26,
+          "positive_test": 6,
+          "negative_test": 20,
+          "n_train": 423,
+          "train_surveys": 7,
+          "positive_train": 168,
+          "negative_train": 255,
+          "loss": {
+            "G": 0.5284833273079717,
+            "A": 0.5466638785798257,
+            "Z": 0.5463371690396285,
+            "AZ": 0.5600138476575597
+          },
+          "gains": {
+            "depth_after_abundance": -0.013349969077734003,
+            "abundance_after_depth": -0.013676678617931204,
+            "abundance_after_geo": -0.01818055127185403,
+            "depth_after_geo": -0.017853841731656828
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.16281785077866998,
+            "AZ_depth_per_10m": -0.14532806642822124
+          }
+        },
+        {
+          "survey": "St Croix|2012|July2012SC",
+          "island": "St Croix",
+          "n_test": 56,
+          "positive_test": 6,
+          "negative_test": 50,
+          "n_train": 306,
+          "train_surveys": 5,
+          "positive_train": 125,
+          "negative_train": 181,
+          "loss": {
+            "G": 1.204947842279496,
+            "A": 1.2395291813088147,
+            "Z": 1.209739585773139,
+            "AZ": 1.2407145050909207
+          },
+          "gains": {
+            "depth_after_abundance": -0.001185323782106007,
+            "abundance_after_depth": -0.030974919317781735,
+            "abundance_after_geo": -0.034581339029318814,
+            "depth_after_geo": -0.004791743493643086
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.05457753759646142,
+            "AZ_depth_per_10m": -0.027879717639363977
+          }
+        },
+        {
+          "survey": "St Croix|2013|April2013SC2",
+          "island": "St Croix",
+          "n_test": 57,
+          "positive_test": 19,
+          "negative_test": 38,
+          "n_train": 305,
+          "train_surveys": 5,
+          "positive_train": 112,
+          "negative_train": 193,
+          "loss": {
+            "G": 0.6388880469451843,
+            "A": 0.6401380123732392,
+            "Z": 0.6383476464300482,
+            "AZ": 0.639729065297254
+          },
+          "gains": {
+            "depth_after_abundance": 0.00040894707598515545,
+            "abundance_after_depth": -0.0013814188672058858,
+            "abundance_after_geo": -0.0012499654280548889,
+            "depth_after_geo": 0.0005404005151361524
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.04150781143562046,
+            "AZ_depth_per_10m": -0.025437684174417125
+          }
+        },
+        {
+          "survey": "St Croix|2013|June2013SC",
+          "island": "St Croix",
+          "n_test": 122,
+          "positive_test": 50,
+          "negative_test": 72,
+          "n_train": 240,
+          "train_surveys": 5,
+          "positive_train": 81,
+          "negative_train": 159,
+          "loss": {
+            "G": 0.6135113588213751,
+            "A": 0.6152985504543839,
+            "Z": 0.6231069248430531,
+            "AZ": 0.6236215477410799
+          },
+          "gains": {
+            "depth_after_abundance": -0.008322997286696054,
+            "abundance_after_depth": -0.0005146228980268397,
+            "abundance_after_geo": -0.0017871916330087778,
+            "depth_after_geo": -0.009595566021677993
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.10902304286199489,
+            "AZ_depth_per_10m": -0.09470722862480652
+          }
+        },
+        {
+          "survey": "St Croix|2013|March2013SC",
+          "island": "St Croix",
+          "n_test": 65,
+          "positive_test": 29,
+          "negative_test": 36,
+          "n_train": 297,
+          "train_surveys": 5,
+          "positive_train": 102,
+          "negative_train": 195,
+          "loss": {
+            "G": 1.097180911568374,
+            "A": 1.1368524985002852,
+            "Z": 1.0997861827515352,
+            "AZ": 1.1498794758840134
+          },
+          "gains": {
+            "depth_after_abundance": -0.013026977383728156,
+            "abundance_after_depth": -0.050093293132478234,
+            "abundance_after_geo": -0.03967158693191131,
+            "depth_after_geo": -0.0026052711831612285
+          },
+          "coefficients": {
+            "Z_depth_per_10m": 0.026515573165817468,
+            "AZ_depth_per_10m": 0.08149633700848458
+          }
+        },
+        {
+          "survey": "St Croix|2013|May2013SC2",
+          "island": "St Croix",
+          "n_test": 45,
+          "positive_test": 23,
+          "negative_test": 22,
+          "n_train": 317,
+          "train_surveys": 5,
+          "positive_train": 108,
+          "negative_train": 209,
+          "loss": {
+            "G": 0.8483592361743242,
+            "A": 0.8719016367890217,
+            "Z": 0.883690892503654,
+            "AZ": 0.918256949380722
+          },
+          "gains": {
+            "depth_after_abundance": -0.04635531259170034,
+            "abundance_after_depth": -0.03456605687706804,
+            "abundance_after_geo": -0.02354240061469748,
+            "depth_after_geo": -0.035331656329329775
+          },
+          "coefficients": {
+            "Z_depth_per_10m": 0.15350298538615903,
+            "AZ_depth_per_10m": 0.18930446233843026
+          }
+        },
+        {
+          "survey": "St Croix|2014|April2014SC",
+          "island": "St Croix",
+          "n_test": 17,
+          "positive_test": 4,
+          "negative_test": 13,
+          "n_train": 345,
+          "train_surveys": 5,
+          "positive_train": 127,
+          "negative_train": 218,
+          "loss": {
+            "G": 1.563613341571253,
+            "A": 1.5856535502272147,
+            "Z": 1.634470426342859,
+            "AZ": 1.6734991264423327
+          },
+          "gains": {
+            "depth_after_abundance": -0.08784557621511802,
+            "abundance_after_depth": -0.03902870009947357,
+            "abundance_after_geo": -0.02204020865596168,
+            "depth_after_geo": -0.07085708477160613
+          },
+          "coefficients": {
+            "Z_depth_per_10m": -0.20318172820471328,
+            "AZ_depth_per_10m": -0.22234200340017288
+          }
+        }
+      ],
+      "stops": [],
+      "summary": {
+        "depth_after_abundance": {
+          "n": 14,
+          "mean": -0.013531606330462067,
+          "median": -0.007873452086761545,
+          "interval": [
+            -0.028001067370058412,
+            -0.0025478189873933224
+          ],
+          "positive": 4,
+          "negative": 10
+        },
+        "abundance_after_depth": {
+          "n": 14,
+          "mean": -0.0117657251735614,
+          "median": -0.002743509656261467,
+          "interval": [
+            -0.02174113808087258,
+            -0.002860454576244647
+          ],
+          "positive": 4,
+          "negative": 10
+        },
+        "abundance_after_geo": {
+          "n": 14,
+          "mean": -0.008552215979588598,
+          "median": -0.0015329277608062963,
+          "interval": [
+            -0.017230118285591862,
+            -0.0008982031416314862
+          ],
+          "positive": 4,
+          "negative": 10
+        },
+        "depth_after_geo": {
+          "n": 14,
+          "mean": -0.010318097136489266,
+          "median": -0.003698507338402157,
+          "interval": [
+            -0.022511572110246562,
+            -0.0007204629269742112
+          ],
+          "positive": 5,
+          "negative": 9
+        }
+      },
+      "islands": {
+        "Bird Island": {
+          "depth_after_abundance": {
+            "n": 8,
+            "mean": -0.004139406055388192,
+            "median": -0.004905610367917479,
+            "interval": [
+              -0.011171033548662872,
+              0.00291833648162302
+            ],
+            "positive": 3,
+            "negative": 5
+          },
+          "abundance_after_depth": {
+            "n": 8,
+            "mean": -0.0010201426547281622,
+            "median": -0.0008809146202083395,
+            "interval": [
+              -0.005639121463829652,
+              0.0030892185068965017
+            ],
+            "positive": 4,
+            "negative": 4
+          },
+          "abundance_after_geo": {
+            "n": 8,
+            "mean": 0.00039270857233907053,
+            "median": 0.0009804889833699426,
+            "interval": [
+              -0.006020471062209256,
+              0.005694120396637255
+            ],
+            "positive": 4,
+            "negative": 4
+          },
+          "depth_after_geo": {
+            "n": 8,
+            "mean": -0.0027265548283209595,
+            "median": -0.0006292435741014346,
+            "interval": [
+              -0.010624112336867893,
+              0.0051168452322925785
+            ],
+            "positive": 4,
+            "negative": 4
+          }
+        },
+        "St Croix": {
+          "depth_after_abundance": {
+            "n": 6,
+            "mean": -0.02605454003056057,
+            "median": -0.010674987335212105,
+            "interval": [
+              -0.05323339371764274,
+              -0.004082833156792846
+            ],
+            "positive": 1,
+            "negative": 5
+          },
+          "abundance_after_depth": {
+            "n": 6,
+            "mean": -0.026093168532005717,
+            "median": -0.03277048809742489,
+            "interval": [
+              -0.040032304183244515,
+              -0.01141104395935603
+            ],
+            "positive": 0,
+            "negative": 6
+          },
+          "abundance_after_geo": {
+            "n": 6,
+            "mean": -0.02047878204882549,
+            "median": -0.02279130463532958,
+            "interval": [
+              -0.0323480768655199,
+              -0.008609487232131082
+            ],
+            "positive": 0,
+            "negative": 6
+          },
+          "depth_after_geo": {
+            "n": 6,
+            "mean": -0.02044015354738034,
+            "median": -0.007193654757660539,
+            "interval": [
+              -0.042826346025115,
+              -0.0030861751418952053
+            ],
+            "positive": 1,
+            "negative": 5
+          }
+        }
+      },
+      "positive_gate": false,
+      "prevalence": 0.376078914919852
+    }
+  },
+  "effort_file_audit": {
+    "FRmodelData_TripDuration.csv": {
+      "rows": 120,
+      "survey_keys": 14,
+      "matched_keys": 14,
+      "unmatched_keys": [],
+      "unique_nonempty_IDs": 117,
+      "header": [
+        "",
+        "Survey",
+        "Date",
+        "Year",
+        "Island",
+        "ID",
+        "Sex",
+        "BroodMass",
+        "TripDuration",
+        "SA",
+        "SA5095d",
+        "SA50alld",
+        "SA6995d",
+        "SA69alld",
+        "SA5095",
+        "SA50all",
+        "SA6995",
+        "SA69all"
+      ]
+    },
+    "FRmodelData_dives.csv": {
+      "rows": 32,
+      "survey_keys": 5,
+      "matched_keys": 5,
+      "unmatched_keys": [],
+      "unique_nonempty_IDs": 31,
+      "header": [
+        "",
+        "Survey",
+        "Date",
+        "Year",
+        "Island",
+        "ID",
+        "Sex",
+        "BroodMass",
+        "DiveTime",
+        "VDT",
+        "SA",
+        "SA5095d",
+        "SA50alld",
+        "SA6995d",
+        "SA69alld",
+        "SA5095",
+        "SA50all",
+        "SA6995",
+        "SA69all"
+      ]
+    },
+    "FRmodelData_PathLength.csv": {
+      "rows": 73,
+      "survey_keys": 14,
+      "matched_keys": 14,
+      "unmatched_keys": [],
+      "unique_nonempty_IDs": 72,
+      "header": [
+        "",
+        "Survey",
+        "Date",
+        "Year",
+        "Island",
+        "ID",
+        "Sex",
+        "BroodMass",
+        "PathLength",
+        "SA",
+        "SA5095d",
+        "SA50alld",
+        "SA6995d",
+        "SA69alld",
+        "SA5095",
+        "SA50all",
+        "SA6995",
+        "SA69all"
+      ]
+    },
+    "FRmodelData_PDB.csv": {
+      "rows": 102,
+      "survey_keys": 14,
+      "matched_keys": 14,
+      "unmatched_keys": [],
+      "unique_nonempty_IDs": 99,
+      "header": [
+        "",
+        "Survey",
+        "Date",
+        "Year",
+        "Island",
+        "ID",
+        "Sex",
+        "BroodMass",
+        "PDB",
+        "SA",
+        "SA5095d",
+        "SA50alld",
+        "SA6995d",
+        "SA69alld",
+        "SA5095",
+        "SA50all",
+        "SA6995",
+        "SA69all"
+      ]
+    }
+  },
+  "primary_gate": false,
+  "claim_limit": "Survey-level prediction of derived foraging-range intersection on positive-prey cells; two colonies, same-colony temporal holdout, not causal depth accessibility or worldwide generality."
+}

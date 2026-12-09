@@ -1,0 +1,545 @@
+{
+  "status": "PUBLISHED_TABLE_DESCRIPTIVE_NOT_RAW_MODEL",
+  "phillips": {
+    "columns": [
+      "year",
+      "tracks",
+      "individuals",
+      "estimated_locations",
+      "mean_duration_h",
+      "mean_max_colony_distance_km",
+      "mean_trip_distance_km",
+      "table_dives",
+      "mean_foraging_distance_coast_km"
+    ],
+    "rows": [
+      [
+        2015,
+        31,
+        30,
+        5076,
+        12.7,
+        16,
+        25.2,
+        10688,
+        1.72
+      ],
+      [
+        2016,
+        46,
+        14,
+        5560,
+        10,
+        14,
+        35.1,
+        4651,
+        3.15
+      ],
+      [
+        2017,
+        14,
+        14,
+        2126,
+        12.6,
+        16.5,
+        30.1,
+        4145,
+        6.35
+      ],
+      [
+        2018,
+        14,
+        12,
+        1970,
+        11.5,
+        14,
+        30.7,
+        2385,
+        4.03
+      ],
+      [
+        2019,
+        11,
+        8,
+        1566,
+        11.5,
+        15.3,
+        25.7,
+        1443,
+        4.21
+      ]
+    ],
+    "summary": {
+      "tracks": 116,
+      "individual_year_counts": 78,
+      "estimated_locations": 16298,
+      "table_dives": 23312,
+      "text_dives": 31208,
+      "contrasts": [
+        {
+          "variable": "duration_h",
+          "year2017": 12.6,
+          "year2019": 11.5,
+          "other_years_equal_mean": 11.425,
+          "year2017_vs2019_pct": 9.565217391304337,
+          "year2017_vsOther_pct": 10.284463894967178
+        },
+        {
+          "variable": "max_colony_distance_km",
+          "year2017": 16.5,
+          "year2019": 15.3,
+          "other_years_equal_mean": 14.825,
+          "year2017_vs2019_pct": 7.843137254901955,
+          "year2017_vsOther_pct": 11.298482293423273
+        },
+        {
+          "variable": "trip_distance_km",
+          "year2017": 30.1,
+          "year2019": 25.7,
+          "other_years_equal_mean": 29.175,
+          "year2017_vs2019_pct": 17.120622568093392,
+          "year2017_vsOther_pct": 3.170522707797785
+        },
+        {
+          "variable": "foraging_distance_from_coast_km",
+          "year2017": 6.35,
+          "year2019": 4.21,
+          "other_years_equal_mean": 3.2775,
+          "year2017_vs2019_pct": 50.831353919239895,
+          "year2017_vsOther_pct": 93.74523264683448
+        }
+      ]
+    }
+  },
+  "sutton": {
+    "columns": [
+      "colony",
+      "bird_numeric_label",
+      "video_intervals",
+      "table_patches",
+      "table_captures",
+      "table_dives"
+    ],
+    "rows": [
+      [
+        "GI",
+        1,
+        18,
+        70,
+        115,
+        86
+      ],
+      [
+        "GI",
+        2,
+        12,
+        6,
+        9,
+        14
+      ],
+      [
+        "GI",
+        3,
+        17,
+        9,
+        23,
+        30
+      ],
+      [
+        "GI",
+        4,
+        13,
+        3,
+        2,
+        3
+      ],
+      [
+        "GI",
+        5,
+        18,
+        32,
+        26,
+        32
+      ],
+      [
+        "GI",
+        6,
+        14,
+        14,
+        8,
+        14
+      ],
+      [
+        "GI",
+        7,
+        12,
+        5,
+        11,
+        18
+      ],
+      [
+        "GI",
+        8,
+        13,
+        31,
+        77,
+        59
+      ],
+      [
+        "GI",
+        9,
+        12,
+        35,
+        82,
+        62
+      ],
+      [
+        "GI",
+        10,
+        11,
+        15,
+        18,
+        16
+      ],
+      [
+        "GI",
+        11,
+        11,
+        40,
+        40,
+        63
+      ],
+      [
+        "LB",
+        12,
+        17,
+        29,
+        31,
+        35
+      ],
+      [
+        "LB",
+        13,
+        15,
+        1,
+        4,
+        20
+      ],
+      [
+        "LB",
+        14,
+        18,
+        7,
+        21,
+        28
+      ],
+      [
+        "LB",
+        15,
+        19,
+        5,
+        30,
+        31
+      ],
+      [
+        "LB",
+        16,
+        15,
+        4,
+        5,
+        4
+      ],
+      [
+        "LB",
+        17,
+        12,
+        8,
+        8,
+        8
+      ],
+      [
+        "LB",
+        18,
+        7,
+        14,
+        15,
+        14
+      ],
+      [
+        "LB",
+        19,
+        20,
+        6,
+        6,
+        6
+      ],
+      [
+        "LB",
+        20,
+        14,
+        6,
+        14,
+        43
+      ],
+      [
+        "LB",
+        21,
+        15,
+        8,
+        57,
+        126
+      ],
+      [
+        "LB",
+        22,
+        19,
+        2,
+        18,
+        64
+      ]
+    ],
+    "summary": {
+      "GI": {
+        "n": 11,
+        "video": 151,
+        "patches": 260,
+        "captures": 411,
+        "dives": 397,
+        "pooled": {
+          "captures_per_video": 2.7218543046357615,
+          "dives_per_video": 2.629139072847682,
+          "captures_per_dive": 1.035264483627204
+        },
+        "equal_bird": {
+          "captures_per_video": 2.691577584625713,
+          "dives_per_video": 2.645876702026434,
+          "captures_per_dive": 0.8905477715363979
+        }
+      },
+      "LB": {
+        "n": 11,
+        "video": 171,
+        "patches": 90,
+        "captures": 209,
+        "dives": 379,
+        "pooled": {
+          "captures_per_video": 1.2222222222222223,
+          "dives_per_video": 2.216374269005848,
+          "captures_per_dive": 0.5514511873350924
+        },
+        "equal_bird": {
+          "captures_per_video": 1.2750941524935333,
+          "dives_per_video": 2.2411340293693236,
+          "captures_per_dive": 0.7440088309415015
+        }
+      }
+    },
+    "ratios": {
+      "pooled": {
+        "captures_per_video": 2.2269717037928958,
+        "dives_per_video": 1.186234251865313,
+        "captures_per_dive": 1.8773456425584225
+      },
+      "equal_bird": {
+        "captures_per_video": 2.110885364317725,
+        "dives_per_video": 1.1805972634180246,
+        "captures_per_dive": 1.1969586038507898
+      }
+    },
+    "leave_one_bird_out": [
+      {
+        "omit": 1,
+        "pooled_capture_video_ratio": 1.820915926179084,
+        "equal_capture_video_ratio": 1.8209215763862352,
+        "pooled_capture_dive_ratio": 1.725934245142233,
+        "equal_capture_dive_ratio": 1.1369241644444783
+      },
+      {
+        "omit": 2,
+        "pooled_capture_video_ratio": 2.3662524525833875,
+        "equal_capture_video_ratio": 2.2631547148459843,
+        "pooled_capture_dive_ratio": 1.9033567778929876,
+        "equal_capture_dive_ratio": 1.2302499598641068
+      },
+      {
+        "omit": 3,
+        "pooled_capture_video_ratio": 2.3690637720488463,
+        "equal_capture_video_ratio": 2.215868702649042,
+        "pooled_capture_dive_ratio": 1.9171609976141744,
+        "equal_capture_dive_ratio": 1.2136090923554712
+      },
+      {
+        "omit": 4,
+        "pooled_capture_video_ratio": 2.4249011857707505,
+        "equal_capture_video_ratio": 2.3099084267180077,
+        "pooled_capture_dive_ratio": 1.8824350909576666,
+        "equal_capture_dive_ratio": 1.2270497930355233
+      },
+      {
+        "omit": 5,
+        "pooled_capture_video_ratio": 2.3684210526315788,
+        "equal_capture_video_ratio": 2.2086925056760642,
+        "pooled_capture_dive_ratio": 1.912761355443403,
+        "equal_capture_dive_ratio": 1.2074487712104478
+      },
+      {
+        "omit": 6,
+        "pooled_capture_video_ratio": 2.406768414067684,
+        "equal_capture_video_ratio": 2.2771592829182494,
+        "pooled_capture_dive_ratio": 1.9080914962459556,
+        "equal_capture_dive_ratio": 1.2398504603498584
+      },
+      {
+        "omit": 7,
+        "pooled_capture_video_ratio": 2.3544800523217786,
+        "equal_capture_video_ratio": 2.2500837846452035,
+        "pooled_capture_dive_ratio": 1.9138755980861244,
+        "equal_capture_dive_ratio": 1.2345168489688851
+      },
+      {
+        "omit": 8,
+        "pooled_capture_video_ratio": 1.9802371541501975,
+        "equal_capture_video_ratio": 1.8574531505371352,
+        "pooled_capture_dive_ratio": 1.7919368081311402,
+        "equal_capture_dive_ratio": 1.1412419299368872
+      },
+      {
+        "omit": 9,
+        "pooled_capture_video_ratio": 1.9365598430346629,
+        "equal_capture_video_ratio": 1.7860657625174867,
+        "pooled_capture_dive_ratio": 1.7809183746340072,
+        "equal_capture_dive_ratio": 1.1388903584674415
+      },
+      {
+        "omit": 10,
+        "pooled_capture_video_ratio": 2.2967532467532465,
+        "equal_capture_video_ratio": 2.1936411315054682,
+        "pooled_capture_dive_ratio": 1.8705119993972044,
+        "equal_capture_dive_ratio": 1.1654465815852857
+      },
+      {
+        "omit": 11,
+        "pooled_capture_video_ratio": 2.168181818181818,
+        "equal_capture_video_ratio": 2.036789969096099,
+        "pooled_capture_dive_ratio": 2.014282439904879,
+        "equal_capture_dive_ratio": 1.2313166821403017
+      },
+      {
+        "omit": 12,
+        "pooled_capture_video_ratio": 2.354862712999479,
+        "equal_capture_video_ratio": 2.2057580025173746,
+        "pooled_capture_dive_ratio": 2.0007358559986415,
+        "equal_capture_dive_ratio": 1.2201987608391267
+      },
+      {
+        "omit": 13,
+        "pooled_capture_video_ratio": 2.0712647391374577,
+        "equal_capture_video_ratio": 1.9561780649391949,
+        "pooled_capture_dive_ratio": 1.812975364010567,
+        "equal_capture_dive_ratio": 1.1154019745514168
+      },
+      {
+        "omit": 14,
+        "pooled_capture_video_ratio": 2.2151261096237844,
+        "equal_capture_video_ratio": 2.0930868243792453,
+        "pooled_capture_dive_ratio": 1.9328608178358968,
+        "equal_capture_dive_ratio": 1.1979232376477795
+      },
+      {
+        "omit": 15,
+        "pooled_capture_video_ratio": 2.3112952754448925,
+        "equal_capture_video_ratio": 2.162415432272501,
+        "pooled_capture_dive_ratio": 2.012692962582497,
+        "equal_capture_dive_ratio": 1.2340686485818766
+      },
+      {
+        "omit": 16,
+        "pooled_capture_video_ratio": 2.081417997662641,
+        "equal_capture_video_ratio": 1.9657022529131036,
+        "pooled_capture_dive_ratio": 1.9030597125500073,
+        "equal_capture_dive_ratio": 1.2843024167535824
+      },
+      {
+        "omit": 17,
+        "pooled_capture_video_ratio": 2.1531086290402293,
+        "equal_capture_video_ratio": 2.0147490367676797,
+        "pooled_capture_dive_ratio": 1.9108613105755856,
+        "equal_capture_dive_ratio": 1.2396098690450108
+      },
+      {
+        "omit": 18,
+        "pooled_capture_video_ratio": 2.30094899979518,
+        "equal_capture_video_ratio": 2.2650316805348907,
+        "pooled_capture_dive_ratio": 1.9477914253810795,
+        "equal_capture_dive_ratio": 1.252058580975924
+      },
+      {
+        "omit": 19,
+        "pooled_capture_video_ratio": 2.0246305418719213,
+        "equal_capture_video_ratio": 1.9609285943003563,
+        "pooled_capture_dive_ratio": 1.902234740851956,
+        "equal_capture_dive_ratio": 1.2396098690450108
+      },
+      {
+        "omit": 20,
+        "pooled_capture_video_ratio": 2.19144167091187,
+        "equal_capture_video_ratio": 2.066306013033267,
+        "pooled_capture_dive_ratio": 1.783840341019182,
+        "equal_capture_dive_ratio": 1.1332264265069911
+      },
+      {
+        "omit": 21,
+        "pooled_capture_video_ratio": 2.7934820494945973,
+        "equal_capture_video_ratio": 2.6320831156169566,
+        "pooled_capture_dive_ratio": 1.7231704891952804,
+        "equal_capture_dive_ratio": 1.1518112536533427
+      },
+      {
+        "omit": 22,
+        "pooled_capture_video_ratio": 2.166083006830554,
+        "equal_capture_video_ratio": 2.057990720203918,
+        "pooled_capture_dive_ratio": 1.707373363050101,
+        "equal_capture_dive_ratio": 1.1268695391927106
+      }
+    ],
+    "ranges": {
+      "pooled_capture_video_ratio": [
+        1.820915926179084,
+        2.7934820494945973
+      ],
+      "equal_capture_video_ratio": [
+        1.7860657625174867,
+        2.6320831156169566
+      ],
+      "pooled_capture_dive_ratio": [
+        1.707373363050101,
+        2.014282439904879
+      ],
+      "equal_capture_dive_ratio": [
+        1.1154019745514168,
+        1.2843024167535824
+      ]
+    },
+    "table_totals": {
+      "n": 22,
+      "video": 322,
+      "patches": 350,
+      "captures": 620,
+      "dives": 776,
+      "pooled": {
+        "captures_per_video": 1.9254658385093169,
+        "dives_per_video": 2.409937888198758,
+        "captures_per_dive": 0.7989690721649485
+      },
+      "equal_bird": {
+        "captures_per_video": 1.983335868559623,
+        "dives_per_video": 2.4435053656978782,
+        "captures_per_dive": 0.8172783012389498
+      }
+    },
+    "paper_text_patches": 320,
+    "paper_text_captures": 620,
+    "paper_text_dives": 776,
+    "source_warning": "Table patches sum to 350; narrative says 320. Do not use patch-based ratios. Video interval counts are effort proxies; observed minutes not available here. Captures/dives is a ratio of published totals, not a verified per-dive capture probability or energy gain."
+  }
+}

@@ -1,0 +1,1467 @@
+{
+  "status": "COMPLETE_WITH_PANEL_GATES",
+  "prior_V82_stops_preserved": true,
+  "panels": {
+    "galapagos": {
+      "status": "COMPLETE_DESCRIPTIVE",
+      "primary_gate": false,
+      "source_rows": 512,
+      "valid_mass": 506,
+      "missing": [
+        [
+          "october_2021",
+          "4",
+          "Urchins Only",
+          "No N"
+        ],
+        [
+          "october_2021",
+          "47",
+          "All Present",
+          "No N"
+        ],
+        [
+          "november_2021",
+          "21",
+          "Procedural",
+          "No N"
+        ],
+        [
+          "november_2021",
+          "51",
+          "All Present",
+          "No N"
+        ],
+        [
+          "april_2022",
+          "45",
+          "Procedural",
+          "No N"
+        ],
+        [
+          "april_2022",
+          "58",
+          "None Present",
+          "No N"
+        ]
+      ],
+      "eligible_trials": [
+        "april_2022",
+        "february_2023",
+        "january_2022",
+        "march_2023",
+        "may_2022",
+        "november_2021",
+        "october_2021",
+        "september_2022"
+      ],
+      "excluded_trials": [],
+      "cell_counts": {
+        "april_2022|All Present|N+": 8,
+        "april_2022|All Present|No N": 8,
+        "april_2022|None Present|N+": 9,
+        "april_2022|None Present|No N": 6,
+        "april_2022|Procedural|N+": 8,
+        "april_2022|Procedural|No N": 7,
+        "april_2022|Urchins Only|N+": 7,
+        "april_2022|Urchins Only|No N": 9,
+        "february_2023|All Present|N+": 8,
+        "february_2023|All Present|No N": 8,
+        "february_2023|None Present|N+": 8,
+        "february_2023|None Present|No N": 8,
+        "february_2023|Procedural|N+": 8,
+        "february_2023|Procedural|No N": 8,
+        "february_2023|Urchins Only|N+": 8,
+        "february_2023|Urchins Only|No N": 8,
+        "january_2022|All Present|N+": 8,
+        "january_2022|All Present|No N": 8,
+        "january_2022|None Present|N+": 9,
+        "january_2022|None Present|No N": 8,
+        "january_2022|Procedural|N+": 8,
+        "january_2022|Procedural|No N": 8,
+        "january_2022|Urchins Only|N+": 6,
+        "january_2022|Urchins Only|No N": 9,
+        "march_2023|All Present|N+": 8,
+        "march_2023|All Present|No N": 8,
+        "march_2023|None Present|N+": 8,
+        "march_2023|None Present|No N": 8,
+        "march_2023|Procedural|N+": 8,
+        "march_2023|Procedural|No N": 8,
+        "march_2023|Urchins Only|N+": 8,
+        "march_2023|Urchins Only|No N": 8,
+        "may_2022|All Present|N+": 8,
+        "may_2022|All Present|No N": 8,
+        "may_2022|None Present|N+": 8,
+        "may_2022|None Present|No N": 8,
+        "may_2022|Procedural|N+": 8,
+        "may_2022|Procedural|No N": 8,
+        "may_2022|Urchins Only|N+": 8,
+        "may_2022|Urchins Only|No N": 8,
+        "november_2021|All Present|N+": 8,
+        "november_2021|All Present|No N": 7,
+        "november_2021|None Present|N+": 8,
+        "november_2021|None Present|No N": 8,
+        "november_2021|Procedural|N+": 9,
+        "november_2021|Procedural|No N": 6,
+        "november_2021|Urchins Only|N+": 7,
+        "november_2021|Urchins Only|No N": 9,
+        "october_2021|All Present|N+": 8,
+        "october_2021|All Present|No N": 7,
+        "october_2021|None Present|N+": 9,
+        "october_2021|None Present|No N": 7,
+        "october_2021|Procedural|N+": 8,
+        "october_2021|Procedural|No N": 8,
+        "october_2021|Urchins Only|N+": 6,
+        "october_2021|Urchins Only|No N": 9,
+        "september_2022|All Present|N+": 8,
+        "september_2022|All Present|No N": 8,
+        "september_2022|None Present|N+": 9,
+        "september_2022|None Present|No N": 8,
+        "september_2022|Procedural|N+": 8,
+        "september_2022|Procedural|No N": 8,
+        "september_2022|Urchins Only|N+": 7,
+        "september_2022|Urchins Only|No N": 8
+      },
+      "raw_weight_audit": {
+        "n": 503,
+        "max_abs_error": 7.105427357601002e-15,
+        "errors_gt_point002": 0
+      },
+      "data": {
+        "raw_g": {
+          "april_2022": {
+            "cell_means": {
+              "All Present": {
+                "No N": 0.524875,
+                "N+": 0.969875
+              },
+              "None Present": {
+                "No N": 5.391333333333334,
+                "N+": 6.229666666666667
+              },
+              "Procedural": {
+                "No N": 1.6647142857142856,
+                "N+": 0.765375
+              },
+              "Urchins Only": {
+                "No N": 0.06822222222222223,
+                "N+": 0
+              }
+            },
+            "nutrient": {
+              "All Present": 0.44500000000000006,
+              "None Present": 0.8383333333333329,
+              "Procedural": -0.8993392857142856,
+              "Urchins Only": -0.06822222222222223
+            },
+            "contrasts": {
+              "interaction_none_all": 0.39333333333333287,
+              "interaction_none_procedural": 1.7376726190476184,
+              "interaction_procedural_all": -1.3443392857142857,
+              "exclusion_No N": 4.866458333333334,
+              "procedural_No N": 1.1398392857142856,
+              "exclusion_N+": 5.259791666666667,
+              "procedural_N+": -0.20450000000000002
+            }
+          },
+          "february_2023": {
+            "cell_means": {
+              "All Present": {
+                "No N": 0.076375,
+                "N+": 0.1625
+              },
+              "None Present": {
+                "No N": 5.0569999999999995,
+                "N+": 4.152
+              },
+              "Procedural": {
+                "No N": 0.013375,
+                "N+": 0.175875
+              },
+              "Urchins Only": {
+                "No N": 0,
+                "N+": 0
+              }
+            },
+            "nutrient": {
+              "All Present": 0.08612500000000001,
+              "None Present": -0.9049999999999994,
+              "Procedural": 0.1625,
+              "Urchins Only": 0
+            },
+            "contrasts": {
+              "interaction_none_all": -0.9911249999999994,
+              "interaction_none_procedural": -1.0674999999999994,
+              "interaction_procedural_all": 0.076375,
+              "exclusion_No N": 4.980625,
+              "procedural_No N": -0.063,
+              "exclusion_N+": 3.9895,
+              "procedural_N+": 0.013374999999999998
+            }
+          },
+          "january_2022": {
+            "cell_means": {
+              "All Present": {
+                "No N": 1.16425,
+                "N+": 3.396875
+              },
+              "None Present": {
+                "No N": 11.410875,
+                "N+": 14.822444444444445
+              },
+              "Procedural": {
+                "No N": 2.025375,
+                "N+": 0.901875
+              },
+              "Urchins Only": {
+                "No N": 0.5267777777777778,
+                "N+": 0.8109999999999999
+              }
+            },
+            "nutrient": {
+              "All Present": 2.232625,
+              "None Present": 3.411569444444444,
+              "Procedural": -1.1235,
+              "Urchins Only": 0.28422222222222215
+            },
+            "contrasts": {
+              "interaction_none_all": 1.178944444444444,
+              "interaction_none_procedural": 4.535069444444444,
+              "interaction_procedural_all": -3.356125,
+              "exclusion_No N": 10.246625000000002,
+              "procedural_No N": 0.8611249999999999,
+              "exclusion_N+": 11.425569444444445,
+              "procedural_N+": -2.495
+            }
+          },
+          "march_2023": {
+            "cell_means": {
+              "All Present": {
+                "No N": 0,
+                "N+": 0.08625000000000001
+              },
+              "None Present": {
+                "No N": 5.769375,
+                "N+": 3.53025
+              },
+              "Procedural": {
+                "No N": 0,
+                "N+": 0.111875
+              },
+              "Urchins Only": {
+                "No N": 0,
+                "N+": 0
+              }
+            },
+            "nutrient": {
+              "All Present": 0.08625000000000001,
+              "None Present": -2.239125,
+              "Procedural": 0.111875,
+              "Urchins Only": 0
+            },
+            "contrasts": {
+              "interaction_none_all": -2.325375,
+              "interaction_none_procedural": -2.351,
+              "interaction_procedural_all": 0.025624999999999995,
+              "exclusion_No N": 5.769375,
+              "procedural_No N": 0,
+              "exclusion_N+": 3.444,
+              "procedural_N+": 0.025624999999999995
+            }
+          },
+          "may_2022": {
+            "cell_means": {
+              "All Present": {
+                "No N": 0.19575,
+                "N+": 0.473375
+              },
+              "None Present": {
+                "No N": 7.4254999999999995,
+                "N+": 9.292375
+              },
+              "Procedural": {
+                "No N": 0.5045000000000001,
+                "N+": 0.33
+              },
+              "Urchins Only": {
+                "No N": 0,
+                "N+": 0
+              }
+            },
+            "nutrient": {
+              "All Present": 0.277625,
+              "None Present": 1.8668750000000003,
+              "Procedural": -0.17450000000000004,
+              "Urchins Only": 0
+            },
+            "contrasts": {
+              "interaction_none_all": 1.5892500000000003,
+              "interaction_none_procedural": 2.0413750000000004,
+              "interaction_procedural_all": -0.45212500000000005,
+              "exclusion_No N": 7.229749999999999,
+              "procedural_No N": 0.3087500000000001,
+              "exclusion_N+": 8.818999999999999,
+              "procedural_N+": -0.14337499999999997
+            }
+          },
+          "november_2021": {
+            "cell_means": {
+              "All Present": {
+                "No N": 3.5317142857142856,
+                "N+": 4.357625
+              },
+              "None Present": {
+                "No N": 8.54425,
+                "N+": 9.216625
+              },
+              "Procedural": {
+                "No N": 10.580166666666667,
+                "N+": 5.513333333333334
+              },
+              "Urchins Only": {
+                "No N": 0.06344444444444444,
+                "N+": 0
+              }
+            },
+            "nutrient": {
+              "All Present": 0.825910714285714,
+              "None Present": 0.6723750000000006,
+              "Procedural": -5.066833333333333,
+              "Urchins Only": -0.06344444444444444
+            },
+            "contrasts": {
+              "interaction_none_all": -0.15353571428571344,
+              "interaction_none_procedural": 5.739208333333334,
+              "interaction_procedural_all": -5.892744047619047,
+              "exclusion_No N": 5.012535714285715,
+              "procedural_No N": 7.048452380952382,
+              "exclusion_N+": 4.859000000000001,
+              "procedural_N+": 1.155708333333334
+            }
+          },
+          "october_2021": {
+            "cell_means": {
+              "All Present": {
+                "No N": 2.593857142857143,
+                "N+": 1.37825
+              },
+              "None Present": {
+                "No N": 5.277428571428572,
+                "N+": 7.562333333333333
+              },
+              "Procedural": {
+                "No N": 4.668125,
+                "N+": 2.129625
+              },
+              "Urchins Only": {
+                "No N": 0,
+                "N+": 0
+              }
+            },
+            "nutrient": {
+              "All Present": -1.2156071428571429,
+              "None Present": 2.2849047619047615,
+              "Procedural": -2.5385,
+              "Urchins Only": 0
+            },
+            "contrasts": {
+              "interaction_none_all": 3.5005119047619044,
+              "interaction_none_procedural": 4.8234047619047615,
+              "interaction_procedural_all": -1.322892857142857,
+              "exclusion_No N": 2.6835714285714287,
+              "procedural_No N": 2.074267857142857,
+              "exclusion_N+": 6.184083333333334,
+              "procedural_N+": 0.7513749999999999
+            }
+          },
+          "september_2022": {
+            "cell_means": {
+              "All Present": {
+                "No N": 0.2285,
+                "N+": 0.42600000000000005
+              },
+              "None Present": {
+                "No N": 5.675875,
+                "N+": 7.352888888888889
+              },
+              "Procedural": {
+                "No N": 0,
+                "N+": 0.50975
+              },
+              "Urchins Only": {
+                "No N": 0,
+                "N+": 0.13842857142857143
+              }
+            },
+            "nutrient": {
+              "All Present": 0.19750000000000004,
+              "None Present": 1.6770138888888892,
+              "Procedural": 0.50975,
+              "Urchins Only": 0.13842857142857143
+            },
+            "contrasts": {
+              "interaction_none_all": 1.4795138888888892,
+              "interaction_none_procedural": 1.1672638888888893,
+              "interaction_procedural_all": 0.31225,
+              "exclusion_No N": 5.447374999999999,
+              "procedural_No N": -0.2285,
+              "exclusion_N+": 6.926888888888889,
+              "procedural_N+": 0.08374999999999999
+            }
+          }
+        },
+        "log1p_g": {
+          "april_2022": {
+            "cell_means": {
+              "All Present": {
+                "No N": 0.31403088244481875,
+                "N+": 0.4885446740839343
+              },
+              "None Present": {
+                "No N": 1.723504410178116,
+                "N+": 1.8558948679284273
+              },
+              "Procedural": {
+                "No N": 0.7688864201603978,
+                "N+": 0.41876597534315935
+              },
+              "Urchins Only": {
+                "No N": 0.053190618871973,
+                "N+": 0
+              }
+            },
+            "nutrient": {
+              "All Present": 0.17451379163911557,
+              "None Present": 0.13239045775031122,
+              "Procedural": -0.3501204448172384,
+              "Urchins Only": -0.053190618871973
+            },
+            "contrasts": {
+              "interaction_none_all": -0.04212333388880435,
+              "interaction_none_procedural": 0.48251090256754964,
+              "interaction_procedural_all": -0.524634236456354,
+              "exclusion_No N": 1.4094735277332973,
+              "procedural_No N": 0.454855537715579,
+              "exclusion_N+": 1.367350193844493,
+              "procedural_N+": -0.06977869874077497
+            }
+          },
+          "february_2023": {
+            "cell_means": {
+              "All Present": {
+                "No N": 0.05960688802435467,
+                "N+": 0.12517545515591683
+              },
+              "None Present": {
+                "No N": 1.6601608882106433,
+                "N+": 1.2038741739045185
+              },
+              "Procedural": {
+                "No N": 0.012706706715812479,
+                "N+": 0.10979764485011687
+              },
+              "Urchins Only": {
+                "No N": 0,
+                "N+": 0
+              }
+            },
+            "nutrient": {
+              "All Present": 0.06556856713156216,
+              "None Present": -0.4562867143061249,
+              "Procedural": 0.09709093813430439,
+              "Urchins Only": 0
+            },
+            "contrasts": {
+              "interaction_none_all": -0.521855281437687,
+              "interaction_none_procedural": -0.5533776524404292,
+              "interaction_procedural_all": 0.03152237100274223,
+              "exclusion_No N": 1.6005540001862886,
+              "procedural_No N": -0.04690018130854219,
+              "exclusion_N+": 1.0786987187486017,
+              "procedural_N+": -0.01537781030579996
+            }
+          },
+          "january_2022": {
+            "cell_means": {
+              "All Present": {
+                "No N": 0.4317997850518749,
+                "N+": 0.8323671438251139
+              },
+              "None Present": {
+                "No N": 2.399191154783651,
+                "N+": 2.6595750912043425
+              },
+              "Procedural": {
+                "No N": 0.8398415815995633,
+                "N+": 0.43649783089143723
+              },
+              "Urchins Only": {
+                "No N": 0.2221796872406611,
+                "N+": 0.3892312601497296
+              }
+            },
+            "nutrient": {
+              "All Present": 0.400567358773239,
+              "None Present": 0.2603839364206917,
+              "Procedural": -0.4033437507081261,
+              "Urchins Only": 0.1670515729090685
+            },
+            "contrasts": {
+              "interaction_none_all": -0.14018342235254733,
+              "interaction_none_procedural": 0.6637276871288178,
+              "interaction_procedural_all": -0.8039111094813651,
+              "exclusion_No N": 1.967391369731776,
+              "procedural_No N": 0.40804179654768846,
+              "exclusion_N+": 1.8272079473792286,
+              "procedural_N+": -0.39586931293367666
+            }
+          },
+          "march_2023": {
+            "cell_means": {
+              "All Present": {
+                "No N": 0,
+                "N+": 0.07171096756532717
+              },
+              "None Present": {
+                "No N": 1.6357326126933969,
+                "N+": 1.3369226705027573
+              },
+              "Procedural": {
+                "No N": 0,
+                "N+": 0.0799023548167987
+              },
+              "Urchins Only": {
+                "No N": 0,
+                "N+": 0
+              }
+            },
+            "nutrient": {
+              "All Present": 0.07171096756532717,
+              "None Present": -0.2988099421906396,
+              "Procedural": 0.0799023548167987,
+              "Urchins Only": 0
+            },
+            "contrasts": {
+              "interaction_none_all": -0.3705209097559668,
+              "interaction_none_procedural": -0.3787122970074383,
+              "interaction_procedural_all": 0.008191387251471532,
+              "exclusion_No N": 1.6357326126933969,
+              "procedural_No N": 0,
+              "exclusion_N+": 1.2652117029374301,
+              "procedural_N+": 0.008191387251471532
+            }
+          },
+          "may_2022": {
+            "cell_means": {
+              "All Present": {
+                "No N": 0.14383416103682103,
+                "N+": 0.30783246310497353
+              },
+              "None Present": {
+                "No N": 2.0944001393660416,
+                "N+": 2.296411088279105
+              },
+              "Procedural": {
+                "No N": 0.3435824306970574,
+                "N+": 0.20924196034267098
+              },
+              "Urchins Only": {
+                "No N": 0,
+                "N+": 0
+              }
+            },
+            "nutrient": {
+              "All Present": 0.1639983020681525,
+              "None Present": 0.20201094891306326,
+              "Procedural": -0.13434047035438643,
+              "Urchins Only": 0
+            },
+            "contrasts": {
+              "interaction_none_all": 0.038012646844910764,
+              "interaction_none_procedural": 0.3363514192674497,
+              "interaction_procedural_all": -0.2983387724225389,
+              "exclusion_No N": 1.9505659783292206,
+              "procedural_No N": 0.19974826966023637,
+              "exclusion_N+": 1.9885786251741313,
+              "procedural_N+": -0.09859050276230255
+            }
+          },
+          "november_2021": {
+            "cell_means": {
+              "All Present": {
+                "No N": 0.6615967223591785,
+                "N+": 1.0067217604108523
+              },
+              "None Present": {
+                "No N": 2.183572381198204,
+                "N+": 2.154201934305652
+              },
+              "Procedural": {
+                "No N": 1.817071761000452,
+                "N+": 1.3960484885955733
+              },
+              "Urchins Only": {
+                "No N": 0.055805752569901224,
+                "N+": 0
+              }
+            },
+            "nutrient": {
+              "All Present": 0.3451250380516737,
+              "None Present": -0.02937044689255197,
+              "Procedural": -0.4210232724048788,
+              "Urchins Only": -0.055805752569901224
+            },
+            "contrasts": {
+              "interaction_none_all": -0.3744954849442257,
+              "interaction_none_procedural": 0.39165282551232683,
+              "interaction_procedural_all": -0.7661483104565525,
+              "exclusion_No N": 1.5219756588390254,
+              "procedural_No N": 1.1554750386412735,
+              "exclusion_N+": 1.1474801738947997,
+              "procedural_N+": 0.389326728184721
+            }
+          },
+          "october_2021": {
+            "cell_means": {
+              "All Present": {
+                "No N": 1.0957355264173418,
+                "N+": 0.6278325722907185
+              },
+              "None Present": {
+                "No N": 1.7166306486678662,
+                "N+": 2.079382687002709
+              },
+              "Procedural": {
+                "No N": 1.4349810371684142,
+                "N+": 0.8114504973153212
+              },
+              "Urchins Only": {
+                "No N": 0,
+                "N+": 0
+              }
+            },
+            "nutrient": {
+              "All Present": -0.4679029541266233,
+              "None Present": 0.3627520383348426,
+              "Procedural": -0.623530539853093,
+              "Urchins Only": 0
+            },
+            "contrasts": {
+              "interaction_none_all": 0.8306549924614659,
+              "interaction_none_procedural": 0.9862825781879356,
+              "interaction_procedural_all": -0.15562758572646973,
+              "exclusion_No N": 0.6208951222505243,
+              "procedural_No N": 0.33924551075107234,
+              "exclusion_N+": 1.4515501147119902,
+              "procedural_N+": 0.1836179250246026
+            }
+          },
+          "september_2022": {
+            "cell_means": {
+              "All Present": {
+                "No N": 0.17476025625327427,
+                "N+": 0.27084871272020916
+              },
+              "None Present": {
+                "No N": 1.8352953694034506,
+                "N+": 2.068553347711722
+              },
+              "Procedural": {
+                "No N": 0,
+                "N+": 0.27061976561730483
+              },
+              "Urchins Only": {
+                "No N": 0,
+                "N+": 0.09678939995099835
+              }
+            },
+            "nutrient": {
+              "All Present": 0.0960884564669349,
+              "None Present": 0.23325797830827155,
+              "Procedural": 0.27061976561730483,
+              "Urchins Only": 0.09678939995099835
+            },
+            "contrasts": {
+              "interaction_none_all": 0.13716952184133666,
+              "interaction_none_procedural": -0.03736178730903328,
+              "interaction_procedural_all": 0.17453130915036993,
+              "exclusion_No N": 1.6605351131501764,
+              "procedural_No N": -0.17476025625327427,
+              "exclusion_N+": 1.7977046349915131,
+              "procedural_N+": -0.00022894710290433107
+            }
+          }
+        }
+      },
+      "summaries": {
+        "raw_g": {
+          "nutrient": {
+            "All Present": {
+              "n": 8,
+              "mean": 0.36692857142857144,
+              "positive": 7,
+              "negative": 1,
+              "ties": 0,
+              "omission_range": [
+                0.10040051020408161,
+                0.5930051020408164
+              ],
+              "by_group": {
+                "april_2022": 0.44500000000000006,
+                "february_2023": 0.08612500000000001,
+                "january_2022": 2.232625,
+                "march_2023": 0.08625000000000001,
+                "may_2022": 0.277625,
+                "november_2021": 0.825910714285714,
+                "october_2021": -1.2156071428571429,
+                "september_2022": 0.19750000000000004
+              }
+            },
+            "None Present": {
+              "n": 8,
+              "mean": 0.9508683035714287,
+              "positive": 6,
+              "negative": 2,
+              "ties": 0,
+              "omission_range": [
+                0.5993395691609978,
+                1.4065816326530614
+              ],
+              "by_group": {
+                "april_2022": 0.8383333333333329,
+                "february_2023": -0.9049999999999994,
+                "january_2022": 3.411569444444444,
+                "march_2023": -2.239125,
+                "may_2022": 1.8668750000000003,
+                "november_2021": 0.6723750000000006,
+                "october_2021": 2.2849047619047615,
+                "september_2022": 1.6770138888888892
+              }
+            },
+            "Procedural": {
+              "n": 8,
+              "mean": -1.1273184523809523,
+              "positive": 3,
+              "negative": 5,
+              "ties": 0,
+              "omission_range": [
+                -1.3611853741496598,
+                -0.564530612244898
+              ],
+              "by_group": {
+                "april_2022": -0.8993392857142856,
+                "february_2023": 0.1625,
+                "january_2022": -1.1235,
+                "march_2023": 0.111875,
+                "may_2022": -0.17450000000000004,
+                "november_2021": -5.066833333333333,
+                "october_2021": -2.5385,
+                "september_2022": 0.50975
+              }
+            },
+            "Urchins Only": {
+              "n": 8,
+              "mean": 0.03637301587301586,
+              "positive": 2,
+              "negative": 2,
+              "ties": 4,
+              "omission_range": [
+                0.000965986394557823,
+                0.051315192743764164
+              ],
+              "by_group": {
+                "april_2022": -0.06822222222222223,
+                "february_2023": 0,
+                "january_2022": 0.28422222222222215,
+                "march_2023": 0,
+                "may_2022": 0,
+                "november_2021": -0.06344444444444444,
+                "october_2021": 0,
+                "september_2022": 0.13842857142857143
+              }
+            }
+          },
+          "contrasts": {
+            "interaction_none_all": {
+              "n": 8,
+              "mean": 0.5839397321428572,
+              "positive": 5,
+              "negative": 3,
+              "ties": 0,
+              "omission_range": [
+                0.16728656462585048,
+                0.9995561224489797
+              ],
+              "by_group": {
+                "april_2022": 0.39333333333333287,
+                "february_2023": -0.9911249999999994,
+                "january_2022": 1.178944444444444,
+                "march_2023": -2.325375,
+                "may_2022": 1.5892500000000003,
+                "november_2021": -0.15353571428571344,
+                "october_2021": 3.5005119047619044,
+                "september_2022": 1.4795138888888892
+              }
+            },
+            "interaction_none_procedural": {
+              "n": 8,
+              "mean": 2.0781867559523812,
+              "positive": 6,
+              "negative": 2,
+              "ties": 0,
+              "omission_range": [
+                1.5551836734693878,
+                2.7109277210884355
+              ],
+              "by_group": {
+                "april_2022": 1.7376726190476184,
+                "february_2023": -1.0674999999999994,
+                "january_2022": 4.535069444444444,
+                "march_2023": -2.351,
+                "may_2022": 2.0413750000000004,
+                "november_2021": 5.739208333333334,
+                "october_2021": 4.8234047619047615,
+                "september_2022": 1.1672638888888893
+              }
+            },
+            "interaction_procedural_all": {
+              "n": 8,
+              "mean": -1.4942470238095238,
+              "positive": 3,
+              "negative": 5,
+              "ties": 0,
+              "omission_range": [
+                -1.7523180272108843,
+                -0.865890306122449
+              ],
+              "by_group": {
+                "april_2022": -1.3443392857142857,
+                "february_2023": 0.076375,
+                "january_2022": -3.356125,
+                "march_2023": 0.025624999999999995,
+                "may_2022": -0.45212500000000005,
+                "november_2021": -5.892744047619047,
+                "october_2021": -1.322892857142857,
+                "september_2022": 0.31225
+              }
+            },
+            "exclusion_No N": {
+              "n": 8,
+              "mean": 5.77953943452381,
+              "positive": 8,
+              "negative": 0,
+              "ties": 0,
+              "omission_range": [
+                5.141384353741497,
+                6.221820578231292
+              ],
+              "by_group": {
+                "april_2022": 4.866458333333334,
+                "february_2023": 4.980625,
+                "january_2022": 10.246625000000002,
+                "march_2023": 5.769375,
+                "may_2022": 7.229749999999999,
+                "november_2021": 5.012535714285715,
+                "october_2021": 2.6835714285714287,
+                "september_2022": 5.447374999999999
+              }
+            },
+            "procedural_No N": {
+              "n": 8,
+              "mean": 1.3926168154761907,
+              "positive": 5,
+              "negative": 2,
+              "ties": 1,
+              "omission_range": [
+                0.584640306122449,
+                1.6242049319727891
+              ],
+              "by_group": {
+                "april_2022": 1.1398392857142856,
+                "february_2023": -0.063,
+                "january_2022": 0.8611249999999999,
+                "march_2023": 0,
+                "may_2022": 0.3087500000000001,
+                "november_2021": 7.048452380952382,
+                "october_2021": 2.074267857142857,
+                "september_2022": -0.2285
+              }
+            },
+            "exclusion_N+": {
+              "n": 8,
+              "mean": 6.363479166666667,
+              "positive": 8,
+              "negative": 0,
+              "ties": 0,
+              "omission_range": [
+                5.640323412698413,
+                6.780547619047619
+              ],
+              "by_group": {
+                "april_2022": 5.259791666666667,
+                "february_2023": 3.9895,
+                "january_2022": 11.425569444444445,
+                "march_2023": 3.444,
+                "may_2022": 8.818999999999999,
+                "november_2021": 4.859000000000001,
+                "october_2021": 6.184083333333334,
+                "september_2022": 6.926888888888889
+              }
+            },
+            "procedural_N+": {
+              "n": 8,
+              "mean": -0.10163020833333328,
+              "positive": 5,
+              "negative": 3,
+              "ties": 0,
+              "omission_range": [
+                -0.28125000000000006,
+                0.240279761904762
+              ],
+              "by_group": {
+                "april_2022": -0.20450000000000002,
+                "february_2023": 0.013374999999999998,
+                "january_2022": -2.495,
+                "march_2023": 0.025624999999999995,
+                "may_2022": -0.14337499999999997,
+                "november_2021": 1.155708333333334,
+                "october_2021": 0.7513749999999999,
+                "september_2022": 0.08374999999999999
+              }
+            }
+          },
+          "cell_means": {
+            "All Present": {
+              "No N": 1.0394151785714285,
+              "N+": 1.40634375
+            },
+            "None Present": {
+              "No N": 6.818954613095238,
+              "N+": 7.769822916666667
+            },
+            "Procedural": {
+              "No N": 2.432031994047619,
+              "N+": 1.3047135416666666
+            },
+            "Urchins Only": {
+              "No N": 0.08230555555555556,
+              "N+": 0.11867857142857142
+            }
+          }
+        },
+        "log1p_g": {
+          "nutrient": {
+            "All Present": {
+              "n": 8,
+              "mean": 0.10620869094617272,
+              "positive": 7,
+              "negative": 1,
+              "ties": 0,
+              "omission_range": [
+                0.06415745268516325,
+                0.18822464024228644
+              ],
+              "by_group": {
+                "april_2022": 0.17451379163911557,
+                "february_2023": 0.06556856713156216,
+                "january_2022": 0.400567358773239,
+                "march_2023": 0.07171096756532717,
+                "may_2022": 0.1639983020681525,
+                "november_2021": 0.3451250380516737,
+                "october_2021": -0.4679029541266233,
+                "september_2022": 0.0960884564669349
+              }
+            },
+            "None Present": {
+              "n": 8,
+              "mean": 0.05079103204223298,
+              "positive": 5,
+              "negative": 3,
+              "ties": 0,
+              "omission_range": [
+                0.006225174000431607,
+                0.12323071009199839
+              ],
+              "by_group": {
+                "april_2022": 0.13239045775031122,
+                "february_2023": -0.4562867143061249,
+                "january_2022": 0.2603839364206917,
+                "march_2023": -0.2988099421906396,
+                "may_2022": 0.20201094891306326,
+                "november_2021": -0.02937044689255197,
+                "october_2021": 0.3627520383348426,
+                "september_2022": 0.23325797830827155
+              }
+            },
+            "Procedural": {
+              "n": 8,
+              "mean": -0.18559317744616435,
+              "positive": 3,
+              "negative": 5,
+              "ties": 0,
+              "omission_range": [
+                -0.25076645502665995,
+                -0.1230306971023174
+              ],
+              "by_group": {
+                "april_2022": -0.3501204448172384,
+                "february_2023": 0.09709093813430439,
+                "january_2022": -0.4033437507081261,
+                "march_2023": 0.0799023548167987,
+                "may_2022": -0.13434047035438643,
+                "november_2021": -0.4210232724048788,
+                "october_2021": -0.623530539853093,
+                "september_2022": 0.27061976561730483
+              }
+            },
+            "Urchins Only": {
+              "n": 8,
+              "mean": 0.019355575177274077,
+              "positive": 2,
+              "negative": 2,
+              "ties": 4,
+              "omission_range": [
+                -0.0017438530701251256,
+                0.030092907712584833
+              ],
+              "by_group": {
+                "april_2022": -0.053190618871973,
+                "february_2023": 0,
+                "january_2022": 0.1670515729090685,
+                "march_2023": 0,
+                "may_2022": 0,
+                "november_2021": -0.055805752569901224,
+                "october_2021": 0,
+                "september_2022": 0.09678939995099835
+              }
+            }
+          },
+          "contrasts": {
+            "interaction_none_all": {
+              "n": 8,
+              "mean": -0.05541765890393973,
+              "positive": 3,
+              "negative": 5,
+              "ties": 0,
+              "omission_range": [
+                -0.1819994662418548,
+                0.01121628717230988
+              ],
+              "by_group": {
+                "april_2022": -0.04212333388880435,
+                "february_2023": -0.521855281437687,
+                "january_2022": -0.14018342235254733,
+                "march_2023": -0.3705209097559668,
+                "may_2022": 0.038012646844910764,
+                "november_2021": -0.3744954849442257,
+                "october_2021": 0.8306549924614659,
+                "september_2022": 0.13716952184133666
+              }
+            },
+            "interaction_none_procedural": {
+              "n": 8,
+              "mean": 0.23638420948839733,
+              "positive": 5,
+              "negative": 3,
+              "ties": 0,
+              "omission_range": [
+                0.12925587110274903,
+                0.3492073326210869
+              ],
+              "by_group": {
+                "april_2022": 0.48251090256754964,
+                "february_2023": -0.5533776524404292,
+                "january_2022": 0.6637276871288178,
+                "march_2023": -0.3787122970074383,
+                "may_2022": 0.3363514192674497,
+                "november_2021": 0.39165282551232683,
+                "october_2021": 0.9862825781879356,
+                "september_2022": -0.03736178730903328
+              }
+            },
+            "interaction_procedural_all": {
+              "n": 8,
+              "mean": -0.29180186839233707,
+              "positive": 3,
+              "negative": 5,
+              "ties": 0,
+              "omission_range": [
+                -0.35842089375558095,
+                -0.2186434053796188
+              ],
+              "by_group": {
+                "april_2022": -0.524634236456354,
+                "february_2023": 0.03152237100274223,
+                "january_2022": -0.8039111094813651,
+                "march_2023": 0.008191387251471532,
+                "may_2022": -0.2983387724225389,
+                "november_2021": -0.7661483104565525,
+                "october_2021": -0.15562758572646973,
+                "september_2022": 0.17453130915036993
+              }
+            },
+            "exclusion_No N": {
+              "n": 8,
+              "mean": 1.5458904228642132,
+              "positive": 8,
+              "negative": 0,
+              "ties": 0,
+              "omission_range": [
+                1.4856760018831328,
+                1.6780326086661688
+              ],
+              "by_group": {
+                "april_2022": 1.4094735277332973,
+                "february_2023": 1.6005540001862886,
+                "january_2022": 1.967391369731776,
+                "march_2023": 1.6357326126933969,
+                "may_2022": 1.9505659783292206,
+                "november_2021": 1.5219756588390254,
+                "october_2021": 0.6208951222505243,
+                "september_2022": 1.6605351131501764
+              }
+            },
+            "procedural_No N": {
+              "n": 8,
+              "mean": 0.29196321446925416,
+              "positive": 5,
+              "negative": 2,
+              "ties": 1,
+              "omission_range": [
+                0.16860438244467996,
+                0.35863799600104396
+              ],
+              "by_group": {
+                "april_2022": 0.454855537715579,
+                "february_2023": -0.04690018130854219,
+                "january_2022": 0.40804179654768846,
+                "march_2023": 0,
+                "may_2022": 0.19974826966023637,
+                "november_2021": 1.1554750386412735,
+                "october_2021": 0.33924551075107234,
+                "september_2022": -0.17476025625327427
+              }
+            },
+            "exclusion_N+": {
+              "n": 8,
+              "mean": 1.4904727639602735,
+              "positive": 8,
+              "negative": 0,
+              "ties": 0,
+              "omission_range": [
+                1.4193147837868652,
+                1.5492976275619408
+              ],
+              "by_group": {
+                "april_2022": 1.367350193844493,
+                "february_2023": 1.0786987187486017,
+                "january_2022": 1.8272079473792286,
+                "march_2023": 1.2652117029374301,
+                "may_2022": 1.9885786251741313,
+                "november_2021": 1.1474801738947997,
+                "october_2021": 1.4515501147119902,
+                "september_2022": 1.7977046349915131
+              }
+            },
+            "procedural_N+": {
+              "n": 8,
+              "mean": 0.000161346076917087,
+              "positive": 3,
+              "negative": 5,
+              "ties": 0,
+              "omission_range": [
+                -0.05543370850991205,
+                0.05673715450700191
+              ],
+              "by_group": {
+                "april_2022": -0.06977869874077497,
+                "february_2023": -0.01537781030579996,
+                "january_2022": -0.39586931293367666,
+                "march_2023": 0.008191387251471532,
+                "may_2022": -0.09859050276230255,
+                "november_2021": 0.389326728184721,
+                "october_2021": 0.1836179250246026,
+                "september_2022": -0.00022894710290433107
+              }
+            }
+          },
+          "cell_means": {
+            "All Present": {
+              "No N": 0.360170527698458,
+              "N+": 0.4663792186446307
+            },
+            "None Present": {
+              "No N": 1.906060950562671,
+              "N+": 1.9568519826049042
+            },
+            "Procedural": {
+              "No N": 0.6521337421677121,
+              "N+": 0.4665405647215478
+            },
+            "Urchins Only": {
+              "No N": 0.04139700733531691,
+              "N+": 0.06075258251259099
+            }
+          }
+        }
+      }
+    },
+    "tidepool": {
+      "status": "COMPLETE_CALENDAR_DATE_CONTRAST",
+      "prionitis_explicit_pre_missing": true,
+      "dates": [
+        "20110713",
+        "20110716",
+        "20110717",
+        "20110719",
+        "20110722"
+      ],
+      "prionitis": {
+        "control": {
+          "n": 4,
+          "pools": {
+            "9": {
+              "values": {
+                "20110713": 5.535,
+                "20110716": 12.88,
+                "20110717": 9.95,
+                "20110719": 9.84,
+                "20110722": 9.56
+              },
+              "late_minus_first": 4.025,
+              "late_minus_july16": -3.3200000000000003,
+              "july16_minus_first": 7.345000000000001
+            },
+            "15": {
+              "values": {
+                "20110713": 5.833,
+                "20110716": 15.344,
+                "20110717": 14.05,
+                "20110719": 16.07,
+                "20110722": 12.22
+              },
+              "late_minus_first": 6.3870000000000005,
+              "late_minus_july16": -3.1239999999999988,
+              "july16_minus_first": 9.511
+            },
+            "22": {
+              "values": {
+                "20110713": 5.867,
+                "20110716": 10.102,
+                "20110717": 9.33,
+                "20110719": 9.13,
+                "20110722": 10.67
+              },
+              "late_minus_first": 4.803,
+              "late_minus_july16": 0.5679999999999996,
+              "july16_minus_first": 4.235
+            },
+            "40": {
+              "values": {
+                "20110713": 5.867,
+                "20110716": 7.293,
+                "20110717": 12.99,
+                "20110719": 13.81,
+                "20110722": 7.58
+              },
+              "late_minus_first": 1.713,
+              "late_minus_july16": 0.2869999999999999,
+              "july16_minus_first": 1.4260000000000002
+            }
+          },
+          "date_means": {
+            "20110713": 5.7755,
+            "20110716": 11.40475,
+            "20110717": 11.58,
+            "20110719": 12.2125,
+            "20110722": 10.0075
+          },
+          "late_above_first": 4,
+          "late_below_july16": 2,
+          "late_minus_first": {
+            "n": 4,
+            "mean": 4.232,
+            "positive": 4,
+            "negative": 0,
+            "ties": 0,
+            "omission_range": [
+              3.513666666666667,
+              5.071666666666667
+            ],
+            "by_group": {
+              "9": 4.025,
+              "15": 6.3870000000000005,
+              "22": 4.803,
+              "40": 1.713
+            }
+          },
+          "late_minus_july16": {
+            "n": 4,
+            "mean": -1.3972499999999999,
+            "positive": 2,
+            "negative": 2,
+            "ties": 0,
+            "omission_range": [
+              -2.052333333333333,
+              -0.7563333333333331
+            ],
+            "by_group": {
+              "9": -3.3200000000000003,
+              "15": -3.1239999999999988,
+              "22": 0.5679999999999996,
+              "40": 0.2869999999999999
+            }
+          }
+        },
+        "removal": {
+          "n": 4,
+          "pools": {
+            "8": {
+              "values": {
+                "20110713": 6.354,
+                "20110716": 12.482,
+                "20110717": 13.92,
+                "20110719": 23.4,
+                "20110722": 15.53
+              },
+              "late_minus_first": 9.175999999999998,
+              "late_minus_july16": 3.048,
+              "july16_minus_first": 6.127999999999999
+            },
+            "10": {
+              "values": {
+                "20110713": 6.225,
+                "20110716": 8.138,
+                "20110717": 8.34,
+                "20110719": 7.88,
+                "20110722": 10.4
+              },
+              "late_minus_first": 4.175000000000001,
+              "late_minus_july16": 2.2620000000000005,
+              "july16_minus_first": 1.9130000000000003
+            },
+            "18": {
+              "values": {
+                "20110713": 6.741,
+                "20110716": 15.667,
+                "20110717": 27.29,
+                "20110719": 18.51,
+                "20110722": 21.93
+              },
+              "late_minus_first": 15.189,
+              "late_minus_july16": 6.263,
+              "july16_minus_first": 8.926
+            },
+            "21": {
+              "values": {
+                "20110713": 5.938,
+                "20110716": 14.532,
+                "20110717": 14.72,
+                "20110719": 77.32,
+                "20110722": 150.67
+              },
+              "late_minus_first": 144.732,
+              "late_minus_july16": 136.13799999999998,
+              "july16_minus_first": 8.594000000000001
+            }
+          },
+          "date_means": {
+            "20110713": 6.3145,
+            "20110716": 12.70475,
+            "20110717": 16.0675,
+            "20110719": 31.7775,
+            "20110722": 49.63249999999999
+          },
+          "late_above_first": 4,
+          "late_below_july16": 0,
+          "late_minus_first": {
+            "n": 4,
+            "mean": 43.318,
+            "positive": 4,
+            "negative": 0,
+            "ties": 0,
+            "omission_range": [
+              9.513333333333334,
+              56.36566666666667
+            ],
+            "by_group": {
+              "8": 9.175999999999998,
+              "10": 4.175000000000001,
+              "18": 15.189,
+              "21": 144.732
+            }
+          },
+          "late_minus_july16": {
+            "n": 4,
+            "mean": 36.927749999999996,
+            "positive": 4,
+            "negative": 0,
+            "ties": 0,
+            "omission_range": [
+              3.857666666666667,
+              48.48299999999999
+            ],
+            "by_group": {
+              "8": 3.048,
+              "10": 2.2620000000000005,
+              "18": 6.263,
+              "21": 136.13799999999998
+            }
+          }
+        }
+      },
+      "corallina": {
+        "pre_n": 6,
+        "pre_mean": 5.603666666666667,
+        "pre_max": 5.945,
+        "july16": {
+          "control": {
+            "n": 4,
+            "mean": 11.51975,
+            "above_unpaired_pre_max": 4
+          },
+          "removal": {
+            "n": 4,
+            "mean": 8.386750000000001,
+            "above_unpaired_pre_max": 3
+          }
+        }
+      }
+    }
+  },
+  "run": 47861799184,
+  "job": 146777559952,
+  "arithmetic_audit": {
+    "verified_contrasts": [
+      "raw_g interaction_none_all",
+      "raw_g interaction_none_procedural",
+      "raw_g interaction_procedural_all",
+      "raw_g exclusion_No N",
+      "raw_g procedural_No N",
+      "raw_g exclusion_N+",
+      "raw_g procedural_N+",
+      "log1p_g interaction_none_all",
+      "log1p_g interaction_none_procedural",
+      "log1p_g interaction_procedural_all",
+      "log1p_g exclusion_No N",
+      "log1p_g procedural_No N",
+      "log1p_g exclusion_N+",
+      "log1p_g procedural_N+"
+    ],
+    "ratio_of_equal_trial_cell_means": {
+      "ambient": 6.560376213157869,
+      "enriched": 5.524839084801754
+    },
+    "isotope": {
+      "control": {
+        "median_late_minus_first": 4.414,
+        "mean": 4.232
+      },
+      "removal": {
+        "median_late_minus_first": 12.1825,
+        "mean": 43.318
+      }
+    },
+    "verified": "Recomputed from saved trial summaries and same-pool calendar-date records; no earlier successful fit rerun."
+  }
+}

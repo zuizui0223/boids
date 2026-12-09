@@ -1,0 +1,243 @@
+{
+  "status": "SOURCE_ONLY",
+  "no_fit": true,
+  "sha256": "9bc469ddac7f3a083b71bece6de8dad140d99a579aa74dff40693e0778f15c63",
+  "code_sha256": "82f574abfac821e96b33f08a076e04ca25f3654eeee86ea33221beea894304c6",
+  "rows": 33481,
+  "trials": 4303,
+  "individuals": 140,
+  "batches": 18,
+  "pools": 4,
+  "labels": {
+    "Treatment": [
+      "Control",
+      "Food"
+    ],
+    "PROBLEM": [
+      "0",
+      "2"
+    ],
+    "Presence": [
+      "0",
+      "1"
+    ],
+    "Bite": [
+      "0",
+      "1",
+      "NA"
+    ],
+    "Groupsize": [
+      "7",
+      "8"
+    ],
+    "Session": [
+      "F1",
+      "F2"
+    ],
+    "Sex": [
+      "Female",
+      "Male"
+    ],
+    "Day": [
+      "1",
+      "2"
+    ]
+  },
+  "trial_metadata_conflicts": {
+    "PROBLEM": 0,
+    "Pool": 0,
+    "Batch.ID": 0,
+    "Groupsize": 0,
+    "Date": 0,
+    "Day": 0,
+    "Treatment": 0,
+    "Session": 0,
+    "Trial_nr": 0,
+    "Zone": 0
+  },
+  "duplicate_trial_individual": 0,
+  "membership_count_distribution": {
+    "7": 943,
+    "8": 3360
+  },
+  "group_size_disagreements": 0,
+  "trial_counts_by_treatment_problem": {
+    "Food|0": 2137,
+    "Control|0": 2160,
+    "Food|2": 6
+  },
+  "code_semantics": [
+    {
+      "line": 63,
+      "text": "## PROBLEM = 0 = reliable data"
+    },
+    {
+      "line": 64,
+      "text": "## PROBLEM = 1 = absence/presence cannot be trusted (N = 0 for mixed groups)"
+    },
+    {
+      "line": 65,
+      "text": "## PROBLEM = 2 = bites could not be determined for each individual (N = 6 for mixed groups)"
+    },
+    {
+      "line": 74,
+      "text": "data_2019 <- read.csv(\"Data_2019_Trials.csv\", header = TRUE)"
+    },
+    {
+      "line": 79,
+      "text": "# PROBLEM        : Code to indicate reliability/clarity of the video (0 = OK, 1 = ID is not all reliable, 2 = bites are unreliable)"
+    },
+    {
+      "line": 90,
+      "text": "# Any.bite       : Indicator if any bites were taken by any of the fish while present at the patch during the trial/presentation (1 = Yes)"
+    },
+    {
+      "line": 91,
+      "text": "# Total.fish.bite: The total number of unique fish that were feeding while present at the patch during the trial/presentation"
+    },
+    {
+      "line": 96,
+      "text": "# Arrival.Rank   : The arrival rank of the subject fish at the patch (e.g. \"1\" is first to arrive)"
+    },
+    {
+      "line": 101,
+      "text": "data_2019$PROBLEM <- as.factor(as.character(data_2019$PROBLEM))"
+    },
+    {
+      "line": 110,
+      "text": "data_2019$Any.bite <- as.factor(as.character(data_2019$Any.bite))"
+    },
+    {
+      "line": 116,
+      "text": "# NA in Total fish, Any.bite and Total.fish.bite need to be replaced with observation value"
+    },
+    {
+      "line": 129,
+      "text": "data_2019$Total.fish.bite[is.na(data_2019$Total.fish.bite)] <- 0"
+    },
+    {
+      "line": 130,
+      "text": "data_2019$Any.bite[is.na(data_2019$Any.bite)] <- 0"
+    },
+    {
+      "line": 151,
+      "text": "  mutate(Sequence = factor(ifelse(Treatment == \"Control\" & Day == \"1\" | Treatment == \"Food\" & Day == \"2\", \"Control-Food\", \"Food-Control\")))"
+    },
+    {
+      "line": 155,
+      "text": "  mutate(Carry_over = factor(case_when((Day == \"2\" & Treatment == \"Control\") ~ \"co_Food\", "
+    },
+    {
+      "line": 156,
+      "text": "                                       (Day == \"2\" & Treatment == \"Food\") ~ \"co_Control\","
+    },
+    {
+      "line": 228,
+      "text": "for.motiv <- aggregate((Total.fish.bite / Total.fish) ~ Batch.ID,"
+    },
+    {
+      "line": 229,
+      "text": "  data = subset(distinct(data_2019[, c(1, 4, 8, 2, 15, 16, 18)]), Treatment == \"Food\" & RESPONSE == \"1\" & PROBLEM == \"0\"),"
+    },
+    {
+      "line": 238,
+      "text": "  mutate(Sequence = factor(ifelse(Treatment == \"Control\" & Day == \"1\" | Treatment == \"Food\" & Day == \"2\", \"Control-Food\", \"Food-Control\")))"
+    },
+    {
+      "line": 242,
+      "text": "  mutate(Carry_over = factor(case_when((Day == \"2\" & Treatment == \"Control\") ~ \"co_Food\", "
+    },
+    {
+      "line": 243,
+      "text": "                                       (Day == \"2\" & Treatment == \"Food\") ~ \"co_Control\","
+    },
+    {
+      "line": 309,
+      "text": "  grname = \"Batch.ID\", subset(SNdata_2019_grp, Treatment == \"Control\"), datatype = \"Gaussian\","
+    },
+    {
+      "line": 321,
+      "text": "#              grname = \"Batch.ID\", subset(SNdata_2019_grp, Treatment == \"Control\"), datatype = \"Gaussian\","
+    },
+    {
+      "line": 333,
+      "text": "              grname = \"Batch.ID\", subset(SNdata_2019_grp, Treatment == \"Food\"), datatype = \"Gaussian\","
+    },
+    {
+      "line": 345,
+      "text": "#  grname = \"Batch.ID\", subset(SNdata_2019_grp, Treatment == \"Food\"), datatype = \"Gaussian\","
+    },
+    {
+      "line": 357,
+      "text": "              grname = \"Batch.ID\", subset(SNdata_2019_grp, Treatment == \"Food\" & Session_soc != \"S0\"), datatype = \"Gaussian\","
+    },
+    {
+      "line": 369,
+      "text": "#  grname = \"Batch.ID\", subset(SNdata_2019_grp, Treatment == \"Food\" & Session_soc != \"S0\"), datatype = \"Gaussian\","
+    },
+    {
+      "line": 380,
+      "text": "              grname = \"Batch.ID\", subset(SNdata_2019_grp, Treatment == \"Food\" & Session_soc != \"S2\"), datatype = \"Gaussian\","
+    },
+    {
+      "line": 395,
+      "text": "levene_c <- subset(SNdata_2019_grp, Treatment == \"Control\") %>% levene_test(soctime ~ Session_soc)"
+    },
+    {
+      "line": 401,
+      "text": "levene_f <- subset(SNdata_2019_grp, Treatment == \"Food\") %>% levene_test(soctime ~ Session_soc)"
+    },
+    {
+      "line": 1330,
+      "text": "data_food_response <- subset(data_2019, Treatment == \"Food\" & RESPONSE == \"1\")"
+    },
+    {
+      "line": 1366,
+      "text": "data_2019_f0 <- subset(data_2019, Treatment == \"Food\" & PROBLEM == \"0\")"
+    },
+    {
+      "line": 1405,
+      "text": "S0_food <- subset(SNdata_2019_grp, Treatment == \"Food\" & Session_soc == \"S0\")"
+    },
+    {
+      "line": 1411,
+      "text": "S1_food <- subset(SNdata_2019_grp, Treatment == \"Food\" & Session_soc == \"S1\")"
+    },
+    {
+      "line": 1521,
+      "text": "  mutate(Sequence = factor(ifelse(Treatment == \"Control\" & Network == \"1+2\" | Treatment == \"Food\" & Network == \"3+4\", \"Control-Food\", \"Food-Control\")))"
+    },
+    {
+      "line": 1525,
+      "text": "  mutate(Carry_over = factor(case_when((Network == \"3+4\" & Treatment == \"Control\") ~ \"co_Food\", "
+    },
+    {
+      "line": 1526,
+      "text": "                                       (Network == \"3+4\" & Treatment == \"Food\") ~ \"co_Control\","
+    },
+    {
+      "line": 2018,
+      "text": "SNdata_2019_grp3_1 <- subset(SNdata_2019_grp3, Treatment == \"Food\" & Day == \"First day\")"
+    },
+    {
+      "line": 2019,
+      "text": "SNdata_2019_grp3_2 <- subset(SNdata_2019_grp3, Treatment == \"Food\" & Day == \"Second day\")"
+    },
+    {
+      "line": 2020,
+      "text": "SNdata_2019_grp3_3 <- subset(SNdata_2019_grp3, Treatment == \"Control\" & Day == \"First day\")"
+    },
+    {
+      "line": 2021,
+      "text": "SNdata_2019_grp3_4 <- subset(SNdata_2019_grp3, Treatment == \"Control\" & Day == \"Second day\")"
+    }
+  ],
+  "execution": {
+    "run": 48074127747,
+    "job": 147504463229,
+    "protocol": "c9353034c1ee2cf4a61eb5467c99652a3ed7ffdd",
+    "implementation": "6d7de328916c1c1c10b55b2536c58217c458bc99",
+    "workflow": "937847dffb53eac3a1613a3969f50ea07f78c2c8",
+    "no_fit": true
+  }
+}

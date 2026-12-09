@@ -1,0 +1,20 @@
+name: Grazer recovery seasonal endpoint contrasts v88
+'on':
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-grazer-recovery-v88.yml']
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 validation_predator_feedback_v1/grazer_recovery_v88.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: predator-v88-results
+          path: predator_v88_results/
+          if-no-files-found: warn

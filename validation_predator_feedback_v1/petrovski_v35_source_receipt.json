@@ -1,0 +1,96 @@
+{
+  "status": "SOURCE_ONLY",
+  "no_fit": true,
+  "record": 8245099,
+  "files": [
+    {
+      "name": "README.md",
+      "bytes": 5222,
+      "md5": "e6a9c5fb8813030add979f7599fbf408",
+      "sha256": "a609cc234c9e6b524d8e46b8812004faf6bc3080cb561a61ee682a6c6aa01427",
+      "status": "HASH_VERIFIED",
+      "readme": "# Title of Dataset: Energetic consequences of prey type in little penguins (Eudyptula minor)\n\nSummary of dataset: Little penguin animal-borne camera ethograms and prey encounter summaries\n\nDate of data collection: 2015 - 2016\n\nGeographic location of data collection: Gabo Island and London Bridge, Victoria, Australia\n\n## Description of the Data and file structure\n\n1. File List:\n\nA) GI 2016 folder\nB) LB 2015 folder\nC) prey_captures_summary_Nov_2022.csv\n\n\n#########################################################################\n\nData-specific information for: GI (Gabo Island) 2016 and LB (London Bridge) 2015 folders\n\nEach site folder contains folders for each little penguin individual with frame-by-frame ethograms of activity  while the animal was at sea. A row represents a frame from the video footage (28 frames per second)\n\nData sheets are extracted from Solomon Coder software where each video recording corresponds to its own csv file. Where behaviour is present, values are present in cells. Blank cells represent no data or no behaviour present.\n\nVariable list:\n\n  * Time: running time of video recording (s)\n\n  * Water column behaviour includes:\n    *Preening (P) - any preening behaviour on water surface\n    *Surface (S) - resting on water surface\n    *Diving (D) - swimming at depth \n    *Transiting (T) - swimming on or just below the water surface\n    *Ascending (AS) - Ascending up the water column after a dive\n    *Descending (DE) - Descending down the water column at the beginning of a dive\n  \n  *Prey present: Prey item in view. Includes:\n    *Anchovy, Pilchard, Sprat, Juvenile clupeoid, Crustacea, Jellyfish, Squid, Unidentifiable, Other prey, Multi-prey \n  \n  *Prey abundance: Number of identified prey items in view. Includes:\n    *1, 2, 3, 4, 5, school - low density, school - med density, school - high density\n  \n  *Foraging Behaviour includes:\n    *Chase: obvious speed increase towards prey item\n    *Strike forward: Attempt to strike for prey item, bill facing forward\n    *Strike left: Attempt to strike for prey item, bill facing left\n    *Strike right: Atempt to strike for prey item, bill facing right\n    *Handling: Prey item in bird mouth and processing/handling behaviour occurring\n  \n  *Conspecifics/Heterospecifics identifies any non prey items in camera view. Includes:\n    *Conspecific (little penguin), shearwater, fur seal, gannet, other, multi heterospecifics\n  \n  *Cons/Hetero Abundance: Number of conspecifics or heterospecifics in view. Includes values:\n    *1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 10+\n  \n  *Comments: any comments related to or to further explain any of the existing variables or note any further observations\n\n#########################################################################\n\nData-specific information for: Prey_captures_summary_Nov_2022.csv \n\nContains all prey encounters for all study individuals (data extracted from the ethograms)\n\n1. Variable list:\n\n  *id2: Individual penguin ID\n  \n  *sex: penguin sex code\n  \n  *Prey.type2: Prey item/s identified in camera view\n  \n  *Prey.abundance: number of identified prey in camera view\n  \n  *Present: number of frames prey item was only present in camera view (no encounter)\n  \n  *Chase: number of frames chase occurred during prey encounter\n  \n  *Chase.time.sec: duration of chase during prey encounter (s)\n  \n  *Strike: number of frames of strike towards prey item\n  \n  *Strike.time.s: duration of strike during prey encounter (s)\n  \n  *Chase+strike: combined number of frames chase and strike occurred during prey encounter\n  \n  *Chase.strike.time.sec: duration of chase and strike time during prey encounter (s)\n  \n  *Handling: number of frames penguin was handling/processing prey item\n  \n  *Handling.time.sec: duration of handling time during prey encounter (s)\n  \n  *Strike+handling: combined number of frames strike and handling occurred during prey encounter\n  \n  *Strikehandling.time.sec: duration of strike and handling time during prey encounter (s)\n  \n  *Total.Foraging: combined number of frames for chase, strike and handling during prey encounter\n  \n  *Total.Foraging.time.sec: duration of total foraging time (chase, strike, handling, s)\n  \n  *frames: total number of frames for the prey encounter including prey present\n  \n  *Colony: site where data was collected\n  \n  *Mass: mass of penguin (g)\n  \n  *Bill.length: penguin bill length (mm)\n  \n  *Bill.width: penguin bill width (mm)\n  \n  *Head.length: penguin head length (mm)\n  \n  *Flipper.length: penguin flipper length (mm)\n  \n  *energy.expended.J.s: energy expended (J/s), calculated from total foraging time and energy expenditure value (20 J/kg/s)\n  \n  *GE prey type: Gross energy content of prey type (J, estimated from literature)\n  \n  *FE.J.s: Foraging efficiency (J/s), calculated from GE prey type, energy expended.J.s and total foraging time\n  \n  *FE.kj.s: Foraging efficiency (kJ/s), calculated by converting J/s to kJ/s\n  \n  *energy.expended.kJ.s: Energy expended (kJ/s), calculated by converting J/s to kJ/s\n\n2. Specialized formats or other abbreviations used:\nF = female, M = male, GI = Gabo Island, LB = London Bridge\n\n## Sharing/access Information\n\nWas data derived from another source? No\n\nIf yes, list source(s): NA\n"
+    },
+    {
+      "name": "Prey_captures_summary_Nov_2022.csv",
+      "bytes": 319550,
+      "md5": "6cdfd16f74640b07ce4b5e4b5465f159",
+      "sha256": "9b6043a20b6a0e0d5ce7adbb52b6deb0bfbc451c27d2eb77b1f8aa031a652357",
+      "status": "HASH_VERIFIED",
+      "rows": 2078,
+      "columns": [
+        "id2",
+        "sex",
+        "Prey.type2",
+        "Prey.abundance",
+        "Present",
+        "Chase",
+        "Chase.time.sec",
+        "Strike",
+        "Strike.time.sec",
+        "Chase+strike",
+        "Chase.strike.time.sec",
+        "Handling",
+        "Handling.time.sec",
+        "Strike+handling",
+        "Strikehandling.time.sec",
+        "Total.Foraging",
+        "Total.Foraging.time.sec",
+        "frames",
+        "Colony",
+        "Mass",
+        "Bill.length",
+        "Bill.width",
+        "Head.length",
+        "Flipper.length",
+        "energy.expended.J.s",
+        "GE prey type (J)",
+        "FE.J.s",
+        "FE.kj.s",
+        "energy.expended.kJ.s"
+      ],
+      "malformed": 0,
+      "nonempty": {
+        "id2": 2078,
+        "sex": 2078,
+        "Prey.type2": 2078,
+        "Prey.abundance": 2078,
+        "Present": 2078,
+        "Chase": 2078,
+        "Chase.time.sec": 2078,
+        "Strike": 2078,
+        "Strike.time.sec": 2078,
+        "Chase+strike": 2078,
+        "Chase.strike.time.sec": 2078,
+        "Handling": 2078,
+        "Handling.time.sec": 2078,
+        "Strike+handling": 2078,
+        "Strikehandling.time.sec": 2078,
+        "Total.Foraging": 2078,
+        "Total.Foraging.time.sec": 2078,
+        "frames": 2078,
+        "Colony": 2078,
+        "Mass": 2078,
+        "Bill.length": 2078,
+        "Bill.width": 2078,
+        "Head.length": 2078,
+        "Flipper.length": 2078,
+        "energy.expended.J.s": 2078,
+        "GE prey type (J)": 2078,
+        "FE.J.s": 2078,
+        "FE.kj.s": 2078,
+        "energy.expended.kJ.s": 2078
+      },
+      "key_candidates": {
+        "id2": {
+          "distinct": 33
+        },
+        "Colony": {
+          "distinct": 2
+        }
+      }
+    }
+  ],
+  "run": 47729907185,
+  "job": 146336654423
+}

@@ -1,0 +1,129 @@
+{
+  "status": "SOURCE_ONLY",
+  "files": [
+    {
+      "name": "rsos211171_si_001.R",
+      "file_id": 35320315,
+      "http": 200,
+      "bytes": 658,
+      "sha256": "d81069ef5d53c96f00b6ffb6cb3426f4931885c60eedf1f69ca452812d33f80f",
+      "provider_md5": "1b276ff1d5d5bf227da3ce0d1a24de70",
+      "analysis_code": "\r\nlibrary(lme4) #or lmerTest to see P-value \r\ninstall.packages('Rcpp')\r\n\r\n#data has already been subsetted to total prey captures per patch > 1 and jellyfish removed to accurately calculate to calculate scaled density\r\n\r\ndta <- read.csv(\"MODELRESULT.csv\") \r\nnames(dta)\r\n\r\nm1 <- lmer(log(totaltimeatpatchm)~scaled.dens1*Prey+(1|B_ID),data=dta)\r\nsummary(m1)\r\nm2 <- lmer(log(totaltimeatpatchm)~scaledkj1*Prey+(1|B_ID),data=dta)\r\nsummary(m2)\r\n\r\nlibrary(MuMIn)\r\noptions(na.action = na.fail)\r\nd1 <- dredge(m1)#m2\r\n\r\nsubs <- subset(d1,delta <= 4)\r\nsummary(m2) #m1\r\n\r\n#'Best' model\r\navg.coeffs <-  model.avg(subs,fit=T)\r\nsummary(avg.coeffs)\r\nconfint(m2) #m1\r\n\r\n#END#"
+    },
+    {
+      "name": "rsos211171_si_002.csv",
+      "file_id": 35320318,
+      "http": 200,
+      "bytes": 13257,
+      "sha256": "ddf84eabd543967be3d3314489141625642c33e875a3e4492abcf7034c4c0cde",
+      "provider_md5": "db7e4789d6fc40c2e4b2cafaaea26ae7",
+      "columns": [
+        "Prey",
+        "B_ID",
+        "div.ppat",
+        "avc.pdiv",
+        "tot.cat.ppat",
+        "totaltimeatpatchs",
+        "totaltimeatpatchm",
+        "preygrams",
+        "kJ/g",
+        "TotalGE",
+        "prey length cm",
+        "number of fish per window",
+        "actual window length (cm)",
+        "actual window height (cm)",
+        "true window dimensionscm",
+        "density number.cm.2",
+        "densitym2",
+        "preydensityxgrams",
+        "kJ/gxgdensity",
+        "scaled.dens1",
+        "scaledkj",
+        "scaledkj1"
+      ],
+      "rows": 84,
+      "malformed": 0,
+      "nonempty": {
+        "Prey": 84,
+        "B_ID": 84,
+        "div.ppat": 84,
+        "avc.pdiv": 84,
+        "tot.cat.ppat": 84,
+        "totaltimeatpatchs": 84,
+        "totaltimeatpatchm": 84,
+        "preygrams": 84,
+        "kJ/g": 84,
+        "TotalGE": 84,
+        "prey length cm": 84,
+        "number of fish per window": 84,
+        "actual window length (cm)": 84,
+        "actual window height (cm)": 84,
+        "true window dimensionscm": 84,
+        "density number.cm.2": 84,
+        "densitym2": 84,
+        "preydensityxgrams": 84,
+        "kJ/gxgdensity": 84,
+        "scaled.dens1": 84,
+        "scaledkj": 84,
+        "scaledkj1": 84
+      },
+      "distinct_categorical": {
+        "Prey": {
+          "n": 3,
+          "counts": {
+            "anchovy": 38,
+            "larval fish": 36,
+            "sprat": 10
+          }
+        },
+        "B_ID": {
+          "n": 20,
+          "counts": {
+            "GI-LP1": 2,
+            "GI-LP11": 5,
+            "GI-LP2": 1,
+            "GI-LP3": 3,
+            "GI-LP7": 11,
+            "GI-LP9": 4,
+            "LB-LP1": 12,
+            "LB-LP2": 3,
+            "LB-LP3": 4,
+            "LB-LP4": 8,
+            "LB-LP5": 1,
+            "LB-LP7": 2,
+            "LB-LP9": 1,
+            "GI-LP10": 3,
+            "GI-LP4": 1,
+            "GI-LP6": 12,
+            "LB-LP6": 5,
+            "GI-LP5": 3,
+            "GI-LP8": 2,
+            "LB-LP8": 1
+          }
+        },
+        "preygrams": {
+          "n": 3,
+          "counts": {
+            "5.5": 38,
+            "0.92": 36,
+            "2.6": 10
+          }
+        },
+        "prey length cm": {
+          "n": 3,
+          "counts": {
+            "8": 10,
+            "12": 38,
+            "5.5": 36
+          }
+        },
+        "preydensityxgrams": {
+          "n": 35,
+          "counts": null
+        }
+      }
+    }
+  ],
+  "run": 47710219098,
+  "job": 146273921764
+}

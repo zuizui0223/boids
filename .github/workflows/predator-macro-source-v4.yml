@@ -1,0 +1,25 @@
+name: Macro fish and predator assemblage source gate v4
+on:
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-macro-source-v4.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install openpyxl==3.1.5
+      - run: python validation_predator_feedback_v1/macro_source_v4.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: predator-macro-source-v4
+          path: macro_source_v4.json
+          if-no-files-found: warn

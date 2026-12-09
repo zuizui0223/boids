@@ -1,0 +1,22 @@
+name: PWS observations and independent NZ source admission v30c
+on:
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-pws-nz-admission-v30c.yml']
+permissions:
+  contents: read
+jobs:
+  admission:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python validation_predator_feedback_v1/pws_nz_v30c_admission.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pws-nz-v30c-admission
+          path: pws_nz_v30c_admission.json

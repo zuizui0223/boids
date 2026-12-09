@@ -1,6 +1,116 @@
 # boids — 3D movement rules → ecological patterns → prediction
 
-## Latest: v133 — original tidal × diel effects (2026-11-14 JST)
+## Latest macro result: relative fish availability and seabird breeding in five ecosystems (2026-12-06 JST)
+
+[日本語結果・English Results/Discussion](validation_predator_feedback_v1/V27_FISH_SEABIRD_MACRO_RESULT.md) · [figure](validation_predator_feedback_v1/cury_v27_results/cury_v27_overview.png) · [vector PDF](validation_predator_feedback_v1/cury_v27_results/cury_v27_overview.pdf) · [complete numerical receipt](validation_predator_feedback_v1/cury_v27_results/cury_v27_summary.json)
+
+The frozen predator-feedback v27 reanalysis adds a direct macro comparison of
+relative fish availability and bird reproduction from the published Cury et al.
+observations: **five fish ecosystems, 17 source series, 12 bird labels and 401
+complete pairs**. Within each series, breeding z-scores are compared between
+records with supplied prey z >= 0 and prey z < 0. Series receive equal weight
+within ecosystems, then the five ecosystems receive equal weight.
+
+- **Primary ecological contrast:** **+0.774670 source breeding-series SD units**,
+  positive in **all five fish ecosystems**. Ecosystem values are Benguela
+  **+0.271963**, California **+0.853433**, Alaska **+0.437559**, North Sea
+  **+1.144777**, and Norwegian Sea **+1.165615**. The negative Cape Gannet
+  source series **−0.181604** remains in every relevant table and the figure.
+- **Shared-prey weighting sensitivity:** grouping exact original year/prey-token
+  matches within fixed families gives **+0.786921**, with all five ecosystems
+  positive. Its **189 observed-response exposure groups are not independent
+  replicate counts**; related prey histories and temporal dependence remain.
+- **Arithmetic omissions:** primary means after omitting each fish ecosystem
+  range from **+0.676933 to +0.900346**; sensitivity means range from **+0.697760
+  to +0.915660**. These are descriptive averages, not cross-validation scores or
+  confidence intervals. The separate seven-ecosystem krill-inclusive context is
+  **+0.807918 / +0.816668**, with all original series retained.
+- **Interpretation:** this is a reanalysis of a previously tested relationship,
+  not new independent evidence. Supplied within-series z-scores cannot recover
+  a physical one-third-of-maximum biomass threshold. The contrast is not chicks
+  per nest, a percentage increase, a causal effect or a universal law. No
+  fish-school, tidal or diel mechanism is identified by these observations.
+- **Verification:** protocol and reviewed implementation were committed before
+  the single source-data execution; 13 implementation tests and eight auditor
+  synthetic checks passed. Independent PDF extraction and Decimal arithmetic
+  verified **12,745 fields**, maximum numeric difference **2.22e−16**. All 488
+  original memberships, including incomplete records, remain traceable.
+
+The [source admission and scope record](validation_predator_feedback_v1/V27_SOURCE_ADMISSION_AND_SCOPE.md)
+documents source units and dependencies. Complete signed series/family/ecosystem
+results, all 24 omission means, provenance and the independent audit are saved.
+
+## Supporting result: observed prey and whale feeding dives (2026-12-06 JST)
+
+[日本語要約・English Results/Discussion](validation_predator_feedback_v1/V26_WHALE_PREY_FEEDING_RESULT.md) · [figure](validation_predator_feedback_v1/whale_v26_results/whale_v26_overview.png) · [vector PDF](validation_predator_feedback_v1/whale_v26_results/whale_v26_overview.pdf) · [complete numerical receipt](validation_predator_feedback_v1/whale_v26_results/whale_v26_summary.json)
+
+The frozen v26 reanalysis adds **zero-lunge as well as lunge-positive dives** from
+the published Akiyama et al. source: four humpback whales, 578 observed dive
+records, 251 with lunges and 327 without. The prey is **krill**, depth is the
+whale's **realized maximum dive depth**, and IPD is a camera-derived prey index
+within the same dive. This is a supporting contemporaneous classification task
+with an entire whale held out, not a prospective feeding or macroecological test.
+
+- **Primary added-prey comparison:** D (depth) minus DP (depth + IPD) log loss is
+  **+0.003304**, with **3/4 whales** positive at λ = 0.01. The equal-whale mean
+  becomes **−0.001169** at λ = 0.001 and **+0.035673** at λ = 0.1. Brier score
+  slightly worsens at the primary penalty. A stable positive IPD increment beyond
+  realized depth is not established; the larger sensitivity contrast cannot
+  replace the frozen primary result.
+- **Secondary added-depth comparison:** P minus DP is **+0.075357**, positive for
+  **all four whales at every penalty**. This describes information from realized
+  whale behavior, not a causal effect of independently measured prey-layer depth.
+- **Conditional interpretation:** P alone improves on the prevalence benchmark
+  (log loss **0.434952 vs 0.705105**). The weak incremental result therefore does
+  not imply that prey observations lack information. Primary D and DP losses are
+  **0.362899 and 0.359595**; every individual result and sensitivity is retained.
+- **Verification and limits:** 11 synthetic tests passed; all 36 fits converged;
+  an independent saved-output audit reconstructed all 6,936 prediction records
+  without fitting. Four whales in one bay support signed individual comparisons,
+  with no population confidence interval or p-value. No fish-school mechanism,
+  tide/light effect or cross-site generality follows from these observations.
+
+The [source eligibility update](validation_predator_feedback_v1/V26_SOURCE_ELIGIBILITY_UPDATE.md)
+records why the additional fin-whale and penguin candidates were not admitted.
+The completed pike v25 and earlier results retain their original scope.
+
+## Pike target choice and conditional capture (2026-12-06 JST)
+
+[日本語要約・English Results/Discussion](validation_predator_feedback_v1/V25_PIKE_TARGET_CAPTURE_RESULT.md) · [four-panel figure](validation_predator_feedback_v1/pike_v25_results/pike_v25_overview.png) · [vector PDF](validation_predator_feedback_v1/pike_v25_results/pike_v25_overview.pdf) · [complete numerical receipt](validation_predator_feedback_v1/pike_v25_results/pike_v25_summary.json)
+
+The frozen predator-feedback v25 analysis is complete. This is a **retrospective,
+attack-aligned reanalysis of the published Jolles et al. dataset**, with one entire
+pike held out at a time: 13 pikes, 117 main-school attacks, 4,487 candidate fish
+rows, and 83 captures / 34 escapes among the selected targets. It is not an
+independent new experiment or an early-warning forecast.
+
+- **Target identification:** predator-relative geometry plus within-school
+  distance rank (G) gives 72.37% equal-pike top-one accuracy, compared with 2.68%
+  for uniform choice and 7.43% for the three configuration descriptors alone.
+  G has smaller held-out loss than both benchmarks for all 13 pikes. Geometry at
+  the observed attack may already reflect the predator's realized approach.
+- **Primary added-configuration result:** G minus GC log loss is **+0.00960**,
+  descriptive bootstrap interval **[−0.03161, +0.05023]**, 7/13 positive. An
+  additional transferable configuration gain is not established. GC's secondary
+  75.24% accuracy does not replace the frozen log-loss comparison.
+- **Conditional capture:** adding pre-strike acceleration gives **+0.02056**
+  **[−0.04550, +0.07757]**, 10/13 positive: promising direction, uncertain mean.
+  Further adding configuration gives **−0.03297** **[−0.05794, −0.01199]**, 3/13
+  positive; negative mean and interval persist at all three fixed penalties.
+  This is poorer model transfer, **not a claim that configuration reduces survival**.
+- **Scope and verification:** G already contains collective information through
+  distance rank, and geometry can mediate effects of organization. Thirteen
+  pikes in one arena system do not establish macroecological generality. All
+  234 fits converged under frozen tolerances; 17 synthetic tests and a separate
+  saved-output audit passed. All penalties, per-pike/attack scores, candidate
+  probabilities, scalers and coefficients are retained. Intervals are descriptive
+  conditional on shared-training cross-validation predictions, not population CIs.
+
+The earlier fish-school accessibility, NPPSD, and tidal/rhythm findings retain
+their own observation scales and inference limits; this result does not supply
+a new tide × predator effect or a global pooled estimate.
+
+## Tidal × diel evidence: v133 (2026-11-14 JST)
 
 [日本語の研究結果](docs/V133_FULLTEXT_AND_QUANTITATIVE_TIDE_DIEL_RESULT_JA.md) · [17研究の出典索引](validation_v133/source_evidence_index.json) · [定量図](validation_v133/figures/spoonbill_tide_diel_effects.png)
 

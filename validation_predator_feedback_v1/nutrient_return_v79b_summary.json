@@ -1,0 +1,198 @@
+{
+  "status": "SOURCE_AUDIT_ONLY",
+  "excretion": {
+    "n": 90,
+    "density_labels": [
+      "0",
+      "100",
+      "200"
+    ],
+    "cell_counts": {
+      "19/04/2018|0": 5,
+      "20/04/2018|0": 5,
+      "21/04/2018|0": 5,
+      "22/04/2018|0": 4,
+      "23/04/2018|0": 5,
+      "24/04/2018|0": 6,
+      "19/04/2018|100": 5,
+      "20/04/2018|100": 5,
+      "21/04/2018|100": 5,
+      "22/04/2018|100": 5,
+      "23/04/2018|100": 5,
+      "24/04/2018|100": 5,
+      "19/04/2018|200": 5,
+      "20/04/2018|200": 5,
+      "21/04/2018|200": 5,
+      "22/04/2018|200": 6,
+      "23/04/2018|200": 5,
+      "24/04/2018|200": 4
+    },
+    "unique_date_dose_rep": 90,
+    "numeric_status": {
+      "Mysids_L": {
+        "valid": 90
+      },
+      "P_mgL": {
+        "valid": 90
+      },
+      "NH3N_mgL": {
+        "valid": 90
+      }
+    }
+  },
+  "observations": {
+    "n": 60,
+    "status_counts": {
+      "Mysids": 30,
+      "NoMysids": 30
+    },
+    "numeric_status": {
+      "Mysids": {
+        "TotalChases": {
+          "valid": 30
+        },
+        "ChasesFromMysids": {
+          "valid": 30
+        },
+        "ChasesFromTurf": {
+          "valid": 30
+        },
+        "StegastesBitesOnFarm": {
+          "valid": 30
+        },
+        "StegastesStrikesAtMysids": {
+          "valid": 30
+        },
+        "StegastesSizeCM": {
+          "valid": 30
+        },
+        "StegastesGroupSize": {
+          "valid": 30
+        },
+        "TerritoryTypeOneOrZero": {
+          "valid": 30
+        }
+      },
+      "NoMysids": {
+        "TotalChases": {
+          "valid": 30
+        },
+        "ChasesFromMysids": {
+          "token:na": 30
+        },
+        "ChasesFromTurf": {
+          "valid": 30
+        },
+        "StegastesBitesOnFarm": {
+          "valid": 30
+        },
+        "StegastesStrikesAtMysids": {
+          "token:na": 30
+        },
+        "StegastesSizeCM": {
+          "valid": 30
+        },
+        "StegastesGroupSize": {
+          "valid": 30
+        },
+        "TerritoryTypeOneOrZero": {
+          "valid": 30
+        }
+      }
+    },
+    "complete_component_rows": 30,
+    "component_mismatch_ids": []
+  },
+  "codebook": [
+    {
+      "line": 82,
+      "text": "  + TerritoryType: whether mysids were present within farm at first observation ((Mysid) present, (NoMysid) absent)."
+    },
+    {
+      "line": 90,
+      "text": "  + TerritoryType: whether mysids were present within farm at first observation ((Mysid) present)."
+    },
+    {
+      "line": 116,
+      "text": "  + Date: date of replicate."
+    },
+    {
+      "line": 122,
+      "text": "  + Replicate: replicate number (1-30 as standard, plus additional trials as needed)"
+    },
+    {
+      "line": 405,
+      "text": "  + Date: date of trial."
+    },
+    {
+      "line": 929,
+      "text": "  + Date: date of trial."
+    },
+    {
+      "line": 995,
+      "text": "  + TerritoryType: farm type ((Mysids) with associated mysids, (NoMysids) without associated mysids."
+    },
+    {
+      "line": 997,
+      "text": "  + StegastesStrikesAtMysids: total number of strikes by focal longfin damselfish on mysid swam during observational period."
+    },
+    {
+      "line": 998,
+      "text": "  + StegastesBitesOnFarm: total number of bites by focal longfin damselfish on farmed substrate during observational period."
+    },
+    {
+      "line": 999,
+      "text": "  + ChasesFromMysids: total number of chases by focal longfin damselfish directed at other fish species approaching mysid swarm during observational period."
+    },
+    {
+      "line": 1000,
+      "text": "  + ChasesFromTurf: total number of chases by focal longfin damselfish directed at other fish species within its farm but not approaching mysid swarm "
+    },
+    {
+      "line": 1002,
+      "text": "  + TotalChases: total number of chases by focal longfin damselfish during observational period."
+    },
+    {
+      "line": 1005,
+      "text": "  + StegastesSizeCM: estimated total length of focal longfin damselfish in cm."
+    },
+    {
+      "line": 1006,
+      "text": "  + StegastesGroupSize: total number of longfin damselfish associated with focal farm."
+    },
+    {
+      "line": 1325,
+      "text": "  + Date: date sample taken."
+    },
+    {
+      "line": 1327,
+      "text": "  + TerritoryType: farm type that focal longfin damselfish was collected from ((Mysids) with associated mysids, (NoMysids) without associated mysids."
+    },
+    {
+      "line": 1415,
+      "text": "  + Mysids_L: estimated number of mysids per L based on swarm count and ellipsoid volume."
+    },
+    {
+      "line": 1432,
+      "text": "  + Date: date of trial."
+    },
+    {
+      "line": 1433,
+      "text": "  + Replicate: number of replicate (1-30)."
+    },
+    {
+      "line": 1434,
+      "text": "  + Mysids_L: number of mysids in container ((0) 0 mysids, (100) 100 mysids, (200) 200 mysids)"
+    },
+    {
+      "line": 1435,
+      "text": "  + P_mgL: concentration of phosphorous (P) in mg/L recorded at end of trial."
+    },
+    {
+      "line": 1436,
+      "text": "  + NH3N_mgL: concentration of nitrogen-ammonia (NH3-N) in mg/L recorded at end of trial."
+    }
+  ],
+  "run": 47857418822,
+  "job": 146762037292
+}

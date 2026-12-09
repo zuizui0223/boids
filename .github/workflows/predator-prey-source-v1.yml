@@ -1,0 +1,25 @@
+name: Predator prey direct observations source gate v1
+on:
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-prey-source-v1.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install openpyxl==3.1.5
+      - run: python validation_predator_feedback_v1/source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: predator-prey-source-v1
+          path: predator_source_v1.json
+          if-no-files-found: warn

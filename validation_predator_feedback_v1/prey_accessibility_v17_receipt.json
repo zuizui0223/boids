@@ -1,0 +1,90 @@
+{
+  "run": 47628978045,
+  "job": 146016872852,
+  "status": "COMPLETED_SOURCE_AND_DESCRIPTIVE",
+  "malaysia": {
+    "status": "SOURCE_STOP",
+    "reason": "AssertionError: "
+  },
+  "ascension": {
+    "status": "SOURCE_STOP",
+    "reason": "HTTPError: HTTP Error 500: "
+  },
+  "newfoundland": {
+    "title": "Aggregative responses of marine predators to a pulsed resource ",
+    "version": 4,
+    "files": [
+      {
+        "_links": {
+          "self": {
+            "href": "/api/v2/files/3594361"
+          },
+          "stash:dataset": {
+            "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.jq2bvq8k8"
+          },
+          "stash:version": {
+            "href": "/api/v2/versions/326339"
+          },
+          "stash:files": {
+            "href": "/api/v2/versions/326339/files"
+          },
+          "stash:download": {
+            "href": "/api/v2/files/3594361/download"
+          },
+          "curies": [
+            {
+              "name": "stash",
+              "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+              "templated": "true"
+            }
+          ]
+        },
+        "path": "Davoren_et_al._2024_DRYAD.xlsx",
+        "size": 16675,
+        "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "status": "created",
+        "digest": "0063605dc827a77c1ac2738941b6199fac811fb1d207a9d6505e8778b0f24236",
+        "digestType": "sha-256"
+      },
+      {
+        "_links": {
+          "self": {
+            "href": "/api/v2/files/3594363"
+          },
+          "stash:dataset": {
+            "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.jq2bvq8k8"
+          },
+          "stash:version": {
+            "href": "/api/v2/versions/326339"
+          },
+          "stash:files": {
+            "href": "/api/v2/versions/326339/files"
+          },
+          "stash:download": {
+            "href": "/api/v2/files/3594363/download"
+          },
+          "curies": [
+            {
+              "name": "stash",
+              "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+              "templated": "true"
+            }
+          ]
+        },
+        "path": "README.md",
+        "size": 3961,
+        "mimeType": "text/markdown",
+        "status": "created",
+        "digest": "788958f386021fe59a29aa8ed67b35b7eac194b8ab8187ab69027efa99e79b80",
+        "digestType": "sha-256"
+      }
+    ],
+    "downloaded": [
+      {
+        "name": "Davoren_et_al._2024_DRYAD.xlsx",
+        "status": "SOURCE_STOP",
+        "reason": "HTTPError: HTTP Error 401: Unauthorized"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1387 @@
+{
+  "status": "COMPLETE",
+  "sha256": "bed1af1d67a0bca565aaffb5989049197d08cc5dbbb7a2dac0b9c9e7e1debedb",
+  "source_bird_folders": 24,
+  "audit": {
+    "frames": 9547180,
+    "segments": 422,
+    "strike_onsets": 2097,
+    "handling_onsets": 2083,
+    "B_candidate": 2097,
+    "B_no_explicit_fish_state": 1806,
+    "A_explicit_entries": 548,
+    "A_not_diving": 282,
+    "B_not_diving": 106,
+    "A_admitted": 204,
+    "B_admitted": 184,
+    "A_history_censored": 1,
+    "A_prior_behavior": 55,
+    "B_future_censored": 1,
+    "A_overlap": 6
+  },
+  "A": {
+    "n": 204,
+    "states": {
+      "single": 186,
+      "school": 18
+    },
+    "primary": {
+      "n_birds": 2,
+      "gate": false,
+      "n_strata": 2,
+      "strata": [
+        {
+          "bird": "GI-LP17",
+          "prey": "Anchovy (A)",
+          "n_school": 5,
+          "n_single": 7,
+          "differences": {
+            "strike_annotation": -0.2857142857142857
+          },
+          "school": {
+            "strike_annotation": 0
+          },
+          "single": {
+            "strike_annotation": 0.2857142857142857
+          }
+        },
+        {
+          "bird": "GI-LP19",
+          "prey": "Anchovy (A)",
+          "n_school": 10,
+          "n_single": 6,
+          "differences": {
+            "strike_annotation": -0.5
+          },
+          "school": {
+            "strike_annotation": 0
+          },
+          "single": {
+            "strike_annotation": 0.5
+          }
+        }
+      ],
+      "by_bird": {
+        "GI-LP17": {
+          "strike_annotation": -0.2857142857142857
+        },
+        "GI-LP19": {
+          "strike_annotation": -0.5
+        }
+      },
+      "results": {
+        "strike_annotation": {
+          "mean": -0.39285714285714285,
+          "positive": 0,
+          "negative": 2,
+          "zero": 0,
+          "omission_range": [
+            -0.5,
+            -0.2857142857142857
+          ]
+        }
+      },
+      "all_support": [
+        {
+          "bird": "GI-LP1",
+          "prey": "Anchovy (A)",
+          "single": 23,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP1",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP10",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP11",
+          "prey": "Anchovy (A)",
+          "single": 12,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP11",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP13",
+          "prey": "Anchovy (A)",
+          "single": 5,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP13",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 6,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP14",
+          "prey": "Anchovy (A)",
+          "single": 2,
+          "school": 1
+        },
+        {
+          "bird": "GI-LP17",
+          "prey": "Anchovy (A)",
+          "single": 7,
+          "school": 5
+        },
+        {
+          "bird": "GI-LP19",
+          "prey": "Anchovy (A)",
+          "single": 6,
+          "school": 10
+        },
+        {
+          "bird": "GI-LP2",
+          "prey": "Anchovy (A)",
+          "single": 10,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP2",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 3,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP2",
+          "prey": "Pilchard (PI)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP20",
+          "prey": "Anchovy (A)",
+          "single": 0,
+          "school": 1
+        },
+        {
+          "bird": "GI-LP21",
+          "prey": "Sprat (SP)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP22",
+          "prey": "Anchovy (A)",
+          "single": 4,
+          "school": 1
+        },
+        {
+          "bird": "GI-LP22",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 2,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP23",
+          "prey": "Anchovy (A)",
+          "single": 11,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP23",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 3,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP3",
+          "prey": "Anchovy (A)",
+          "single": 22,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP3",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 2,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP4",
+          "prey": "Anchovy (A)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP5",
+          "prey": "Anchovy (A)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP5",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP6",
+          "prey": "Anchovy (A)",
+          "single": 5,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP6",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 7,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP7",
+          "prey": "Anchovy (A)",
+          "single": 7,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP7",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 15,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP8",
+          "prey": "Anchovy (A)",
+          "single": 7,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP8",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 10,
+          "school": 0
+        }
+      ]
+    },
+    "one_per_arm": {
+      "n_birds": 4,
+      "gate": false,
+      "n_strata": 4,
+      "strata": [
+        {
+          "bird": "GI-LP14",
+          "prey": "Anchovy (A)",
+          "n_school": 1,
+          "n_single": 2,
+          "differences": {
+            "strike_annotation": -0.5
+          },
+          "school": {
+            "strike_annotation": 0
+          },
+          "single": {
+            "strike_annotation": 0.5
+          }
+        },
+        {
+          "bird": "GI-LP17",
+          "prey": "Anchovy (A)",
+          "n_school": 5,
+          "n_single": 7,
+          "differences": {
+            "strike_annotation": -0.2857142857142857
+          },
+          "school": {
+            "strike_annotation": 0
+          },
+          "single": {
+            "strike_annotation": 0.2857142857142857
+          }
+        },
+        {
+          "bird": "GI-LP19",
+          "prey": "Anchovy (A)",
+          "n_school": 10,
+          "n_single": 6,
+          "differences": {
+            "strike_annotation": -0.5
+          },
+          "school": {
+            "strike_annotation": 0
+          },
+          "single": {
+            "strike_annotation": 0.5
+          }
+        },
+        {
+          "bird": "GI-LP22",
+          "prey": "Anchovy (A)",
+          "n_school": 1,
+          "n_single": 4,
+          "differences": {
+            "strike_annotation": -1
+          },
+          "school": {
+            "strike_annotation": 0
+          },
+          "single": {
+            "strike_annotation": 1
+          }
+        }
+      ],
+      "by_bird": {
+        "GI-LP14": {
+          "strike_annotation": -0.5
+        },
+        "GI-LP17": {
+          "strike_annotation": -0.2857142857142857
+        },
+        "GI-LP19": {
+          "strike_annotation": -0.5
+        },
+        "GI-LP22": {
+          "strike_annotation": -1
+        }
+      },
+      "results": {
+        "strike_annotation": {
+          "mean": -0.5714285714285714,
+          "positive": 0,
+          "negative": 4,
+          "zero": 0,
+          "omission_range": [
+            -0.6666666666666666,
+            -0.42857142857142855
+          ]
+        }
+      },
+      "all_support": [
+        {
+          "bird": "GI-LP1",
+          "prey": "Anchovy (A)",
+          "single": 23,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP1",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP10",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP11",
+          "prey": "Anchovy (A)",
+          "single": 12,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP11",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP13",
+          "prey": "Anchovy (A)",
+          "single": 5,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP13",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 6,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP14",
+          "prey": "Anchovy (A)",
+          "single": 2,
+          "school": 1
+        },
+        {
+          "bird": "GI-LP17",
+          "prey": "Anchovy (A)",
+          "single": 7,
+          "school": 5
+        },
+        {
+          "bird": "GI-LP19",
+          "prey": "Anchovy (A)",
+          "single": 6,
+          "school": 10
+        },
+        {
+          "bird": "GI-LP2",
+          "prey": "Anchovy (A)",
+          "single": 10,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP2",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 3,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP2",
+          "prey": "Pilchard (PI)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP20",
+          "prey": "Anchovy (A)",
+          "single": 0,
+          "school": 1
+        },
+        {
+          "bird": "GI-LP21",
+          "prey": "Sprat (SP)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP22",
+          "prey": "Anchovy (A)",
+          "single": 4,
+          "school": 1
+        },
+        {
+          "bird": "GI-LP22",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 2,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP23",
+          "prey": "Anchovy (A)",
+          "single": 11,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP23",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 3,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP3",
+          "prey": "Anchovy (A)",
+          "single": 22,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP3",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 2,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP4",
+          "prey": "Anchovy (A)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP5",
+          "prey": "Anchovy (A)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP5",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP6",
+          "prey": "Anchovy (A)",
+          "single": 5,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP6",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 7,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP7",
+          "prey": "Anchovy (A)",
+          "single": 7,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP7",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 15,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP8",
+          "prey": "Anchovy (A)",
+          "single": 7,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP8",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 10,
+          "school": 0
+        }
+      ]
+    },
+    "literal_folder": {
+      "n_birds": 2,
+      "gate": false,
+      "n_strata": 2,
+      "strata": [
+        {
+          "bird": "GI-LP17",
+          "prey": "Anchovy (A)",
+          "n_school": 5,
+          "n_single": 7,
+          "differences": {
+            "strike_annotation": -0.2857142857142857
+          },
+          "school": {
+            "strike_annotation": 0
+          },
+          "single": {
+            "strike_annotation": 0.2857142857142857
+          }
+        },
+        {
+          "bird": "GI-LP19",
+          "prey": "Anchovy (A)",
+          "n_school": 10,
+          "n_single": 6,
+          "differences": {
+            "strike_annotation": -0.5
+          },
+          "school": {
+            "strike_annotation": 0
+          },
+          "single": {
+            "strike_annotation": 0.5
+          }
+        }
+      ],
+      "by_bird": {
+        "GI-LP17": {
+          "strike_annotation": -0.2857142857142857
+        },
+        "GI-LP19": {
+          "strike_annotation": -0.5
+        }
+      },
+      "results": {
+        "strike_annotation": {
+          "mean": -0.39285714285714285,
+          "positive": 0,
+          "negative": 2,
+          "zero": 0,
+          "omission_range": [
+            -0.5,
+            -0.2857142857142857
+          ]
+        }
+      },
+      "all_support": [
+        {
+          "bird": "GI-LP1",
+          "prey": "Anchovy (A)",
+          "single": 23,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP1",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP10",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP11",
+          "prey": "Anchovy (A)",
+          "single": 12,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP11",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP13",
+          "prey": "Anchovy (A)",
+          "single": 5,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP13",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 6,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP14",
+          "prey": "Anchovy (A)",
+          "single": 2,
+          "school": 1
+        },
+        {
+          "bird": "GI-LP17",
+          "prey": "Anchovy (A)",
+          "single": 7,
+          "school": 5
+        },
+        {
+          "bird": "GI-LP19",
+          "prey": "Anchovy (A)",
+          "single": 6,
+          "school": 10
+        },
+        {
+          "bird": "GI-LP2",
+          "prey": "Anchovy (A)",
+          "single": 10,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP2",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 3,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP2",
+          "prey": "Pilchard (PI)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP20",
+          "prey": "Anchovy (A)",
+          "single": 0,
+          "school": 1
+        },
+        {
+          "bird": "GI-LP21",
+          "prey": "Sprat (SP)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP22",
+          "prey": "Anchovy (A)",
+          "single": 4,
+          "school": 1
+        },
+        {
+          "bird": "GI-LP22",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 2,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP23",
+          "prey": "Anchovy (A)",
+          "single": 8,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP23",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 3,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP23b",
+          "prey": "Anchovy (A)",
+          "single": 3,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP3",
+          "prey": "Anchovy (A)",
+          "single": 22,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP3",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 2,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP4",
+          "prey": "Anchovy (A)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP5",
+          "prey": "Anchovy (A)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP5",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP6",
+          "prey": "Anchovy (A)",
+          "single": 5,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP6",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 7,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP7",
+          "prey": "Anchovy (A)",
+          "single": 7,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP7",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 15,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP8",
+          "prey": "Anchovy (A)",
+          "single": 7,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP8",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 10,
+          "school": 0
+        }
+      ]
+    }
+  },
+  "B": {
+    "n": 184,
+    "states": {
+      "single": 183,
+      "school": 1
+    },
+    "primary": {
+      "n_birds": 0,
+      "gate": false,
+      "n_strata": 0,
+      "strata": [],
+      "by_bird": {},
+      "results": {},
+      "all_support": [
+        {
+          "bird": "GI-LP1",
+          "prey": "Anchovy (A)",
+          "single": 17,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP1",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 8,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP10",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP11",
+          "prey": "Anchovy (A)",
+          "single": 12,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP11",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP13",
+          "prey": "Anchovy (A)",
+          "single": 7,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP13",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 6,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP14",
+          "prey": "Anchovy (A)",
+          "single": 2,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP17",
+          "prey": "Anchovy (A)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP19",
+          "prey": "Anchovy (A)",
+          "single": 6,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP2",
+          "prey": "Anchovy (A)",
+          "single": 15,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP2",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP2",
+          "prey": "Pilchard (PI)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP21",
+          "prey": "Sprat (SP)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP22",
+          "prey": "Anchovy (A)",
+          "single": 4,
+          "school": 1
+        },
+        {
+          "bird": "GI-LP22",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP23",
+          "prey": "Anchovy (A)",
+          "single": 2,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP3",
+          "prey": "Anchovy (A)",
+          "single": 25,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP3",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 2,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP4",
+          "prey": "Anchovy (A)",
+          "single": 5,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP5",
+          "prey": "Anchovy (A)",
+          "single": 2,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP5",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 2,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP6",
+          "prey": "Anchovy (A)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP6",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 7,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP7",
+          "prey": "Anchovy (A)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP7",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 16,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP8",
+          "prey": "Anchovy (A)",
+          "single": 7,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP8",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 14,
+          "school": 0
+        }
+      ]
+    },
+    "one_per_arm": {
+      "n_birds": 1,
+      "gate": false,
+      "n_strata": 1,
+      "strata": [
+        {
+          "bird": "GI-LP22",
+          "prey": "Anchovy (A)",
+          "n_school": 1,
+          "n_single": 4,
+          "differences": {
+            "handling_first": 0.25,
+            "repeat_strike_first": 0,
+            "neither": -0.25
+          },
+          "school": {
+            "handling_first": 1,
+            "repeat_strike_first": 0,
+            "neither": 0
+          },
+          "single": {
+            "handling_first": 0.75,
+            "repeat_strike_first": 0,
+            "neither": 0.25
+          }
+        }
+      ],
+      "by_bird": {
+        "GI-LP22": {
+          "handling_first": 0.25,
+          "repeat_strike_first": 0,
+          "neither": -0.25
+        }
+      },
+      "results": {
+        "handling_first": {
+          "mean": 0.25,
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "omission_range": null
+        },
+        "repeat_strike_first": {
+          "mean": 0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 1,
+          "omission_range": null
+        },
+        "neither": {
+          "mean": -0.25,
+          "positive": 0,
+          "negative": 1,
+          "zero": 0,
+          "omission_range": null
+        }
+      },
+      "all_support": [
+        {
+          "bird": "GI-LP1",
+          "prey": "Anchovy (A)",
+          "single": 17,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP1",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 8,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP10",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP11",
+          "prey": "Anchovy (A)",
+          "single": 12,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP11",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP13",
+          "prey": "Anchovy (A)",
+          "single": 7,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP13",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 6,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP14",
+          "prey": "Anchovy (A)",
+          "single": 2,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP17",
+          "prey": "Anchovy (A)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP19",
+          "prey": "Anchovy (A)",
+          "single": 6,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP2",
+          "prey": "Anchovy (A)",
+          "single": 15,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP2",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP2",
+          "prey": "Pilchard (PI)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP21",
+          "prey": "Sprat (SP)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP22",
+          "prey": "Anchovy (A)",
+          "single": 4,
+          "school": 1
+        },
+        {
+          "bird": "GI-LP22",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP23",
+          "prey": "Anchovy (A)",
+          "single": 2,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP3",
+          "prey": "Anchovy (A)",
+          "single": 25,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP3",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 2,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP4",
+          "prey": "Anchovy (A)",
+          "single": 5,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP5",
+          "prey": "Anchovy (A)",
+          "single": 2,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP5",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 2,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP6",
+          "prey": "Anchovy (A)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP6",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 7,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP7",
+          "prey": "Anchovy (A)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP7",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 16,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP8",
+          "prey": "Anchovy (A)",
+          "single": 7,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP8",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 14,
+          "school": 0
+        }
+      ]
+    },
+    "literal_folder": {
+      "n_birds": 0,
+      "gate": false,
+      "n_strata": 0,
+      "strata": [],
+      "by_bird": {},
+      "results": {},
+      "all_support": [
+        {
+          "bird": "GI-LP1",
+          "prey": "Anchovy (A)",
+          "single": 17,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP1",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 8,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP10",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP11",
+          "prey": "Anchovy (A)",
+          "single": 12,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP11",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP13",
+          "prey": "Anchovy (A)",
+          "single": 7,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP13",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 6,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP14",
+          "prey": "Anchovy (A)",
+          "single": 2,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP17",
+          "prey": "Anchovy (A)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP19",
+          "prey": "Anchovy (A)",
+          "single": 6,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP2",
+          "prey": "Anchovy (A)",
+          "single": 15,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP2",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP2",
+          "prey": "Pilchard (PI)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP21",
+          "prey": "Sprat (SP)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP22",
+          "prey": "Anchovy (A)",
+          "single": 4,
+          "school": 1
+        },
+        {
+          "bird": "GI-LP22",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP23",
+          "prey": "Anchovy (A)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP23b",
+          "prey": "Anchovy (A)",
+          "single": 1,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP3",
+          "prey": "Anchovy (A)",
+          "single": 25,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP3",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 2,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP4",
+          "prey": "Anchovy (A)",
+          "single": 5,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP5",
+          "prey": "Anchovy (A)",
+          "single": 2,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP5",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 2,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP6",
+          "prey": "Anchovy (A)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP6",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 7,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP7",
+          "prey": "Anchovy (A)",
+          "single": 4,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP7",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 16,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP8",
+          "prey": "Anchovy (A)",
+          "single": 7,
+          "school": 0
+        },
+        {
+          "bird": "GI-LP8",
+          "prey": "Juvenile clupeoid (JC)",
+          "single": 14,
+          "school": 0
+        }
+      ]
+    }
+  },
+  "run": 47731298750,
+  "job": 146341050713
+}

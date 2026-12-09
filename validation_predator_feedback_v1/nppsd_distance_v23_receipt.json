@@ -1,0 +1,2503 @@
+{
+  "schema_version": 1,
+  "study": "NPPSD distance-scale v23",
+  "status": "COMPLETED_EXPLORATORY",
+  "recorded_date": "2026-12-06",
+  "user_timezone": "Asia/Tokyo",
+  "protocol": {
+    "path": "validation_predator_feedback_v1/NPPSD_DISTANCE_V23_FREEZE.md",
+    "freeze_commit": "782f49fea65b73c56dcc27e8dcd745cabdd2c0bc",
+    "original_code_commit": "8d89c560a1e943fa3fe0ba40aa08ef986fb95369",
+    "original_workflow_commit": "1bdf0a08f33c3f15cd00ec61ff5e08f151ce2a86",
+    "execution_repair_commit": "cbe62b8756720ad4951932a07ef84ade340cc61b",
+    "repair_note": "validation_predator_feedback_v1/V23_EXECUTION_REPAIR.md",
+    "analytical_criteria_changed": false
+  },
+  "execution": {
+    "repository": "zuizui0223/boids",
+    "branch": "research/predator-prey-feedback-v1-20261206",
+    "run_id": 47642662704,
+    "job_id": 146060341961,
+    "head_sha": "cbe62b8756720ad4951932a07ef84ade340cc61b",
+    "status": "completed",
+    "conclusion": "success",
+    "event": "push",
+    "attempt": 1,
+    "started_at_utc": "2026-12-06T11:13:35Z",
+    "updated_at_utc": "2026-12-06T11:15:04Z",
+    "url": "https://github.com/zuizui0223/boids/actions/runs/47642662704",
+    "failed_original": {
+      "run_id": 47641604617,
+      "job_id": 146057013195,
+      "head_sha": "1bdf0a08f33c3f15cd00ec61ff5e08f151ce2a86",
+      "failure": "Empty weighted bincount produced integer divide output buffer; failed before any v23 result."
+    }
+  },
+  "sources": {
+    "nppsd_doi": "10.5066/F7WQ01T3",
+    "nppsd_version": "4.1, May 2023",
+    "replay": [
+      {
+        "table": "Locations_NPPSDv4.1.csv",
+        "rows": 486621,
+        "sha256": "fe2fd8bd125ab727400d0711c2e9fc67fdfbb9f3317afc434724b8671de40bed"
+      },
+      {
+        "table": "Observations_NPPSDv4.1.csv",
+        "rows": 1327391,
+        "sha256": "0c551412d6f4117458a66bb9bd3e7d229772f5c46625141ce0b91fce3ed6ee6c"
+      },
+      {
+        "table": "SpeciesTaxonomy_NPPSDv4.1.csv",
+        "rows": 370,
+        "sha256": "f1e9c24240d4991811e4a85729a8f411924733dbbad1390a03c4fa626b49837a"
+      }
+    ],
+    "eltontraits": {
+      "url": "https://api.figshare.com/v2/file/download/5631081",
+      "bytes": 2199507,
+      "sha256": "97216eb1797da077169ebb1ebea275db293b09fc62f8bb8911f9beb98c50d321"
+    }
+  },
+  "artifacts": {
+    "ci_zip": {
+      "artifact_id": 15984467424,
+      "name": "nppsd-distance-v23",
+      "bytes": 1711041,
+      "sha256": "8e4d246bc89443d467753e1a0d378bb7f8eab0d89553c32235bfa01955bcfa5a",
+      "expires_at_utc": "2027-03-06T11:13:36Z",
+      "url": "https://github.com/zuizui0223/boids/actions/runs/47642662704/artifacts/15984467424"
+    },
+    "full_result": {
+      "path": "validation_predator_feedback_v1/nppsd_distance_v23.json.xz",
+      "compression": "xz",
+      "compressed_bytes": 1083672,
+      "compressed_sha256": "4886c338fc4b5ac5e3e91cb057b3b655dfb1dfba1760f88c3918cdb20ecfe289",
+      "git_blob_sha": "03c9b68c459994685726e605dbdd5561d0f600ce",
+      "uncompressed_name": "nppsd_distance_v23.json",
+      "uncompressed_bytes": 20105554,
+      "uncompressed_sha256": "66f24cc053a143d0364d517f644123c6801406c5456ec3652c7a29b3f13e50da",
+      "content": "Exact unmodified CI result with all survey_scores, full stratum_scores, matched_anchor_records."
+    },
+    "figure": {
+      "png": "validation_predator_feedback_v1/v23_distance_bird.png",
+      "pdf": "validation_predator_feedback_v1/v23_distance_bird.pdf",
+      "script": "validation_predator_feedback_v1/plot_nppsd_distance_v23.py"
+    }
+  },
+  "verification": {
+    "original_empty_band_error_reproduced": true,
+    "empty_band_mask_and_no_edges_regressions": "PASS",
+    "nonempty_aggregation_exact_preservation": "PASS",
+    "ci_embedded_synthetic_test": "PASS",
+    "code_review": "No additional material calculation error found; no analytical changes in repair.",
+    "compact_log_equals_full_artifact": true,
+    "zip_size_and_sha256_verified": true,
+    "all_six_panels_anchor_ids_arm_counts_stratum_counts_and_survey_means_verified": true,
+    "m0_neighbor_anchors_subset_and_original_selected_lags_verified": true,
+    "main_grid_survey_id_overlap": 271,
+    "main_grid_survey_id_union": 313
+  },
+  "result": {
+    "status": "COMPLETED_EXPLORATORY",
+    "synthetic_test": "PASS",
+    "admission": {
+      "base_locations": 417568,
+      "invalid_location_context": 1664,
+      "invalid_ON_count_locations": 8,
+      "admitted_locations": 415896,
+      "survey_ids": 801,
+      "years": [
+        1974,
+        2021
+      ],
+      "mammal_locations": 23908,
+      "mammal_rows": 26411,
+      "mammal_taxa": 51,
+      "trait_bird_records": 316320,
+      "trait_bird_location_species": 265771,
+      "trait_bird_locations": 164248,
+      "trait_bird_species": 55,
+      "trait_bird_species_by_M": {
+        "0": 54,
+        "1": 49
+      },
+      "feeding_location_species": 1782,
+      "holding_or_feeding_location_species": 2374,
+      "duplicate_survey_date_coordinate_timestamp_rows": 92,
+      "admitted_noon_timestamp_locations": 154253
+    },
+    "primary": {
+      "main": {
+        "status": "EVALUATED",
+        "support": {
+          "matched_strata": 1405,
+          "matched_anchors": 23473,
+          "unique_anchor_ids": 23473,
+          "M0": 18643,
+          "M1": 4830,
+          "surveys": 292,
+          "dates": 1062,
+          "time_bin_counts": {
+            "1": 22823,
+            "2": 557,
+            "3": 74,
+            "4": 19
+          }
+        },
+        "stops": {
+          "anchor_group_lt2_each_arm": 52090,
+          "anchors_no_common_lag_support": 16411,
+          "lag_stratum_lt2_each_arm": 1769,
+          "no_positive_distance_time_links": 1194
+        },
+        "links": {
+          "near": {
+            "directed_links": 137932,
+            "median_distance_km": 6.001177488029278,
+            "median_abs_time_hours": 0.2833333333333333
+          },
+          "far": {
+            "directed_links": 118798,
+            "median_distance_km": 15.030487452056352,
+            "median_abs_time_hours": 0.75
+          }
+        },
+        "summary": {
+          "self__bird": {
+            "n": 292,
+            "mean": 0.010966785779665372,
+            "median": 0,
+            "interval": [
+              -0.008969002326636959,
+              0.030617688507515534
+            ],
+            "positive": 123,
+            "negative": 103,
+            "zero": 66
+          },
+          "self__logdensity": {
+            "n": 292,
+            "mean": 0.02192842625622209,
+            "median": -0.006273539949860359,
+            "interval": [
+              -0.03427273699236234,
+              0.07623282553629022
+            ],
+            "positive": 137,
+            "negative": 149,
+            "zero": 6
+          },
+          "self__surface": {
+            "n": 292,
+            "mean": -0.0027290513599415368,
+            "median": 0,
+            "interval": [
+              -0.022322066722034097,
+              0.017625113436823842
+            ],
+            "positive": 101,
+            "negative": 123,
+            "zero": 68
+          },
+          "self__underwater": {
+            "n": 292,
+            "mean": 0.016192750111359205,
+            "median": 0,
+            "interval": [
+              -0.00421021306384336,
+              0.03604875782048113
+            ],
+            "positive": 118,
+            "negative": 120,
+            "zero": 54
+          },
+          "self__surface_minus_underwater": {
+            "n": 292,
+            "mean": -0.018921801471300737,
+            "median": 0,
+            "interval": [
+              -0.04600036040707794,
+              0.008130476702367577
+            ],
+            "positive": 117,
+            "negative": 141,
+            "zero": 34
+          },
+          "near__bird": {
+            "n": 292,
+            "mean": 0.009995225137413799,
+            "median": 0.000004193505099287185,
+            "interval": [
+              0.00012979466085355322,
+              0.01974575583948093
+            ],
+            "positive": 146,
+            "negative": 86,
+            "zero": 60
+          },
+          "near__logdensity": {
+            "n": 292,
+            "mean": 0.00257039422285877,
+            "median": 0.014088393577865545,
+            "interval": [
+              -0.024711307601982813,
+              0.028651693610767873
+            ],
+            "positive": 159,
+            "negative": 129,
+            "zero": 4
+          },
+          "near__surface": {
+            "n": 292,
+            "mean": 0.010269017225258446,
+            "median": 0,
+            "interval": [
+              0.0013585523724524134,
+              0.019285116109668977
+            ],
+            "positive": 126,
+            "negative": 106,
+            "zero": 60
+          },
+          "near__underwater": {
+            "n": 292,
+            "mean": 0.0011730701909056966,
+            "median": 0,
+            "interval": [
+              -0.00896724319227543,
+              0.01121872603460055
+            ],
+            "positive": 140,
+            "negative": 102,
+            "zero": 50
+          },
+          "near__surface_minus_underwater": {
+            "n": 292,
+            "mean": 0.009095947034352746,
+            "median": 0,
+            "interval": [
+              -0.003988903553724968,
+              0.02185194985897933
+            ],
+            "positive": 129,
+            "negative": 139,
+            "zero": 24
+          },
+          "far__bird": {
+            "n": 292,
+            "mean": -0.0004724735564385734,
+            "median": 0,
+            "interval": [
+              -0.011307758718544909,
+              0.010773151844747142
+            ],
+            "positive": 124,
+            "negative": 109,
+            "zero": 59
+          },
+          "far__logdensity": {
+            "n": 292,
+            "mean": -0.009708600320614762,
+            "median": 0.0007165561188101893,
+            "interval": [
+              -0.037722630498799634,
+              0.01802400211281927
+            ],
+            "positive": 147,
+            "negative": 141,
+            "zero": 4
+          },
+          "far__surface": {
+            "n": 292,
+            "mean": -0.004739640607783618,
+            "median": 0,
+            "interval": [
+              -0.014440507520331035,
+              0.004897122160426636
+            ],
+            "positive": 109,
+            "negative": 122,
+            "zero": 61
+          },
+          "far__underwater": {
+            "n": 292,
+            "mean": -0.0009255364489504408,
+            "median": 0,
+            "interval": [
+              -0.012707137636566238,
+              0.010845971392463077
+            ],
+            "positive": 122,
+            "negative": 122,
+            "zero": 48
+          },
+          "far__surface_minus_underwater": {
+            "n": 292,
+            "mean": -0.0038141041588331797,
+            "median": 0,
+            "interval": [
+              -0.020086489901769977,
+              0.012143328255949371
+            ],
+            "positive": 131,
+            "negative": 137,
+            "zero": 24
+          },
+          "near_minus_self__bird": {
+            "n": 292,
+            "mean": -0.0009715606422515745,
+            "median": 0,
+            "interval": [
+              -0.02393644833086228,
+              0.02231883355483156
+            ],
+            "positive": 113,
+            "negative": 120,
+            "zero": 59
+          },
+          "near_minus_self__logdensity": {
+            "n": 292,
+            "mean": -0.01935803203336334,
+            "median": 0.010853268127051643,
+            "interval": [
+              -0.07283836578827779,
+              0.036854089677221646
+            ],
+            "positive": 151,
+            "negative": 137,
+            "zero": 4
+          },
+          "near_minus_self__surface": {
+            "n": 292,
+            "mean": 0.01299806858519998,
+            "median": 0,
+            "interval": [
+              -0.00843483348447096,
+              0.03385291726328713
+            ],
+            "positive": 126,
+            "negative": 105,
+            "zero": 61
+          },
+          "near_minus_self__underwater": {
+            "n": 292,
+            "mean": -0.015019679920453504,
+            "median": 0,
+            "interval": [
+              -0.037275673489342465,
+              0.007487237382402439
+            ],
+            "positive": 123,
+            "negative": 121,
+            "zero": 48
+          },
+          "near_minus_self__surface_minus_underwater": {
+            "n": 292,
+            "mean": 0.028017748505653493,
+            "median": 0.0002136752136752216,
+            "interval": [
+              -0.002149926553969827,
+              0.05794515332374328
+            ],
+            "positive": 146,
+            "negative": 121,
+            "zero": 25
+          },
+          "far_minus_self__bird": {
+            "n": 292,
+            "mean": -0.011439259336103945,
+            "median": 0,
+            "interval": [
+              -0.036692146740284586,
+              0.01411224638120351
+            ],
+            "positive": 105,
+            "negative": 128,
+            "zero": 59
+          },
+          "far_minus_self__logdensity": {
+            "n": 292,
+            "mean": -0.03163702657683685,
+            "median": -0.012063952219684922,
+            "interval": [
+              -0.09765794683464415,
+              0.03709833383244455
+            ],
+            "positive": 139,
+            "negative": 149,
+            "zero": 4
+          },
+          "far_minus_self__surface": {
+            "n": 292,
+            "mean": -0.002010589247842081,
+            "median": 0,
+            "interval": [
+              -0.026717280155701798,
+              0.021747683703000145
+            ],
+            "positive": 128,
+            "negative": 103,
+            "zero": 61
+          },
+          "far_minus_self__underwater": {
+            "n": 292,
+            "mean": -0.017118286560309642,
+            "median": 0,
+            "interval": [
+              -0.04271188206736302,
+              0.008273921064522441
+            ],
+            "positive": 118,
+            "negative": 126,
+            "zero": 48
+          },
+          "far_minus_self__surface_minus_underwater": {
+            "n": 292,
+            "mean": 0.01510769731246756,
+            "median": 0,
+            "interval": [
+              -0.019348309703375612,
+              0.049424223562504484
+            ],
+            "positive": 133,
+            "negative": 134,
+            "zero": 25
+          },
+          "far_minus_near__bird": {
+            "n": 292,
+            "mean": -0.010467698693852372,
+            "median": 0,
+            "interval": [
+              -0.026281386147169183,
+              0.0058969834914635345
+            ],
+            "positive": 103,
+            "negative": 131,
+            "zero": 58
+          },
+          "far_minus_near__logdensity": {
+            "n": 292,
+            "mean": -0.012278994543473514,
+            "median": -0.00804274015911684,
+            "interval": [
+              -0.05071826393833548,
+              0.028023409640427252
+            ],
+            "positive": 133,
+            "negative": 155,
+            "zero": 4
+          },
+          "far_minus_near__surface": {
+            "n": 292,
+            "mean": -0.015008657833042062,
+            "median": 0,
+            "interval": [
+              -0.0298733772322886,
+              -0.00020345455178298656
+            ],
+            "positive": 105,
+            "negative": 127,
+            "zero": 60
+          },
+          "far_minus_near__underwater": {
+            "n": 292,
+            "mean": -0.0020986066398561366,
+            "median": 0,
+            "interval": [
+              -0.018573318125125745,
+              0.014601060485336539
+            ],
+            "positive": 115,
+            "negative": 130,
+            "zero": 47
+          },
+          "far_minus_near__surface_minus_underwater": {
+            "n": 292,
+            "mean": -0.01291005119318593,
+            "median": 0,
+            "interval": [
+              -0.036202489557798194,
+              0.009601409493824039
+            ],
+            "positive": 135,
+            "negative": 133,
+            "zero": 24
+          }
+        },
+        "positive_gate": {
+          "self__bird": false,
+          "self__logdensity": false,
+          "self__surface": false,
+          "self__underwater": false,
+          "self__surface_minus_underwater": false,
+          "near__bird": false,
+          "near__logdensity": false,
+          "near__surface": false,
+          "near__underwater": false,
+          "near__surface_minus_underwater": false,
+          "far__bird": false,
+          "far__logdensity": false,
+          "far__surface": false,
+          "far__underwater": false,
+          "far__surface_minus_underwater": false,
+          "near_minus_self__bird": false,
+          "near_minus_self__logdensity": false,
+          "near_minus_self__surface": false,
+          "near_minus_self__underwater": false,
+          "near_minus_self__surface_minus_underwater": false,
+          "far_minus_self__bird": false,
+          "far_minus_self__logdensity": false,
+          "far_minus_self__surface": false,
+          "far_minus_self__underwater": false,
+          "far_minus_self__surface_minus_underwater": false,
+          "far_minus_near__bird": false,
+          "far_minus_near__logdensity": false,
+          "far_minus_near__surface": false,
+          "far_minus_near__underwater": false,
+          "far_minus_near__surface_minus_underwater": false
+        },
+        "negative_gate": {
+          "self__bird": false,
+          "self__logdensity": false,
+          "self__surface": false,
+          "self__underwater": false,
+          "self__surface_minus_underwater": false,
+          "near__bird": false,
+          "near__logdensity": false,
+          "near__surface": false,
+          "near__underwater": false,
+          "near__surface_minus_underwater": false,
+          "far__bird": false,
+          "far__logdensity": false,
+          "far__surface": false,
+          "far__underwater": false,
+          "far__surface_minus_underwater": false,
+          "near_minus_self__bird": false,
+          "near_minus_self__logdensity": false,
+          "near_minus_self__surface": false,
+          "near_minus_self__underwater": false,
+          "near_minus_self__surface_minus_underwater": false,
+          "far_minus_self__bird": false,
+          "far_minus_self__logdensity": false,
+          "far_minus_self__surface": false,
+          "far_minus_self__underwater": false,
+          "far_minus_self__surface_minus_underwater": false,
+          "far_minus_near__bird": false,
+          "far_minus_near__logdensity": false,
+          "far_minus_near__surface": false,
+          "far_minus_near__underwater": false,
+          "far_minus_near__surface_minus_underwater": false
+        },
+        "matched_sampling_audit": {
+          "noon_timestamp_locations": 31,
+          "duplicate_coordinate_timestamp_rows": 4,
+          "duplicate_full_context_coordinate_timestamp_rows": 4
+        }
+      },
+      "m0_neighbors": {
+        "status": "EVALUATED",
+        "support": {
+          "matched_strata": 1083,
+          "matched_anchors": 18301,
+          "unique_anchor_ids": 18301,
+          "M0": 15051,
+          "M1": 3250,
+          "surveys": 260,
+          "dates": 861,
+          "time_bin_counts": {
+            "1": 18058,
+            "2": 224,
+            "3": 19
+          }
+        },
+        "stops": {
+          "anchor_group_lt2_each_arm": 52090,
+          "main_anchors_lost_neighbor_support": 4000,
+          "lag_stratum_lt2_each_arm": 322,
+          "no_positive_distance_time_links": 1194
+        },
+        "links": {
+          "near": {
+            "directed_links": 97646,
+            "median_distance_km": 6.000059811785892,
+            "median_abs_time_hours": 0.26666666666666666
+          },
+          "far": {
+            "directed_links": 90404,
+            "median_distance_km": 15.110216031971142,
+            "median_abs_time_hours": 0.7333333333333333
+          }
+        },
+        "summary": {
+          "self__bird": {
+            "n": 260,
+            "mean": 0.009649852860126604,
+            "median": 0,
+            "interval": [
+              -0.015677298013995526,
+              0.03443318027049065
+            ],
+            "positive": 109,
+            "negative": 98,
+            "zero": 53
+          },
+          "self__logdensity": {
+            "n": 260,
+            "mean": 0.027390888026012142,
+            "median": -0.024002010775107885,
+            "interval": [
+              -0.034564304539808285,
+              0.08977014119753605
+            ],
+            "positive": 121,
+            "negative": 136,
+            "zero": 3
+          },
+          "self__surface": {
+            "n": 260,
+            "mean": -0.0019612720507021864,
+            "median": 0,
+            "interval": [
+              -0.026091353268801278,
+              0.023361304807173564
+            ],
+            "positive": 92,
+            "negative": 109,
+            "zero": 59
+          },
+          "self__underwater": {
+            "n": 260,
+            "mean": 0.013214500664875645,
+            "median": 0,
+            "interval": [
+              -0.010042203292503223,
+              0.036739365893858934
+            ],
+            "positive": 112,
+            "negative": 102,
+            "zero": 46
+          },
+          "self__surface_minus_underwater": {
+            "n": 260,
+            "mean": -0.015175772715577823,
+            "median": 0,
+            "interval": [
+              -0.0468693941308268,
+              0.017371663151275907
+            ],
+            "positive": 108,
+            "negative": 123,
+            "zero": 29
+          },
+          "near__bird": {
+            "n": 260,
+            "mean": 0.019896936051213628,
+            "median": 0,
+            "interval": [
+              0.006406891770295283,
+              0.03360390968613936
+            ],
+            "positive": 129,
+            "negative": 78,
+            "zero": 53
+          },
+          "near__logdensity": {
+            "n": 260,
+            "mean": 0.03967708131538863,
+            "median": 0.026793678968058884,
+            "interval": [
+              0.004872558987797488,
+              0.0748236830630448
+            ],
+            "positive": 151,
+            "negative": 105,
+            "zero": 4
+          },
+          "near__surface": {
+            "n": 260,
+            "mean": 0.006862705062571132,
+            "median": 0,
+            "interval": [
+              -0.004486919909608959,
+              0.01866557903076033
+            ],
+            "positive": 103,
+            "negative": 99,
+            "zero": 58
+          },
+          "near__underwater": {
+            "n": 260,
+            "mean": 0.012234146225489283,
+            "median": 6.938893903907228e-18,
+            "interval": [
+              -0.0012047003647061496,
+              0.026171222506161076
+            ],
+            "positive": 130,
+            "negative": 85,
+            "zero": 45
+          },
+          "near__surface_minus_underwater": {
+            "n": 260,
+            "mean": -0.005371441162918145,
+            "median": -0.0033029878618113947,
+            "interval": [
+              -0.02254230230403353,
+              0.011615592700941717
+            ],
+            "positive": 106,
+            "negative": 132,
+            "zero": 22
+          },
+          "far__bird": {
+            "n": 260,
+            "mean": 0.0026871196033825444,
+            "median": 0,
+            "interval": [
+              -0.01291391903960876,
+              0.01713304151678833
+            ],
+            "positive": 117,
+            "negative": 89,
+            "zero": 54
+          },
+          "far__logdensity": {
+            "n": 260,
+            "mean": 0.010276175154923737,
+            "median": 0,
+            "interval": [
+              -0.0209659387535666,
+              0.0414287219839855
+            ],
+            "positive": 127,
+            "negative": 129,
+            "zero": 4
+          },
+          "far__surface": {
+            "n": 260,
+            "mean": -0.0012707144932470175,
+            "median": 0,
+            "interval": [
+              -0.01492434780431288,
+              0.011877232537032158
+            ],
+            "positive": 104,
+            "negative": 97,
+            "zero": 59
+          },
+          "far__underwater": {
+            "n": 260,
+            "mean": 0.0034684497287259613,
+            "median": 0,
+            "interval": [
+              -0.013478838602000096,
+              0.019892174026875865
+            ],
+            "positive": 111,
+            "negative": 104,
+            "zero": 45
+          },
+          "far__surface_minus_underwater": {
+            "n": 260,
+            "mean": -0.004739164221972988,
+            "median": 0,
+            "interval": [
+              -0.027655833216429834,
+              0.017583217563696813
+            ],
+            "positive": 123,
+            "negative": 111,
+            "zero": 26
+          },
+          "near_minus_self__bird": {
+            "n": 260,
+            "mean": 0.010247083191087024,
+            "median": 0,
+            "interval": [
+              -0.01836376934279093,
+              0.03950268845091699
+            ],
+            "positive": 113,
+            "negative": 102,
+            "zero": 45
+          },
+          "near_minus_self__logdensity": {
+            "n": 260,
+            "mean": 0.01228619328937648,
+            "median": 0.019425636504502113,
+            "interval": [
+              -0.04975035002721828,
+              0.07407897361426397
+            ],
+            "positive": 135,
+            "negative": 123,
+            "zero": 2
+          },
+          "near_minus_self__surface": {
+            "n": 260,
+            "mean": 0.00882397711327332,
+            "median": 0,
+            "interval": [
+              -0.016493780435498658,
+              0.03446027221368671
+            ],
+            "positive": 110,
+            "negative": 100,
+            "zero": 50
+          },
+          "near_minus_self__underwater": {
+            "n": 260,
+            "mean": -0.0009803544393863618,
+            "median": 0,
+            "interval": [
+              -0.027937474915872108,
+              0.02568478485998016
+            ],
+            "positive": 113,
+            "negative": 109,
+            "zero": 38
+          },
+          "near_minus_self__surface_minus_underwater": {
+            "n": 260,
+            "mean": 0.009804331552659683,
+            "median": 0,
+            "interval": [
+              -0.025671057040130174,
+              0.044759123090779555
+            ],
+            "positive": 128,
+            "negative": 116,
+            "zero": 16
+          },
+          "far_minus_self__bird": {
+            "n": 260,
+            "mean": -0.006962733256744054,
+            "median": 0,
+            "interval": [
+              -0.03481027624352275,
+              0.020278012141126577
+            ],
+            "positive": 100,
+            "negative": 114,
+            "zero": 46
+          },
+          "far_minus_self__logdensity": {
+            "n": 260,
+            "mean": -0.01711471287108841,
+            "median": 0.0017766933331873518,
+            "interval": [
+              -0.08986308569862761,
+              0.05455050363166654
+            ],
+            "positive": 133,
+            "negative": 125,
+            "zero": 2
+          },
+          "far_minus_self__surface": {
+            "n": 260,
+            "mean": 0.000690557557455166,
+            "median": 0,
+            "interval": [
+              -0.026248933645428914,
+              0.027484501012270013
+            ],
+            "positive": 112,
+            "negative": 97,
+            "zero": 51
+          },
+          "far_minus_self__underwater": {
+            "n": 260,
+            "mean": -0.009746050936149673,
+            "median": 0,
+            "interval": [
+              -0.03622266834140992,
+              0.016152719491205513
+            ],
+            "positive": 110,
+            "negative": 111,
+            "zero": 39
+          },
+          "far_minus_self__surface_minus_underwater": {
+            "n": 260,
+            "mean": 0.01043660849360485,
+            "median": 0,
+            "interval": [
+              -0.02444719659184413,
+              0.044772032205818595
+            ],
+            "positive": 125,
+            "negative": 117,
+            "zero": 18
+          },
+          "far_minus_near__bird": {
+            "n": 260,
+            "mean": -0.017209816447831077,
+            "median": 0,
+            "interval": [
+              -0.040912698571778816,
+              0.006011213346158732
+            ],
+            "positive": 96,
+            "negative": 112,
+            "zero": 52
+          },
+          "far_minus_near__logdensity": {
+            "n": 260,
+            "mean": -0.0294009061604649,
+            "median": -0.03088923034961357,
+            "interval": [
+              -0.08025316322661775,
+              0.0217099391242052
+            ],
+            "positive": 115,
+            "negative": 141,
+            "zero": 4
+          },
+          "far_minus_near__surface": {
+            "n": 260,
+            "mean": -0.008133419555818156,
+            "median": 0,
+            "interval": [
+              -0.029012911847259484,
+              0.01234464910602514
+            ],
+            "positive": 96,
+            "negative": 107,
+            "zero": 57
+          },
+          "far_minus_near__underwater": {
+            "n": 260,
+            "mean": -0.008765696496763321,
+            "median": 0,
+            "interval": [
+              -0.03283164037031521,
+              0.013927864953875504
+            ],
+            "positive": 104,
+            "negative": 112,
+            "zero": 44
+          },
+          "far_minus_near__surface_minus_underwater": {
+            "n": 260,
+            "mean": 0.0006322769409451602,
+            "median": 0,
+            "interval": [
+              -0.03195211714477339,
+              0.03321925877273627
+            ],
+            "positive": 123,
+            "negative": 116,
+            "zero": 21
+          }
+        },
+        "positive_gate": {
+          "self__bird": false,
+          "self__logdensity": false,
+          "self__surface": false,
+          "self__underwater": false,
+          "self__surface_minus_underwater": false,
+          "near__bird": false,
+          "near__logdensity": false,
+          "near__surface": false,
+          "near__underwater": false,
+          "near__surface_minus_underwater": false,
+          "far__bird": false,
+          "far__logdensity": false,
+          "far__surface": false,
+          "far__underwater": false,
+          "far__surface_minus_underwater": false,
+          "near_minus_self__bird": false,
+          "near_minus_self__logdensity": false,
+          "near_minus_self__surface": false,
+          "near_minus_self__underwater": false,
+          "near_minus_self__surface_minus_underwater": false,
+          "far_minus_self__bird": false,
+          "far_minus_self__logdensity": false,
+          "far_minus_self__surface": false,
+          "far_minus_self__underwater": false,
+          "far_minus_self__surface_minus_underwater": false,
+          "far_minus_near__bird": false,
+          "far_minus_near__logdensity": false,
+          "far_minus_near__surface": false,
+          "far_minus_near__underwater": false,
+          "far_minus_near__surface_minus_underwater": false
+        },
+        "negative_gate": {
+          "self__bird": false,
+          "self__logdensity": false,
+          "self__surface": false,
+          "self__underwater": false,
+          "self__surface_minus_underwater": false,
+          "near__bird": false,
+          "near__logdensity": false,
+          "near__surface": false,
+          "near__underwater": false,
+          "near__surface_minus_underwater": false,
+          "far__bird": false,
+          "far__logdensity": false,
+          "far__surface": false,
+          "far__underwater": false,
+          "far__surface_minus_underwater": false,
+          "near_minus_self__bird": false,
+          "near_minus_self__logdensity": false,
+          "near_minus_self__surface": false,
+          "near_minus_self__underwater": false,
+          "near_minus_self__surface_minus_underwater": false,
+          "far_minus_self__bird": false,
+          "far_minus_self__logdensity": false,
+          "far_minus_self__surface": false,
+          "far_minus_self__underwater": false,
+          "far_minus_self__surface_minus_underwater": false,
+          "far_minus_near__bird": false,
+          "far_minus_near__logdensity": false,
+          "far_minus_near__surface": false,
+          "far_minus_near__underwater": false,
+          "far_minus_near__surface_minus_underwater": false
+        },
+        "matched_sampling_audit": {
+          "noon_timestamp_locations": 20,
+          "duplicate_coordinate_timestamp_rows": 2,
+          "duplicate_full_context_coordinate_timestamp_rows": 2
+        }
+      },
+      "short": {
+        "status": "EVALUATED",
+        "support": {
+          "matched_strata": 12,
+          "matched_anchors": 168,
+          "unique_anchor_ids": 168,
+          "M0": 136,
+          "M1": 32,
+          "surveys": 4,
+          "dates": 12,
+          "time_bin_counts": {
+            "1": 168
+          }
+        },
+        "stops": {
+          "anchor_group_lt2_each_arm": 52090,
+          "anchors_lt2_short_neighbors": 46432,
+          "lag_stratum_lt2_each_arm": 2836,
+          "no_positive_distance_time_links": 1194
+        },
+        "links": {
+          "short": {
+            "directed_links": 349,
+            "median_distance_km": 0.7998651408883234,
+            "median_abs_time_hours": 0.08333333333333333
+          }
+        },
+        "summary": {
+          "self__bird": {
+            "n": 4,
+            "mean": -0.02688786907536907,
+            "median": -0.008333333333333333,
+            "interval": [
+              -0.07291666666666666,
+              0.0031687062937062957
+            ],
+            "positive": 1,
+            "negative": 2,
+            "zero": 1
+          },
+          "self__logdensity": {
+            "n": 4,
+            "mean": -0.23973979738066337,
+            "median": -0.07242394464979718,
+            "interval": [
+              -0.6836892605385437,
+              0.036893813046350823
+            ],
+            "positive": 1,
+            "negative": 3,
+            "zero": 0
+          },
+          "self__surface": {
+            "n": 4,
+            "mean": -0.11805555555555555,
+            "median": -0.10277777777777777,
+            "interval": [
+              -0.20694444444444443,
+              -0.029166666666666667
+            ],
+            "positive": 0,
+            "negative": 4,
+            "zero": 0
+          },
+          "self__underwater": {
+            "n": 4,
+            "mean": 0.018598242035742042,
+            "median": 0.013194444444444453,
+            "interval": [
+              0,
+              0.037196484071484084
+            ],
+            "positive": 2,
+            "negative": 0,
+            "zero": 2
+          },
+          "self__surface_minus_underwater": {
+            "n": 4,
+            "mean": -0.1366537975912976,
+            "median": -0.13997426184926184,
+            "interval": [
+              -0.22013888888888888,
+              -0.05316870629370629
+            ],
+            "positive": 0,
+            "negative": 4,
+            "zero": 0
+          },
+          "short__bird": {
+            "n": 4,
+            "mean": 0.06012771950271951,
+            "median": 0.03136655011655011,
+            "interval": [
+              -0.003645833333333337,
+              0.15266244172494176
+            ],
+            "positive": 3,
+            "negative": 1,
+            "zero": 0
+          },
+          "short__logdensity": {
+            "n": 4,
+            "mean": 0.26402138003397746,
+            "median": 0.14685919208584414,
+            "interval": [
+              0.024938474599493665,
+              0.6202664734165946
+            ],
+            "positive": 3,
+            "negative": 1,
+            "zero": 0
+          },
+          "short__surface": {
+            "n": 4,
+            "mean": -0.0326388888888889,
+            "median": -0.01875,
+            "interval": [
+              -0.13645833333333335,
+              0.05729166666666666
+            ],
+            "positive": 1,
+            "negative": 3,
+            "zero": 0
+          },
+          "short__underwater": {
+            "n": 4,
+            "mean": 0.1019679972804973,
+            "median": 0.10671377233877236,
+            "interval": [
+              0.02407488344988345,
+              0.17986111111111114
+            ],
+            "positive": 3,
+            "negative": 0,
+            "zero": 1
+          },
+          "short__surface_minus_underwater": {
+            "n": 4,
+            "mean": -0.13460688616938615,
+            "median": -0.09004710567210567,
+            "interval": [
+              -0.27349577505827505,
+              -0.04027777777777777
+            ],
+            "positive": 0,
+            "negative": 4,
+            "zero": 0
+          },
+          "short_minus_self__bird": {
+            "n": 4,
+            "mean": 0.08701558857808858,
+            "median": 0.07680895493395493,
+            "interval": [
+              0.010489510489510488,
+              0.1635416666666667
+            ],
+            "positive": 3,
+            "negative": 0,
+            "zero": 1
+          },
+          "short_minus_self__logdensity": {
+            "n": 4,
+            "mean": 0.5037611774146409,
+            "median": 0.15903102780709466,
+            "interval": [
+              0.002185377915168943,
+              1.273829679490865
+            ],
+            "positive": 3,
+            "negative": 0,
+            "zero": 1
+          },
+          "short_minus_self__surface": {
+            "n": 4,
+            "mean": 0.08541666666666667,
+            "median": 0.010416666666666666,
+            "interval": [
+              -0.00625,
+              0.25
+            ],
+            "positive": 2,
+            "negative": 1,
+            "zero": 1
+          },
+          "short_minus_self__underwater": {
+            "n": 4,
+            "mean": 0.08336975524475526,
+            "median": 0.06951728826728827,
+            "interval": [
+              0.00007284382284382385,
+              0.16666666666666669
+            ],
+            "positive": 3,
+            "negative": 0,
+            "zero": 1
+          },
+          "short_minus_self__surface_minus_underwater": {
+            "n": 4,
+            "mean": 0.002046911421911414,
+            "median": 0.01034382284382284,
+            "interval": [
+              -0.10836975524475526,
+              0.10416666666666666
+            ],
+            "positive": 2,
+            "negative": 1,
+            "zero": 1
+          }
+        },
+        "positive_gate": {
+          "self__bird": false,
+          "self__logdensity": false,
+          "self__surface": false,
+          "self__underwater": false,
+          "self__surface_minus_underwater": false,
+          "short__bird": false,
+          "short__logdensity": false,
+          "short__surface": false,
+          "short__underwater": false,
+          "short__surface_minus_underwater": false,
+          "short_minus_self__bird": false,
+          "short_minus_self__logdensity": false,
+          "short_minus_self__surface": false,
+          "short_minus_self__underwater": false,
+          "short_minus_self__surface_minus_underwater": false
+        },
+        "negative_gate": {
+          "self__bird": false,
+          "self__logdensity": false,
+          "self__surface": false,
+          "self__underwater": false,
+          "self__surface_minus_underwater": false,
+          "short__bird": false,
+          "short__logdensity": false,
+          "short__surface": false,
+          "short__underwater": false,
+          "short__surface_minus_underwater": false,
+          "short_minus_self__bird": false,
+          "short_minus_self__logdensity": false,
+          "short_minus_self__surface": false,
+          "short_minus_self__underwater": false,
+          "short_minus_self__surface_minus_underwater": false
+        },
+        "matched_sampling_audit": {
+          "noon_timestamp_locations": 0,
+          "duplicate_coordinate_timestamp_rows": 0,
+          "duplicate_full_context_coordinate_timestamp_rows": 0
+        }
+      },
+      "total_context_strata": 56132
+    },
+    "shifted": {
+      "main": {
+        "status": "EVALUATED",
+        "support": {
+          "matched_strata": 1414,
+          "matched_anchors": 23534,
+          "unique_anchor_ids": 23534,
+          "M0": 18585,
+          "M1": 4949,
+          "surveys": 292,
+          "dates": 1079,
+          "time_bin_counts": {
+            "1": 22934,
+            "2": 551,
+            "3": 41,
+            "4": 8
+          }
+        },
+        "stops": {
+          "anchor_group_lt2_each_arm": 51865,
+          "anchors_no_common_lag_support": 16731,
+          "lag_stratum_lt2_each_arm": 1724,
+          "no_positive_distance_time_links": 1194
+        },
+        "links": {
+          "near": {
+            "directed_links": 138726,
+            "median_distance_km": 6.001402535712183,
+            "median_abs_time_hours": 0.2833333333333333
+          },
+          "far": {
+            "directed_links": 118063,
+            "median_distance_km": 15.01353826113648,
+            "median_abs_time_hours": 0.75
+          }
+        },
+        "summary": {
+          "self__bird": {
+            "n": 292,
+            "mean": -0.002504178754384636,
+            "median": 0,
+            "interval": [
+              -0.02235841363016254,
+              0.01698618329849224
+            ],
+            "positive": 123,
+            "negative": 108,
+            "zero": 61
+          },
+          "self__logdensity": {
+            "n": 292,
+            "mean": 0.007447903810277169,
+            "median": 0.006793603019548116,
+            "interval": [
+              -0.047168754156952875,
+              0.06225947491550451
+            ],
+            "positive": 151,
+            "negative": 132,
+            "zero": 9
+          },
+          "self__surface": {
+            "n": 292,
+            "mean": 0.000060533374872580065,
+            "median": 0,
+            "interval": [
+              -0.01798961916551902,
+              0.018228880445622042
+            ],
+            "positive": 115,
+            "negative": 115,
+            "zero": 62
+          },
+          "self__underwater": {
+            "n": 292,
+            "mean": -0.008148699407974377,
+            "median": 0,
+            "interval": [
+              -0.027558639343608155,
+              0.011444493727014865
+            ],
+            "positive": 119,
+            "negative": 119,
+            "zero": 54
+          },
+          "self__surface_minus_underwater": {
+            "n": 292,
+            "mean": 0.008209232782846958,
+            "median": 0,
+            "interval": [
+              -0.01661929781647886,
+              0.033321392165818975
+            ],
+            "positive": 127,
+            "negative": 134,
+            "zero": 31
+          },
+          "near__bird": {
+            "n": 292,
+            "mean": 0.003924987318118336,
+            "median": 0,
+            "interval": [
+              -0.006529387718458236,
+              0.014153987821135226
+            ],
+            "positive": 131,
+            "negative": 104,
+            "zero": 57
+          },
+          "near__logdensity": {
+            "n": 292,
+            "mean": 0.016896113249955887,
+            "median": 0.017636734935561615,
+            "interval": [
+              -0.0065748193104005655,
+              0.03983617912663477
+            ],
+            "positive": 164,
+            "negative": 119,
+            "zero": 9
+          },
+          "near__surface": {
+            "n": 292,
+            "mean": 0.0026656879582336902,
+            "median": 0,
+            "interval": [
+              -0.005911660497213675,
+              0.011522058199712857
+            ],
+            "positive": 115,
+            "negative": 119,
+            "zero": 58
+          },
+          "near__underwater": {
+            "n": 292,
+            "mean": 0.001729894516743811,
+            "median": 0,
+            "interval": [
+              -0.008268150001297506,
+              0.011337304761848122
+            ],
+            "positive": 141,
+            "negative": 106,
+            "zero": 45
+          },
+          "near__surface_minus_underwater": {
+            "n": 292,
+            "mean": 0.0009357934414898779,
+            "median": 0,
+            "interval": [
+              -0.012429098964838417,
+              0.01445053236634705
+            ],
+            "positive": 130,
+            "negative": 139,
+            "zero": 23
+          },
+          "far__bird": {
+            "n": 292,
+            "mean": 0.004125150092352804,
+            "median": 0,
+            "interval": [
+              -0.008365466249953627,
+              0.016867111823739202
+            ],
+            "positive": 120,
+            "negative": 113,
+            "zero": 59
+          },
+          "far__logdensity": {
+            "n": 292,
+            "mean": 0.0034080580247547866,
+            "median": 0.006964212076682519,
+            "interval": [
+              -0.027393393408956045,
+              0.03400397502050691
+            ],
+            "positive": 149,
+            "negative": 135,
+            "zero": 8
+          },
+          "far__surface": {
+            "n": 292,
+            "mean": -0.003276869365053103,
+            "median": 0,
+            "interval": [
+              -0.014535878548182026,
+              0.007634501753304744
+            ],
+            "positive": 112,
+            "negative": 121,
+            "zero": 59
+          },
+          "far__underwater": {
+            "n": 292,
+            "mean": 0.006924151701877833,
+            "median": 0,
+            "interval": [
+              -0.006214834131852907,
+              0.020741575698715646
+            ],
+            "positive": 131,
+            "negative": 114,
+            "zero": 47
+          },
+          "far__surface_minus_underwater": {
+            "n": 292,
+            "mean": -0.010201021066930938,
+            "median": -0.0004901960784313986,
+            "interval": [
+              -0.027310194147067833,
+              0.007166077491650905
+            ],
+            "positive": 124,
+            "negative": 146,
+            "zero": 22
+          },
+          "near_minus_self__bird": {
+            "n": 292,
+            "mean": 0.006429166072502973,
+            "median": 0,
+            "interval": [
+              -0.01625341436147207,
+              0.029559001436038387
+            ],
+            "positive": 123,
+            "negative": 114,
+            "zero": 55
+          },
+          "near_minus_self__logdensity": {
+            "n": 292,
+            "mean": 0.009448209439678733,
+            "median": 0.0027646438346145066,
+            "interval": [
+              -0.04937851275643208,
+              0.06900696025024314
+            ],
+            "positive": 147,
+            "negative": 137,
+            "zero": 8
+          },
+          "near_minus_self__surface": {
+            "n": 292,
+            "mean": 0.002605154583361108,
+            "median": 0,
+            "interval": [
+              -0.01735922288515276,
+              0.022830396874454314
+            ],
+            "positive": 120,
+            "negative": 115,
+            "zero": 57
+          },
+          "near_minus_self__underwater": {
+            "n": 292,
+            "mean": 0.00987859392471819,
+            "median": 0,
+            "interval": [
+              -0.011093461058089059,
+              0.031173250828453854
+            ],
+            "positive": 129,
+            "negative": 120,
+            "zero": 43
+          },
+          "near_minus_self__surface_minus_underwater": {
+            "n": 292,
+            "mean": -0.007273439341357081,
+            "median": 0,
+            "interval": [
+              -0.03421967531186498,
+              0.01927949513431631
+            ],
+            "positive": 138,
+            "negative": 133,
+            "zero": 21
+          },
+          "far_minus_self__bird": {
+            "n": 292,
+            "mean": 0.006629328846737444,
+            "median": 0,
+            "interval": [
+              -0.017734823777155965,
+              0.031853084612119956
+            ],
+            "positive": 117,
+            "negative": 116,
+            "zero": 59
+          },
+          "far_minus_self__logdensity": {
+            "n": 292,
+            "mean": -0.004039845785522377,
+            "median": 0,
+            "interval": [
+              -0.07214055512003421,
+              0.0632035434455598
+            ],
+            "positive": 139,
+            "negative": 145,
+            "zero": 8
+          },
+          "far_minus_self__surface": {
+            "n": 292,
+            "mean": -0.0033374027399256786,
+            "median": 0,
+            "interval": [
+              -0.02652362813982474,
+              0.01956812365324556
+            ],
+            "positive": 125,
+            "negative": 110,
+            "zero": 57
+          },
+          "far_minus_self__underwater": {
+            "n": 292,
+            "mean": 0.015072851109852214,
+            "median": 0,
+            "interval": [
+              -0.010655234699596294,
+              0.04106011373088855
+            ],
+            "positive": 127,
+            "negative": 120,
+            "zero": 45
+          },
+          "far_minus_self__surface_minus_underwater": {
+            "n": 292,
+            "mean": -0.0184102538497779,
+            "median": 0,
+            "interval": [
+              -0.05212046655821892,
+              0.015339377942461619
+            ],
+            "positive": 126,
+            "negative": 142,
+            "zero": 24
+          },
+          "far_minus_near__bird": {
+            "n": 292,
+            "mean": 0.00020016277423447098,
+            "median": 0,
+            "interval": [
+              -0.017553400301694916,
+              0.01818729546076478
+            ],
+            "positive": 124,
+            "negative": 113,
+            "zero": 55
+          },
+          "far_minus_near__logdensity": {
+            "n": 292,
+            "mean": -0.01348805522520112,
+            "median": -0.0018929040444462847,
+            "interval": [
+              -0.055090506509420926,
+              0.026973479107578868
+            ],
+            "positive": 135,
+            "negative": 149,
+            "zero": 8
+          },
+          "far_minus_near__surface": {
+            "n": 292,
+            "mean": -0.005942557323286791,
+            "median": 0,
+            "interval": [
+              -0.021396766940127352,
+              0.008920957001689583
+            ],
+            "positive": 114,
+            "negative": 122,
+            "zero": 56
+          },
+          "far_minus_near__underwater": {
+            "n": 292,
+            "mean": 0.005194257185134025,
+            "median": 0,
+            "interval": [
+              -0.01272375746095084,
+              0.024077928372836115
+            ],
+            "positive": 127,
+            "negative": 122,
+            "zero": 43
+          },
+          "far_minus_near__surface_minus_underwater": {
+            "n": 292,
+            "mean": -0.011136814508420814,
+            "median": 0,
+            "interval": [
+              -0.0356775252070385,
+              0.013253435300888598
+            ],
+            "positive": 132,
+            "negative": 140,
+            "zero": 20
+          }
+        },
+        "positive_gate": {
+          "self__bird": false,
+          "self__logdensity": false,
+          "self__surface": false,
+          "self__underwater": false,
+          "self__surface_minus_underwater": false,
+          "near__bird": false,
+          "near__logdensity": false,
+          "near__surface": false,
+          "near__underwater": false,
+          "near__surface_minus_underwater": false,
+          "far__bird": false,
+          "far__logdensity": false,
+          "far__surface": false,
+          "far__underwater": false,
+          "far__surface_minus_underwater": false,
+          "near_minus_self__bird": false,
+          "near_minus_self__logdensity": false,
+          "near_minus_self__surface": false,
+          "near_minus_self__underwater": false,
+          "near_minus_self__surface_minus_underwater": false,
+          "far_minus_self__bird": false,
+          "far_minus_self__logdensity": false,
+          "far_minus_self__surface": false,
+          "far_minus_self__underwater": false,
+          "far_minus_self__surface_minus_underwater": false,
+          "far_minus_near__bird": false,
+          "far_minus_near__logdensity": false,
+          "far_minus_near__surface": false,
+          "far_minus_near__underwater": false,
+          "far_minus_near__surface_minus_underwater": false
+        },
+        "negative_gate": {
+          "self__bird": false,
+          "self__logdensity": false,
+          "self__surface": false,
+          "self__underwater": false,
+          "self__surface_minus_underwater": false,
+          "near__bird": false,
+          "near__logdensity": false,
+          "near__surface": false,
+          "near__underwater": false,
+          "near__surface_minus_underwater": false,
+          "far__bird": false,
+          "far__logdensity": false,
+          "far__surface": false,
+          "far__underwater": false,
+          "far__surface_minus_underwater": false,
+          "near_minus_self__bird": false,
+          "near_minus_self__logdensity": false,
+          "near_minus_self__surface": false,
+          "near_minus_self__underwater": false,
+          "near_minus_self__surface_minus_underwater": false,
+          "far_minus_self__bird": false,
+          "far_minus_self__logdensity": false,
+          "far_minus_self__surface": false,
+          "far_minus_self__underwater": false,
+          "far_minus_self__surface_minus_underwater": false,
+          "far_minus_near__bird": false,
+          "far_minus_near__logdensity": false,
+          "far_minus_near__surface": false,
+          "far_minus_near__underwater": false,
+          "far_minus_near__surface_minus_underwater": false
+        },
+        "matched_sampling_audit": {
+          "noon_timestamp_locations": 34,
+          "duplicate_coordinate_timestamp_rows": 2,
+          "duplicate_full_context_coordinate_timestamp_rows": 2
+        }
+      },
+      "m0_neighbors": {
+        "status": "EVALUATED",
+        "support": {
+          "matched_strata": 1080,
+          "matched_anchors": 18021,
+          "unique_anchor_ids": 18021,
+          "M0": 14748,
+          "M1": 3273,
+          "surveys": 250,
+          "dates": 864,
+          "time_bin_counts": {
+            "1": 17830,
+            "2": 187,
+            "3": 4
+          }
+        },
+        "stops": {
+          "anchor_group_lt2_each_arm": 51865,
+          "main_anchors_lost_neighbor_support": 4301,
+          "lag_stratum_lt2_each_arm": 334,
+          "no_positive_distance_time_links": 1194
+        },
+        "links": {
+          "near": {
+            "directed_links": 96829,
+            "median_distance_km": 6.000439144323572,
+            "median_abs_time_hours": 0.26666666666666666
+          },
+          "far": {
+            "directed_links": 88837,
+            "median_distance_km": 15.08752775695767,
+            "median_abs_time_hours": 0.7411111111111112
+          }
+        },
+        "summary": {
+          "self__bird": {
+            "n": 250,
+            "mean": -0.005453211526188239,
+            "median": 0,
+            "interval": [
+              -0.029204484402980294,
+              0.018085021787662223
+            ],
+            "positive": 108,
+            "negative": 91,
+            "zero": 51
+          },
+          "self__logdensity": {
+            "n": 250,
+            "mean": 0.01070938089698619,
+            "median": 0.013797681431823831,
+            "interval": [
+              -0.04601984464835367,
+              0.06603926912241943
+            ],
+            "positive": 132,
+            "negative": 112,
+            "zero": 6
+          },
+          "self__surface": {
+            "n": 250,
+            "mean": 0.010892941685705405,
+            "median": 0,
+            "interval": [
+              -0.011081243641986385,
+              0.03270741463627114
+            ],
+            "positive": 100,
+            "negative": 92,
+            "zero": 58
+          },
+          "self__underwater": {
+            "n": 250,
+            "mean": -0.02000324728325545,
+            "median": 0,
+            "interval": [
+              -0.043123967337652336,
+              0.0029702165190448222
+            ],
+            "positive": 95,
+            "negative": 107,
+            "zero": 48
+          },
+          "self__surface_minus_underwater": {
+            "n": 250,
+            "mean": 0.030896188968960844,
+            "median": 0,
+            "interval": [
+              0.0010348678257155381,
+              0.05937744501845347
+            ],
+            "positive": 121,
+            "negative": 97,
+            "zero": 32
+          },
+          "near__bird": {
+            "n": 250,
+            "mean": 0.010644334773255607,
+            "median": 0,
+            "interval": [
+              -0.002394390984361242,
+              0.023400028148605215
+            ],
+            "positive": 113,
+            "negative": 86,
+            "zero": 51
+          },
+          "near__logdensity": {
+            "n": 250,
+            "mean": 0.05073305690077252,
+            "median": 0.030832425883791603,
+            "interval": [
+              0.01711831841999185,
+              0.08574027904563217
+            ],
+            "positive": 146,
+            "negative": 96,
+            "zero": 8
+          },
+          "near__surface": {
+            "n": 250,
+            "mean": -0.0008302814302117057,
+            "median": 0,
+            "interval": [
+              -0.013332283538425999,
+              0.011317830245439546
+            ],
+            "positive": 89,
+            "negative": 102,
+            "zero": 59
+          },
+          "near__underwater": {
+            "n": 250,
+            "mean": 0.0030880470349152964,
+            "median": 0,
+            "interval": [
+              -0.01104067318730607,
+              0.016311554550669016
+            ],
+            "positive": 114,
+            "negative": 93,
+            "zero": 43
+          },
+          "near__surface_minus_underwater": {
+            "n": 250,
+            "mean": -0.003918328465127003,
+            "median": 0,
+            "interval": [
+              -0.022045946479094775,
+              0.01484920126627172
+            ],
+            "positive": 103,
+            "negative": 123,
+            "zero": 24
+          },
+          "far__bird": {
+            "n": 250,
+            "mean": 0.004960427095962473,
+            "median": 0,
+            "interval": [
+              -0.00991289156395412,
+              0.020508092528024168
+            ],
+            "positive": 101,
+            "negative": 92,
+            "zero": 57
+          },
+          "far__logdensity": {
+            "n": 250,
+            "mean": 0.025098007174993095,
+            "median": 0.005902500436578577,
+            "interval": [
+              -0.005826936031251816,
+              0.05792046959937568
+            ],
+            "positive": 127,
+            "negative": 114,
+            "zero": 9
+          },
+          "far__surface": {
+            "n": 250,
+            "mean": 0.0005827290597700943,
+            "median": 0,
+            "interval": [
+              -0.009825950850299046,
+              0.011456501666993323
+            ],
+            "positive": 87,
+            "negative": 101,
+            "zero": 62
+          },
+          "far__underwater": {
+            "n": 250,
+            "mean": 0.009837158477865617,
+            "median": 0,
+            "interval": [
+              -0.006760573228977961,
+              0.027743375183855303
+            ],
+            "positive": 115,
+            "negative": 89,
+            "zero": 46
+          },
+          "far__surface_minus_underwater": {
+            "n": 250,
+            "mean": -0.009254429418095525,
+            "median": 0,
+            "interval": [
+              -0.027791109102505422,
+              0.00932538024069369
+            ],
+            "positive": 101,
+            "negative": 122,
+            "zero": 27
+          },
+          "near_minus_self__bird": {
+            "n": 250,
+            "mean": 0.01609754629944385,
+            "median": 0,
+            "interval": [
+              -0.012023950461714792,
+              0.0437641354103809
+            ],
+            "positive": 110,
+            "negative": 97,
+            "zero": 43
+          },
+          "near_minus_self__logdensity": {
+            "n": 250,
+            "mean": 0.040023676003786327,
+            "median": 0.009479945545161109,
+            "interval": [
+              -0.022150221397585077,
+              0.10258187101901275
+            ],
+            "positive": 129,
+            "negative": 116,
+            "zero": 5
+          },
+          "near_minus_self__surface": {
+            "n": 250,
+            "mean": -0.011723223115917109,
+            "median": 0,
+            "interval": [
+              -0.036135469980737384,
+              0.012386401953847515
+            ],
+            "positive": 97,
+            "negative": 108,
+            "zero": 45
+          },
+          "near_minus_self__underwater": {
+            "n": 250,
+            "mean": 0.023091294318170735,
+            "median": 0,
+            "interval": [
+              -0.0026704425593509205,
+              0.048865433004842716
+            ],
+            "positive": 115,
+            "negative": 98,
+            "zero": 37
+          },
+          "near_minus_self__surface_minus_underwater": {
+            "n": 250,
+            "mean": -0.03481451743408785,
+            "median": -0.013684428158143719,
+            "interval": [
+              -0.06709845677812329,
+              -0.001998643906332514
+            ],
+            "positive": 103,
+            "negative": 130,
+            "zero": 17
+          },
+          "far_minus_self__bird": {
+            "n": 250,
+            "mean": 0.01041363862215071,
+            "median": 0,
+            "interval": [
+              -0.014167545299771616,
+              0.03674754997160669
+            ],
+            "positive": 98,
+            "negative": 105,
+            "zero": 47
+          },
+          "far_minus_self__logdensity": {
+            "n": 250,
+            "mean": 0.0143886262780069,
+            "median": 0.007100820376375128,
+            "interval": [
+              -0.045846166664156245,
+              0.07448107558626854
+            ],
+            "positive": 129,
+            "negative": 115,
+            "zero": 6
+          },
+          "far_minus_self__surface": {
+            "n": 250,
+            "mean": -0.010310212625935311,
+            "median": 0,
+            "interval": [
+              -0.032125704941772415,
+              0.011619104690328
+            ],
+            "positive": 90,
+            "negative": 110,
+            "zero": 50
+          },
+          "far_minus_self__underwater": {
+            "n": 250,
+            "mean": 0.029840405761121062,
+            "median": 0,
+            "interval": [
+              0.003363057440606761,
+              0.05630456366963121
+            ],
+            "positive": 115,
+            "negative": 93,
+            "zero": 42
+          },
+          "far_minus_self__surface_minus_underwater": {
+            "n": 250,
+            "mean": -0.04015061838705638,
+            "median": -0.0002692743764172366,
+            "interval": [
+              -0.07223309150681487,
+              -0.006652756766962819
+            ],
+            "positive": 105,
+            "negative": 125,
+            "zero": 20
+          },
+          "far_minus_near__bird": {
+            "n": 250,
+            "mean": -0.0056839076772931384,
+            "median": 0,
+            "interval": [
+              -0.026672328308163632,
+              0.01614784115034021
+            ],
+            "positive": 92,
+            "negative": 109,
+            "zero": 49
+          },
+          "far_minus_near__logdensity": {
+            "n": 250,
+            "mean": -0.02563504972577941,
+            "median": -0.01307890472598867,
+            "interval": [
+              -0.07600749310643957,
+              0.02543036088716229
+            ],
+            "positive": 110,
+            "negative": 133,
+            "zero": 7
+          },
+          "far_minus_near__surface": {
+            "n": 250,
+            "mean": 0.0014130104899817955,
+            "median": 0,
+            "interval": [
+              -0.016133943080973413,
+              0.01963339009850254
+            ],
+            "positive": 93,
+            "negative": 99,
+            "zero": 58
+          },
+          "far_minus_near__underwater": {
+            "n": 250,
+            "mean": 0.006749111442950317,
+            "median": 0,
+            "interval": [
+              -0.016331674347363427,
+              0.031172654406523066
+            ],
+            "positive": 106,
+            "negative": 103,
+            "zero": 41
+          },
+          "far_minus_near__surface_minus_underwater": {
+            "n": 250,
+            "mean": -0.005336100952968525,
+            "median": 0,
+            "interval": [
+              -0.03420634953446276,
+              0.022955864604188254
+            ],
+            "positive": 112,
+            "negative": 116,
+            "zero": 22
+          }
+        },
+        "positive_gate": {
+          "self__bird": false,
+          "self__logdensity": false,
+          "self__surface": false,
+          "self__underwater": false,
+          "self__surface_minus_underwater": false,
+          "near__bird": false,
+          "near__logdensity": false,
+          "near__surface": false,
+          "near__underwater": false,
+          "near__surface_minus_underwater": false,
+          "far__bird": false,
+          "far__logdensity": false,
+          "far__surface": false,
+          "far__underwater": false,
+          "far__surface_minus_underwater": false,
+          "near_minus_self__bird": false,
+          "near_minus_self__logdensity": false,
+          "near_minus_self__surface": false,
+          "near_minus_self__underwater": false,
+          "near_minus_self__surface_minus_underwater": false,
+          "far_minus_self__bird": false,
+          "far_minus_self__logdensity": false,
+          "far_minus_self__surface": false,
+          "far_minus_self__underwater": false,
+          "far_minus_self__surface_minus_underwater": false,
+          "far_minus_near__bird": false,
+          "far_minus_near__logdensity": false,
+          "far_minus_near__surface": false,
+          "far_minus_near__underwater": false,
+          "far_minus_near__surface_minus_underwater": false
+        },
+        "negative_gate": {
+          "self__bird": false,
+          "self__logdensity": false,
+          "self__surface": false,
+          "self__underwater": false,
+          "self__surface_minus_underwater": false,
+          "near__bird": false,
+          "near__logdensity": false,
+          "near__surface": false,
+          "near__underwater": false,
+          "near__surface_minus_underwater": false,
+          "far__bird": false,
+          "far__logdensity": false,
+          "far__surface": false,
+          "far__underwater": false,
+          "far__surface_minus_underwater": false,
+          "near_minus_self__bird": false,
+          "near_minus_self__logdensity": false,
+          "near_minus_self__surface": false,
+          "near_minus_self__underwater": false,
+          "near_minus_self__surface_minus_underwater": false,
+          "far_minus_self__bird": false,
+          "far_minus_self__logdensity": false,
+          "far_minus_self__surface": false,
+          "far_minus_self__underwater": false,
+          "far_minus_self__surface_minus_underwater": false,
+          "far_minus_near__bird": false,
+          "far_minus_near__logdensity": false,
+          "far_minus_near__surface": false,
+          "far_minus_near__underwater": false,
+          "far_minus_near__surface_minus_underwater": false
+        },
+        "matched_sampling_audit": {
+          "noon_timestamp_locations": 25,
+          "duplicate_coordinate_timestamp_rows": 2,
+          "duplicate_full_context_coordinate_timestamp_rows": 2
+        }
+      },
+      "short": {
+        "status": "EVALUATED",
+        "support": {
+          "matched_strata": 13,
+          "matched_anchors": 163,
+          "unique_anchor_ids": 163,
+          "M0": 132,
+          "M1": 31,
+          "surveys": 4,
+          "dates": 12,
+          "time_bin_counts": {
+            "1": 163
+          }
+        },
+        "stops": {
+          "anchor_group_lt2_each_arm": 51865,
+          "anchors_lt2_short_neighbors": 46614,
+          "lag_stratum_lt2_each_arm": 2882,
+          "no_positive_distance_time_links": 1194
+        },
+        "links": {
+          "short": {
+            "directed_links": 339,
+            "median_distance_km": 0.7897915283651984,
+            "median_abs_time_hours": 0.08333333333333333
+          }
+        },
+        "summary": {
+          "self__bird": {
+            "n": 4,
+            "mean": -0.01975403069153069,
+            "median": -0.008333333333333333,
+            "interval": [
+              -0.051515151515151514,
+              0.0031687062937062957
+            ],
+            "positive": 1,
+            "negative": 2,
+            "zero": 1
+          },
+          "self__logdensity": {
+            "n": 4,
+            "mean": -0.22692954543789276,
+            "median": -0.046803440764255966,
+            "interval": [
+              -0.6836892605385437,
+              0.04970406498912143
+            ],
+            "positive": 1,
+            "negative": 3,
+            "zero": 0
+          },
+          "self__surface": {
+            "n": 4,
+            "mean": -0.10940656565656566,
+            "median": -0.08547979797979798,
+            "interval": [
+              -0.19791666666666669,
+              -0.029166666666666667
+            ],
+            "positive": 0,
+            "negative": 4,
+            "zero": 0
+          },
+          "self__underwater": {
+            "n": 4,
+            "mean": 0.019324252136752137,
+            "median": 0.01464646464646464,
+            "interval": [
+              0,
+              0.038648504273504275
+            ],
+            "positive": 2,
+            "negative": 0,
+            "zero": 2
+          },
+          "self__surface_minus_underwater": {
+            "n": 4,
+            "mean": -0.1287308177933178,
+            "median": -0.12412830225330226,
+            "interval": [
+              -0.2099176864801865,
+              -0.05214646464646465
+            ],
+            "positive": 0,
+            "negative": 4,
+            "zero": 0
+          },
+          "short__bird": {
+            "n": 4,
+            "mean": 0.06074324980574981,
+            "median": 0.03259761072261072,
+            "interval": [
+              -0.0030303030303030333,
+              0.15266244172494176
+            ],
+            "positive": 3,
+            "negative": 1,
+            "zero": 0
+          },
+          "short__logdensity": {
+            "n": 4,
+            "mean": 0.2609474046232051,
+            "median": 0.1407112412642994,
+            "interval": [
+              0.021864499188721277,
+              0.6202664734165946
+            ],
+            "positive": 3,
+            "negative": 1,
+            "zero": 0
+          },
+          "short__surface": {
+            "n": 4,
+            "mean": -0.02313762626262627,
+            "median": -0.01875,
+            "interval": [
+              -0.10795454545454546,
+              0.05729166666666666
+            ],
+            "positive": 1,
+            "negative": 3,
+            "zero": 0
+          },
+          "short__underwater": {
+            "n": 4,
+            "mean": 0.09574956293706294,
+            "median": 0.09427690365190365,
+            "interval": [
+              0.02407488344988345,
+              0.16742424242424245
+            ],
+            "positive": 3,
+            "negative": 0,
+            "zero": 1
+          },
+          "short__surface_minus_underwater": {
+            "n": 4,
+            "mean": -0.1188871891996892,
+            "median": -0.09004710567210567,
+            "interval": [
+              -0.22633668414918418,
+              -0.04027777777777777
+            ],
+            "positive": 0,
+            "negative": 4,
+            "zero": 0
+          },
+          "short_minus_self__bird": {
+            "n": 4,
+            "mean": 0.08049728049728051,
+            "median": 0.06377233877233877,
+            "interval": [
+              0.010489510489510488,
+              0.15107808857808863
+            ],
+            "positive": 3,
+            "negative": 0,
+            "zero": 1
+          },
+          "short_minus_self__logdensity": {
+            "n": 4,
+            "mean": 0.4878769500610979,
+            "median": 0.1272625731000087,
+            "interval": [
+              0.002185377915168943,
+              1.273829679490865
+            ],
+            "positive": 3,
+            "negative": 0,
+            "zero": 1
+          },
+          "short_minus_self__surface": {
+            "n": 4,
+            "mean": 0.08626893939393938,
+            "median": 0.010416666666666666,
+            "interval": [
+              -0.004545454545454545,
+              0.25
+            ],
+            "positive": 2,
+            "negative": 1,
+            "zero": 1
+          },
+          "short_minus_self__underwater": {
+            "n": 4,
+            "mean": 0.07642531080031081,
+            "median": 0.05562839937839938,
+            "interval": [
+              0.00007284382284382385,
+              0.15277777777777782
+            ],
+            "positive": 3,
+            "negative": 0,
+            "zero": 1
+          },
+          "short_minus_self__surface_minus_underwater": {
+            "n": 4,
+            "mean": 0.009843628593628587,
+            "median": 0.01034382284382284,
+            "interval": [
+              -0.08497960372960373,
+              0.10416666666666666
+            ],
+            "positive": 2,
+            "negative": 1,
+            "zero": 1
+          }
+        },
+        "positive_gate": {
+          "self__bird": false,
+          "self__logdensity": false,
+          "self__surface": false,
+          "self__underwater": false,
+          "self__surface_minus_underwater": false,
+          "short__bird": false,
+          "short__logdensity": false,
+          "short__surface": false,
+          "short__underwater": false,
+          "short__surface_minus_underwater": false,
+          "short_minus_self__bird": false,
+          "short_minus_self__logdensity": false,
+          "short_minus_self__surface": false,
+          "short_minus_self__underwater": false,
+          "short_minus_self__surface_minus_underwater": false
+        },
+        "negative_gate": {
+          "self__bird": false,
+          "self__logdensity": false,
+          "self__surface": false,
+          "self__underwater": false,
+          "self__surface_minus_underwater": false,
+          "short__bird": false,
+          "short__logdensity": false,
+          "short__surface": false,
+          "short__underwater": false,
+          "short__surface_minus_underwater": false,
+          "short_minus_self__bird": false,
+          "short_minus_self__logdensity": false,
+          "short_minus_self__surface": false,
+          "short_minus_self__underwater": false,
+          "short_minus_self__surface_minus_underwater": false
+        },
+        "matched_sampling_audit": {
+          "noon_timestamp_locations": 0,
+          "duplicate_coordinate_timestamp_rows": 0,
+          "duplicate_full_context_coordinate_timestamp_rows": 0
+        }
+      },
+      "total_context_strata": 55954
+    },
+    "primary_joint_gate": false,
+    "claim_limit": "Sampled segment-centre/start distances and absolute local time offsets, not animal distances or causal interaction; common effort contexts, overlapping neighborhoods, survey ID descriptive inference, no direct fish or feeding measures."
+  }
+}

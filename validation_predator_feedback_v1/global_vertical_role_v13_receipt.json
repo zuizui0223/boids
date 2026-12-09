@@ -1,0 +1,2097 @@
+{
+  "run": 47624698249,
+  "job": 146003412512,
+  "status": "COMPLETED_EXPLORATORY",
+  "source": {
+    "article": 3559887,
+    "article_title": "Data Paper. Data Paper",
+    "doi": "10.6084/m9.figshare.3559887.v1",
+    "file": "BirdFuncDat.txt",
+    "file_id": 5631081,
+    "bytes": 2199507,
+    "md5": "d6197b2cd90ca3ece0a7393abbf8b7fc",
+    "sha256": "97216eb1797da077169ebb1ebea275db293b09fc62f8bb8911f9beb98c50d321",
+    "encoding": "cp1252",
+    "source_rows": 9995,
+    "unique_names": 9994,
+    "duplicate_names": 1,
+    "header": [
+      "SpecID",
+      "PassNonPass",
+      "IOCOrder",
+      "BLFamilyLatin",
+      "BLFamilyEnglish",
+      "BLFamSequID",
+      "Taxo",
+      "Scientific",
+      "English",
+      "Diet.Inv",
+      "Diet.Vend",
+      "Diet.Vect",
+      "Diet.Vfish",
+      "Diet.Vunk",
+      "Diet.Scav",
+      "Diet.Fruit",
+      "Diet.Nect",
+      "Diet.Seed",
+      "Diet.PlantO",
+      "Diet.5Cat",
+      "Diet.Source",
+      "Diet.Certainty",
+      "Diet.EnteredBy",
+      "ForStrat.watbelowsurf",
+      "ForStrat.wataroundsurf",
+      "ForStrat.ground",
+      "ForStrat.understory",
+      "ForStrat.midhigh",
+      "ForStrat.canopy",
+      "ForStrat.aerial",
+      "PelagicSpecialist",
+      "ForStrat.Source",
+      "ForStrat.SpecLevel",
+      "ForStrat.EnteredBy",
+      "Nocturnal",
+      "BodyMass.Value",
+      "BodyMass.Source",
+      "BodyMass.SpecLevel",
+      "BodyMass.Comment",
+      "Record.Comment"
+    ]
+  },
+  "primary": {
+    "raw_matched": 28,
+    "stops": {
+      "DISTURBER_NO_EXACT_NAME": 5,
+      "DISTURBER_LT_AQUATIC_THRESHOLD": 5,
+      "RESPONDER_NO_EXACT_NAME": 13,
+      "RESPONDER_LT_AQUATIC_THRESHOLD": 1
+    },
+    "main": {
+      "records": 28,
+      "citation_pairs": 28,
+      "distinct_pairs": 27,
+      "disturber_species": 14,
+      "responder_species": 17,
+      "family_pairs": 16,
+      "summary": {
+        "n": 11,
+        "mean": 0.10606060606060609,
+        "interval": [
+          -0.19999999999999998,
+          0.39545454545454545
+        ],
+        "positive": 6,
+        "negative": 2,
+        "zero": 3,
+        "loo_min": 0.026666666666666693
+      },
+      "gate": false,
+      "unique_pair_mean": 0.3567901234567901,
+      "disturber_B": 0.6772727272727272,
+      "responder_B": 0.5712121212121212,
+      "citation_scores": [
+        {
+          "citation": "Bennett, J., & Smithson, W. S. (2001). Feeding associations between snowy egrets and red-breasted mergansers. Waterbirds, 125-128.",
+          "pairs": 2,
+          "D": 0.4,
+          "disturber_B": 0.8,
+          "responder_B": 0.4
+        },
+        {
+          "citation": "Byrkjedal, I., Eldoy, S., Grundetjern, S., & Loyning, M. K. (1997). Feeding associations between Red‐necked Grebes Podiceps griseigena and Velvet Scoters Melanitta fusca in winter. Ibis, 139(1), 45-50.",
+          "pairs": 2,
+          "D": 0.050000000000000044,
+          "disturber_B": 0.75,
+          "responder_B": 0.7
+        },
+        {
+          "citation": "Dunn. (1973). Robbing Behavior of Roseate Terns. The Auk, 90(3), 641–651. https://doi.org/10.2307/4084163",
+          "pairs": 2,
+          "D": -0.39999999999999997,
+          "disturber_B": 0.6000000000000001,
+          "responder_B": 1
+        },
+        {
+          "citation": "Emlen and Ambrose 1970 -Feeding Interactions of Snowy Egrets and Red-Breasted Mergansers",
+          "pairs": 1,
+          "D": 0.8,
+          "disturber_B": 0.8,
+          "responder_B": 0
+        },
+        {
+          "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+          "pairs": 10,
+          "D": 0.9,
+          "disturber_B": 1,
+          "responder_B": 0.1
+        },
+        {
+          "citation": "Källander, H. (2006). Interspecific kleptoparasitism by four species of gull Larus spp. In South Sweden. Ornis Svecica, 16(3), 127–149. https://doi.org/10.34080/os.v16.22716",
+          "pairs": 2,
+          "D": 0.06666666666666671,
+          "disturber_B": 0.4,
+          "responder_B": 0.3333333333333333
+        },
+        {
+          "citation": "Love, O. P., & Semeniuk, C. A. (2002). An Australian Pelican Pelecanus conspicillatus benefits from the beating behaviour of a Pied Cormorant Phalacrocorax varius: a possible precursor to kleptoparasitism. Corella, 26(1), 27.",
+          "pairs": 1,
+          "D": 0,
+          "disturber_B": 1,
+          "responder_B": 1
+        },
+        {
+          "citation": "McInnes, A. M., & Pistorius, P. A. (2019). Up for grabs: prey herding by penguins facilitates shallow foraging by volant seabirds. Royal Society open science, 6(6), 190333.",
+          "pairs": 1,
+          "D": 0,
+          "disturber_B": 1,
+          "responder_B": 1
+        },
+        {
+          "citation": "Mueller, H. C., Biben, M. G., & Sears, H. F. (1972). Feeding interactions between Pied-billed Grebes and herons. The Auk, 89(1), 190-190.",
+          "pairs": 1,
+          "D": -1,
+          "disturber_B": 0,
+          "responder_B": 1
+        },
+        {
+          "citation": "Parks, J. M., & Bressler, S. L. (1963). Observations of joint feeding activities of certain fish-eating birds. The Auk, 80(2), 198-199.",
+          "pairs": 4,
+          "D": 0.35000000000000003,
+          "disturber_B": 0.6000000000000001,
+          "responder_B": 0.25
+        },
+        {
+          "citation": "Rodgers, J.A., Jr. 1978. Feeding Association Between Brown Pelicans and Wood Storks. Florida Field Naturalist 6: 44-45.",
+          "pairs": 2,
+          "D": 0,
+          "disturber_B": 0.5,
+          "responder_B": 0.5
+        }
+      ]
+    },
+    "different_family": {
+      "records": 25,
+      "citation_pairs": 25,
+      "distinct_pairs": 24,
+      "disturber_species": 11,
+      "responder_species": 16,
+      "family_pairs": 14,
+      "summary": {
+        "n": 10,
+        "mean": 0.16166666666666668,
+        "interval": [
+          -0.15999999999999998,
+          0.45999999999999996
+        ],
+        "positive": 6,
+        "negative": 1,
+        "zero": 3,
+        "loo_min": 0.07962962962962966
+      },
+      "gate": false,
+      "unique_pair_mean": 0.43472222222222223,
+      "disturber_B": 0.6900000000000001,
+      "responder_B": 0.5283333333333333,
+      "citation_scores": [
+        {
+          "citation": "Bennett, J., & Smithson, W. S. (2001). Feeding associations between snowy egrets and red-breasted mergansers. Waterbirds, 125-128.",
+          "pairs": 2,
+          "D": 0.4,
+          "disturber_B": 0.8,
+          "responder_B": 0.4
+        },
+        {
+          "citation": "Byrkjedal, I., Eldoy, S., Grundetjern, S., & Loyning, M. K. (1997). Feeding associations between Red‐necked Grebes Podiceps griseigena and Velvet Scoters Melanitta fusca in winter. Ibis, 139(1), 45-50.",
+          "pairs": 1,
+          "D": 0.10000000000000009,
+          "disturber_B": 0.8,
+          "responder_B": 0.7
+        },
+        {
+          "citation": "Emlen and Ambrose 1970 -Feeding Interactions of Snowy Egrets and Red-Breasted Mergansers",
+          "pairs": 1,
+          "D": 0.8,
+          "disturber_B": 0.8,
+          "responder_B": 0
+        },
+        {
+          "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+          "pairs": 10,
+          "D": 0.9,
+          "disturber_B": 1,
+          "responder_B": 0.1
+        },
+        {
+          "citation": "Källander, H. (2006). Interspecific kleptoparasitism by four species of gull Larus spp. In South Sweden. Ornis Svecica, 16(3), 127–149. https://doi.org/10.34080/os.v16.22716",
+          "pairs": 2,
+          "D": 0.06666666666666671,
+          "disturber_B": 0.4,
+          "responder_B": 0.3333333333333333
+        },
+        {
+          "citation": "Love, O. P., & Semeniuk, C. A. (2002). An Australian Pelican Pelecanus conspicillatus benefits from the beating behaviour of a Pied Cormorant Phalacrocorax varius: a possible precursor to kleptoparasitism. Corella, 26(1), 27.",
+          "pairs": 1,
+          "D": 0,
+          "disturber_B": 1,
+          "responder_B": 1
+        },
+        {
+          "citation": "McInnes, A. M., & Pistorius, P. A. (2019). Up for grabs: prey herding by penguins facilitates shallow foraging by volant seabirds. Royal Society open science, 6(6), 190333.",
+          "pairs": 1,
+          "D": 0,
+          "disturber_B": 1,
+          "responder_B": 1
+        },
+        {
+          "citation": "Mueller, H. C., Biben, M. G., & Sears, H. F. (1972). Feeding interactions between Pied-billed Grebes and herons. The Auk, 89(1), 190-190.",
+          "pairs": 1,
+          "D": -1,
+          "disturber_B": 0,
+          "responder_B": 1
+        },
+        {
+          "citation": "Parks, J. M., & Bressler, S. L. (1963). Observations of joint feeding activities of certain fish-eating birds. The Auk, 80(2), 198-199.",
+          "pairs": 4,
+          "D": 0.35000000000000003,
+          "disturber_B": 0.6000000000000001,
+          "responder_B": 0.25
+        },
+        {
+          "citation": "Rodgers, J.A., Jr. 1978. Feeding Association Between Brown Pelicans and Wood Storks. Florida Field Naturalist 6: 44-45.",
+          "pairs": 2,
+          "D": 0,
+          "disturber_B": 0.5,
+          "responder_B": 0.5
+        }
+      ]
+    },
+    "same_family": {
+      "records": 3,
+      "citation_pairs": 3,
+      "distinct_pairs": 3,
+      "disturber_species": 3,
+      "responder_species": 2,
+      "family_pairs": 2,
+      "summary": {
+        "n": 2,
+        "mean": -0.19999999999999998,
+        "interval": [
+          -0.39999999999999997,
+          0
+        ],
+        "positive": 0,
+        "negative": 1,
+        "zero": 1,
+        "loo_min": -0.39999999999999997
+      },
+      "gate": false,
+      "unique_pair_mean": -0.26666666666666666,
+      "disturber_B": 0.65,
+      "responder_B": 0.85,
+      "citation_scores": [
+        {
+          "citation": "Byrkjedal, I., Eldoy, S., Grundetjern, S., & Loyning, M. K. (1997). Feeding associations between Red‐necked Grebes Podiceps griseigena and Velvet Scoters Melanitta fusca in winter. Ibis, 139(1), 45-50.",
+          "pairs": 1,
+          "D": 0,
+          "disturber_B": 0.7,
+          "responder_B": 0.7
+        },
+        {
+          "citation": "Dunn. (1973). Robbing Behavior of Roseate Terns. The Auk, 90(3), 641–651. https://doi.org/10.2307/4084163",
+          "pairs": 2,
+          "D": -0.39999999999999997,
+          "disturber_B": 0.6000000000000001,
+          "responder_B": 1
+        }
+      ]
+    },
+    "mass": {
+      "citations": 11,
+      "pairs": 28,
+      "citations_spanning_equal_mass": 6,
+      "status": "DESCRIPTIVE",
+      "intercept": 0.023603996995311266,
+      "mass_slope": 0.19652460771465746,
+      "bootstrap_valid": 10000,
+      "intercept_interval": [
+        -0.3265012964224677,
+        0.3190745867909165
+      ]
+    },
+    "realms": {
+      "Afrotropical": {
+        "records": 1,
+        "citation_pairs": 1,
+        "distinct_pairs": 1,
+        "disturber_species": 1,
+        "responder_species": 1,
+        "family_pairs": 1,
+        "summary": {
+          "n": 1,
+          "mean": 0,
+          "interval": [
+            0,
+            0
+          ],
+          "positive": 0,
+          "negative": 0,
+          "zero": 1,
+          "loo_min": null
+        },
+        "gate": false,
+        "unique_pair_mean": 0,
+        "disturber_B": 1,
+        "responder_B": 1,
+        "citation_scores": [
+          {
+            "citation": "McInnes, A. M., & Pistorius, P. A. (2019). Up for grabs: prey herding by penguins facilitates shallow foraging by volant seabirds. Royal Society open science, 6(6), 190333.",
+            "pairs": 1,
+            "D": 0,
+            "disturber_B": 1,
+            "responder_B": 1
+          }
+        ]
+      },
+      "Antarctic": {
+        "records": 10,
+        "citation_pairs": 10,
+        "distinct_pairs": 10,
+        "disturber_species": 2,
+        "responder_species": 5,
+        "family_pairs": 3,
+        "summary": {
+          "n": 1,
+          "mean": 0.9,
+          "interval": [
+            0.9,
+            0.9
+          ],
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "loo_min": null
+        },
+        "gate": false,
+        "unique_pair_mean": 0.9,
+        "disturber_B": 1,
+        "responder_B": 0.1,
+        "citation_scores": [
+          {
+            "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+            "pairs": 10,
+            "D": 0.9,
+            "disturber_B": 1,
+            "responder_B": 0.1
+          }
+        ]
+      },
+      "Nearctic": {
+        "records": 11,
+        "citation_pairs": 11,
+        "distinct_pairs": 10,
+        "disturber_species": 6,
+        "responder_species": 8,
+        "family_pairs": 8,
+        "summary": {
+          "n": 6,
+          "mean": 0.09166666666666672,
+          "interval": [
+            -0.3833333333333333,
+            0.46666666666666673
+          ],
+          "positive": 3,
+          "negative": 1,
+          "zero": 2,
+          "loo_min": -0.049999999999999954
+        },
+        "gate": false,
+        "unique_pair_mean": 0.12000000000000002,
+        "disturber_B": 0.6166666666666667,
+        "responder_B": 0.525,
+        "citation_scores": [
+          {
+            "citation": "Bennett, J., & Smithson, W. S. (2001). Feeding associations between snowy egrets and red-breasted mergansers. Waterbirds, 125-128.",
+            "pairs": 2,
+            "D": 0.4,
+            "disturber_B": 0.8,
+            "responder_B": 0.4
+          },
+          {
+            "citation": "Emlen and Ambrose 1970 -Feeding Interactions of Snowy Egrets and Red-Breasted Mergansers",
+            "pairs": 1,
+            "D": 0.8,
+            "disturber_B": 0.8,
+            "responder_B": 0
+          },
+          {
+            "citation": "Love, O. P., & Semeniuk, C. A. (2002). An Australian Pelican Pelecanus conspicillatus benefits from the beating behaviour of a Pied Cormorant Phalacrocorax varius: a possible precursor to kleptoparasitism. Corella, 26(1), 27.",
+            "pairs": 1,
+            "D": 0,
+            "disturber_B": 1,
+            "responder_B": 1
+          },
+          {
+            "citation": "Mueller, H. C., Biben, M. G., & Sears, H. F. (1972). Feeding interactions between Pied-billed Grebes and herons. The Auk, 89(1), 190-190.",
+            "pairs": 1,
+            "D": -1,
+            "disturber_B": 0,
+            "responder_B": 1
+          },
+          {
+            "citation": "Parks, J. M., & Bressler, S. L. (1963). Observations of joint feeding activities of certain fish-eating birds. The Auk, 80(2), 198-199.",
+            "pairs": 4,
+            "D": 0.35000000000000003,
+            "disturber_B": 0.6000000000000001,
+            "responder_B": 0.25
+          },
+          {
+            "citation": "Rodgers, J.A., Jr. 1978. Feeding Association Between Brown Pelicans and Wood Storks. Florida Field Naturalist 6: 44-45.",
+            "pairs": 2,
+            "D": 0,
+            "disturber_B": 0.5,
+            "responder_B": 0.5
+          }
+        ]
+      },
+      "Palearctic": {
+        "records": 6,
+        "citation_pairs": 6,
+        "distinct_pairs": 6,
+        "disturber_species": 6,
+        "responder_species": 3,
+        "family_pairs": 5,
+        "summary": {
+          "n": 3,
+          "mean": -0.0944444444444444,
+          "interval": [
+            -0.39999999999999997,
+            0.06666666666666671
+          ],
+          "positive": 2,
+          "negative": 1,
+          "zero": 0,
+          "loo_min": -0.17499999999999996
+        },
+        "gate": false,
+        "unique_pair_mean": -0.0944444444444444,
+        "disturber_B": 0.5833333333333334,
+        "responder_B": 0.6777777777777777,
+        "citation_scores": [
+          {
+            "citation": "Byrkjedal, I., Eldoy, S., Grundetjern, S., & Loyning, M. K. (1997). Feeding associations between Red‐necked Grebes Podiceps griseigena and Velvet Scoters Melanitta fusca in winter. Ibis, 139(1), 45-50.",
+            "pairs": 2,
+            "D": 0.050000000000000044,
+            "disturber_B": 0.75,
+            "responder_B": 0.7
+          },
+          {
+            "citation": "Dunn. (1973). Robbing Behavior of Roseate Terns. The Auk, 90(3), 641–651. https://doi.org/10.2307/4084163",
+            "pairs": 2,
+            "D": -0.39999999999999997,
+            "disturber_B": 0.6000000000000001,
+            "responder_B": 1
+          },
+          {
+            "citation": "Källander, H. (2006). Interspecific kleptoparasitism by four species of gull Larus spp. In South Sweden. Ornis Svecica, 16(3), 127–149. https://doi.org/10.34080/os.v16.22716",
+            "pairs": 2,
+            "D": 0.06666666666666671,
+            "disturber_B": 0.4,
+            "responder_B": 0.3333333333333333
+          }
+        ]
+      }
+    },
+    "matched_rows": [
+      {
+        "citation": "Dunn. (1973). Robbing Behavior of Roseate Terns. The Auk, 90(3), 641–651. https://doi.org/10.2307/4084163",
+        "realm": "Palearctic",
+        "habitat": "coastal",
+        "ds": "Sterna paradisaea",
+        "rs": "Sterna dougallii",
+        "fd": "Laridae",
+        "fr": "Laridae",
+        "bd": 0.4,
+        "br": 1,
+        "D": -0.6,
+        "mass_ratio": -0.018018505502678365
+      },
+      {
+        "citation": "Dunn. (1973). Robbing Behavior of Roseate Terns. The Auk, 90(3), 641–651. https://doi.org/10.2307/4084163",
+        "realm": "Palearctic",
+        "habitat": "coastal",
+        "ds": "Sterna hirundo",
+        "rs": "Sterna dougallii",
+        "fd": "Laridae",
+        "fr": "Laridae",
+        "bd": 0.8,
+        "br": 1,
+        "D": -0.19999999999999996,
+        "mass_ratio": 0.1424756482467549
+      },
+      {
+        "citation": "Mueller, H. C., Biben, M. G., & Sears, H. F. (1972). Feeding interactions between Pied-billed Grebes and herons. The Auk, 89(1), 190-190.",
+        "realm": "Nearctic",
+        "habitat": "marine",
+        "ds": "Egretta tricolor",
+        "rs": "Podilymbus podiceps",
+        "fd": "Ardeidae",
+        "fr": "Podicipedidae",
+        "bd": 0,
+        "br": 1,
+        "D": -1,
+        "mass_ratio": -0.10115345112309888
+      },
+      {
+        "citation": "Parks, J. M., & Bressler, S. L. (1963). Observations of joint feeding activities of certain fish-eating birds. The Auk, 80(2), 198-199.",
+        "realm": "Nearctic",
+        "habitat": "marine",
+        "ds": "Egretta tricolor",
+        "rs": "Megaceryle alcyon",
+        "fd": "Ardeidae",
+        "fr": "Alcedinidae",
+        "bd": 0,
+        "br": 0.5,
+        "D": -0.5,
+        "mass_ratio": 0.9224877071145561
+      },
+      {
+        "citation": "Byrkjedal, I., Eldoy, S., Grundetjern, S., & Loyning, M. K. (1997). Feeding associations between Red‐necked Grebes Podiceps griseigena and Velvet Scoters Melanitta fusca in winter. Ibis, 139(1), 45-50.",
+        "realm": "Palearctic",
+        "habitat": "coastal",
+        "ds": "Podiceps auritus",
+        "rs": "Podiceps grisegena",
+        "fd": "Podicipedidae",
+        "fr": "Podicipedidae",
+        "bd": 0.7,
+        "br": 0.7,
+        "D": 0,
+        "mass_ratio": -0.8146026404685924
+      },
+      {
+        "citation": "Parks, J. M., & Bressler, S. L. (1963). Observations of joint feeding activities of certain fish-eating birds. The Auk, 80(2), 198-199.",
+        "realm": "Nearctic",
+        "habitat": "marine",
+        "ds": "Lophodytes cucullatus",
+        "rs": "Egretta tricolor",
+        "fd": "Anatidae",
+        "fr": "Ardeidae",
+        "bd": 0.8,
+        "br": 0,
+        "D": 0.8,
+        "mass_ratio": 0.49992028425717344
+      },
+      {
+        "citation": "Parks, J. M., & Bressler, S. L. (1963). Observations of joint feeding activities of certain fish-eating birds. The Auk, 80(2), 198-199.",
+        "realm": "Nearctic",
+        "habitat": "marine",
+        "ds": "Lophodytes cucullatus",
+        "rs": "Megaceryle alcyon",
+        "fd": "Anatidae",
+        "fr": "Alcedinidae",
+        "bd": 0.8,
+        "br": 0.5,
+        "D": 0.30000000000000004,
+        "mass_ratio": 1.4224079913717296
+      },
+      {
+        "citation": "Bennett, J., & Smithson, W. S. (2001). Feeding associations between snowy egrets and red-breasted mergansers. Waterbirds, 125-128.",
+        "realm": "Nearctic",
+        "habitat": "marine",
+        "ds": "Mergus serrator",
+        "rs": "Ardea herodias",
+        "fd": "Anatidae",
+        "fr": "Ardeidae",
+        "bd": 0.8,
+        "br": 0,
+        "D": 0.8,
+        "mass_ratio": -0.9105550752568567
+      },
+      {
+        "citation": "Bennett, J., & Smithson, W. S. (2001). Feeding associations between snowy egrets and red-breasted mergansers. Waterbirds, 125-128.",
+        "realm": "Nearctic",
+        "habitat": "marine",
+        "ds": "Mergus serrator",
+        "rs": "Sterna forsteri",
+        "fd": "Anatidae",
+        "fr": "Laridae",
+        "bd": 0.8,
+        "br": 0.8,
+        "D": 0,
+        "mass_ratio": 1.9188650591906613
+      },
+      {
+        "citation": "Emlen and Ambrose 1970 -Feeding Interactions of Snowy Egrets and Red-Breasted Mergansers",
+        "realm": "Nearctic",
+        "habitat": "coastal",
+        "ds": "Mergus serrator",
+        "rs": "Egretta tricolor",
+        "fd": "Anatidae",
+        "fr": "Ardeidae",
+        "bd": 0.8,
+        "br": 0,
+        "D": 0.8,
+        "mass_ratio": 1.003111384257449
+      },
+      {
+        "citation": "Källander, H. (2006). Interspecific kleptoparasitism by four species of gull Larus spp. In South Sweden. Ornis Svecica, 16(3), 127–149. https://doi.org/10.34080/os.v16.22716",
+        "realm": "Palearctic",
+        "habitat": "coastal",
+        "ds": "Mergus serrator",
+        "rs": "Larus argentatus",
+        "fd": "Anatidae",
+        "fr": "Laridae",
+        "bd": 0.8,
+        "br": 0.3333333333333333,
+        "D": 0.46666666666666673,
+        "mass_ratio": -0.0720294547521019
+      },
+      {
+        "citation": "Parks, J. M., & Bressler, S. L. (1963). Observations of joint feeding activities of certain fish-eating birds. The Auk, 80(2), 198-199.",
+        "realm": "Nearctic",
+        "habitat": "marine",
+        "ds": "Mergus serrator",
+        "rs": "Egretta tricolor",
+        "fd": "Anatidae",
+        "fr": "Ardeidae",
+        "bd": 0.8,
+        "br": 0,
+        "D": 0.8,
+        "mass_ratio": 1.003111384257449
+      },
+      {
+        "citation": "Love, O. P., & Semeniuk, C. A. (2002). An Australian Pelican Pelecanus conspicillatus benefits from the beating behaviour of a Pied Cormorant Phalacrocorax varius: a possible precursor to kleptoparasitism. Corella, 26(1), 27.",
+        "realm": "Nearctic",
+        "habitat": "coastal",
+        "ds": "Phalacrocorax varius",
+        "rs": "Pelecanus conspicillatus",
+        "fd": "Phalacrocoracidae",
+        "fr": "Pelecanidae",
+        "bd": 1,
+        "br": 1,
+        "D": 0,
+        "mass_ratio": -1.0426338016702497
+      },
+      {
+        "citation": "Byrkjedal, I., Eldoy, S., Grundetjern, S., & Loyning, M. K. (1997). Feeding associations between Red‐necked Grebes Podiceps griseigena and Velvet Scoters Melanitta fusca in winter. Ibis, 139(1), 45-50.",
+        "realm": "Palearctic",
+        "habitat": "coastal",
+        "ds": "Melanitta fusca",
+        "rs": "Podiceps grisegena",
+        "fd": "Anatidae",
+        "fr": "Podicipedidae",
+        "bd": 0.8,
+        "br": 0.7,
+        "D": 0.10000000000000009,
+        "mass_ratio": 0.5651416179174783
+      },
+      {
+        "citation": "Rodgers, J.A., Jr. 1978. Feeding Association Between Brown Pelicans and Wood Storks. Florida Field Naturalist 6: 44-45.",
+        "realm": "Nearctic",
+        "habitat": "coastal",
+        "ds": "Mycteria americana",
+        "rs": "Pelecanus occidentalis",
+        "fd": "Ciconiidae",
+        "fr": "Pelecanidae",
+        "bd": 0,
+        "br": 1,
+        "D": -1,
+        "mass_ratio": -0.2940855594619618
+      },
+      {
+        "citation": "Källander, H. (2006). Interspecific kleptoparasitism by four species of gull Larus spp. In South Sweden. Ornis Svecica, 16(3), 127–149. https://doi.org/10.34080/os.v16.22716",
+        "realm": "Palearctic",
+        "habitat": "coastal",
+        "ds": "Gavia arctica",
+        "rs": "Larus argentatus",
+        "fd": "Gaviidae",
+        "fr": "Laridae",
+        "bd": 0,
+        "br": 0.3333333333333333,
+        "D": -0.3333333333333333,
+        "mass_ratio": 0.7243334447318955
+      },
+      {
+        "citation": "McInnes, A. M., & Pistorius, P. A. (2019). Up for grabs: prey herding by penguins facilitates shallow foraging by volant seabirds. Royal Society open science, 6(6), 190333.",
+        "realm": "Afrotropical",
+        "habitat": "coastal",
+        "ds": "Spheniscus demersus",
+        "rs": "Phalacrocorax capensis",
+        "fd": "Spheniscidae",
+        "fr": "Phalacrocoracidae",
+        "bd": 1,
+        "br": 1,
+        "D": 0,
+        "mass_ratio": 0.9490108045225425
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Eudyptes chrysolophus",
+        "rs": "Daption capense",
+        "fd": "Spheniscidae",
+        "fr": "Procellariidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": 2.3456105145232127
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Eudyptes chrysolophus",
+        "rs": "Diomedea exulans",
+        "fd": "Spheniscidae",
+        "fr": "Diomedeidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": -0.4396084694127777
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Eudyptes chrysolophus",
+        "rs": "Oceanites oceanicus",
+        "fd": "Spheniscidae",
+        "fr": "Oceanitidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": 4.99374010987977
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Eudyptes chrysolophus",
+        "rs": "Procellaria aequinoctialis",
+        "fd": "Spheniscidae",
+        "fr": "Procellariidae",
+        "bd": 1,
+        "br": 0.5,
+        "D": 0.5,
+        "mass_ratio": 1.3076597026249932
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Eudyptes chrysolophus",
+        "rs": "Thalassarche chrysostoma",
+        "fd": "Spheniscidae",
+        "fr": "Diomedeidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": 0.24827054535985987
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Pygoscelis papua",
+        "rs": "Daption capense",
+        "fd": "Spheniscidae",
+        "fr": "Procellariidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": 2.6253757417375576
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Pygoscelis papua",
+        "rs": "Diomedea exulans",
+        "fd": "Spheniscidae",
+        "fr": "Diomedeidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": -0.15984324219843277
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Pygoscelis papua",
+        "rs": "Oceanites oceanicus",
+        "fd": "Spheniscidae",
+        "fr": "Oceanitidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": 5.273505337094115
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Pygoscelis papua",
+        "rs": "Procellaria aequinoctialis",
+        "fd": "Spheniscidae",
+        "fr": "Procellariidae",
+        "bd": 1,
+        "br": 0.5,
+        "D": 0.5,
+        "mass_ratio": 1.5874249298393381
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Pygoscelis papua",
+        "rs": "Thalassarche chrysostoma",
+        "fd": "Spheniscidae",
+        "fr": "Diomedeidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": 0.5280357725742048
+      },
+      {
+        "citation": "Rodgers, J.A., Jr. 1978. Feeding Association Between Brown Pelicans and Wood Storks. Florida Field Naturalist 6: 44-45.",
+        "realm": "Nearctic",
+        "habitat": "coastal",
+        "ds": "Pelecanus erythrorhynchos",
+        "rs": "Mycteria americana",
+        "fd": "Pelecanidae",
+        "fr": "Ciconiidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": 0.7864349723423691
+      }
+    ]
+  },
+  "marine": {
+    "raw_matched": 17,
+    "stops": {
+      "DISTURBER_LT_AQUATIC_THRESHOLD": 2,
+      "RESPONDER_NO_EXACT_NAME": 8
+    },
+    "main": {
+      "records": 17,
+      "citation_pairs": 17,
+      "distinct_pairs": 17,
+      "disturber_species": 5,
+      "responder_species": 10,
+      "family_pairs": 8,
+      "summary": {
+        "n": 4,
+        "mean": 0.16250000000000003,
+        "interval": [
+          -0.65,
+          0.7625
+        ],
+        "positive": 3,
+        "negative": 1,
+        "zero": 0,
+        "loo_min": -0.0833333333333333
+      },
+      "gate": false,
+      "unique_pair_mean": 0.6,
+      "disturber_B": 0.6000000000000001,
+      "responder_B": 0.4375,
+      "citation_scores": [
+        {
+          "citation": "Bennett, J., & Smithson, W. S. (2001). Feeding associations between snowy egrets and red-breasted mergansers. Waterbirds, 125-128.",
+          "pairs": 2,
+          "D": 0.4,
+          "disturber_B": 0.8,
+          "responder_B": 0.4
+        },
+        {
+          "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+          "pairs": 10,
+          "D": 0.9,
+          "disturber_B": 1,
+          "responder_B": 0.1
+        },
+        {
+          "citation": "Mueller, H. C., Biben, M. G., & Sears, H. F. (1972). Feeding interactions between Pied-billed Grebes and herons. The Auk, 89(1), 190-190.",
+          "pairs": 1,
+          "D": -1,
+          "disturber_B": 0,
+          "responder_B": 1
+        },
+        {
+          "citation": "Parks, J. M., & Bressler, S. L. (1963). Observations of joint feeding activities of certain fish-eating birds. The Auk, 80(2), 198-199.",
+          "pairs": 4,
+          "D": 0.35000000000000003,
+          "disturber_B": 0.6000000000000001,
+          "responder_B": 0.25
+        }
+      ]
+    },
+    "different_family": {
+      "records": 17,
+      "citation_pairs": 17,
+      "distinct_pairs": 17,
+      "disturber_species": 5,
+      "responder_species": 10,
+      "family_pairs": 8,
+      "summary": {
+        "n": 4,
+        "mean": 0.16250000000000003,
+        "interval": [
+          -0.65,
+          0.7625
+        ],
+        "positive": 3,
+        "negative": 1,
+        "zero": 0,
+        "loo_min": -0.0833333333333333
+      },
+      "gate": false,
+      "unique_pair_mean": 0.6,
+      "disturber_B": 0.6000000000000001,
+      "responder_B": 0.4375,
+      "citation_scores": [
+        {
+          "citation": "Bennett, J., & Smithson, W. S. (2001). Feeding associations between snowy egrets and red-breasted mergansers. Waterbirds, 125-128.",
+          "pairs": 2,
+          "D": 0.4,
+          "disturber_B": 0.8,
+          "responder_B": 0.4
+        },
+        {
+          "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+          "pairs": 10,
+          "D": 0.9,
+          "disturber_B": 1,
+          "responder_B": 0.1
+        },
+        {
+          "citation": "Mueller, H. C., Biben, M. G., & Sears, H. F. (1972). Feeding interactions between Pied-billed Grebes and herons. The Auk, 89(1), 190-190.",
+          "pairs": 1,
+          "D": -1,
+          "disturber_B": 0,
+          "responder_B": 1
+        },
+        {
+          "citation": "Parks, J. M., & Bressler, S. L. (1963). Observations of joint feeding activities of certain fish-eating birds. The Auk, 80(2), 198-199.",
+          "pairs": 4,
+          "D": 0.35000000000000003,
+          "disturber_B": 0.6000000000000001,
+          "responder_B": 0.25
+        }
+      ]
+    },
+    "same_family": {
+      "records": 0,
+      "citation_pairs": 0,
+      "distinct_pairs": 0,
+      "disturber_species": 0,
+      "responder_species": 0,
+      "family_pairs": 0,
+      "summary": null,
+      "gate": false,
+      "unique_pair_mean": null,
+      "disturber_B": null,
+      "responder_B": null,
+      "citation_scores": []
+    },
+    "mass": {
+      "citations": 4,
+      "pairs": 17,
+      "citations_spanning_equal_mass": 2,
+      "status": "SUPPORT_STOP"
+    },
+    "realms": {
+      "Antarctic": {
+        "records": 10,
+        "citation_pairs": 10,
+        "distinct_pairs": 10,
+        "disturber_species": 2,
+        "responder_species": 5,
+        "family_pairs": 3,
+        "summary": {
+          "n": 1,
+          "mean": 0.9,
+          "interval": [
+            0.9,
+            0.9
+          ],
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "loo_min": null
+        },
+        "gate": false,
+        "unique_pair_mean": 0.9,
+        "disturber_B": 1,
+        "responder_B": 0.1,
+        "citation_scores": [
+          {
+            "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+            "pairs": 10,
+            "D": 0.9,
+            "disturber_B": 1,
+            "responder_B": 0.1
+          }
+        ]
+      },
+      "Nearctic": {
+        "records": 7,
+        "citation_pairs": 7,
+        "distinct_pairs": 7,
+        "disturber_species": 3,
+        "responder_species": 5,
+        "family_pairs": 5,
+        "summary": {
+          "n": 3,
+          "mean": -0.08333333333333331,
+          "interval": [
+            -1,
+            0.4000000000000001
+          ],
+          "positive": 2,
+          "negative": 1,
+          "zero": 0,
+          "loo_min": -0.32499999999999996
+        },
+        "gate": false,
+        "unique_pair_mean": 0.17142857142857146,
+        "disturber_B": 0.46666666666666673,
+        "responder_B": 0.5499999999999999,
+        "citation_scores": [
+          {
+            "citation": "Bennett, J., & Smithson, W. S. (2001). Feeding associations between snowy egrets and red-breasted mergansers. Waterbirds, 125-128.",
+            "pairs": 2,
+            "D": 0.4,
+            "disturber_B": 0.8,
+            "responder_B": 0.4
+          },
+          {
+            "citation": "Mueller, H. C., Biben, M. G., & Sears, H. F. (1972). Feeding interactions between Pied-billed Grebes and herons. The Auk, 89(1), 190-190.",
+            "pairs": 1,
+            "D": -1,
+            "disturber_B": 0,
+            "responder_B": 1
+          },
+          {
+            "citation": "Parks, J. M., & Bressler, S. L. (1963). Observations of joint feeding activities of certain fish-eating birds. The Auk, 80(2), 198-199.",
+            "pairs": 4,
+            "D": 0.35000000000000003,
+            "disturber_B": 0.6000000000000001,
+            "responder_B": 0.25
+          }
+        ]
+      }
+    },
+    "matched_rows": [
+      {
+        "citation": "Mueller, H. C., Biben, M. G., & Sears, H. F. (1972). Feeding interactions between Pied-billed Grebes and herons. The Auk, 89(1), 190-190.",
+        "realm": "Nearctic",
+        "habitat": "marine",
+        "ds": "Egretta tricolor",
+        "rs": "Podilymbus podiceps",
+        "fd": "Ardeidae",
+        "fr": "Podicipedidae",
+        "bd": 0,
+        "br": 1,
+        "D": -1,
+        "mass_ratio": -0.10115345112309888
+      },
+      {
+        "citation": "Parks, J. M., & Bressler, S. L. (1963). Observations of joint feeding activities of certain fish-eating birds. The Auk, 80(2), 198-199.",
+        "realm": "Nearctic",
+        "habitat": "marine",
+        "ds": "Egretta tricolor",
+        "rs": "Megaceryle alcyon",
+        "fd": "Ardeidae",
+        "fr": "Alcedinidae",
+        "bd": 0,
+        "br": 0.5,
+        "D": -0.5,
+        "mass_ratio": 0.9224877071145561
+      },
+      {
+        "citation": "Parks, J. M., & Bressler, S. L. (1963). Observations of joint feeding activities of certain fish-eating birds. The Auk, 80(2), 198-199.",
+        "realm": "Nearctic",
+        "habitat": "marine",
+        "ds": "Lophodytes cucullatus",
+        "rs": "Egretta tricolor",
+        "fd": "Anatidae",
+        "fr": "Ardeidae",
+        "bd": 0.8,
+        "br": 0,
+        "D": 0.8,
+        "mass_ratio": 0.49992028425717344
+      },
+      {
+        "citation": "Parks, J. M., & Bressler, S. L. (1963). Observations of joint feeding activities of certain fish-eating birds. The Auk, 80(2), 198-199.",
+        "realm": "Nearctic",
+        "habitat": "marine",
+        "ds": "Lophodytes cucullatus",
+        "rs": "Megaceryle alcyon",
+        "fd": "Anatidae",
+        "fr": "Alcedinidae",
+        "bd": 0.8,
+        "br": 0.5,
+        "D": 0.30000000000000004,
+        "mass_ratio": 1.4224079913717296
+      },
+      {
+        "citation": "Bennett, J., & Smithson, W. S. (2001). Feeding associations between snowy egrets and red-breasted mergansers. Waterbirds, 125-128.",
+        "realm": "Nearctic",
+        "habitat": "marine",
+        "ds": "Mergus serrator",
+        "rs": "Ardea herodias",
+        "fd": "Anatidae",
+        "fr": "Ardeidae",
+        "bd": 0.8,
+        "br": 0,
+        "D": 0.8,
+        "mass_ratio": -0.9105550752568567
+      },
+      {
+        "citation": "Bennett, J., & Smithson, W. S. (2001). Feeding associations between snowy egrets and red-breasted mergansers. Waterbirds, 125-128.",
+        "realm": "Nearctic",
+        "habitat": "marine",
+        "ds": "Mergus serrator",
+        "rs": "Sterna forsteri",
+        "fd": "Anatidae",
+        "fr": "Laridae",
+        "bd": 0.8,
+        "br": 0.8,
+        "D": 0,
+        "mass_ratio": 1.9188650591906613
+      },
+      {
+        "citation": "Parks, J. M., & Bressler, S. L. (1963). Observations of joint feeding activities of certain fish-eating birds. The Auk, 80(2), 198-199.",
+        "realm": "Nearctic",
+        "habitat": "marine",
+        "ds": "Mergus serrator",
+        "rs": "Egretta tricolor",
+        "fd": "Anatidae",
+        "fr": "Ardeidae",
+        "bd": 0.8,
+        "br": 0,
+        "D": 0.8,
+        "mass_ratio": 1.003111384257449
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Eudyptes chrysolophus",
+        "rs": "Daption capense",
+        "fd": "Spheniscidae",
+        "fr": "Procellariidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": 2.3456105145232127
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Eudyptes chrysolophus",
+        "rs": "Diomedea exulans",
+        "fd": "Spheniscidae",
+        "fr": "Diomedeidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": -0.4396084694127777
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Eudyptes chrysolophus",
+        "rs": "Oceanites oceanicus",
+        "fd": "Spheniscidae",
+        "fr": "Oceanitidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": 4.99374010987977
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Eudyptes chrysolophus",
+        "rs": "Procellaria aequinoctialis",
+        "fd": "Spheniscidae",
+        "fr": "Procellariidae",
+        "bd": 1,
+        "br": 0.5,
+        "D": 0.5,
+        "mass_ratio": 1.3076597026249932
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Eudyptes chrysolophus",
+        "rs": "Thalassarche chrysostoma",
+        "fd": "Spheniscidae",
+        "fr": "Diomedeidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": 0.24827054535985987
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Pygoscelis papua",
+        "rs": "Daption capense",
+        "fd": "Spheniscidae",
+        "fr": "Procellariidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": 2.6253757417375576
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Pygoscelis papua",
+        "rs": "Diomedea exulans",
+        "fd": "Spheniscidae",
+        "fr": "Diomedeidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": -0.15984324219843277
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Pygoscelis papua",
+        "rs": "Oceanites oceanicus",
+        "fd": "Spheniscidae",
+        "fr": "Oceanitidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": 5.273505337094115
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Pygoscelis papua",
+        "rs": "Procellaria aequinoctialis",
+        "fd": "Spheniscidae",
+        "fr": "Procellariidae",
+        "bd": 1,
+        "br": 0.5,
+        "D": 0.5,
+        "mass_ratio": 1.5874249298393381
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Pygoscelis papua",
+        "rs": "Thalassarche chrysostoma",
+        "fd": "Spheniscidae",
+        "fr": "Diomedeidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": 0.5280357725742048
+      }
+    ]
+  },
+  "aquatic80": {
+    "raw_matched": 23,
+    "stops": {
+      "DISTURBER_NO_EXACT_NAME": 5,
+      "DISTURBER_LT_AQUATIC_THRESHOLD": 6,
+      "RESPONDER_LT_AQUATIC_THRESHOLD": 6,
+      "RESPONDER_NO_EXACT_NAME": 13
+    },
+    "main": {
+      "records": 23,
+      "citation_pairs": 23,
+      "distinct_pairs": 22,
+      "disturber_species": 11,
+      "responder_species": 13,
+      "family_pairs": 13,
+      "summary": {
+        "n": 9,
+        "mean": 0.07777777777777779,
+        "interval": [
+          -0.2833333333333333,
+          0.4277777777777778
+        ],
+        "positive": 4,
+        "negative": 2,
+        "zero": 3,
+        "loo_min": -0.02499999999999998
+      },
+      "gate": false,
+      "unique_pair_mean": 0.39545454545454545,
+      "disturber_B": 0.7277777777777779,
+      "responder_B": 0.6499999999999999,
+      "citation_scores": [
+        {
+          "citation": "Bennett, J., & Smithson, W. S. (2001). Feeding associations between snowy egrets and red-breasted mergansers. Waterbirds, 125-128.",
+          "pairs": 1,
+          "D": 0,
+          "disturber_B": 0.8,
+          "responder_B": 0.8
+        },
+        {
+          "citation": "Byrkjedal, I., Eldoy, S., Grundetjern, S., & Loyning, M. K. (1997). Feeding associations between Red‐necked Grebes Podiceps griseigena and Velvet Scoters Melanitta fusca in winter. Ibis, 139(1), 45-50.",
+          "pairs": 2,
+          "D": 0.050000000000000044,
+          "disturber_B": 0.75,
+          "responder_B": 0.7
+        },
+        {
+          "citation": "Dunn. (1973). Robbing Behavior of Roseate Terns. The Auk, 90(3), 641–651. https://doi.org/10.2307/4084163",
+          "pairs": 2,
+          "D": -0.39999999999999997,
+          "disturber_B": 0.6000000000000001,
+          "responder_B": 1
+        },
+        {
+          "citation": "Emlen and Ambrose 1970 -Feeding Interactions of Snowy Egrets and Red-Breasted Mergansers",
+          "pairs": 1,
+          "D": 0.8,
+          "disturber_B": 0.8,
+          "responder_B": 0
+        },
+        {
+          "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+          "pairs": 10,
+          "D": 0.9,
+          "disturber_B": 1,
+          "responder_B": 0.1
+        },
+        {
+          "citation": "Love, O. P., & Semeniuk, C. A. (2002). An Australian Pelican Pelecanus conspicillatus benefits from the beating behaviour of a Pied Cormorant Phalacrocorax varius: a possible precursor to kleptoparasitism. Corella, 26(1), 27.",
+          "pairs": 1,
+          "D": 0,
+          "disturber_B": 1,
+          "responder_B": 1
+        },
+        {
+          "citation": "McInnes, A. M., & Pistorius, P. A. (2019). Up for grabs: prey herding by penguins facilitates shallow foraging by volant seabirds. Royal Society open science, 6(6), 190333.",
+          "pairs": 1,
+          "D": 0,
+          "disturber_B": 1,
+          "responder_B": 1
+        },
+        {
+          "citation": "Mueller, H. C., Biben, M. G., & Sears, H. F. (1972). Feeding interactions between Pied-billed Grebes and herons. The Auk, 89(1), 190-190.",
+          "pairs": 1,
+          "D": -1,
+          "disturber_B": 0,
+          "responder_B": 1
+        },
+        {
+          "citation": "Parks, J. M., & Bressler, S. L. (1963). Observations of joint feeding activities of certain fish-eating birds. The Auk, 80(2), 198-199.",
+          "pairs": 4,
+          "D": 0.35000000000000003,
+          "disturber_B": 0.6000000000000001,
+          "responder_B": 0.25
+        }
+      ]
+    },
+    "different_family": {
+      "records": 20,
+      "citation_pairs": 20,
+      "distinct_pairs": 19,
+      "disturber_species": 8,
+      "responder_species": 12,
+      "family_pairs": 11,
+      "summary": {
+        "n": 8,
+        "mean": 0.14375000000000004,
+        "interval": [
+          -0.25,
+          0.5125000000000001
+        ],
+        "positive": 4,
+        "negative": 1,
+        "zero": 3,
+        "loo_min": 0.03571428571428576
+      },
+      "gate": false,
+      "unique_pair_mean": 0.5,
+      "disturber_B": 0.75,
+      "responder_B": 0.60625,
+      "citation_scores": [
+        {
+          "citation": "Bennett, J., & Smithson, W. S. (2001). Feeding associations between snowy egrets and red-breasted mergansers. Waterbirds, 125-128.",
+          "pairs": 1,
+          "D": 0,
+          "disturber_B": 0.8,
+          "responder_B": 0.8
+        },
+        {
+          "citation": "Byrkjedal, I., Eldoy, S., Grundetjern, S., & Loyning, M. K. (1997). Feeding associations between Red‐necked Grebes Podiceps griseigena and Velvet Scoters Melanitta fusca in winter. Ibis, 139(1), 45-50.",
+          "pairs": 1,
+          "D": 0.10000000000000009,
+          "disturber_B": 0.8,
+          "responder_B": 0.7
+        },
+        {
+          "citation": "Emlen and Ambrose 1970 -Feeding Interactions of Snowy Egrets and Red-Breasted Mergansers",
+          "pairs": 1,
+          "D": 0.8,
+          "disturber_B": 0.8,
+          "responder_B": 0
+        },
+        {
+          "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+          "pairs": 10,
+          "D": 0.9,
+          "disturber_B": 1,
+          "responder_B": 0.1
+        },
+        {
+          "citation": "Love, O. P., & Semeniuk, C. A. (2002). An Australian Pelican Pelecanus conspicillatus benefits from the beating behaviour of a Pied Cormorant Phalacrocorax varius: a possible precursor to kleptoparasitism. Corella, 26(1), 27.",
+          "pairs": 1,
+          "D": 0,
+          "disturber_B": 1,
+          "responder_B": 1
+        },
+        {
+          "citation": "McInnes, A. M., & Pistorius, P. A. (2019). Up for grabs: prey herding by penguins facilitates shallow foraging by volant seabirds. Royal Society open science, 6(6), 190333.",
+          "pairs": 1,
+          "D": 0,
+          "disturber_B": 1,
+          "responder_B": 1
+        },
+        {
+          "citation": "Mueller, H. C., Biben, M. G., & Sears, H. F. (1972). Feeding interactions between Pied-billed Grebes and herons. The Auk, 89(1), 190-190.",
+          "pairs": 1,
+          "D": -1,
+          "disturber_B": 0,
+          "responder_B": 1
+        },
+        {
+          "citation": "Parks, J. M., & Bressler, S. L. (1963). Observations of joint feeding activities of certain fish-eating birds. The Auk, 80(2), 198-199.",
+          "pairs": 4,
+          "D": 0.35000000000000003,
+          "disturber_B": 0.6000000000000001,
+          "responder_B": 0.25
+        }
+      ]
+    },
+    "same_family": {
+      "records": 3,
+      "citation_pairs": 3,
+      "distinct_pairs": 3,
+      "disturber_species": 3,
+      "responder_species": 2,
+      "family_pairs": 2,
+      "summary": {
+        "n": 2,
+        "mean": -0.19999999999999998,
+        "interval": [
+          -0.39999999999999997,
+          0
+        ],
+        "positive": 0,
+        "negative": 1,
+        "zero": 1,
+        "loo_min": -0.39999999999999997
+      },
+      "gate": false,
+      "unique_pair_mean": -0.26666666666666666,
+      "disturber_B": 0.65,
+      "responder_B": 0.85,
+      "citation_scores": [
+        {
+          "citation": "Byrkjedal, I., Eldoy, S., Grundetjern, S., & Loyning, M. K. (1997). Feeding associations between Red‐necked Grebes Podiceps griseigena and Velvet Scoters Melanitta fusca in winter. Ibis, 139(1), 45-50.",
+          "pairs": 1,
+          "D": 0,
+          "disturber_B": 0.7,
+          "responder_B": 0.7
+        },
+        {
+          "citation": "Dunn. (1973). Robbing Behavior of Roseate Terns. The Auk, 90(3), 641–651. https://doi.org/10.2307/4084163",
+          "pairs": 2,
+          "D": -0.39999999999999997,
+          "disturber_B": 0.6000000000000001,
+          "responder_B": 1
+        }
+      ]
+    },
+    "mass": {
+      "citations": 9,
+      "pairs": 23,
+      "citations_spanning_equal_mass": 3,
+      "status": "SUPPORT_STOP"
+    },
+    "realms": {
+      "Afrotropical": {
+        "records": 1,
+        "citation_pairs": 1,
+        "distinct_pairs": 1,
+        "disturber_species": 1,
+        "responder_species": 1,
+        "family_pairs": 1,
+        "summary": {
+          "n": 1,
+          "mean": 0,
+          "interval": [
+            0,
+            0
+          ],
+          "positive": 0,
+          "negative": 0,
+          "zero": 1,
+          "loo_min": null
+        },
+        "gate": false,
+        "unique_pair_mean": 0,
+        "disturber_B": 1,
+        "responder_B": 1,
+        "citation_scores": [
+          {
+            "citation": "McInnes, A. M., & Pistorius, P. A. (2019). Up for grabs: prey herding by penguins facilitates shallow foraging by volant seabirds. Royal Society open science, 6(6), 190333.",
+            "pairs": 1,
+            "D": 0,
+            "disturber_B": 1,
+            "responder_B": 1
+          }
+        ]
+      },
+      "Antarctic": {
+        "records": 10,
+        "citation_pairs": 10,
+        "distinct_pairs": 10,
+        "disturber_species": 2,
+        "responder_species": 5,
+        "family_pairs": 3,
+        "summary": {
+          "n": 1,
+          "mean": 0.9,
+          "interval": [
+            0.9,
+            0.9
+          ],
+          "positive": 1,
+          "negative": 0,
+          "zero": 0,
+          "loo_min": null
+        },
+        "gate": false,
+        "unique_pair_mean": 0.9,
+        "disturber_B": 1,
+        "responder_B": 0.1,
+        "citation_scores": [
+          {
+            "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+            "pairs": 10,
+            "D": 0.9,
+            "disturber_B": 1,
+            "responder_B": 0.1
+          }
+        ]
+      },
+      "Nearctic": {
+        "records": 8,
+        "citation_pairs": 8,
+        "distinct_pairs": 7,
+        "disturber_species": 4,
+        "responder_species": 5,
+        "family_pairs": 6,
+        "summary": {
+          "n": 5,
+          "mean": 0.030000000000000016,
+          "interval": [
+            -0.53,
+            0.4812499999999819
+          ],
+          "positive": 2,
+          "negative": 1,
+          "zero": 2,
+          "loo_min": -0.16249999999999998
+        },
+        "gate": false,
+        "unique_pair_mean": 0.05714285714285716,
+        "disturber_B": 0.64,
+        "responder_B": 0.61,
+        "citation_scores": [
+          {
+            "citation": "Bennett, J., & Smithson, W. S. (2001). Feeding associations between snowy egrets and red-breasted mergansers. Waterbirds, 125-128.",
+            "pairs": 1,
+            "D": 0,
+            "disturber_B": 0.8,
+            "responder_B": 0.8
+          },
+          {
+            "citation": "Emlen and Ambrose 1970 -Feeding Interactions of Snowy Egrets and Red-Breasted Mergansers",
+            "pairs": 1,
+            "D": 0.8,
+            "disturber_B": 0.8,
+            "responder_B": 0
+          },
+          {
+            "citation": "Love, O. P., & Semeniuk, C. A. (2002). An Australian Pelican Pelecanus conspicillatus benefits from the beating behaviour of a Pied Cormorant Phalacrocorax varius: a possible precursor to kleptoparasitism. Corella, 26(1), 27.",
+            "pairs": 1,
+            "D": 0,
+            "disturber_B": 1,
+            "responder_B": 1
+          },
+          {
+            "citation": "Mueller, H. C., Biben, M. G., & Sears, H. F. (1972). Feeding interactions between Pied-billed Grebes and herons. The Auk, 89(1), 190-190.",
+            "pairs": 1,
+            "D": -1,
+            "disturber_B": 0,
+            "responder_B": 1
+          },
+          {
+            "citation": "Parks, J. M., & Bressler, S. L. (1963). Observations of joint feeding activities of certain fish-eating birds. The Auk, 80(2), 198-199.",
+            "pairs": 4,
+            "D": 0.35000000000000003,
+            "disturber_B": 0.6000000000000001,
+            "responder_B": 0.25
+          }
+        ]
+      },
+      "Palearctic": {
+        "records": 4,
+        "citation_pairs": 4,
+        "distinct_pairs": 4,
+        "disturber_species": 4,
+        "responder_species": 2,
+        "family_pairs": 3,
+        "summary": {
+          "n": 2,
+          "mean": -0.17499999999999996,
+          "interval": [
+            -0.39999999999999997,
+            0.050000000000000044
+          ],
+          "positive": 1,
+          "negative": 1,
+          "zero": 0,
+          "loo_min": -0.39999999999999997
+        },
+        "gate": false,
+        "unique_pair_mean": -0.17499999999999996,
+        "disturber_B": 0.675,
+        "responder_B": 0.85,
+        "citation_scores": [
+          {
+            "citation": "Byrkjedal, I., Eldoy, S., Grundetjern, S., & Loyning, M. K. (1997). Feeding associations between Red‐necked Grebes Podiceps griseigena and Velvet Scoters Melanitta fusca in winter. Ibis, 139(1), 45-50.",
+            "pairs": 2,
+            "D": 0.050000000000000044,
+            "disturber_B": 0.75,
+            "responder_B": 0.7
+          },
+          {
+            "citation": "Dunn. (1973). Robbing Behavior of Roseate Terns. The Auk, 90(3), 641–651. https://doi.org/10.2307/4084163",
+            "pairs": 2,
+            "D": -0.39999999999999997,
+            "disturber_B": 0.6000000000000001,
+            "responder_B": 1
+          }
+        ]
+      }
+    },
+    "matched_rows": [
+      {
+        "citation": "Dunn. (1973). Robbing Behavior of Roseate Terns. The Auk, 90(3), 641–651. https://doi.org/10.2307/4084163",
+        "realm": "Palearctic",
+        "habitat": "coastal",
+        "ds": "Sterna paradisaea",
+        "rs": "Sterna dougallii",
+        "fd": "Laridae",
+        "fr": "Laridae",
+        "bd": 0.4,
+        "br": 1,
+        "D": -0.6,
+        "mass_ratio": -0.018018505502678365
+      },
+      {
+        "citation": "Dunn. (1973). Robbing Behavior of Roseate Terns. The Auk, 90(3), 641–651. https://doi.org/10.2307/4084163",
+        "realm": "Palearctic",
+        "habitat": "coastal",
+        "ds": "Sterna hirundo",
+        "rs": "Sterna dougallii",
+        "fd": "Laridae",
+        "fr": "Laridae",
+        "bd": 0.8,
+        "br": 1,
+        "D": -0.19999999999999996,
+        "mass_ratio": 0.1424756482467549
+      },
+      {
+        "citation": "Mueller, H. C., Biben, M. G., & Sears, H. F. (1972). Feeding interactions between Pied-billed Grebes and herons. The Auk, 89(1), 190-190.",
+        "realm": "Nearctic",
+        "habitat": "marine",
+        "ds": "Egretta tricolor",
+        "rs": "Podilymbus podiceps",
+        "fd": "Ardeidae",
+        "fr": "Podicipedidae",
+        "bd": 0,
+        "br": 1,
+        "D": -1,
+        "mass_ratio": -0.10115345112309888
+      },
+      {
+        "citation": "Parks, J. M., & Bressler, S. L. (1963). Observations of joint feeding activities of certain fish-eating birds. The Auk, 80(2), 198-199.",
+        "realm": "Nearctic",
+        "habitat": "marine",
+        "ds": "Egretta tricolor",
+        "rs": "Megaceryle alcyon",
+        "fd": "Ardeidae",
+        "fr": "Alcedinidae",
+        "bd": 0,
+        "br": 0.5,
+        "D": -0.5,
+        "mass_ratio": 0.9224877071145561
+      },
+      {
+        "citation": "Byrkjedal, I., Eldoy, S., Grundetjern, S., & Loyning, M. K. (1997). Feeding associations between Red‐necked Grebes Podiceps griseigena and Velvet Scoters Melanitta fusca in winter. Ibis, 139(1), 45-50.",
+        "realm": "Palearctic",
+        "habitat": "coastal",
+        "ds": "Podiceps auritus",
+        "rs": "Podiceps grisegena",
+        "fd": "Podicipedidae",
+        "fr": "Podicipedidae",
+        "bd": 0.7,
+        "br": 0.7,
+        "D": 0,
+        "mass_ratio": -0.8146026404685924
+      },
+      {
+        "citation": "Parks, J. M., & Bressler, S. L. (1963). Observations of joint feeding activities of certain fish-eating birds. The Auk, 80(2), 198-199.",
+        "realm": "Nearctic",
+        "habitat": "marine",
+        "ds": "Lophodytes cucullatus",
+        "rs": "Egretta tricolor",
+        "fd": "Anatidae",
+        "fr": "Ardeidae",
+        "bd": 0.8,
+        "br": 0,
+        "D": 0.8,
+        "mass_ratio": 0.49992028425717344
+      },
+      {
+        "citation": "Parks, J. M., & Bressler, S. L. (1963). Observations of joint feeding activities of certain fish-eating birds. The Auk, 80(2), 198-199.",
+        "realm": "Nearctic",
+        "habitat": "marine",
+        "ds": "Lophodytes cucullatus",
+        "rs": "Megaceryle alcyon",
+        "fd": "Anatidae",
+        "fr": "Alcedinidae",
+        "bd": 0.8,
+        "br": 0.5,
+        "D": 0.30000000000000004,
+        "mass_ratio": 1.4224079913717296
+      },
+      {
+        "citation": "Bennett, J., & Smithson, W. S. (2001). Feeding associations between snowy egrets and red-breasted mergansers. Waterbirds, 125-128.",
+        "realm": "Nearctic",
+        "habitat": "marine",
+        "ds": "Mergus serrator",
+        "rs": "Sterna forsteri",
+        "fd": "Anatidae",
+        "fr": "Laridae",
+        "bd": 0.8,
+        "br": 0.8,
+        "D": 0,
+        "mass_ratio": 1.9188650591906613
+      },
+      {
+        "citation": "Emlen and Ambrose 1970 -Feeding Interactions of Snowy Egrets and Red-Breasted Mergansers",
+        "realm": "Nearctic",
+        "habitat": "coastal",
+        "ds": "Mergus serrator",
+        "rs": "Egretta tricolor",
+        "fd": "Anatidae",
+        "fr": "Ardeidae",
+        "bd": 0.8,
+        "br": 0,
+        "D": 0.8,
+        "mass_ratio": 1.003111384257449
+      },
+      {
+        "citation": "Parks, J. M., & Bressler, S. L. (1963). Observations of joint feeding activities of certain fish-eating birds. The Auk, 80(2), 198-199.",
+        "realm": "Nearctic",
+        "habitat": "marine",
+        "ds": "Mergus serrator",
+        "rs": "Egretta tricolor",
+        "fd": "Anatidae",
+        "fr": "Ardeidae",
+        "bd": 0.8,
+        "br": 0,
+        "D": 0.8,
+        "mass_ratio": 1.003111384257449
+      },
+      {
+        "citation": "Love, O. P., & Semeniuk, C. A. (2002). An Australian Pelican Pelecanus conspicillatus benefits from the beating behaviour of a Pied Cormorant Phalacrocorax varius: a possible precursor to kleptoparasitism. Corella, 26(1), 27.",
+        "realm": "Nearctic",
+        "habitat": "coastal",
+        "ds": "Phalacrocorax varius",
+        "rs": "Pelecanus conspicillatus",
+        "fd": "Phalacrocoracidae",
+        "fr": "Pelecanidae",
+        "bd": 1,
+        "br": 1,
+        "D": 0,
+        "mass_ratio": -1.0426338016702497
+      },
+      {
+        "citation": "Byrkjedal, I., Eldoy, S., Grundetjern, S., & Loyning, M. K. (1997). Feeding associations between Red‐necked Grebes Podiceps griseigena and Velvet Scoters Melanitta fusca in winter. Ibis, 139(1), 45-50.",
+        "realm": "Palearctic",
+        "habitat": "coastal",
+        "ds": "Melanitta fusca",
+        "rs": "Podiceps grisegena",
+        "fd": "Anatidae",
+        "fr": "Podicipedidae",
+        "bd": 0.8,
+        "br": 0.7,
+        "D": 0.10000000000000009,
+        "mass_ratio": 0.5651416179174783
+      },
+      {
+        "citation": "McInnes, A. M., & Pistorius, P. A. (2019). Up for grabs: prey herding by penguins facilitates shallow foraging by volant seabirds. Royal Society open science, 6(6), 190333.",
+        "realm": "Afrotropical",
+        "habitat": "coastal",
+        "ds": "Spheniscus demersus",
+        "rs": "Phalacrocorax capensis",
+        "fd": "Spheniscidae",
+        "fr": "Phalacrocoracidae",
+        "bd": 1,
+        "br": 1,
+        "D": 0,
+        "mass_ratio": 0.9490108045225425
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Eudyptes chrysolophus",
+        "rs": "Daption capense",
+        "fd": "Spheniscidae",
+        "fr": "Procellariidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": 2.3456105145232127
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Eudyptes chrysolophus",
+        "rs": "Diomedea exulans",
+        "fd": "Spheniscidae",
+        "fr": "Diomedeidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": -0.4396084694127777
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Eudyptes chrysolophus",
+        "rs": "Oceanites oceanicus",
+        "fd": "Spheniscidae",
+        "fr": "Oceanitidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": 4.99374010987977
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Eudyptes chrysolophus",
+        "rs": "Procellaria aequinoctialis",
+        "fd": "Spheniscidae",
+        "fr": "Procellariidae",
+        "bd": 1,
+        "br": 0.5,
+        "D": 0.5,
+        "mass_ratio": 1.3076597026249932
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Eudyptes chrysolophus",
+        "rs": "Thalassarche chrysostoma",
+        "fd": "Spheniscidae",
+        "fr": "Diomedeidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": 0.24827054535985987
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Pygoscelis papua",
+        "rs": "Daption capense",
+        "fd": "Spheniscidae",
+        "fr": "Procellariidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": 2.6253757417375576
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Pygoscelis papua",
+        "rs": "Diomedea exulans",
+        "fd": "Spheniscidae",
+        "fr": "Diomedeidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": -0.15984324219843277
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Pygoscelis papua",
+        "rs": "Oceanites oceanicus",
+        "fd": "Spheniscidae",
+        "fr": "Oceanitidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": 5.273505337094115
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Pygoscelis papua",
+        "rs": "Procellaria aequinoctialis",
+        "fd": "Spheniscidae",
+        "fr": "Procellariidae",
+        "bd": 1,
+        "br": 0.5,
+        "D": 0.5,
+        "mass_ratio": 1.5874249298393381
+      },
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "realm": "Antarctic",
+        "habitat": "marine",
+        "ds": "Pygoscelis papua",
+        "rs": "Thalassarche chrysostoma",
+        "fd": "Spheniscidae",
+        "fr": "Diomedeidae",
+        "bd": 1,
+        "br": 0,
+        "D": 1,
+        "mass_ratio": 0.5280357725742048
+      }
+    ]
+  },
+  "guild_context": {
+    "guilds": {
+      "aquatic bird": {
+        "all_species": 27,
+        "matched_species": 19,
+        "citations": 14,
+        "mean_B": {
+          "n": 14,
+          "mean": 0.526360544217687,
+          "interval": [
+            0.3263605442176871,
+            0.7158163265306123
+          ],
+          "positive": 12,
+          "negative": 0,
+          "zero": 2,
+          "loo_min": 0.48992673992673985
+        }
+      },
+      "aquatic mammal": {
+        "all_species": 89,
+        "matched_species": 68,
+        "citations": 48,
+        "mean_B": {
+          "n": 48,
+          "mean": 0.6936903384038802,
+          "interval": [
+            0.6011102843915345,
+            0.7823939112103174
+          ],
+          "positive": 46,
+          "negative": 0,
+          "zero": 2,
+          "loo_min": 0.6871731115614096
+        }
+      },
+      "fish": {
+        "all_species": 14,
+        "matched_species": 9,
+        "citations": 3,
+        "mean_B": {
+          "n": 3,
+          "mean": 0.5476190476190476,
+          "interval": [
+            0.3428571428571428,
+            0.8000000000000002
+          ],
+          "positive": 3,
+          "negative": 0,
+          "zero": 0,
+          "loo_min": 0.4214285714285714
+        }
+      }
+    },
+    "stops": {
+      "aquatic bird:NO_EXACT_NAME": 13,
+      "aquatic bird:LT_AQUATIC_THRESHOLD": 1,
+      "aquatic mammal:NO_EXACT_NAME": 56,
+      "fish:NO_EXACT_NAME": 10
+    },
+    "same_citation_mammal_minus_bird": {
+      "n": 1,
+      "mean": 0,
+      "interval": [
+        0,
+        0
+      ],
+      "positive": 0,
+      "negative": 0,
+      "zero": 1,
+      "loo_min": null
+    },
+    "paired_citations": [
+      {
+        "citation": "Harrison, N. M., Whitehouse, M. J., Heinemann, D., Prince, P. A., Hunt Jr, G. L., & Veit, R. R. (1991). Observations of multispecies seabird flocks around South Georgia. The Auk, 108(4), 801-810.",
+        "mammal_responders": 5,
+        "bird_responders": 5,
+        "mammal_B": 0.1,
+        "bird_B": 0.1,
+        "delta": 0
+      }
+    ],
+    "overlap": {
+      "aquatic bird vs aquatic mammal": 9,
+      "aquatic bird vs fish": 0,
+      "aquatic mammal vs fish": 6
+    }
+  },
+  "primary_gate": false,
+  "claim_limit": "Documented directed aquatic bird association pairs, species-level estimated foraging strata. No standardized available species pool, dive depth, prey schooling, dependence, or causal facilitation inference."
+}

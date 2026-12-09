@@ -1,0 +1,715 @@
+{
+  "status": "source_admission_partial",
+  "runs": [
+    47658971664,
+    47659135635,
+    47659390610
+  ],
+  "v30b": {
+    "status": "SOURCE_ONLY",
+    "parent_id": "6440a8b7d34ee8d4ade775a4",
+    "doi": "10.5066/F74J0C9Z",
+    "metadata_year_overlap": [
+      2014,
+      2019
+    ],
+    "no_biological_fit": true,
+    "no_raw_redistribution": true,
+    "birds": {
+      "child_id": "66da077dd34eef5af66d5445",
+      "file_count": 2,
+      "eligible_count": 2,
+      "selection": [
+        "marineBirdMammal_taxonomy_princeWilliamSound.csv"
+      ],
+      "profiles": [
+        {
+          "name": "marineBirdMammal_taxonomy_princeWilliamSound.csv",
+          "bytes": 3619,
+          "sha256": "eb62dd4e4d69e609ca1bac3ef11dce91fc7010fb10f896d2b7a736f36b5cdf25",
+          "tables": [
+            {
+              "name": "marineBirdMammal_taxonomy_princeWilliamSound.csv",
+              "encoding": "utf-8-sig",
+              "columns": [
+                "Common name",
+                "Class",
+                "Order",
+                "Family",
+                "Genus",
+                "Species",
+                "TSN"
+              ],
+              "rows": 43,
+              "malformed_width_rows": 0,
+              "candidate_fields": [],
+              "nonempty_candidate_counts": {},
+              "date_time_examples": {},
+              "printed_year_token_counts": {}
+            }
+          ]
+        }
+      ]
+    },
+    "acoustic": {
+      "child_id": "66da6b18d34eef5af66d56ef",
+      "file_count": 2,
+      "eligible_count": 0,
+      "selection": [],
+      "profiles": []
+    },
+    "phillips_zenodo": {
+      "id": 4671120,
+      "title": "Lachlan00/Eudyptula-prey-field: Eudyptula-prey-field-v1.0",
+      "doi": "10.5281/zenodo.4671120",
+      "files": [
+        {
+          "key": "Lachlan00/Eudyptula-prey-field-v1.0.zip",
+          "size": 401427282,
+          "checksum": "md5:daf3888056a0a73446505ee845edd8d8",
+          "links": {
+            "self": "https://zenodo.org/api/records/4671120/files/Lachlan00/Eudyptula-prey-field-v1.0.zip/content"
+          }
+        }
+      ],
+      "stop": null
+    },
+    "bytes_read": 324954,
+    "join_status": "NOT_TESTED: catalog and bounded schema profiles only; verify actual UTC, transect/effort, fish-specific measurement and contemporaneous overlap before any outcome join"
+  },
+  "v30c": {
+    "status": "SOURCE_ONLY",
+    "birds": {
+      "profile": {
+        "name": "marineBirdMammal_survey_princeWilliamSound.csv",
+        "encoding": "utf-8-sig",
+        "columns": [
+          "trans_ID",
+          "date",
+          "time",
+          "latitude",
+          "longitude",
+          "rec",
+          "data_type",
+          "species",
+          "count",
+          "behavior",
+          "plu",
+          "dist",
+          "obs_1_name",
+          "obs_1_cond",
+          "obs_2_name",
+          "obs_2_cond",
+          "altitude_m",
+          "ice",
+          "trip_ident",
+          "beaufort",
+          "trans_type",
+          "trans_width_m",
+          "comment"
+        ],
+        "rows": 52253,
+        "malformed_width_rows": 0,
+        "candidate_fields": [
+          "date",
+          "time",
+          "latitude",
+          "longitude",
+          "data_type",
+          "trip_ident"
+        ],
+        "nonempty_candidate_counts": {
+          "date": 52253,
+          "time": 52253,
+          "latitude": 52241,
+          "longitude": 52241,
+          "data_type": 52253,
+          "trip_ident": 47163
+        },
+        "date_time_examples": {
+          "date": [
+            "7/11/2012",
+            "7/12/2012",
+            "7/13/2012"
+          ],
+          "time": [
+            "8:47:24",
+            "8:47:35",
+            "8:47:46"
+          ]
+        },
+        "printed_year_token_counts": {
+          "date": {
+            "2012": 17027,
+            "2013": 9245,
+            "2015": 10120,
+            "2016": 8309,
+            "2019": 7552
+          },
+          "time": {}
+        }
+      },
+      "provider_md5_verified": true,
+      "sha256": "327687a4cef038f4278c82be526e1b907d507b9ee90cb90791d229c3adfa2f23",
+      "date_gate": "YEAR-FIRST OR UNAMBIGUOUS ONLY",
+      "parsed_dates": 44,
+      "date_min": "2012-07-13",
+      "date_max": "2019-06-30",
+      "year_month_row_counts": {
+        "2012-07": 14759,
+        "2013-07": 9245,
+        "2015-07": 9425,
+        "2016-06": 2217,
+        "2016-07": 1311,
+        "2019-06": 3469
+      },
+      "unresolved_date_rows": 11827,
+      "unresolved_date_examples": [
+        [
+          "7/5/2016",
+          1491
+        ],
+        [
+          "7/12/2012",
+          1480
+        ],
+        [
+          "7/4/2019",
+          1156
+        ],
+        [
+          "7/4/2016",
+          1136
+        ],
+        [
+          "7/2/2019",
+          1113
+        ]
+      ],
+      "data_type_counts": {
+        "User": 7380,
+        "Auto": 44873
+      },
+      "nonempty_trip_labels": 2,
+      "nonempty_trip_transect_pairs": 75,
+      "malformed_rows": 0
+    },
+    "nz": {
+      "bytes": 11491,
+      "sha256": "21ffc88c7a61d6f354dcba368d0535f5c5f4aaa265f093b3e45bf927f24ddf28",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0217013.s002&type=supplementary",
+      "profiles": [
+        {
+          "member_sha256": "888646d3a5bdae6ea99cc8b51cd58960952fd5b2168ba4c51b445eeb0e574bc4",
+          "name": "GroundTruthschoolMetrics.csv",
+          "encoding": "utf-8-sig",
+          "columns": [
+            "",
+            "Sv_mean",
+            "Depth_mean",
+            "Corrected_length",
+            "Corrected_thickness",
+            "Corrected_area",
+            "LogArea"
+          ],
+          "rows": 252,
+          "malformed_width_rows": 0,
+          "candidate_fields": [
+            "Depth_mean"
+          ],
+          "nonempty_candidate_counts": {
+            "Depth_mean": 252
+          },
+          "date_time_examples": {},
+          "printed_year_token_counts": {}
+        },
+        {
+          "member_sha256": "0c33c71bf1535ddad0dc29561761005092e62b2f7f2cf3db989b2e6bd290288f",
+          "name": "Predator-prey survey data.csv",
+          "encoding": "utf-8-sig",
+          "columns": [
+            "",
+            "Survey",
+            "Survey region",
+            "Date",
+            "Time",
+            "Survey.distance",
+            "Season",
+            "c.SchA",
+            "Prop.track",
+            "Dolphin",
+            "Penguin"
+          ],
+          "rows": 136,
+          "malformed_width_rows": 0,
+          "candidate_fields": [
+            "Date",
+            "Time",
+            "Survey.distance"
+          ],
+          "nonempty_candidate_counts": {
+            "Date": 136,
+            "Time": 94,
+            "Survey.distance": 136
+          },
+          "date_time_examples": {
+            "Date": [
+              "20160102",
+              "20160106",
+              "20160107"
+            ],
+            "Time": [
+              "12:44:20",
+              "9:12:10",
+              "11:00:30"
+            ]
+          },
+          "printed_year_token_counts": {
+            "Date": {},
+            "Time": {}
+          }
+        }
+      ],
+      "members": [
+        {
+          "name": "GroundTruthschoolMetrics.csv",
+          "bytes": 16454
+        },
+        {
+          "name": "Predator-prey survey data.csv",
+          "bytes": 8791
+        }
+      ]
+    },
+    "no_biological_fit": true,
+    "requests": [
+      {
+        "url": "https://www.sciencebase.gov/catalog/item/66da077dd34eef5af66d5445?format=json",
+        "limit": 8388608,
+        "http": 200,
+        "bytes": 21683,
+        "sha256": "8c47e82e0d1c3537eaf3857885eb5aa40c813b685c71cf3ddfb17f6c031f28a2",
+        "status": "OK"
+      },
+      {
+        "url": "https://www.sciencebase.gov/catalog/file/get/66da077dd34eef5af66d5445?f=__disk__29%2F93%2F6b%2F29936b143442c15b7624d93962b8a42175700023",
+        "limit": 12582912,
+        "http": 200,
+        "bytes": 6736335,
+        "sha256": "327687a4cef038f4278c82be526e1b907d507b9ee90cb90791d229c3adfa2f23",
+        "status": "OK"
+      },
+      {
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0217013.s002&type=supplementary",
+        "limit": 41943040,
+        "http": 200,
+        "bytes": 11491,
+        "sha256": "21ffc88c7a61d6f354dcba368d0535f5c5f4aaa265f093b3e45bf927f24ddf28",
+        "status": "OK"
+      }
+    ]
+  },
+  "birdFiles": [
+    {
+      "name": "marineBirdMammal_survey_princeWilliamSound.csv",
+      "size": 6736335,
+      "url": "https://www.sciencebase.gov/catalog/file/get/66da077dd34eef5af66d5445?f=__disk__29%2F93%2F6b%2F29936b143442c15b7624d93962b8a42175700023",
+      "downloadUri": "https://www.sciencebase.gov/catalog/file/get/66da077dd34eef5af66d5445?f=__disk__29%2F93%2F6b%2F29936b143442c15b7624d93962b8a42175700023",
+      "contentType": "text/csv",
+      "checksum": {
+        "value": "40c5394650817eaf1a2523859b416ec8",
+        "type": "MD5"
+      }
+    },
+    {
+      "name": "marineBirdMammal_taxonomy_princeWilliamSound.csv",
+      "size": 3619,
+      "url": "https://www.sciencebase.gov/catalog/file/get/66da077dd34eef5af66d5445?f=__disk__4c%2Fbd%2Fee%2F4cbdee302c777235ac6352ea0efd9327a37efe12",
+      "downloadUri": "https://www.sciencebase.gov/catalog/file/get/66da077dd34eef5af66d5445?f=__disk__4c%2Fbd%2Fee%2F4cbdee302c777235ac6352ea0efd9327a37efe12",
+      "contentType": "text/csv",
+      "checksum": {
+        "value": "b4225d9f3bb2f42a02052c0400ce825e",
+        "type": "MD5"
+      }
+    },
+    {
+      "name": "versionHistory.txt",
+      "size": 4273,
+      "url": "https://www.sciencebase.gov/catalog/file/get/66da077dd34eef5af66d5445?f=__disk__43%2F4b%2F33%2F434b3307649366d83f81f26a37bb339cba868036",
+      "downloadUri": "https://www.sciencebase.gov/catalog/file/get/66da077dd34eef5af66d5445?f=__disk__43%2F4b%2F33%2F434b3307649366d83f81f26a37bb339cba868036",
+      "contentType": "text/plain",
+      "checksum": {
+        "value": "429eea11d65794634bb6c63b4cbf06b3",
+        "type": "MD5"
+      }
+    },
+    {
+      "name": "marineBirdMammal_survey_princeWilliamSound_metadata.html",
+      "size": 114464,
+      "url": "https://www.sciencebase.gov/catalog/file/get/66da077dd34eef5af66d5445?f=__disk__73%2F05%2F11%2F730511e5094fedb7e38b8254c0e73eb2b232836e",
+      "downloadUri": "https://www.sciencebase.gov/catalog/file/get/66da077dd34eef5af66d5445?f=__disk__73%2F05%2F11%2F730511e5094fedb7e38b8254c0e73eb2b232836e",
+      "contentType": "text/html",
+      "checksum": {
+        "value": "b2c2d4ba4bb3eaeb7a7df25d2fd593f6",
+        "type": "MD5"
+      }
+    },
+    {
+      "name": "marineBirdMammal_survey_princeWilliamSound_metadata.xml",
+      "size": 47862,
+      "url": "https://www.sciencebase.gov/catalog/file/get/66da077dd34eef5af66d5445?f=__disk__ba%2F39%2F63%2Fba3963002963b64e60e060639b40e270d9bcc5de",
+      "downloadUri": "https://www.sciencebase.gov/catalog/file/get/66da077dd34eef5af66d5445?f=__disk__ba%2F39%2F63%2Fba3963002963b64e60e060639b40e270d9bcc5de",
+      "contentType": "application/fgdc+xml",
+      "checksum": {
+        "value": "924e17d9b13b3a924a14049ef81f09fd",
+        "type": "MD5"
+      }
+    }
+  ],
+  "acousticFiles": [
+    {
+      "name": "versionHistory.txt",
+      "size": 4273,
+      "url": "https://www.sciencebase.gov/catalog/file/get/66da6b18d34eef5af66d56ef?f=__disk__2f%2Fad%2Fbe%2F2fadbed595904a08f956618236b3d686eabc1179",
+      "downloadUri": "https://www.sciencebase.gov/catalog/file/get/66da6b18d34eef5af66d56ef?f=__disk__2f%2Fad%2Fbe%2F2fadbed595904a08f956618236b3d686eabc1179",
+      "contentType": "text/plain",
+      "checksum": {
+        "value": "429eea11d65794634bb6c63b4cbf06b3",
+        "type": "MD5"
+      }
+    },
+    {
+      "name": "2014-2024_38kHz.zip",
+      "size": 576801318,
+      "url": "https://sciencebase.usgs.gov/manager/item/66da6b18d34eef5af66d56ef/file/cmalio4f30d200vo91gpx4rit",
+      "downloadUri": "https://sciencebase.usgs.gov/manager/download/cmalio4f30d200vo91gpx4rit",
+      "contentType": "application/zip",
+      "checksum": null
+    },
+    {
+      "name": "2014-2024_120kHz.zip",
+      "size": 540846061,
+      "url": "https://sciencebase.usgs.gov/manager/item/66da6b18d34eef5af66d56ef/file/cmalio4rf0d210vo96p1f9mz8",
+      "downloadUri": "https://sciencebase.usgs.gov/manager/download/cmalio4rf0d210vo96p1f9mz8",
+      "contentType": "application/zip",
+      "checksum": null
+    },
+    {
+      "name": "hydroacoustic_survey_princeWilliamSound_metadata.html",
+      "size": 66836,
+      "url": "https://www.sciencebase.gov/catalog/file/get/66da6b18d34eef5af66d56ef?f=__disk__55%2Ffb%2F21%2F55fb21766bed2e4574a12c5f94da231a0c79dfec",
+      "downloadUri": "https://www.sciencebase.gov/catalog/file/get/66da6b18d34eef5af66d56ef?f=__disk__55%2Ffb%2F21%2F55fb21766bed2e4574a12c5f94da231a0c79dfec",
+      "contentType": "text/html",
+      "checksum": {
+        "value": "facdbc6ff6e93254cb16f008f016148f",
+        "type": "MD5"
+      }
+    },
+    {
+      "name": "hydroacoustic_survey_princeWilliamSound_metadata.xml",
+      "size": 30079,
+      "url": "https://www.sciencebase.gov/catalog/file/get/66da6b18d34eef5af66d56ef?f=__disk__18%2Fde%2Fe6%2F18dee6996c74b770d71dbed425ad44392b0c0fc8",
+      "downloadUri": "https://www.sciencebase.gov/catalog/file/get/66da6b18d34eef5af66d56ef?f=__disk__18%2Fde%2Fe6%2F18dee6996c74b770d71dbed425ad44392b0c0fc8",
+      "contentType": "application/fgdc+xml",
+      "checksum": {
+        "value": "89c4b20cdaaf9138491a662424adfbe5",
+        "type": "MD5"
+      }
+    }
+  ],
+  "birdFields": {
+    "fields": [
+      {
+        "attrlabl": "Common_name",
+        "attrdef": "Common name of species.",
+        "attrdefs": "ITIS Integrated Taxonomic Information System"
+      },
+      {
+        "attrlabl": "Class",
+        "attrdef": "Taxonomic hierarchical level; class",
+        "attrdefs": "ITIS Integrated Taxonomic Information System"
+      },
+      {
+        "attrlabl": "Order",
+        "attrdef": "Taxonomic hierarchical level; order.",
+        "attrdefs": "ITIS Integrated Taxonomic Information System"
+      },
+      {
+        "attrlabl": "Family",
+        "attrdef": "Taxonomic hierarchical level; family.",
+        "attrdefs": "ITIS Integrated Taxonomic Information System"
+      },
+      {
+        "attrlabl": "Genus",
+        "attrdef": "Taxonomic hierarchical level; genus.",
+        "attrdefs": "ITIS Integrated Taxonomic Information System"
+      },
+      {
+        "attrlabl": "Species",
+        "attrdef": "Taxonomic hierarchical level; species. Blank cells indicate that an animal was not identified to species.",
+        "attrdefs": "ITIS Integrated Taxonomic Information System"
+      },
+      {
+        "attrlabl": "TSN",
+        "attrdef": "Unique identification number for each species provided by ITIS.",
+        "attrdefs": "ITIS Integrated Taxonomic Information System"
+      },
+      {
+        "attrlabl": "latitude",
+        "attrdef": "Latitude of survey point.",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "longitude",
+        "attrdef": "longitude of survey point.",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "date",
+        "attrdef": "Date of survey",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "time",
+        "attrdef": "Time of survey track/observation record",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "rec",
+        "attrdef": "Record number in track.",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "data_type",
+        "attrdef": "Data was either logged automatically from the GPS or by a user to record an observation.",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "species",
+        "attrdef": "Four letter code for the species observed at a survey point. Blank cells indicate no animal observation at the point.",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "count",
+        "attrdef": "Number of individuals animals of a species observed at a survey point. Blank cells indicate no animal observation at the point.",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "behavior",
+        "attrdef": "Behavior of animal when observed at a survey point. Blank cells indicate no animal observation at the point.",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "plu",
+        "attrdef": "Plumage of bird species observed (if recorded) at a survey point. Blank cells indicate no animal observation at the point.",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "dist",
+        "attrdef": "Distance observed from the vessel, meters",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "obs_1_name",
+        "attrdef": "initials of the first observer",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "obs_1_cond",
+        "attrdef": "visibility conditions of the first observer",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "obs_2_name",
+        "attrdef": "initials of the second observer",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "obs_2_cond",
+        "attrdef": "visibility conditions for the second observer",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "altitude",
+        "attrdef": "altitude above the water surface that the survey was conducted",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "ice",
+        "attrdef": "percent of ice present on the transect",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "trip_ident",
+        "attrdef": "trip identification",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "trans_ID",
+        "attrdef": "transect reference number",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "beaufort",
+        "attrdef": "beaufort conditions, wind speed to observer conditions",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "trans_type",
+        "attrdef": "transect type",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "trans_width_m",
+        "attrdef": "total width of the transect in meters, 300 meter strip survey (150m on either side and 300 m ahead of the vessel)",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "comment",
+        "attrdef": "comment",
+        "attrdefs": "Author defined"
+      }
+    ],
+    "time_related_text": [
+      "2012",
+      "2019",
+      "observed",
+      "Planned",
+      "Attribute values fall within expected ranges.",
+      "These data were collected in different locations and different years with the same equipment, the data set is complete.",
+      "2023"
+    ]
+  },
+  "acousticFields": {
+    "fields": [
+      {
+        "attrlabl": "Process_ID",
+        "attrdef": "ID used in processing data",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "Interval",
+        "attrdef": "Reports the interval number of the cell being analyzed, division on the time/distance axis of a grid, i.e. intervals are delineated by vertical bands on an echogram.",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "Layer",
+        "attrdef": "Reports the layer number of the cell being analyzed, division on the depth/range axis of a grid, i.e. layers are delineated by horizontal bands on an echogram.",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "Sv_mean",
+        "attrdef": "Sv_mean = mean volume backscattering strength of the domain being integrated (dB re 1 m²/m³). -999 indicates unusable data.",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "NASC",
+        "attrdef": "Nautical area scattering coefficient - 4π = Steradians in a sphere - converting \"backscattering\" cross-section to \"scattering\" cross-section, 1852 = meters per nautical mile (m/nmi)), Sv = mean volume backscattering strength of the domain being integrated (dB re 1 m²/m³), T= mean thickness of the domain being integrated. NASC=4π×〖1852〗^2×〖10〗^(Sv/10)×T, NASC=4π×〖1852〗^2×〖10〗^((Sv_mean)/10)×Thickness_mean",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "Sv_max",
+        "attrdef": "Sv_max = maximum Sv in the domain which was analyzed (dB re 1m¯¹). -999 indicates unusable data.",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "Height_mean",
+        "attrdef": "Reports the mean height of the domain which was analyzed (meters). The projection of thickness_mean onto the vertical axis taking transducer geometry into account.",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "Depth_mean",
+        "attrdef": "Reports the mean depth of the domain which was analyzed",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "Layer_depth_min",
+        "attrdef": "Reports the minimum depth of the cell/layer which was analyzed (meters)",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "Layer_depth_max",
+        "attrdef": "Reports the maximum depth of the cell/layer which was analyzed (meters)",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "Ping_S",
+        "attrdef": "Reports the number of the first ping in the domain which was analyzed (S for Start)",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "Ping_E",
+        "attrdef": "Reports the number of the last ping in the domain which was analyzed (E for End)",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "Dist_M",
+        "attrdef": "Reports the distance (measured by GPS) from the first ping in the analyzed variable to the middle ping in the domain which was analyzed (M for Middle).",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "Date_M",
+        "attrdef": "Reports the date of the middle ping in the domain which was analyzed (M for middle).",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "Time_M",
+        "attrdef": "Reports the time (UTC) of the middle ping in the domain which was analyzed (M for middle).",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "Lat_M",
+        "attrdef": "Reports the latitude (in decimal degrees) of the middle ping in the domain which was analyzed (M for Middle).",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "Lon_M",
+        "attrdef": "Reports the longitude (in decimal degrees) of the middle ping in the domain which was analyzed (M for Middle).",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "Standard_deviation",
+        "attrdef": "Reports the standard deviation of all sample values in the domain which was analyzed. This is calculated in the linear domain (not the dB domain).",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "ABC",
+        "attrdef": "Area Backscattering Coefficient - Sv = mean volume backscattering strength of the domain being integrated (dB re 1 m²/m³), T= mean thickness of the domain being integrated. ABC=〖10〗^(Sv/10)×Τ, ABC=〖10〗^((Sv_mean)/10)× Thickness_mean",
+        "attrdefs": "Author defined"
+      },
+      {
+        "attrlabl": "Thickness_mean",
+        "attrdef": "Mean thickness of the domain which (meters)",
+        "attrdefs": "Author defined"
+      }
+    ],
+    "time_related_text": [
+      "2014",
+      "2024",
+      "observed",
+      "Planned",
+      "Attribute values fall within expected ranges. Blank cells indicate data that were not collected or are not provided.",
+      "These data were collected in different locations and different years, the dataset is complete, any variation in equipment or methods amongst years/location are noted."
+    ]
+  },
+  "interpretation": {
+    "PWS_bird_observed_years": [
+      2012,
+      2013,
+      2015,
+      2016,
+      2019
+    ],
+    "potential_overlap_years": [
+      2015,
+      2016,
+      2019
+    ],
+    "actual_acoustic_years_not_verified": true,
+    "timezone_and_dates_not_resolved": true,
+    "acoustic_archive_not_acquired": true,
+    "New_Zealand_survey_source_admitted": true,
+    "Phillips_article_doi": "10.1098/rsos.220028",
+    "Phillips_archive_metadata_only": true
+  }
+}

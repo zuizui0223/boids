@@ -1,0 +1,25 @@
+name: Direct fish school expansion persistence v17c
+on:
+  push:
+    branches: [research/predator-prey-feedback-v1-20261206]
+    paths: ['.github/workflows/predator-prey-accessibility-v17c.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  study:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install openpyxl==3.1.5 numpy==2.1.3
+      - run: python validation_predator_feedback_v1/prey_accessibility_v17c.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prey-accessibility-v17c
+          path: prey_accessibility_v17c.json
+          if-no-files-found: warn

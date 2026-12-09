@@ -1,0 +1,3102 @@
+{
+  "run": 47616997658,
+  "job": 145979286484,
+  "status": "COMPLETED_EXPLORATORY",
+  "admission": {
+    "base": {
+      "PURSE_EXCELLENT": 46659,
+      "SECCHI_POSITIVE": 36360
+    },
+    "stops": {
+      "OTHER_SPECIES": 542,
+      "INVALID_DATE_POSITION_TIME": 26,
+      "SUBSAMPLE_GT_CATCH": 2,
+      "NO_CONSPECIFIC_CATCH": 2,
+      "INVALID_BODY_AGE": 3,
+      "JOIN_CONTEXT_MISMATCH": 444,
+      "OTHER_INJURY_CODE": 62
+    },
+    "raw_secchi_injury_codes": {
+      "": 36011,
+      "Unknown_predator_wound": 287,
+      "Jaw_wound_from_hook": 39,
+      "Lamprey_wound": 1,
+      "Net_marks": 8,
+      "Fish_died_after_tagging": 14
+    },
+    "corrected": [
+      {
+        "row": 201,
+        "old": "1956FRIA018",
+        "new": "1957FRIA018",
+        "old_count": 2,
+        "new_count": 0
+      },
+      {
+        "row": 213,
+        "old": "1956FRIA030",
+        "new": "1957FRIA030",
+        "old_count": 2,
+        "new_count": 0
+      },
+      {
+        "row": 436,
+        "old": "1956FRIR052",
+        "new": "1957FRIR052",
+        "old_count": 2,
+        "new_count": 0
+      },
+      {
+        "row": 465,
+        "old": "1956FRIR081",
+        "new": "1957FRIR081",
+        "old_count": 2,
+        "new_count": 0
+      },
+      {
+        "row": 2355,
+        "old": "1966FRIC030",
+        "new": "1965FRIC030",
+        "old_count": 2,
+        "new_count": 0
+      },
+      {
+        "row": 2125,
+        "old": "1966FRIC064",
+        "new": "1964FRIC064",
+        "old_count": 2,
+        "new_count": 0
+      },
+      {
+        "row": 2512,
+        "old": "1966FRIX066",
+        "new": "1965FRIX066",
+        "old_count": 2,
+        "new_count": 0
+      }
+    ]
+  },
+  "admitted_codes": {
+    "": 34996,
+    "Unknown_predator_wound": 283
+  },
+  "explicit_only": {
+    "status": "NO_NEGATIVE_CLASS_STOP",
+    "fish": 283,
+    "wounded": 283
+  },
+  "primary": {
+    "status": "EVALUATED",
+    "fish": 35279,
+    "hauls": 934,
+    "wounded": 283,
+    "species": {
+      "Chum": {
+        "fish": 11817,
+        "hauls": 713,
+        "wounded": 124,
+        "wound_hauls": 84,
+        "unwounded": 11693
+      },
+      "Coho": {
+        "fish": 1342,
+        "hauls": 214,
+        "wounded": 13,
+        "wound_hauls": 13,
+        "unwounded": 1329
+      },
+      "Pink": {
+        "fish": 9096,
+        "hauls": 298,
+        "wounded": 39,
+        "wound_hauls": 29,
+        "unwounded": 9057
+      },
+      "Sockeye": {
+        "fish": 13024,
+        "hauls": 605,
+        "wounded": 107,
+        "wound_hauls": 66,
+        "unwounded": 12917
+      }
+    },
+    "secchi_range": [
+      2.4384,
+      21.336000000000002
+    ],
+    "year_range": [
+      1956,
+      1978
+    ],
+    "full": {
+      "beta": 0.023240981921506528,
+      "interaction_OR": 1.0235131579982315,
+      "species": {
+        "Chum": {
+          "5": {
+            "slope": -0.01796764701870774,
+            "OR": 0.9821928087098337,
+            "OR_interval": [
+              0.9203544121311786,
+              1.0315591413781036
+            ]
+          },
+          "15": {
+            "slope": 0.018868437806818437,
+            "OR": 1.0190475716643879,
+            "OR_interval": [
+              0.9931550681739137,
+              1.0792733346197823
+            ]
+          }
+        },
+        "Coho": {
+          "5": {
+            "slope": -0.21856861725860285,
+            "OR": 0.8036683320348755,
+            "OR_interval": [
+              0.7494119393683817,
+              0.8398865205698314
+            ]
+          },
+          "15": {
+            "slope": -0.1817325324330767,
+            "OR": 0.83382433155816,
+            "OR_interval": [
+              0.8021275254606435,
+              0.8742714367874105
+            ]
+          }
+        },
+        "Pink": {
+          "5": {
+            "slope": -0.11844589145224974,
+            "OR": 0.8882998789728925,
+            "OR_interval": [
+              0.8496573242370011,
+              0.9181646370408683
+            ]
+          },
+          "15": {
+            "slope": -0.08160980662672356,
+            "OR": 0.921631503050968,
+            "OR_interval": [
+              0.8760250768618273,
+              1.02032473319586
+            ]
+          }
+        },
+        "Sockeye": {
+          "5": {
+            "slope": -0.2570305269268235,
+            "OR": 0.7733446055709245,
+            "OR_interval": [
+              0.6980743385836508,
+              0.8197656258131395
+            ]
+          },
+          "15": {
+            "slope": -0.22019444210129735,
+            "OR": 0.8023627696907961,
+            "OR_interval": [
+              0.7766340728104929,
+              0.8279822134006293
+            ]
+          }
+        }
+      },
+      "bootstrap_valid": 201,
+      "bootstrap_supported": false,
+      "beta_interval": [
+        -0.014172169507085353,
+        0.08260019302072757
+      ],
+      "interaction_OR_interval": [
+        0.9859277829490083,
+        1.0861074883778121
+      ]
+    },
+    "space": {
+      "kind": "space",
+      "total_blocks": 19,
+      "summary": null,
+      "gate": false,
+      "heldout": [],
+      "stops": [
+        {
+          "block": [
+            9,
+            17
+          ],
+          "train": {
+            "fish": 35278,
+            "hauls": 933,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34995
+          },
+          "test": {
+            "fish": 1,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 1
+          }
+        },
+        {
+          "block": [
+            9,
+            18
+          ],
+          "train": {
+            "fish": 35275,
+            "hauls": 933,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34992
+          },
+          "test": {
+            "fish": 4,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 4
+          }
+        },
+        {
+          "block": [
+            9,
+            20
+          ],
+          "train": {
+            "fish": 35262,
+            "hauls": 931,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34979
+          },
+          "test": {
+            "fish": 17,
+            "hauls": 3,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 17
+          }
+        },
+        {
+          "block": [
+            9,
+            21
+          ],
+          "train": {
+            "fish": 35278,
+            "hauls": 933,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34995
+          },
+          "test": {
+            "fish": 1,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 1
+          }
+        },
+        {
+          "block": [
+            9,
+            22
+          ],
+          "train": {
+            "fish": 35272,
+            "hauls": 931,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34989
+          },
+          "test": {
+            "fish": 7,
+            "hauls": 3,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 7
+          }
+        },
+        {
+          "block": [
+            9,
+            23
+          ],
+          "train": {
+            "fish": 32456,
+            "hauls": 866,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 32173
+          },
+          "test": {
+            "fish": 2823,
+            "hauls": 68,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 2823
+          }
+        },
+        {
+          "block": [
+            10,
+            17
+          ],
+          "train": {
+            "fish": 35029,
+            "hauls": 910,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34746
+          },
+          "test": {
+            "fish": 250,
+            "hauls": 24,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 250
+          }
+        },
+        {
+          "block": [
+            10,
+            18
+          ],
+          "train": {
+            "fish": 17783,
+            "hauls": 394,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 17783
+          },
+          "test": {
+            "fish": 17496,
+            "hauls": 540,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 17213
+          }
+        },
+        {
+          "block": [
+            10,
+            19
+          ],
+          "train": {
+            "fish": 34587,
+            "hauls": 901,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34304
+          },
+          "test": {
+            "fish": 692,
+            "hauls": 33,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 692
+          }
+        },
+        {
+          "block": [
+            10,
+            20
+          ],
+          "train": {
+            "fish": 35245,
+            "hauls": 923,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34962
+          },
+          "test": {
+            "fish": 34,
+            "hauls": 11,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 34
+          }
+        },
+        {
+          "block": [
+            10,
+            21
+          ],
+          "train": {
+            "fish": 35253,
+            "hauls": 929,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34970
+          },
+          "test": {
+            "fish": 26,
+            "hauls": 5,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 26
+          }
+        },
+        {
+          "block": [
+            10,
+            22
+          ],
+          "train": {
+            "fish": 31528,
+            "hauls": 902,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 31245
+          },
+          "test": {
+            "fish": 3751,
+            "hauls": 32,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 3751
+          }
+        },
+        {
+          "block": [
+            10,
+            23
+          ],
+          "train": {
+            "fish": 33764,
+            "hauls": 916,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 33481
+          },
+          "test": {
+            "fish": 1515,
+            "hauls": 18,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 1515
+          }
+        },
+        {
+          "block": [
+            11,
+            17
+          ],
+          "train": {
+            "fish": 35254,
+            "hauls": 933,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34971
+          },
+          "test": {
+            "fish": 25,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 25
+          }
+        },
+        {
+          "block": [
+            11,
+            18
+          ],
+          "train": {
+            "fish": 35270,
+            "hauls": 932,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34987
+          },
+          "test": {
+            "fish": 9,
+            "hauls": 2,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 9
+          }
+        },
+        {
+          "block": [
+            11,
+            19
+          ],
+          "train": {
+            "fish": 33343,
+            "hauls": 899,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 33060
+          },
+          "test": {
+            "fish": 1936,
+            "hauls": 35,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 1936
+          }
+        },
+        {
+          "block": [
+            11,
+            20
+          ],
+          "train": {
+            "fish": 35054,
+            "hauls": 902,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34771
+          },
+          "test": {
+            "fish": 225,
+            "hauls": 32,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 225
+          }
+        },
+        {
+          "block": [
+            11,
+            21
+          ],
+          "train": {
+            "fish": 35109,
+            "hauls": 893,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34826
+          },
+          "test": {
+            "fish": 170,
+            "hauls": 41,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 170
+          }
+        },
+        {
+          "block": [
+            11,
+            22
+          ],
+          "train": {
+            "fish": 28982,
+            "hauls": 851,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 28699
+          },
+          "test": {
+            "fish": 6297,
+            "hauls": 83,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 6297
+          }
+        }
+      ]
+    },
+    "shifted": {
+      "kind": "shifted",
+      "total_blocks": 22,
+      "summary": null,
+      "gate": false,
+      "heldout": [],
+      "stops": [
+        {
+          "block": [
+            9,
+            21
+          ],
+          "train": {
+            "fish": 35276,
+            "hauls": 933,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34993
+          },
+          "test": {
+            "fish": 3,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 3
+          }
+        },
+        {
+          "block": [
+            9,
+            22
+          ],
+          "train": {
+            "fish": 35278,
+            "hauls": 933,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34995
+          },
+          "test": {
+            "fish": 1,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 1
+          }
+        },
+        {
+          "block": [
+            10,
+            17
+          ],
+          "train": {
+            "fish": 35176,
+            "hauls": 925,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34893
+          },
+          "test": {
+            "fish": 103,
+            "hauls": 9,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 103
+          }
+        },
+        {
+          "block": [
+            10,
+            18
+          ],
+          "train": {
+            "fish": 17853,
+            "hauls": 398,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 17853
+          },
+          "test": {
+            "fish": 17426,
+            "hauls": 536,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 17143
+          }
+        },
+        {
+          "block": [
+            10,
+            19
+          ],
+          "train": {
+            "fish": 35249,
+            "hauls": 928,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34966
+          },
+          "test": {
+            "fish": 30,
+            "hauls": 6,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 30
+          }
+        },
+        {
+          "block": [
+            10,
+            20
+          ],
+          "train": {
+            "fish": 35258,
+            "hauls": 929,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34975
+          },
+          "test": {
+            "fish": 21,
+            "hauls": 5,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 21
+          }
+        },
+        {
+          "block": [
+            10,
+            21
+          ],
+          "train": {
+            "fish": 35261,
+            "hauls": 930,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34978
+          },
+          "test": {
+            "fish": 18,
+            "hauls": 4,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 18
+          }
+        },
+        {
+          "block": [
+            10,
+            22
+          ],
+          "train": {
+            "fish": 35271,
+            "hauls": 930,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34988
+          },
+          "test": {
+            "fish": 8,
+            "hauls": 4,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 8
+          }
+        },
+        {
+          "block": [
+            10,
+            23
+          ],
+          "train": {
+            "fish": 32753,
+            "hauls": 892,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 32470
+          },
+          "test": {
+            "fish": 2526,
+            "hauls": 42,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 2526
+          }
+        },
+        {
+          "block": [
+            10,
+            24
+          ],
+          "train": {
+            "fish": 33076,
+            "hauls": 886,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 32793
+          },
+          "test": {
+            "fish": 2203,
+            "hauls": 48,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 2203
+          }
+        },
+        {
+          "block": [
+            11,
+            17
+          ],
+          "train": {
+            "fish": 35142,
+            "hauls": 922,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34859
+          },
+          "test": {
+            "fish": 137,
+            "hauls": 12,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 137
+          }
+        },
+        {
+          "block": [
+            11,
+            18
+          ],
+          "train": {
+            "fish": 35178,
+            "hauls": 926,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34895
+          },
+          "test": {
+            "fish": 101,
+            "hauls": 8,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 101
+          }
+        },
+        {
+          "block": [
+            11,
+            19
+          ],
+          "train": {
+            "fish": 35096,
+            "hauls": 910,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34813
+          },
+          "test": {
+            "fish": 183,
+            "hauls": 24,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 183
+          }
+        },
+        {
+          "block": [
+            11,
+            20
+          ],
+          "train": {
+            "fish": 32808,
+            "hauls": 891,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 32525
+          },
+          "test": {
+            "fish": 2471,
+            "hauls": 43,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 2471
+          }
+        },
+        {
+          "block": [
+            11,
+            21
+          ],
+          "train": {
+            "fish": 35168,
+            "hauls": 905,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34885
+          },
+          "test": {
+            "fish": 111,
+            "hauls": 29,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 111
+          }
+        },
+        {
+          "block": [
+            11,
+            22
+          ],
+          "train": {
+            "fish": 33211,
+            "hauls": 888,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 32928
+          },
+          "test": {
+            "fish": 2068,
+            "hauls": 46,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 2068
+          }
+        },
+        {
+          "block": [
+            11,
+            23
+          ],
+          "train": {
+            "fish": 31476,
+            "hauls": 901,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 31193
+          },
+          "test": {
+            "fish": 3803,
+            "hauls": 33,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 3803
+          }
+        },
+        {
+          "block": [
+            12,
+            19
+          ],
+          "train": {
+            "fish": 35278,
+            "hauls": 933,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34995
+          },
+          "test": {
+            "fish": 1,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 1
+          }
+        },
+        {
+          "block": [
+            12,
+            20
+          ],
+          "train": {
+            "fish": 35273,
+            "hauls": 933,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34990
+          },
+          "test": {
+            "fish": 6,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 6
+          }
+        },
+        {
+          "block": [
+            12,
+            21
+          ],
+          "train": {
+            "fish": 35070,
+            "hauls": 902,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34787
+          },
+          "test": {
+            "fish": 209,
+            "hauls": 32,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 209
+          }
+        },
+        {
+          "block": [
+            12,
+            22
+          ],
+          "train": {
+            "fish": 31431,
+            "hauls": 886,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 31148
+          },
+          "test": {
+            "fish": 3848,
+            "hauls": 48,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 3848
+          }
+        },
+        {
+          "block": [
+            12,
+            23
+          ],
+          "train": {
+            "fish": 35277,
+            "hauls": 933,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34994
+          },
+          "test": {
+            "fish": 2,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 2
+          }
+        }
+      ]
+    },
+    "time": {
+      "kind": "time",
+      "total_blocks": 5,
+      "summary": {
+        "n": 3,
+        "mean": 0.0012288824229606092,
+        "interval": [
+          -0.00041585184898937366,
+          0.003932858534217598
+        ],
+        "positive": 2,
+        "negative": 1
+      },
+      "gate": false,
+      "heldout": [
+        {
+          "block": [
+            2
+          ],
+          "train": {
+            "fish": 11148,
+            "hauls": 560,
+            "wounded": 264,
+            "wound_hauls": 127,
+            "unwounded": 10884
+          },
+          "test": {
+            "fish": 24131,
+            "hauls": 374,
+            "wounded": 19,
+            "wound_hauls": 12,
+            "unwounded": 24112
+          },
+          "base": 0.04156001841974773,
+          "interaction": 0.041390377836094124,
+          "gain": 0.0001696405836536033,
+          "beta": 0.06511088778255686
+        },
+        {
+          "block": [
+            3
+          ],
+          "train": {
+            "fish": 32506,
+            "hauls": 809,
+            "wounded": 203,
+            "wound_hauls": 94,
+            "unwounded": 32303
+          },
+          "test": {
+            "fish": 2773,
+            "hauls": 125,
+            "wounded": 80,
+            "wound_hauls": 45,
+            "unwounded": 2693
+          },
+          "base": 0.18217417371901148,
+          "interaction": 0.18259002556800086,
+          "gain": -0.00041585184898937366,
+          "beta": -0.036658153248495404
+        },
+        {
+          "block": [
+            4
+          ],
+          "train": {
+            "fish": 30976,
+            "hauls": 805,
+            "wounded": 99,
+            "wound_hauls": 57,
+            "unwounded": 30877
+          },
+          "test": {
+            "fish": 4303,
+            "hauls": 129,
+            "wounded": 184,
+            "wound_hauls": 82,
+            "unwounded": 4119
+          },
+          "base": 0.35512698844293167,
+          "interaction": 0.35119412990871407,
+          "gain": 0.003932858534217598,
+          "beta": 0.278149305136701
+        }
+      ],
+      "stops": [
+        {
+          "block": [
+            0
+          ],
+          "train": {
+            "fish": 34034,
+            "hauls": 827,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 33751
+          },
+          "test": {
+            "fish": 1245,
+            "hauls": 107,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 1245
+          }
+        },
+        {
+          "block": [
+            1
+          ],
+          "train": {
+            "fish": 32452,
+            "hauls": 735,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 32169
+          },
+          "test": {
+            "fish": 2827,
+            "hauls": 199,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 2827
+          }
+        }
+      ]
+    }
+  },
+  "adult": {
+    "status": "EVALUATED",
+    "fish": 35279,
+    "hauls": 934,
+    "wounded": 283,
+    "species": {
+      "Chum": {
+        "fish": 11817,
+        "hauls": 713,
+        "wounded": 124,
+        "wound_hauls": 84,
+        "unwounded": 11693
+      },
+      "Coho": {
+        "fish": 1342,
+        "hauls": 214,
+        "wounded": 13,
+        "wound_hauls": 13,
+        "unwounded": 1329
+      },
+      "Pink": {
+        "fish": 9096,
+        "hauls": 298,
+        "wounded": 39,
+        "wound_hauls": 29,
+        "unwounded": 9057
+      },
+      "Sockeye": {
+        "fish": 13024,
+        "hauls": 605,
+        "wounded": 107,
+        "wound_hauls": 66,
+        "unwounded": 12917
+      }
+    },
+    "secchi_range": [
+      2.4384,
+      21.336000000000002
+    ],
+    "year_range": [
+      1956,
+      1978
+    ],
+    "full": {
+      "beta": 0.017735290916891695,
+      "interaction_OR": 1.0178934950705087,
+      "species": {
+        "Chum": {
+          "5": {
+            "slope": -0.009615932290830777,
+            "OR": 0.9904301529502666
+          },
+          "15": {
+            "slope": 0.0184938387518231,
+            "OR": 1.0186659088967662
+          }
+        },
+        "Coho": {
+          "5": {
+            "slope": -0.2040687116178376,
+            "OR": 0.8154063413734544
+          },
+          "15": {
+            "slope": -0.17595894057518374,
+            "OR": 0.8386524172160232
+          }
+        },
+        "Pink": {
+          "5": {
+            "slope": -0.10189461128258127,
+            "OR": 0.9031247258101707
+          },
+          "15": {
+            "slope": -0.0737848402399274,
+            "OR": 0.9288715281174968
+          }
+        },
+        "Sockeye": {
+          "5": {
+            "slope": -0.24749061503696326,
+            "OR": 0.7807575481572724
+          },
+          "15": {
+            "slope": -0.2193808439943094,
+            "OR": 0.8030158361521281
+          }
+        }
+      }
+    },
+    "space": {
+      "kind": "space",
+      "total_blocks": 19,
+      "summary": null,
+      "gate": false,
+      "heldout": [],
+      "stops": [
+        {
+          "block": [
+            9,
+            17
+          ],
+          "train": {
+            "fish": 35278,
+            "hauls": 933,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34995
+          },
+          "test": {
+            "fish": 1,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 1
+          }
+        },
+        {
+          "block": [
+            9,
+            18
+          ],
+          "train": {
+            "fish": 35275,
+            "hauls": 933,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34992
+          },
+          "test": {
+            "fish": 4,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 4
+          }
+        },
+        {
+          "block": [
+            9,
+            20
+          ],
+          "train": {
+            "fish": 35262,
+            "hauls": 931,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34979
+          },
+          "test": {
+            "fish": 17,
+            "hauls": 3,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 17
+          }
+        },
+        {
+          "block": [
+            9,
+            21
+          ],
+          "train": {
+            "fish": 35278,
+            "hauls": 933,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34995
+          },
+          "test": {
+            "fish": 1,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 1
+          }
+        },
+        {
+          "block": [
+            9,
+            22
+          ],
+          "train": {
+            "fish": 35272,
+            "hauls": 931,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34989
+          },
+          "test": {
+            "fish": 7,
+            "hauls": 3,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 7
+          }
+        },
+        {
+          "block": [
+            9,
+            23
+          ],
+          "train": {
+            "fish": 32456,
+            "hauls": 866,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 32173
+          },
+          "test": {
+            "fish": 2823,
+            "hauls": 68,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 2823
+          }
+        },
+        {
+          "block": [
+            10,
+            17
+          ],
+          "train": {
+            "fish": 35029,
+            "hauls": 910,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34746
+          },
+          "test": {
+            "fish": 250,
+            "hauls": 24,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 250
+          }
+        },
+        {
+          "block": [
+            10,
+            18
+          ],
+          "train": {
+            "fish": 17783,
+            "hauls": 394,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 17783
+          },
+          "test": {
+            "fish": 17496,
+            "hauls": 540,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 17213
+          }
+        },
+        {
+          "block": [
+            10,
+            19
+          ],
+          "train": {
+            "fish": 34587,
+            "hauls": 901,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34304
+          },
+          "test": {
+            "fish": 692,
+            "hauls": 33,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 692
+          }
+        },
+        {
+          "block": [
+            10,
+            20
+          ],
+          "train": {
+            "fish": 35245,
+            "hauls": 923,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34962
+          },
+          "test": {
+            "fish": 34,
+            "hauls": 11,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 34
+          }
+        },
+        {
+          "block": [
+            10,
+            21
+          ],
+          "train": {
+            "fish": 35253,
+            "hauls": 929,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34970
+          },
+          "test": {
+            "fish": 26,
+            "hauls": 5,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 26
+          }
+        },
+        {
+          "block": [
+            10,
+            22
+          ],
+          "train": {
+            "fish": 31528,
+            "hauls": 902,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 31245
+          },
+          "test": {
+            "fish": 3751,
+            "hauls": 32,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 3751
+          }
+        },
+        {
+          "block": [
+            10,
+            23
+          ],
+          "train": {
+            "fish": 33764,
+            "hauls": 916,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 33481
+          },
+          "test": {
+            "fish": 1515,
+            "hauls": 18,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 1515
+          }
+        },
+        {
+          "block": [
+            11,
+            17
+          ],
+          "train": {
+            "fish": 35254,
+            "hauls": 933,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34971
+          },
+          "test": {
+            "fish": 25,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 25
+          }
+        },
+        {
+          "block": [
+            11,
+            18
+          ],
+          "train": {
+            "fish": 35270,
+            "hauls": 932,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34987
+          },
+          "test": {
+            "fish": 9,
+            "hauls": 2,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 9
+          }
+        },
+        {
+          "block": [
+            11,
+            19
+          ],
+          "train": {
+            "fish": 33343,
+            "hauls": 899,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 33060
+          },
+          "test": {
+            "fish": 1936,
+            "hauls": 35,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 1936
+          }
+        },
+        {
+          "block": [
+            11,
+            20
+          ],
+          "train": {
+            "fish": 35054,
+            "hauls": 902,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34771
+          },
+          "test": {
+            "fish": 225,
+            "hauls": 32,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 225
+          }
+        },
+        {
+          "block": [
+            11,
+            21
+          ],
+          "train": {
+            "fish": 35109,
+            "hauls": 893,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34826
+          },
+          "test": {
+            "fish": 170,
+            "hauls": 41,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 170
+          }
+        },
+        {
+          "block": [
+            11,
+            22
+          ],
+          "train": {
+            "fish": 28982,
+            "hauls": 851,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 28699
+          },
+          "test": {
+            "fish": 6297,
+            "hauls": 83,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 6297
+          }
+        }
+      ]
+    }
+  },
+  "adult_matched": {
+    "status": "EVALUATED",
+    "fish": 35279,
+    "hauls": 934,
+    "wounded": 283,
+    "species": {
+      "Chum": {
+        "fish": 11817,
+        "hauls": 713,
+        "wounded": 124,
+        "wound_hauls": 84,
+        "unwounded": 11693
+      },
+      "Coho": {
+        "fish": 1342,
+        "hauls": 214,
+        "wounded": 13,
+        "wound_hauls": 13,
+        "unwounded": 1329
+      },
+      "Pink": {
+        "fish": 9096,
+        "hauls": 298,
+        "wounded": 39,
+        "wound_hauls": 29,
+        "unwounded": 9057
+      },
+      "Sockeye": {
+        "fish": 13024,
+        "hauls": 605,
+        "wounded": 107,
+        "wound_hauls": 66,
+        "unwounded": 12917
+      }
+    },
+    "secchi_range": [
+      2.4384,
+      21.336000000000002
+    ],
+    "year_range": [
+      1956,
+      1978
+    ],
+    "full": {
+      "beta": 0.023240981921506528,
+      "interaction_OR": 1.0235131579982315,
+      "species": {
+        "Chum": {
+          "5": {
+            "slope": -0.01796764701870774,
+            "OR": 0.9821928087098337
+          },
+          "15": {
+            "slope": 0.018868437806818437,
+            "OR": 1.0190475716643879
+          }
+        },
+        "Coho": {
+          "5": {
+            "slope": -0.21856861725860285,
+            "OR": 0.8036683320348755
+          },
+          "15": {
+            "slope": -0.1817325324330767,
+            "OR": 0.83382433155816
+          }
+        },
+        "Pink": {
+          "5": {
+            "slope": -0.11844589145224974,
+            "OR": 0.8882998789728925
+          },
+          "15": {
+            "slope": -0.08160980662672356,
+            "OR": 0.921631503050968
+          }
+        },
+        "Sockeye": {
+          "5": {
+            "slope": -0.2570305269268235,
+            "OR": 0.7733446055709245
+          },
+          "15": {
+            "slope": -0.22019444210129735,
+            "OR": 0.8023627696907961
+          }
+        }
+      }
+    },
+    "space": {
+      "kind": "space",
+      "total_blocks": 19,
+      "summary": null,
+      "gate": false,
+      "heldout": [],
+      "stops": [
+        {
+          "block": [
+            9,
+            17
+          ],
+          "train": {
+            "fish": 35278,
+            "hauls": 933,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34995
+          },
+          "test": {
+            "fish": 1,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 1
+          }
+        },
+        {
+          "block": [
+            9,
+            18
+          ],
+          "train": {
+            "fish": 35275,
+            "hauls": 933,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34992
+          },
+          "test": {
+            "fish": 4,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 4
+          }
+        },
+        {
+          "block": [
+            9,
+            20
+          ],
+          "train": {
+            "fish": 35262,
+            "hauls": 931,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34979
+          },
+          "test": {
+            "fish": 17,
+            "hauls": 3,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 17
+          }
+        },
+        {
+          "block": [
+            9,
+            21
+          ],
+          "train": {
+            "fish": 35278,
+            "hauls": 933,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34995
+          },
+          "test": {
+            "fish": 1,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 1
+          }
+        },
+        {
+          "block": [
+            9,
+            22
+          ],
+          "train": {
+            "fish": 35272,
+            "hauls": 931,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34989
+          },
+          "test": {
+            "fish": 7,
+            "hauls": 3,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 7
+          }
+        },
+        {
+          "block": [
+            9,
+            23
+          ],
+          "train": {
+            "fish": 32456,
+            "hauls": 866,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 32173
+          },
+          "test": {
+            "fish": 2823,
+            "hauls": 68,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 2823
+          }
+        },
+        {
+          "block": [
+            10,
+            17
+          ],
+          "train": {
+            "fish": 35029,
+            "hauls": 910,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34746
+          },
+          "test": {
+            "fish": 250,
+            "hauls": 24,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 250
+          }
+        },
+        {
+          "block": [
+            10,
+            18
+          ],
+          "train": {
+            "fish": 17783,
+            "hauls": 394,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 17783
+          },
+          "test": {
+            "fish": 17496,
+            "hauls": 540,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 17213
+          }
+        },
+        {
+          "block": [
+            10,
+            19
+          ],
+          "train": {
+            "fish": 34587,
+            "hauls": 901,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34304
+          },
+          "test": {
+            "fish": 692,
+            "hauls": 33,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 692
+          }
+        },
+        {
+          "block": [
+            10,
+            20
+          ],
+          "train": {
+            "fish": 35245,
+            "hauls": 923,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34962
+          },
+          "test": {
+            "fish": 34,
+            "hauls": 11,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 34
+          }
+        },
+        {
+          "block": [
+            10,
+            21
+          ],
+          "train": {
+            "fish": 35253,
+            "hauls": 929,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34970
+          },
+          "test": {
+            "fish": 26,
+            "hauls": 5,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 26
+          }
+        },
+        {
+          "block": [
+            10,
+            22
+          ],
+          "train": {
+            "fish": 31528,
+            "hauls": 902,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 31245
+          },
+          "test": {
+            "fish": 3751,
+            "hauls": 32,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 3751
+          }
+        },
+        {
+          "block": [
+            10,
+            23
+          ],
+          "train": {
+            "fish": 33764,
+            "hauls": 916,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 33481
+          },
+          "test": {
+            "fish": 1515,
+            "hauls": 18,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 1515
+          }
+        },
+        {
+          "block": [
+            11,
+            17
+          ],
+          "train": {
+            "fish": 35254,
+            "hauls": 933,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34971
+          },
+          "test": {
+            "fish": 25,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 25
+          }
+        },
+        {
+          "block": [
+            11,
+            18
+          ],
+          "train": {
+            "fish": 35270,
+            "hauls": 932,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34987
+          },
+          "test": {
+            "fish": 9,
+            "hauls": 2,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 9
+          }
+        },
+        {
+          "block": [
+            11,
+            19
+          ],
+          "train": {
+            "fish": 33343,
+            "hauls": 899,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 33060
+          },
+          "test": {
+            "fish": 1936,
+            "hauls": 35,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 1936
+          }
+        },
+        {
+          "block": [
+            11,
+            20
+          ],
+          "train": {
+            "fish": 35054,
+            "hauls": 902,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34771
+          },
+          "test": {
+            "fish": 225,
+            "hauls": 32,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 225
+          }
+        },
+        {
+          "block": [
+            11,
+            21
+          ],
+          "train": {
+            "fish": 35109,
+            "hauls": 893,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34826
+          },
+          "test": {
+            "fish": 170,
+            "hauls": 41,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 170
+          }
+        },
+        {
+          "block": [
+            11,
+            22
+          ],
+          "train": {
+            "fish": 28982,
+            "hauls": 851,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 28699
+          },
+          "test": {
+            "fish": 6297,
+            "hauls": 83,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 6297
+          }
+        }
+      ]
+    }
+  },
+  "sst": {
+    "status": "EVALUATED",
+    "fish": 35095,
+    "hauls": 922,
+    "wounded": 283,
+    "species": {
+      "Chum": {
+        "fish": 11746,
+        "hauls": 703,
+        "wounded": 124,
+        "wound_hauls": 84,
+        "unwounded": 11622
+      },
+      "Coho": {
+        "fish": 1340,
+        "hauls": 213,
+        "wounded": 13,
+        "wound_hauls": 13,
+        "unwounded": 1327
+      },
+      "Pink": {
+        "fish": 9088,
+        "hauls": 297,
+        "wounded": 39,
+        "wound_hauls": 29,
+        "unwounded": 9049
+      },
+      "Sockeye": {
+        "fish": 12921,
+        "hauls": 595,
+        "wounded": 107,
+        "wound_hauls": 66,
+        "unwounded": 12814
+      }
+    },
+    "secchi_range": [
+      2.4384,
+      21.336000000000002
+    ],
+    "year_range": [
+      1956,
+      1978
+    ],
+    "full": {
+      "beta": 0.024129082745069207,
+      "interaction_OR": 1.0244225446305144,
+      "species": {
+        "Chum": {
+          "5": {
+            "slope": -0.01823985058077629,
+            "OR": 0.981925488713043
+          },
+          "15": {
+            "slope": 0.020003840746956304,
+            "OR": 1.020205258369472
+          }
+        },
+        "Coho": {
+          "5": {
+            "slope": -0.2184062109268231,
+            "OR": 0.8037988634599269
+          },
+          "15": {
+            "slope": -0.18016251959909052,
+            "OR": 0.835134474661621
+          }
+        },
+        "Pink": {
+          "5": {
+            "slope": -0.11941580826430381,
+            "OR": 0.8874387196800796
+          },
+          "15": {
+            "slope": -0.08117211693657121,
+            "OR": 0.9220349799503712
+          }
+        },
+        "Sockeye": {
+          "5": {
+            "slope": -0.2575125870529776,
+            "OR": 0.7729718968140351
+          },
+          "15": {
+            "slope": -0.219268895725245,
+            "OR": 0.8031057374170684
+          }
+        }
+      }
+    },
+    "space": {
+      "kind": "space",
+      "total_blocks": 19,
+      "summary": null,
+      "gate": false,
+      "heldout": [],
+      "stops": [
+        {
+          "block": [
+            9,
+            17
+          ],
+          "train": {
+            "fish": 35094,
+            "hauls": 921,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34811
+          },
+          "test": {
+            "fish": 1,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 1
+          }
+        },
+        {
+          "block": [
+            9,
+            18
+          ],
+          "train": {
+            "fish": 35091,
+            "hauls": 921,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34808
+          },
+          "test": {
+            "fish": 4,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 4
+          }
+        },
+        {
+          "block": [
+            9,
+            20
+          ],
+          "train": {
+            "fish": 35078,
+            "hauls": 919,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34795
+          },
+          "test": {
+            "fish": 17,
+            "hauls": 3,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 17
+          }
+        },
+        {
+          "block": [
+            9,
+            21
+          ],
+          "train": {
+            "fish": 35094,
+            "hauls": 921,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34811
+          },
+          "test": {
+            "fish": 1,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 1
+          }
+        },
+        {
+          "block": [
+            9,
+            22
+          ],
+          "train": {
+            "fish": 35088,
+            "hauls": 919,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34805
+          },
+          "test": {
+            "fish": 7,
+            "hauls": 3,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 7
+          }
+        },
+        {
+          "block": [
+            9,
+            23
+          ],
+          "train": {
+            "fish": 32274,
+            "hauls": 855,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 31991
+          },
+          "test": {
+            "fish": 2821,
+            "hauls": 67,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 2821
+          }
+        },
+        {
+          "block": [
+            10,
+            17
+          ],
+          "train": {
+            "fish": 34845,
+            "hauls": 898,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34562
+          },
+          "test": {
+            "fish": 250,
+            "hauls": 24,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 250
+          }
+        },
+        {
+          "block": [
+            10,
+            18
+          ],
+          "train": {
+            "fish": 17747,
+            "hauls": 390,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 17747
+          },
+          "test": {
+            "fish": 17348,
+            "hauls": 532,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 17065
+          }
+        },
+        {
+          "block": [
+            10,
+            19
+          ],
+          "train": {
+            "fish": 34437,
+            "hauls": 892,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34154
+          },
+          "test": {
+            "fish": 658,
+            "hauls": 30,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 658
+          }
+        },
+        {
+          "block": [
+            10,
+            20
+          ],
+          "train": {
+            "fish": 35061,
+            "hauls": 911,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34778
+          },
+          "test": {
+            "fish": 34,
+            "hauls": 11,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 34
+          }
+        },
+        {
+          "block": [
+            10,
+            21
+          ],
+          "train": {
+            "fish": 35069,
+            "hauls": 917,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34786
+          },
+          "test": {
+            "fish": 26,
+            "hauls": 5,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 26
+          }
+        },
+        {
+          "block": [
+            10,
+            22
+          ],
+          "train": {
+            "fish": 31344,
+            "hauls": 890,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 31061
+          },
+          "test": {
+            "fish": 3751,
+            "hauls": 32,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 3751
+          }
+        },
+        {
+          "block": [
+            10,
+            23
+          ],
+          "train": {
+            "fish": 33580,
+            "hauls": 904,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 33297
+          },
+          "test": {
+            "fish": 1515,
+            "hauls": 18,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 1515
+          }
+        },
+        {
+          "block": [
+            11,
+            17
+          ],
+          "train": {
+            "fish": 35070,
+            "hauls": 921,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34787
+          },
+          "test": {
+            "fish": 25,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 25
+          }
+        },
+        {
+          "block": [
+            11,
+            18
+          ],
+          "train": {
+            "fish": 35086,
+            "hauls": 920,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34803
+          },
+          "test": {
+            "fish": 9,
+            "hauls": 2,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 9
+          }
+        },
+        {
+          "block": [
+            11,
+            19
+          ],
+          "train": {
+            "fish": 33159,
+            "hauls": 887,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 32876
+          },
+          "test": {
+            "fish": 1936,
+            "hauls": 35,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 1936
+          }
+        },
+        {
+          "block": [
+            11,
+            20
+          ],
+          "train": {
+            "fish": 34870,
+            "hauls": 890,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34587
+          },
+          "test": {
+            "fish": 225,
+            "hauls": 32,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 225
+          }
+        },
+        {
+          "block": [
+            11,
+            21
+          ],
+          "train": {
+            "fish": 34925,
+            "hauls": 881,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34642
+          },
+          "test": {
+            "fish": 170,
+            "hauls": 41,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 170
+          }
+        },
+        {
+          "block": [
+            11,
+            22
+          ],
+          "train": {
+            "fish": 28798,
+            "hauls": 839,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 28515
+          },
+          "test": {
+            "fish": 6297,
+            "hauls": 83,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 6297
+          }
+        }
+      ]
+    }
+  },
+  "sst_matched": {
+    "status": "EVALUATED",
+    "fish": 35095,
+    "hauls": 922,
+    "wounded": 283,
+    "species": {
+      "Chum": {
+        "fish": 11746,
+        "hauls": 703,
+        "wounded": 124,
+        "wound_hauls": 84,
+        "unwounded": 11622
+      },
+      "Coho": {
+        "fish": 1340,
+        "hauls": 213,
+        "wounded": 13,
+        "wound_hauls": 13,
+        "unwounded": 1327
+      },
+      "Pink": {
+        "fish": 9088,
+        "hauls": 297,
+        "wounded": 39,
+        "wound_hauls": 29,
+        "unwounded": 9049
+      },
+      "Sockeye": {
+        "fish": 12921,
+        "hauls": 595,
+        "wounded": 107,
+        "wound_hauls": 66,
+        "unwounded": 12814
+      }
+    },
+    "secchi_range": [
+      2.4384,
+      21.336000000000002
+    ],
+    "year_range": [
+      1956,
+      1978
+    ],
+    "full": {
+      "beta": 0.023979982256038535,
+      "interaction_OR": 1.0242698141145161,
+      "species": {
+        "Chum": {
+          "5": {
+            "slope": -0.019139982337529837,
+            "OR": 0.9810420240748263
+          },
+          "15": {
+            "slope": 0.01886739030624996,
+            "OR": 1.0190465042120362
+          }
+        },
+        "Coho": {
+          "5": {
+            "slope": -0.21967932479755783,
+            "OR": 0.8027761871074311
+          },
+          "15": {
+            "slope": -0.18167195215377804,
+            "OR": 0.833874846399138
+          }
+        },
+        "Pink": {
+          "5": {
+            "slope": -0.1189675530629269,
+            "OR": 0.8878366078731431
+          },
+          "15": {
+            "slope": -0.08096018041914711,
+            "OR": 0.922230413541991
+          }
+        },
+        "Sockeye": {
+          "5": {
+            "slope": -0.25757320492226843,
+            "OR": 0.7729250423247526
+          },
+          "15": {
+            "slope": -0.2195658322784886,
+            "OR": 0.8028673013694505
+          }
+        }
+      }
+    },
+    "space": {
+      "kind": "space",
+      "total_blocks": 19,
+      "summary": null,
+      "gate": false,
+      "heldout": [],
+      "stops": [
+        {
+          "block": [
+            9,
+            17
+          ],
+          "train": {
+            "fish": 35094,
+            "hauls": 921,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34811
+          },
+          "test": {
+            "fish": 1,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 1
+          }
+        },
+        {
+          "block": [
+            9,
+            18
+          ],
+          "train": {
+            "fish": 35091,
+            "hauls": 921,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34808
+          },
+          "test": {
+            "fish": 4,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 4
+          }
+        },
+        {
+          "block": [
+            9,
+            20
+          ],
+          "train": {
+            "fish": 35078,
+            "hauls": 919,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34795
+          },
+          "test": {
+            "fish": 17,
+            "hauls": 3,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 17
+          }
+        },
+        {
+          "block": [
+            9,
+            21
+          ],
+          "train": {
+            "fish": 35094,
+            "hauls": 921,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34811
+          },
+          "test": {
+            "fish": 1,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 1
+          }
+        },
+        {
+          "block": [
+            9,
+            22
+          ],
+          "train": {
+            "fish": 35088,
+            "hauls": 919,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34805
+          },
+          "test": {
+            "fish": 7,
+            "hauls": 3,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 7
+          }
+        },
+        {
+          "block": [
+            9,
+            23
+          ],
+          "train": {
+            "fish": 32274,
+            "hauls": 855,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 31991
+          },
+          "test": {
+            "fish": 2821,
+            "hauls": 67,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 2821
+          }
+        },
+        {
+          "block": [
+            10,
+            17
+          ],
+          "train": {
+            "fish": 34845,
+            "hauls": 898,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34562
+          },
+          "test": {
+            "fish": 250,
+            "hauls": 24,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 250
+          }
+        },
+        {
+          "block": [
+            10,
+            18
+          ],
+          "train": {
+            "fish": 17747,
+            "hauls": 390,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 17747
+          },
+          "test": {
+            "fish": 17348,
+            "hauls": 532,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 17065
+          }
+        },
+        {
+          "block": [
+            10,
+            19
+          ],
+          "train": {
+            "fish": 34437,
+            "hauls": 892,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34154
+          },
+          "test": {
+            "fish": 658,
+            "hauls": 30,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 658
+          }
+        },
+        {
+          "block": [
+            10,
+            20
+          ],
+          "train": {
+            "fish": 35061,
+            "hauls": 911,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34778
+          },
+          "test": {
+            "fish": 34,
+            "hauls": 11,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 34
+          }
+        },
+        {
+          "block": [
+            10,
+            21
+          ],
+          "train": {
+            "fish": 35069,
+            "hauls": 917,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34786
+          },
+          "test": {
+            "fish": 26,
+            "hauls": 5,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 26
+          }
+        },
+        {
+          "block": [
+            10,
+            22
+          ],
+          "train": {
+            "fish": 31344,
+            "hauls": 890,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 31061
+          },
+          "test": {
+            "fish": 3751,
+            "hauls": 32,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 3751
+          }
+        },
+        {
+          "block": [
+            10,
+            23
+          ],
+          "train": {
+            "fish": 33580,
+            "hauls": 904,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 33297
+          },
+          "test": {
+            "fish": 1515,
+            "hauls": 18,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 1515
+          }
+        },
+        {
+          "block": [
+            11,
+            17
+          ],
+          "train": {
+            "fish": 35070,
+            "hauls": 921,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34787
+          },
+          "test": {
+            "fish": 25,
+            "hauls": 1,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 25
+          }
+        },
+        {
+          "block": [
+            11,
+            18
+          ],
+          "train": {
+            "fish": 35086,
+            "hauls": 920,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34803
+          },
+          "test": {
+            "fish": 9,
+            "hauls": 2,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 9
+          }
+        },
+        {
+          "block": [
+            11,
+            19
+          ],
+          "train": {
+            "fish": 33159,
+            "hauls": 887,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 32876
+          },
+          "test": {
+            "fish": 1936,
+            "hauls": 35,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 1936
+          }
+        },
+        {
+          "block": [
+            11,
+            20
+          ],
+          "train": {
+            "fish": 34870,
+            "hauls": 890,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34587
+          },
+          "test": {
+            "fish": 225,
+            "hauls": 32,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 225
+          }
+        },
+        {
+          "block": [
+            11,
+            21
+          ],
+          "train": {
+            "fish": 34925,
+            "hauls": 881,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 34642
+          },
+          "test": {
+            "fish": 170,
+            "hauls": 41,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 170
+          }
+        },
+        {
+          "block": [
+            11,
+            22
+          ],
+          "train": {
+            "fish": 28798,
+            "hauls": 839,
+            "wounded": 283,
+            "wound_hauls": 139,
+            "unwounded": 28515
+          },
+          "test": {
+            "fish": 6297,
+            "hauls": 83,
+            "wounded": 0,
+            "wound_hauls": 0,
+            "unwounded": 6297
+          }
+        }
+      ]
+    }
+  },
+  "primary_gate": false,
+  "claim_limit": "Recorded predator wounds on caught survivors; author blank-as-zero; measured transparency at catch not necessarily when injured; conspecific catch proxy not school size; no identified predator or causal mechanism."
+}

@@ -1,0 +1,2593 @@
+{
+  "status": "COMPLETE_WITH_PANEL_GATES",
+  "source_sha256": "5e39cafa482263fd1d61ed6a3f35cc652e5a405aeafb3d249a5c4fe3dc3f4069",
+  "metadata": [
+    {
+      "A": "Raw data that are published in Elahi and Sebens 2013"
+    },
+    {
+      "A": "urchin density"
+    },
+    {
+      "A": "This sheet contains the urchin density data that are used in Figure 1"
+    },
+    {
+      "A": "site",
+      "B": "Refers to the site names"
+    },
+    {
+      "A": "transect",
+      "B": "Refers to the transect names"
+    },
+    {
+      "A": "treat",
+      "B": "Refers to the urchin removal treatment"
+    },
+    {
+      "A": "period",
+      "B": "Refers to the period - before, during, or after the experimental period (recovery)"
+    },
+    {
+      "A": "date",
+      "B": "Refers to the sampling date"
+    },
+    {
+      "A": "urch.dens",
+      "B": "Refers to the density of urchins (number per m2)"
+    },
+    {
+      "A": "chiton density"
+    },
+    {
+      "A": "This sheet contains the chiton density data that are used in Figure 2"
+    },
+    {
+      "A": "site",
+      "B": "Refers to the site names"
+    },
+    {
+      "A": "transect",
+      "B": "Refers to the transect names"
+    },
+    {
+      "A": "quad",
+      "B": "Refers to the quadrat names"
+    },
+    {
+      "A": "urch",
+      "B": "Refers to the urchin removal treatment"
+    },
+    {
+      "A": "chit",
+      "B": "Refers to the chiton removal treatment"
+    },
+    {
+      "A": "period",
+      "B": "Refers to the period - before, during, or after the experimental period (recovery)"
+    },
+    {
+      "A": "date",
+      "B": "Refers to the sampling date"
+    },
+    {
+      "A": "chit.den",
+      "B": "Refers to the density of chitons (number per m2)"
+    },
+    {
+      "A": "percent cover time series"
+    },
+    {
+      "A": "This sheet contains the percent cover data that are used in Figure 3"
+    },
+    {
+      "A": "site",
+      "B": "Refers to the site names"
+    },
+    {
+      "A": "transect",
+      "B": "Refers to the transect names"
+    },
+    {
+      "A": "quad",
+      "B": "Refers to the quadrat names"
+    },
+    {
+      "A": "urch",
+      "B": "Refers to the urchin removal treatment"
+    },
+    {
+      "A": "chit",
+      "B": "Refers to the chiton removal treatment"
+    },
+    {
+      "A": "period",
+      "B": "Refers to the period - before, during, or after the experimental period (recovery)"
+    },
+    {
+      "A": "date",
+      "B": "Refers to the sampling date"
+    },
+    {
+      "A": "invertebrate",
+      "B": "Refers to the percent cover of sessile invertebrates"
+    },
+    {
+      "A": "macroalgae",
+      "B": "Refers to the percent cover of macroalgae"
+    },
+    {
+      "A": "ascid space change"
+    },
+    {
+      "A": "This sheet contains the change in ascidian and space cover data that are used in Figure 4"
+    },
+    {
+      "A": "site",
+      "B": "Refers to the site names"
+    },
+    {
+      "A": "transect",
+      "B": "Refers to the transect names"
+    },
+    {
+      "A": "quad",
+      "B": "Refers to the quadrat names"
+    },
+    {
+      "A": "urch",
+      "B": "Refers to the urchin removal treatment"
+    },
+    {
+      "A": "chit",
+      "B": "Refers to the chiton removal treatment"
+    },
+    {
+      "A": "space.dur",
+      "B": "Refers to the change in percent cover of available space during the experiment (March 2009 - March 2010)"
+    },
+    {
+      "A": "space.aft",
+      "B": "Refers to the change in percent cover of available space during the recovery (March 2010- March 2011)"
+    },
+    {
+      "A": "ascid.dur",
+      "B": "Refers to the change in percent cover of ascidians during the experiment (March 2009 - March 2010)"
+    },
+    {
+      "A": "ascid.aft",
+      "B": "Refers to the change in percent cover of ascidians during the recovery (March 2010- March 2011)"
+    }
+  ],
+  "cover": {
+    "status": "COMPLETE",
+    "n": 792,
+    "quadrats": 72,
+    "periods": {
+      "39534": [
+        "Before"
+      ],
+      "39656": [
+        "Before"
+      ],
+      "39892": [
+        "Before"
+      ],
+      "39935": [
+        "During"
+      ],
+      "40079": [
+        "During"
+      ],
+      "40159": [
+        "During"
+      ],
+      "40259": [
+        "During"
+      ],
+      "40331": [
+        "Recovery"
+      ],
+      "40420": [
+        "Recovery"
+      ],
+      "40516": [
+        "Recovery"
+      ],
+      "40616": [
+        "Recovery"
+      ]
+    },
+    "dates": [
+      "2008-03-27",
+      "2008-07-27",
+      "2009-03-20",
+      "2009-05-02",
+      "2009-09-23",
+      "2009-12-12",
+      "2010-03-22",
+      "2010-06-02",
+      "2010-08-30",
+      "2010-12-04",
+      "2011-03-14"
+    ],
+    "results": {
+      "invertebrate": {
+        "sites": {
+          "ON": {
+            "trajectory": {
+              "39534": {
+                "date": "2008-03-27",
+                "cell_means": {
+                  "10": 32.63886406666667,
+                  "11": 29.280674616666666,
+                  "00": 30.196445533333335,
+                  "01": 27.69030188333333
+                },
+                "contrasts": {
+                  "double": -0.9157709166666699,
+                  "urchin_only": 2.442418533333335,
+                  "chiton_only": -2.5061436500000056,
+                  "interaction": -0.8520457999999991
+                }
+              },
+              "39656": {
+                "date": "2008-07-27",
+                "cell_means": {
+                  "10": 63.5232969,
+                  "11": 57.18741785,
+                  "00": 50.383349933333335,
+                  "01": 42.48544285
+                },
+                "contrasts": {
+                  "double": 6.804067916666668,
+                  "urchin_only": 13.139946966666663,
+                  "chiton_only": -7.897907083333337,
+                  "interaction": 1.5620280333333412
+                }
+              },
+              "39892": {
+                "date": "2009-03-20",
+                "cell_means": {
+                  "10": 32.25875838333333,
+                  "11": 26.100520333333332,
+                  "00": 28.69372118333333,
+                  "01": 27.6292753
+                },
+                "contrasts": {
+                  "double": -2.593200849999999,
+                  "urchin_only": 3.565037199999999,
+                  "chiton_only": -1.064445883333331,
+                  "interaction": -5.093792166666667
+                }
+              },
+              "39935": {
+                "date": "2009-05-02",
+                "cell_means": {
+                  "10": 34.105312966666666,
+                  "11": 26.53635471666667,
+                  "00": 29.24821815,
+                  "01": 27.784620399999998
+                },
+                "contrasts": {
+                  "double": -2.711863433333331,
+                  "urchin_only": 4.857094816666667,
+                  "chiton_only": -1.4635977500000017,
+                  "interaction": -6.105360499999996
+                }
+              },
+              "40079": {
+                "date": "2009-09-23",
+                "cell_means": {
+                  "10": 49.40771848333333,
+                  "11": 46.36601211666667,
+                  "00": 57.810058983333334,
+                  "01": 59.31623475
+                },
+                "contrasts": {
+                  "double": -11.444046866666667,
+                  "urchin_only": -8.402340500000001,
+                  "chiton_only": 1.506175766666665,
+                  "interaction": -4.5478821333333315
+                }
+              },
+              "40159": {
+                "date": "2009-12-12",
+                "cell_means": {
+                  "10": 39.394913366666664,
+                  "11": 36.65522658333334,
+                  "00": 37.86423833333333,
+                  "01": 28.742994983333332
+                },
+                "contrasts": {
+                  "double": -1.2090117499999948,
+                  "urchin_only": 1.5306750333333312,
+                  "chiton_only": -9.12124335,
+                  "interaction": 6.381556566666674
+                }
+              },
+              "40259": {
+                "date": "2010-03-22",
+                "cell_means": {
+                  "10": 39.63762383333333,
+                  "11": 45.348714433333335,
+                  "00": 39.22115683333333,
+                  "01": 32.08909418333333
+                },
+                "contrasts": {
+                  "double": 6.127557600000003,
+                  "urchin_only": 0.41646699999999726,
+                  "chiton_only": -7.132062650000002,
+                  "interaction": 12.843153250000007
+                }
+              },
+              "40331": {
+                "date": "2010-06-02",
+                "cell_means": {
+                  "10": 40.37687616666667,
+                  "11": 39.55730691666667,
+                  "00": 33.669056999999995,
+                  "01": 30.149114049999998
+                },
+                "contrasts": {
+                  "double": 5.888249916666673,
+                  "urchin_only": 6.707819166666674,
+                  "chiton_only": -3.5199429499999972,
+                  "interaction": 2.7003736999999965
+                }
+              },
+              "40420": {
+                "date": "2010-08-30",
+                "cell_means": {
+                  "10": 48.31857948333333,
+                  "11": 46.02242123333333,
+                  "00": 39.53415556666667,
+                  "01": 32.957263166666664
+                },
+                "contrasts": {
+                  "double": 6.488265666666663,
+                  "urchin_only": 8.784423916666661,
+                  "chiton_only": -6.5768924000000055,
+                  "interaction": 4.280734150000008
+                }
+              },
+              "40516": {
+                "date": "2010-12-04",
+                "cell_means": {
+                  "10": 37.54038803333333,
+                  "11": 38.48518585,
+                  "00": 33.126895483333335,
+                  "01": 31.108169566666668
+                },
+                "contrasts": {
+                  "double": 5.358290366666665,
+                  "urchin_only": 4.413492549999994,
+                  "chiton_only": -2.018725916666668,
+                  "interaction": 2.9635237333333393
+                }
+              },
+              "40616": {
+                "date": "2011-03-14",
+                "cell_means": {
+                  "10": 34.04330348333333,
+                  "11": 36.97942071666667,
+                  "00": 32.88943956666667,
+                  "01": 29.707156183333332
+                },
+                "contrasts": {
+                  "double": 4.08998115,
+                  "urchin_only": 1.1538639166666655,
+                  "chiton_only": -3.182283383333335,
+                  "interaction": 6.118400616666669
+                }
+              }
+            },
+            "endpoints": {
+              "double": {
+                "baseline": -2.593200849999999,
+                "end": 6.127557600000003,
+                "recovery": 4.08998115,
+                "baseline_adjusted_end": 8.720758450000002,
+                "baseline_adjusted_recovery": 6.683181999999999,
+                "recovery_shift": -2.037576450000003,
+                "remaining_ratio": 0.7663532980895712
+              },
+              "urchin_only": {
+                "baseline": 3.565037199999999,
+                "end": 0.41646699999999726,
+                "recovery": 1.1538639166666655,
+                "baseline_adjusted_end": -3.1485702000000018,
+                "baseline_adjusted_recovery": -2.4111732833333335,
+                "recovery_shift": 0.7373969166666683,
+                "remaining_ratio": null
+              },
+              "chiton_only": {
+                "baseline": -1.064445883333331,
+                "end": -7.132062650000002,
+                "recovery": -3.182283383333335,
+                "baseline_adjusted_end": -6.067616766666671,
+                "baseline_adjusted_recovery": -2.117837500000004,
+                "recovery_shift": 3.949779266666667,
+                "remaining_ratio": null
+              },
+              "interaction": {
+                "baseline": -5.093792166666667,
+                "end": 12.843153250000007,
+                "recovery": 6.118400616666669,
+                "baseline_adjusted_end": 17.936945416666674,
+                "baseline_adjusted_recovery": 11.212192783333336,
+                "recovery_shift": -6.724752633333338,
+                "remaining_ratio": 0.6250893071746305
+              }
+            }
+          },
+          "PG": {
+            "trajectory": {
+              "39534": {
+                "date": "2008-03-27",
+                "cell_means": {
+                  "10": 30.702259400000003,
+                  "11": 21.891070783333333,
+                  "00": 28.221074633333334,
+                  "01": 25.8743277
+                },
+                "contrasts": {
+                  "double": -6.330003850000001,
+                  "urchin_only": 2.4811847666666687,
+                  "chiton_only": -2.3467469333333355,
+                  "interaction": -6.46444168333333
+                }
+              },
+              "39656": {
+                "date": "2008-07-27",
+                "cell_means": {
+                  "10": 50.225532316666666,
+                  "11": 24.84126788333333,
+                  "00": 42.429908366666666,
+                  "01": 32.461035333333335
+                },
+                "contrasts": {
+                  "double": -17.588640483333336,
+                  "urchin_only": 7.7956239499999995,
+                  "chiton_only": -9.968873033333331,
+                  "interaction": -15.415391400000004
+                }
+              },
+              "39892": {
+                "date": "2009-03-20",
+                "cell_means": {
+                  "10": 29.98458936666667,
+                  "11": 22.638478816666666,
+                  "00": 26.902272316666668,
+                  "01": 26.602575983333335
+                },
+                "contrasts": {
+                  "double": -4.263793500000002,
+                  "urchin_only": 3.0823170500000003,
+                  "chiton_only": -0.29969633333333334,
+                  "interaction": -7.046414216666669
+                }
+              },
+              "39935": {
+                "date": "2009-05-02",
+                "cell_means": {
+                  "10": 18.964686466666667,
+                  "11": 16.922227433333333,
+                  "00": 19.02622765,
+                  "01": 15.685464933333332
+                },
+                "contrasts": {
+                  "double": -2.104000216666666,
+                  "urchin_only": -0.06154118333333258,
+                  "chiton_only": -3.340762716666667,
+                  "interaction": 1.2983036833333337
+                }
+              },
+              "40079": {
+                "date": "2009-09-23",
+                "cell_means": {
+                  "10": 34.24008873333333,
+                  "11": 29.048126033333332,
+                  "00": 42.384911333333335,
+                  "01": 38.745640816666665
+                },
+                "contrasts": {
+                  "double": -13.336785300000003,
+                  "urchin_only": -8.144822600000005,
+                  "chiton_only": -3.63927051666667,
+                  "interaction": -1.5526921833333276
+                }
+              },
+              "40159": {
+                "date": "2009-12-12",
+                "cell_means": {
+                  "10": 33.7188854,
+                  "11": 33.74708545,
+                  "00": 27.92183933333333,
+                  "01": 27.779289950000003
+                },
+                "contrasts": {
+                  "double": 5.825246116666669,
+                  "urchin_only": 5.797046066666667,
+                  "chiton_only": -0.14254938333332845,
+                  "interaction": 0.1707494333333308
+                }
+              },
+              "40259": {
+                "date": "2010-03-22",
+                "cell_means": {
+                  "10": 26.230008916666666,
+                  "11": 33.71724381666667,
+                  "00": 28.67146496666667,
+                  "01": 26.844482483333334
+                },
+                "contrasts": {
+                  "double": 5.045778849999998,
+                  "urchin_only": -2.441456050000003,
+                  "chiton_only": -1.8269824833333352,
+                  "interaction": 9.314217383333336
+                }
+              },
+              "40331": {
+                "date": "2010-06-02",
+                "cell_means": {
+                  "10": 23.574810866666667,
+                  "11": 19.554975116666668,
+                  "00": 26.130234483333332,
+                  "01": 22.100689616666667
+                },
+                "contrasts": {
+                  "double": -6.575259366666664,
+                  "urchin_only": -2.5554236166666655,
+                  "chiton_only": -4.029544866666665,
+                  "interaction": 0.009709116666666517
+                }
+              },
+              "40420": {
+                "date": "2010-08-30",
+                "cell_means": {
+                  "10": 33.93384783333333,
+                  "11": 26.015081283333334,
+                  "00": 37.110332,
+                  "01": 32.52784378333333
+                },
+                "contrasts": {
+                  "double": -11.095250716666666,
+                  "urchin_only": -3.1764841666666683,
+                  "chiton_only": -4.582488216666668,
+                  "interaction": -3.3362783333333255
+                }
+              },
+              "40516": {
+                "date": "2010-12-04",
+                "cell_means": {
+                  "10": 30.8474789,
+                  "11": 22.852908366666668,
+                  "00": 36.73691471666667,
+                  "01": 27.67511025
+                },
+                "contrasts": {
+                  "double": -13.88400635,
+                  "urchin_only": -5.889435816666669,
+                  "chiton_only": -9.061804466666668,
+                  "interaction": 1.067233933333334
+                }
+              },
+              "40616": {
+                "date": "2011-03-14",
+                "cell_means": {
+                  "10": 30.2605671,
+                  "11": 21.6708702,
+                  "00": 31.9321882,
+                  "01": 27.310125616666667
+                },
+                "contrasts": {
+                  "double": -10.261318,
+                  "urchin_only": -1.6716210999999994,
+                  "chiton_only": -4.6220625833333315,
+                  "interaction": -3.9676343166666683
+                }
+              }
+            },
+            "endpoints": {
+              "double": {
+                "baseline": -4.263793500000002,
+                "end": 5.045778849999998,
+                "recovery": -10.261318,
+                "baseline_adjusted_end": 9.30957235,
+                "baseline_adjusted_recovery": -5.997524499999997,
+                "recovery_shift": -15.307096849999997,
+                "remaining_ratio": -0.6442320092179097
+              },
+              "urchin_only": {
+                "baseline": 3.0823170500000003,
+                "end": -2.441456050000003,
+                "recovery": -1.6716210999999994,
+                "baseline_adjusted_end": -5.523773100000003,
+                "baseline_adjusted_recovery": -4.75393815,
+                "recovery_shift": 0.7698349500000035,
+                "remaining_ratio": null
+              },
+              "chiton_only": {
+                "baseline": -0.29969633333333334,
+                "end": -1.8269824833333352,
+                "recovery": -4.6220625833333315,
+                "baseline_adjusted_end": -1.527286150000002,
+                "baseline_adjusted_recovery": -4.322366249999998,
+                "recovery_shift": -2.7950800999999963,
+                "remaining_ratio": null
+              },
+              "interaction": {
+                "baseline": -7.046414216666669,
+                "end": 9.314217383333336,
+                "recovery": -3.9676343166666683,
+                "baseline_adjusted_end": 16.360631600000005,
+                "baseline_adjusted_recovery": 3.0787799000000007,
+                "recovery_shift": -13.281851700000004,
+                "remaining_ratio": 0.18818221541031457
+              }
+            }
+          },
+          "SC": {
+            "trajectory": {
+              "39534": {
+                "date": "2008-03-27",
+                "cell_means": {
+                  "10": 26.417420999999997,
+                  "11": 61.1113249,
+                  "00": 47.20854013333333,
+                  "01": 46.314724733333335
+                },
+                "contrasts": {
+                  "double": 13.90278476666667,
+                  "urchin_only": -20.791119133333332,
+                  "chiton_only": -0.893815399999994,
+                  "interaction": 35.587719299999996
+                }
+              },
+              "39656": {
+                "date": "2008-07-27",
+                "cell_means": {
+                  "10": 50.86281805,
+                  "11": 67.25002865,
+                  "00": 79.1731619,
+                  "01": 75.73593433333333
+                },
+                "contrasts": {
+                  "double": -11.923133249999992,
+                  "urchin_only": -28.310343849999995,
+                  "chiton_only": -3.437227566666664,
+                  "interaction": 19.824438166666667
+                }
+              },
+              "39892": {
+                "date": "2009-03-20",
+                "cell_means": {
+                  "10": 28.71025636666667,
+                  "11": 60.8873184,
+                  "00": 43.932257183333334,
+                  "01": 50.32208391666667
+                },
+                "contrasts": {
+                  "double": 16.955061216666664,
+                  "urchin_only": -15.222000816666664,
+                  "chiton_only": 6.3898267333333365,
+                  "interaction": 25.787235299999992
+                }
+              },
+              "39935": {
+                "date": "2009-05-02",
+                "cell_means": {
+                  "10": 21.974902433333334,
+                  "11": 46.3421233,
+                  "00": 46.32918051666667,
+                  "01": 44.35682966666666
+                },
+                "contrasts": {
+                  "double": 0.012942783333329544,
+                  "urchin_only": -24.354278083333334,
+                  "chiton_only": -1.972350850000005,
+                  "interaction": 26.33957171666667
+                }
+              },
+              "40079": {
+                "date": "2009-09-23",
+                "cell_means": {
+                  "10": 34.46860135,
+                  "11": 63.425785149999996,
+                  "00": 72.08431633333333,
+                  "01": 64.6473862
+                },
+                "contrasts": {
+                  "double": -8.658531183333338,
+                  "urchin_only": -37.61571498333333,
+                  "chiton_only": -7.436930133333334,
+                  "interaction": 36.39411393333333
+                }
+              },
+              "40159": {
+                "date": "2009-12-12",
+                "cell_means": {
+                  "10": 34.807896383333336,
+                  "11": 66.6389345,
+                  "00": 53.77679188333334,
+                  "01": 55.21021056666667
+                },
+                "contrasts": {
+                  "double": 12.862142616666667,
+                  "urchin_only": -18.968895500000002,
+                  "chiton_only": 1.4334186833333291,
+                  "interaction": 30.39761943333334
+                }
+              },
+              "40259": {
+                "date": "2010-03-22",
+                "cell_means": {
+                  "10": 30.951941249999997,
+                  "11": 70.79444506666667,
+                  "00": 49.71324766666667,
+                  "01": 46.59131336666667
+                },
+                "contrasts": {
+                  "double": 21.0811974,
+                  "urchin_only": -18.76130641666667,
+                  "chiton_only": -3.1219342999999995,
+                  "interaction": 42.96443811666667
+                }
+              },
+              "40331": {
+                "date": "2010-06-02",
+                "cell_means": {
+                  "10": 26.510290249999997,
+                  "11": 57.14651223333333,
+                  "00": 47.28658266666667,
+                  "01": 45.08759595
+                },
+                "contrasts": {
+                  "double": 9.859929566666665,
+                  "urchin_only": -20.77629241666667,
+                  "chiton_only": -2.198986716666667,
+                  "interaction": 32.8352087
+                }
+              },
+              "40420": {
+                "date": "2010-08-30",
+                "cell_means": {
+                  "10": 28.919775083333334,
+                  "11": 59.53278411666666,
+                  "00": 56.732139,
+                  "01": 58.38881828333333
+                },
+                "contrasts": {
+                  "double": 2.800645116666665,
+                  "urchin_only": -27.812363916666662,
+                  "chiton_only": 1.6566792833333324,
+                  "interaction": 28.956329749999995
+                }
+              },
+              "40516": {
+                "date": "2010-12-04",
+                "cell_means": {
+                  "10": 32.618159283333334,
+                  "11": 50.60523775,
+                  "00": 45.37944748333333,
+                  "01": 49.14009885
+                },
+                "contrasts": {
+                  "double": 5.225790266666671,
+                  "urchin_only": -12.761288199999996,
+                  "chiton_only": 3.7606513666666714,
+                  "interaction": 14.226427099999995
+                }
+              },
+              "40616": {
+                "date": "2011-03-14",
+                "cell_means": {
+                  "10": 29.030013116666666,
+                  "11": 46.36589855,
+                  "00": 41.48786161666667,
+                  "01": 46.39449415
+                },
+                "contrasts": {
+                  "double": 4.878036933333327,
+                  "urchin_only": -12.457848500000004,
+                  "chiton_only": 4.90663253333333,
+                  "interaction": 12.429252900000002
+                }
+              }
+            },
+            "endpoints": {
+              "double": {
+                "baseline": 16.955061216666664,
+                "end": 21.0811974,
+                "recovery": 4.878036933333327,
+                "baseline_adjusted_end": 4.126136183333337,
+                "baseline_adjusted_recovery": -12.077024283333337,
+                "recovery_shift": -16.203160466666674,
+                "remaining_ratio": -2.926957266247282
+              },
+              "urchin_only": {
+                "baseline": -15.222000816666664,
+                "end": -18.76130641666667,
+                "recovery": -12.457848500000004,
+                "baseline_adjusted_end": -3.539305600000006,
+                "baseline_adjusted_recovery": 2.76415231666666,
+                "recovery_shift": 6.303457916666666,
+                "remaining_ratio": null
+              },
+              "chiton_only": {
+                "baseline": 6.3898267333333365,
+                "end": -3.1219342999999995,
+                "recovery": 4.90663253333333,
+                "baseline_adjusted_end": -9.511761033333336,
+                "baseline_adjusted_recovery": -1.483194200000007,
+                "recovery_shift": 8.028566833333329,
+                "remaining_ratio": null
+              },
+              "interaction": {
+                "baseline": 25.787235299999992,
+                "end": 42.96443811666667,
+                "recovery": 12.429252900000002,
+                "baseline_adjusted_end": 17.17720281666668,
+                "baseline_adjusted_recovery": -13.35798239999999,
+                "recovery_shift": -30.53518521666667,
+                "remaining_ratio": -0.7776576048248682
+              }
+            }
+          }
+        },
+        "summary": {
+          "double": {
+            "baseline_adjusted_end": {
+              "n": 3,
+              "mean": 7.385488994444446,
+              "positive": 3,
+              "negative": 0,
+              "ties": 0,
+              "omission_range": [
+                6.423447316666669,
+                9.0151654
+              ],
+              "by_group": {
+                "ON": 8.720758450000002,
+                "PG": 9.30957235,
+                "SC": 4.126136183333337
+              }
+            },
+            "baseline_adjusted_recovery": {
+              "n": 3,
+              "mean": -3.7971222611111117,
+              "positive": 1,
+              "negative": 2,
+              "ties": 0,
+              "omission_range": [
+                -9.037274391666667,
+                0.3428287500000007
+              ],
+              "by_group": {
+                "ON": 6.683181999999999,
+                "PG": -5.997524499999997,
+                "SC": -12.077024283333337
+              }
+            },
+            "recovery_shift": {
+              "n": 3,
+              "mean": -11.182611255555559,
+              "positive": 0,
+              "negative": 3,
+              "ties": 0,
+              "omission_range": [
+                -15.755128658333335,
+                -8.67233665
+              ],
+              "by_group": {
+                "ON": -2.037576450000003,
+                "PG": -15.307096849999997,
+                "SC": -16.203160466666674
+              }
+            }
+          },
+          "urchin_only": {
+            "baseline_adjusted_end": {
+              "n": 3,
+              "mean": -4.070549633333337,
+              "positive": 0,
+              "negative": 3,
+              "ties": 0,
+              "omission_range": [
+                -4.5315393500000045,
+                -3.343937900000004
+              ],
+              "by_group": {
+                "ON": -3.1485702000000018,
+                "PG": -5.523773100000003,
+                "SC": -3.539305600000006
+              }
+            },
+            "baseline_adjusted_recovery": {
+              "n": 3,
+              "mean": -1.4669863722222243,
+              "positive": 1,
+              "negative": 2,
+              "ties": 0,
+              "omission_range": [
+                -3.5825557166666666,
+                0.17648951666666335
+              ],
+              "by_group": {
+                "ON": -2.4111732833333335,
+                "PG": -4.75393815,
+                "SC": 2.76415231666666
+              }
+            },
+            "recovery_shift": {
+              "n": 3,
+              "mean": 2.6035632611111126,
+              "positive": 3,
+              "negative": 0,
+              "ties": 0,
+              "omission_range": [
+                0.7536159333333359,
+                3.5366464333333347
+              ],
+              "by_group": {
+                "ON": 0.7373969166666683,
+                "PG": 0.7698349500000035,
+                "SC": 6.303457916666666
+              }
+            }
+          },
+          "chiton_only": {
+            "baseline_adjusted_end": {
+              "n": 3,
+              "mean": -5.7022213166666695,
+              "positive": 0,
+              "negative": 3,
+              "ties": 0,
+              "omission_range": [
+                -7.789688900000003,
+                -3.7974514583333363
+              ],
+              "by_group": {
+                "ON": -6.067616766666671,
+                "PG": -1.527286150000002,
+                "SC": -9.511761033333336
+              }
+            },
+            "baseline_adjusted_recovery": {
+              "n": 3,
+              "mean": -2.641132650000003,
+              "positive": 0,
+              "negative": 3,
+              "ties": 0,
+              "omission_range": [
+                -3.220101875000001,
+                -1.8005158500000054
+              ],
+              "by_group": {
+                "ON": -2.117837500000004,
+                "PG": -4.322366249999998,
+                "SC": -1.483194200000007
+              }
+            },
+            "recovery_shift": {
+              "n": 3,
+              "mean": 3.0610886666666666,
+              "positive": 2,
+              "negative": 1,
+              "ties": 0,
+              "omission_range": [
+                0.5773495833333353,
+                5.989173049999998
+              ],
+              "by_group": {
+                "ON": 3.949779266666667,
+                "PG": -2.7950800999999963,
+                "SC": 8.028566833333329
+              }
+            }
+          },
+          "interaction": {
+            "baseline_adjusted_end": {
+              "n": 3,
+              "mean": 17.158259944444453,
+              "positive": 3,
+              "negative": 0,
+              "ties": 0,
+              "omission_range": [
+                16.76891720833334,
+                17.557074116666676
+              ],
+              "by_group": {
+                "ON": 17.936945416666674,
+                "PG": 16.360631600000005,
+                "SC": 17.17720281666668
+              }
+            },
+            "baseline_adjusted_recovery": {
+              "n": 3,
+              "mean": 0.31099676111111546,
+              "positive": 2,
+              "negative": 1,
+              "ties": 0,
+              "omission_range": [
+                -5.139601249999995,
+                7.145486341666668
+              ],
+              "by_group": {
+                "ON": 11.212192783333336,
+                "PG": 3.0787799000000007,
+                "SC": -13.35798239999999
+              }
+            },
+            "recovery_shift": {
+              "n": 3,
+              "mean": -16.847263183333336,
+              "positive": 0,
+              "negative": 3,
+              "ties": 0,
+              "omission_range": [
+                -21.908518458333337,
+                -10.003302166666671
+              ],
+              "by_group": {
+                "ON": -6.724752633333338,
+                "PG": -13.281851700000004,
+                "SC": -30.53518521666667
+              }
+            }
+          }
+        },
+        "attenuation_gate": true
+      },
+      "macroalgae": {
+        "sites": {
+          "ON": {
+            "trajectory": {
+              "39534": {
+                "date": "2008-03-27",
+                "cell_means": {
+                  "10": 0.48552494999999996,
+                  "11": 0.10751273333333333,
+                  "00": 0.47458455,
+                  "01": 0.6417535166666667
+                },
+                "contrasts": {
+                  "double": -0.36707181666666666,
+                  "urchin_only": 0.010940399999999961,
+                  "chiton_only": 0.1671689666666667,
+                  "interaction": -0.5451811833333332
+                }
+              },
+              "39656": {
+                "date": "2008-07-27",
+                "cell_means": {
+                  "10": 10.3524926,
+                  "11": 10.066927483333334,
+                  "00": 12.028208116666667,
+                  "01": 17.5740549
+                },
+                "contrasts": {
+                  "double": -1.9612806333333328,
+                  "urchin_only": -1.675715516666667,
+                  "chiton_only": 5.545846783333333,
+                  "interaction": -5.831411900000001
+                }
+              },
+              "39892": {
+                "date": "2009-03-20",
+                "cell_means": {
+                  "10": 0.37299605,
+                  "11": 0.08851123333333333,
+                  "00": 0.09697883333333332,
+                  "01": 0.5569566333333333
+                },
+                "contrasts": {
+                  "double": -0.008467599999999992,
+                  "urchin_only": 0.2760172166666667,
+                  "chiton_only": 0.4599778,
+                  "interaction": -0.7444626166666667
+                }
+              },
+              "39935": {
+                "date": "2009-05-02",
+                "cell_means": {
+                  "10": 5.492286833333333,
+                  "11": 5.83600995,
+                  "00": 5.552654033333333,
+                  "01": 6.918959600000001
+                },
+                "contrasts": {
+                  "double": 0.28335591666666726,
+                  "urchin_only": -0.060367199999999954,
+                  "chiton_only": 1.366305566666668,
+                  "interaction": -1.0225824500000007
+                }
+              },
+              "40079": {
+                "date": "2009-09-23",
+                "cell_means": {
+                  "10": 3.188386083333333,
+                  "11": 7.584354,
+                  "00": 4.2703546999999995,
+                  "01": 4.35316025
+                },
+                "contrasts": {
+                  "double": 3.3139993000000008,
+                  "urchin_only": -1.0819686166666664,
+                  "chiton_only": 0.08280555000000067,
+                  "interaction": 4.313162366666666
+                }
+              },
+              "40159": {
+                "date": "2009-12-12",
+                "cell_means": {
+                  "10": 0.8028948833333334,
+                  "11": 0.8336157833333333,
+                  "00": 1.0554084666666668,
+                  "01": 0.09158495
+                },
+                "contrasts": {
+                  "double": -0.22179268333333346,
+                  "urchin_only": -0.2525135833333334,
+                  "chiton_only": -0.9638235166666668,
+                  "interaction": 0.9945444166666667
+                }
+              },
+              "40259": {
+                "date": "2010-03-22",
+                "cell_means": {
+                  "10": 0.9890186999999999,
+                  "11": 0.17721070000000003,
+                  "00": 1.0100481666666665,
+                  "01": 1.0811603166666666
+                },
+                "contrasts": {
+                  "double": -0.8328374666666665,
+                  "urchin_only": -0.021029466666666607,
+                  "chiton_only": 0.07111215000000004,
+                  "interaction": -0.8829201499999999
+                }
+              },
+              "40331": {
+                "date": "2010-06-02",
+                "cell_means": {
+                  "10": 1.7033005166666666,
+                  "11": 4.8328115333333335,
+                  "00": 1.99766305,
+                  "01": 4.3854751499999995
+                },
+                "contrasts": {
+                  "double": 2.8351484833333336,
+                  "urchin_only": -0.2943625333333335,
+                  "chiton_only": 2.3878120999999997,
+                  "interaction": 0.7416989166666677
+                }
+              },
+              "40420": {
+                "date": "2010-08-30",
+                "cell_means": {
+                  "10": 1.7154123833333332,
+                  "11": 3.4870311166666665,
+                  "00": 3.0465779166666667,
+                  "01": 3.9109521166666665
+                },
+                "contrasts": {
+                  "double": 0.4404531999999999,
+                  "urchin_only": -1.3311655333333334,
+                  "chiton_only": 0.8643741999999999,
+                  "interaction": 0.9072445333333334
+                }
+              },
+              "40516": {
+                "date": "2010-12-04",
+                "cell_means": {
+                  "10": 0.3909207833333333,
+                  "11": 1.6530047833333334,
+                  "00": 0.55728285,
+                  "01": 0.6838963166666666
+                },
+                "contrasts": {
+                  "double": 1.0957219333333335,
+                  "urchin_only": -0.1663620666666667,
+                  "chiton_only": 0.12661346666666662,
+                  "interaction": 1.1354705333333337
+                }
+              },
+              "40616": {
+                "date": "2011-03-14",
+                "cell_means": {
+                  "10": 0.1700881833333333,
+                  "11": 0.33278640000000004,
+                  "00": 0.47961155000000005,
+                  "01": 0.25793615
+                },
+                "contrasts": {
+                  "double": -0.14682515000000002,
+                  "urchin_only": -0.30952336666666674,
+                  "chiton_only": -0.22167540000000008,
+                  "interaction": 0.3843736166666668
+                }
+              }
+            },
+            "endpoints": {
+              "double": {
+                "baseline": -0.008467599999999992,
+                "end": -0.8328374666666665,
+                "recovery": -0.14682515000000002,
+                "baseline_adjusted_end": -0.8243698666666665,
+                "baseline_adjusted_recovery": -0.13835755000000002,
+                "recovery_shift": 0.6860123166666665,
+                "remaining_ratio": null
+              },
+              "urchin_only": {
+                "baseline": 0.2760172166666667,
+                "end": -0.021029466666666607,
+                "recovery": -0.30952336666666674,
+                "baseline_adjusted_end": -0.2970466833333333,
+                "baseline_adjusted_recovery": -0.5855405833333334,
+                "recovery_shift": -0.28849390000000014,
+                "remaining_ratio": null
+              },
+              "chiton_only": {
+                "baseline": 0.4599778,
+                "end": 0.07111215000000004,
+                "recovery": -0.22167540000000008,
+                "baseline_adjusted_end": -0.38886564999999995,
+                "baseline_adjusted_recovery": -0.6816532000000001,
+                "recovery_shift": -0.2927875500000001,
+                "remaining_ratio": null
+              },
+              "interaction": {
+                "baseline": -0.7444626166666667,
+                "end": -0.8829201499999999,
+                "recovery": 0.3843736166666668,
+                "baseline_adjusted_end": -0.13845753333333322,
+                "baseline_adjusted_recovery": 1.1288362333333335,
+                "recovery_shift": 1.2672937666666666,
+                "remaining_ratio": null
+              }
+            }
+          },
+          "PG": {
+            "trajectory": {
+              "39534": {
+                "date": "2008-03-27",
+                "cell_means": {
+                  "10": 2.65526785,
+                  "11": 2.0549272666666667,
+                  "00": 8.000902216666667,
+                  "01": 8.053536650000002
+                },
+                "contrasts": {
+                  "double": -5.94597495,
+                  "urchin_only": -5.345634366666667,
+                  "chiton_only": 0.05263443333333484,
+                  "interaction": -0.6529750166666677
+                }
+              },
+              "39656": {
+                "date": "2008-07-27",
+                "cell_means": {
+                  "10": 19.684424783333334,
+                  "11": 24.137064316666667,
+                  "00": 32.603800316666664,
+                  "01": 26.880190883333334
+                },
+                "contrasts": {
+                  "double": -8.466735999999997,
+                  "urchin_only": -12.91937553333333,
+                  "chiton_only": -5.72360943333333,
+                  "interaction": 10.176248966666662
+                }
+              },
+              "39892": {
+                "date": "2009-03-20",
+                "cell_means": {
+                  "10": 1.8807086166666667,
+                  "11": 1.54682175,
+                  "00": 5.632099233333333,
+                  "01": 4.824302516666666
+                },
+                "contrasts": {
+                  "double": -4.085277483333333,
+                  "urchin_only": -3.751390616666667,
+                  "chiton_only": -0.8077967166666671,
+                  "interaction": 0.4739098500000001
+                }
+              },
+              "39935": {
+                "date": "2009-05-02",
+                "cell_means": {
+                  "10": 6.20999495,
+                  "11": 2.190314083333333,
+                  "00": 5.948448249999999,
+                  "01": 7.8622968166666665
+                },
+                "contrasts": {
+                  "double": -3.7581341666666663,
+                  "urchin_only": 0.26154670000000024,
+                  "chiton_only": 1.9138485666666671,
+                  "interaction": -5.933529433333333
+                }
+              },
+              "40079": {
+                "date": "2009-09-23",
+                "cell_means": {
+                  "10": 11.473338716666667,
+                  "11": 18.315358933333336,
+                  "00": 20.745592283333334,
+                  "01": 23.3292794
+                },
+                "contrasts": {
+                  "double": -2.430233349999998,
+                  "urchin_only": -9.272253566666667,
+                  "chiton_only": 2.583687116666667,
+                  "interaction": 4.2583331000000015
+                }
+              },
+              "40159": {
+                "date": "2009-12-12",
+                "cell_means": {
+                  "10": 2.51242875,
+                  "11": 4.4606560166666664,
+                  "00": 3.5029601,
+                  "01": 6.869239933333334
+                },
+                "contrasts": {
+                  "double": 0.9576959166666663,
+                  "urchin_only": -0.9905313499999999,
+                  "chiton_only": 3.3662798333333335,
+                  "interaction": -1.4180525666666677
+                }
+              },
+              "40259": {
+                "date": "2010-03-22",
+                "cell_means": {
+                  "10": 2.1558475,
+                  "11": 3.9631834,
+                  "00": 2.63408265,
+                  "01": 4.321904683333333
+                },
+                "contrasts": {
+                  "double": 1.3291007500000003,
+                  "urchin_only": -0.4782351499999997,
+                  "chiton_only": 1.6878220333333331,
+                  "interaction": 0.11951386666666686
+                }
+              },
+              "40331": {
+                "date": "2010-06-02",
+                "cell_means": {
+                  "10": 4.283925033333333,
+                  "11": 3.4525358833333333,
+                  "00": 8.013720766666667,
+                  "01": 7.547824500000001
+                },
+                "contrasts": {
+                  "double": -4.561184883333334,
+                  "urchin_only": -3.729795733333334,
+                  "chiton_only": -0.4658962666666664,
+                  "interaction": -0.3654928833333333
+                }
+              },
+              "40420": {
+                "date": "2010-08-30",
+                "cell_means": {
+                  "10": 7.01436365,
+                  "11": 5.1947499666666666,
+                  "00": 8.639747916666666,
+                  "01": 6.19281055
+                },
+                "contrasts": {
+                  "double": -3.4449979499999994,
+                  "urchin_only": -1.625384266666666,
+                  "chiton_only": -2.446937366666666,
+                  "interaction": 0.6273236833333318
+                }
+              },
+              "40516": {
+                "date": "2010-12-04",
+                "cell_means": {
+                  "10": 2.743779566666667,
+                  "11": 4.63919665,
+                  "00": 1.93428915,
+                  "01": 3.5607686
+                },
+                "contrasts": {
+                  "double": 2.7049075,
+                  "urchin_only": 0.809490416666667,
+                  "chiton_only": 1.62647945,
+                  "interaction": 0.26893763333333287
+                }
+              },
+              "40616": {
+                "date": "2011-03-14",
+                "cell_means": {
+                  "10": 2.8696608,
+                  "11": 2.994325283333333,
+                  "00": 2.632644683333333,
+                  "01": 1.8620514833333333
+                },
+                "contrasts": {
+                  "double": 0.36168060000000013,
+                  "urchin_only": 0.2370161166666671,
+                  "chiton_only": -0.7705931999999998,
+                  "interaction": 0.8952576833333328
+                }
+              }
+            },
+            "endpoints": {
+              "double": {
+                "baseline": -4.085277483333333,
+                "end": 1.3291007500000003,
+                "recovery": 0.36168060000000013,
+                "baseline_adjusted_end": 5.414378233333333,
+                "baseline_adjusted_recovery": 4.4469580833333335,
+                "recovery_shift": -0.9674201500000001,
+                "remaining_ratio": 0.8213238698316034
+              },
+              "urchin_only": {
+                "baseline": -3.751390616666667,
+                "end": -0.4782351499999997,
+                "recovery": 0.2370161166666671,
+                "baseline_adjusted_end": 3.273155466666667,
+                "baseline_adjusted_recovery": 3.988406733333334,
+                "recovery_shift": 0.7152512666666668,
+                "remaining_ratio": 1.2185204075854876
+              },
+              "chiton_only": {
+                "baseline": -0.8077967166666671,
+                "end": 1.6878220333333331,
+                "recovery": -0.7705931999999998,
+                "baseline_adjusted_end": 2.49561875,
+                "baseline_adjusted_recovery": 0.037203516666667324,
+                "recovery_shift": -2.4584152333333327,
+                "remaining_ratio": 0.014907532116701448
+              },
+              "interaction": {
+                "baseline": 0.4739098500000001,
+                "end": 0.11951386666666686,
+                "recovery": 0.8952576833333328,
+                "baseline_adjusted_end": -0.3543959833333332,
+                "baseline_adjusted_recovery": 0.4213478333333327,
+                "recovery_shift": 0.7757438166666659,
+                "remaining_ratio": null
+              }
+            }
+          },
+          "SC": {
+            "trajectory": {
+              "39534": {
+                "date": "2008-03-27",
+                "cell_means": {
+                  "10": 6.1193767333333335,
+                  "11": 3.18753275,
+                  "00": 2.520042966666667,
+                  "01": 4.176661
+                },
+                "contrasts": {
+                  "double": 0.6674897833333331,
+                  "urchin_only": 3.5993337666666667,
+                  "chiton_only": 1.6566180333333334,
+                  "interaction": -4.588462016666667
+                }
+              },
+              "39656": {
+                "date": "2008-07-27",
+                "cell_means": {
+                  "10": 17.632989833333333,
+                  "11": 12.223808483333334,
+                  "00": 8.557780750000001,
+                  "01": 9.24344145
+                },
+                "contrasts": {
+                  "double": 3.6660277333333333,
+                  "urchin_only": 9.075209083333332,
+                  "chiton_only": 0.6856606999999997,
+                  "interaction": -6.094842049999999
+                }
+              },
+              "39892": {
+                "date": "2009-03-20",
+                "cell_means": {
+                  "10": 5.577430716666667,
+                  "11": 1.7039300333333334,
+                  "00": 3.1576493833333332,
+                  "01": 4.0212026
+                },
+                "contrasts": {
+                  "double": -1.4537193499999999,
+                  "urchin_only": 2.419781333333334,
+                  "chiton_only": 0.8635532166666664,
+                  "interaction": -4.7370539
+                }
+              },
+              "39935": {
+                "date": "2009-05-02",
+                "cell_means": {
+                  "10": 12.66214265,
+                  "11": 9.135791316666667,
+                  "00": 4.100593716666667,
+                  "01": 6.63115395
+                },
+                "contrasts": {
+                  "double": 5.0351976,
+                  "urchin_only": 8.561548933333333,
+                  "chiton_only": 2.5305602333333326,
+                  "interaction": -6.056911566666665
+                }
+              },
+              "40079": {
+                "date": "2009-09-23",
+                "cell_means": {
+                  "10": 18.6511006,
+                  "11": 9.038714016666667,
+                  "00": 3.7667589,
+                  "01": 4.649901766666667
+                },
+                "contrasts": {
+                  "double": 5.271955116666667,
+                  "urchin_only": 14.8843417,
+                  "chiton_only": 0.8831428666666667,
+                  "interaction": -10.49552945
+                }
+              },
+              "40159": {
+                "date": "2009-12-12",
+                "cell_means": {
+                  "10": 9.412215716666667,
+                  "11": 1.5772158166666668,
+                  "00": 1.2685995166666668,
+                  "01": 2.2586009833333334
+                },
+                "contrasts": {
+                  "double": 0.30861629999999995,
+                  "urchin_only": 8.1436162,
+                  "chiton_only": 0.9900014666666666,
+                  "interaction": -8.825001366666667
+                }
+              },
+              "40259": {
+                "date": "2010-03-22",
+                "cell_means": {
+                  "10": 8.736000783333333,
+                  "11": 2.547622233333333,
+                  "00": 2.45246455,
+                  "01": 3.3459833333333333
+                },
+                "contrasts": {
+                  "double": 0.09515768333333297,
+                  "urchin_only": 6.283536233333333,
+                  "chiton_only": 0.8935187833333331,
+                  "interaction": -7.081897333333332
+                }
+              },
+              "40331": {
+                "date": "2010-06-02",
+                "cell_means": {
+                  "10": 17.073615333333333,
+                  "11": 5.107787166666667,
+                  "00": 2.605955933333333,
+                  "01": 4.319770266666667
+                },
+                "contrasts": {
+                  "double": 2.501831233333334,
+                  "urchin_only": 14.467659399999999,
+                  "chiton_only": 1.7138143333333336,
+                  "interaction": -13.679642499999996
+                }
+              },
+              "40420": {
+                "date": "2010-08-30",
+                "cell_means": {
+                  "10": 16.706016783333332,
+                  "11": 4.920688333333333,
+                  "00": 3.582199983333333,
+                  "01": 6.897638483333334
+                },
+                "contrasts": {
+                  "double": 1.3384883499999995,
+                  "urchin_only": 13.1238168,
+                  "chiton_only": 3.315438500000001,
+                  "interaction": -15.10076695
+                }
+              },
+              "40516": {
+                "date": "2010-12-04",
+                "cell_means": {
+                  "10": 8.233066916666667,
+                  "11": 1.3323009166666666,
+                  "00": 2.8170727,
+                  "01": 2.4125128333333334
+                },
+                "contrasts": {
+                  "double": -1.4847717833333336,
+                  "urchin_only": 5.415994216666666,
+                  "chiton_only": -0.40455986666666677,
+                  "interaction": -6.4962061333333345
+                }
+              },
+              "40616": {
+                "date": "2011-03-14",
+                "cell_means": {
+                  "10": 8.20712805,
+                  "11": 0.8645679166666667,
+                  "00": 1.9052428833333332,
+                  "01": 2.9350471333333332
+                },
+                "contrasts": {
+                  "double": -1.0406749666666666,
+                  "urchin_only": 6.301885166666667,
+                  "chiton_only": 1.02980425,
+                  "interaction": -8.372364383333332
+                }
+              }
+            },
+            "endpoints": {
+              "double": {
+                "baseline": -1.4537193499999999,
+                "end": 0.09515768333333297,
+                "recovery": -1.0406749666666666,
+                "baseline_adjusted_end": 1.5488770333333328,
+                "baseline_adjusted_recovery": 0.41304438333333326,
+                "recovery_shift": -1.1358326499999996,
+                "remaining_ratio": 0.26667345079319943
+              },
+              "urchin_only": {
+                "baseline": 2.419781333333334,
+                "end": 6.283536233333333,
+                "recovery": 6.301885166666667,
+                "baseline_adjusted_end": 3.863754899999999,
+                "baseline_adjusted_recovery": 3.882103833333333,
+                "recovery_shift": 0.01834893333333376,
+                "remaining_ratio": 1.004748989987262
+              },
+              "chiton_only": {
+                "baseline": 0.8635532166666664,
+                "end": 0.8935187833333331,
+                "recovery": 1.02980425,
+                "baseline_adjusted_end": 0.02996556666666672,
+                "baseline_adjusted_recovery": 0.16625103333333358,
+                "recovery_shift": 0.13628546666666685,
+                "remaining_ratio": 5.548069061489463
+              },
+              "interaction": {
+                "baseline": -4.7370539,
+                "end": -7.081897333333332,
+                "recovery": -8.372364383333332,
+                "baseline_adjusted_end": -2.344843433333332,
+                "baseline_adjusted_recovery": -3.635310483333332,
+                "recovery_shift": -1.2904670500000002,
+                "remaining_ratio": null
+              }
+            }
+          }
+        },
+        "summary": {
+          "double": {
+            "baseline_adjusted_end": {
+              "n": 3,
+              "mean": 2.046295133333333,
+              "positive": 2,
+              "negative": 1,
+              "ties": 0,
+              "omission_range": [
+                0.3622535833333332,
+                3.481627633333333
+              ],
+              "by_group": {
+                "ON": -0.8243698666666665,
+                "PG": 5.414378233333333,
+                "SC": 1.5488770333333328
+              }
+            },
+            "baseline_adjusted_recovery": {
+              "n": 3,
+              "mean": 1.573881638888889,
+              "positive": 2,
+              "negative": 1,
+              "ties": 0,
+              "omission_range": [
+                0.1373434166666666,
+                2.4300012333333334
+              ],
+              "by_group": {
+                "ON": -0.13835755000000002,
+                "PG": 4.4469580833333335,
+                "SC": 0.41304438333333326
+              }
+            },
+            "recovery_shift": {
+              "n": 3,
+              "mean": -0.4724134944444444,
+              "positive": 1,
+              "negative": 2,
+              "ties": 0,
+              "omission_range": [
+                -1.0516264,
+                -0.14070391666666682
+              ],
+              "by_group": {
+                "ON": 0.6860123166666665,
+                "PG": -0.9674201500000001,
+                "SC": -1.1358326499999996
+              }
+            }
+          },
+          "urchin_only": {
+            "baseline_adjusted_end": {
+              "n": 3,
+              "mean": 2.279954561111111,
+              "positive": 2,
+              "negative": 1,
+              "ties": 0,
+              "omission_range": [
+                1.4880543916666669,
+                3.568455183333333
+              ],
+              "by_group": {
+                "ON": -0.2970466833333333,
+                "PG": 3.273155466666667,
+                "SC": 3.863754899999999
+              }
+            },
+            "baseline_adjusted_recovery": {
+              "n": 3,
+              "mean": 2.428323327777778,
+              "positive": 2,
+              "negative": 1,
+              "ties": 0,
+              "omission_range": [
+                1.6482816249999996,
+                3.9352552833333334
+              ],
+              "by_group": {
+                "ON": -0.5855405833333334,
+                "PG": 3.988406733333334,
+                "SC": 3.882103833333333
+              }
+            },
+            "recovery_shift": {
+              "n": 3,
+              "mean": 0.14836876666666682,
+              "positive": 2,
+              "negative": 1,
+              "ties": 0,
+              "omission_range": [
+                -0.1350724833333332,
+                0.3668001000000003
+              ],
+              "by_group": {
+                "ON": -0.28849390000000014,
+                "PG": 0.7152512666666668,
+                "SC": 0.01834893333333376
+              }
+            }
+          },
+          "chiton_only": {
+            "baseline_adjusted_end": {
+              "n": 3,
+              "mean": 0.7122395555555556,
+              "positive": 2,
+              "negative": 1,
+              "ties": 0,
+              "omission_range": [
+                -0.17945004166666662,
+                1.2627921583333335
+              ],
+              "by_group": {
+                "ON": -0.38886564999999995,
+                "PG": 2.49561875,
+                "SC": 0.02996556666666672
+              }
+            },
+            "baseline_adjusted_recovery": {
+              "n": 3,
+              "mean": -0.15939954999999972,
+              "positive": 2,
+              "negative": 1,
+              "ties": 0,
+              "omission_range": [
+                -0.3222248416666664,
+                0.10172727500000045
+              ],
+              "by_group": {
+                "ON": -0.6816532000000001,
+                "PG": 0.037203516666667324,
+                "SC": 0.16625103333333358
+              }
+            },
+            "recovery_shift": {
+              "n": 3,
+              "mean": -0.8716391055555553,
+              "positive": 1,
+              "negative": 2,
+              "ties": 0,
+              "omission_range": [
+                -1.3756013916666663,
+                -0.07825104166666663
+              ],
+              "by_group": {
+                "ON": -0.2927875500000001,
+                "PG": -2.4584152333333327,
+                "SC": 0.13628546666666685
+              }
+            }
+          },
+          "interaction": {
+            "baseline_adjusted_end": {
+              "n": 3,
+              "mean": -0.9458989833333328,
+              "positive": 0,
+              "negative": 3,
+              "ties": 0,
+              "omission_range": [
+                -1.3496197083333326,
+                -0.24642675833333322
+              ],
+              "by_group": {
+                "ON": -0.13845753333333322,
+                "PG": -0.3543959833333332,
+                "SC": -2.344843433333332
+              }
+            },
+            "baseline_adjusted_recovery": {
+              "n": 3,
+              "mean": -0.6950421388888887,
+              "positive": 2,
+              "negative": 1,
+              "ties": 0,
+              "omission_range": [
+                -1.6069813249999996,
+                0.7750920333333331
+              ],
+              "by_group": {
+                "ON": 1.1288362333333335,
+                "PG": 0.4213478333333327,
+                "SC": -3.635310483333332
+              }
+            },
+            "recovery_shift": {
+              "n": 3,
+              "mean": 0.2508568444444441,
+              "positive": 2,
+              "negative": 1,
+              "ties": 0,
+              "omission_range": [
+                -0.2573616166666671,
+                1.0215187916666664
+              ],
+              "by_group": {
+                "ON": 1.2672937666666666,
+                "PG": 0.7757438166666659,
+                "SC": -1.2904670500000002
+              }
+            }
+          }
+        },
+        "attenuation_gate": false
+      }
+    }
+  },
+  "annual": {
+    "status": "COMPLETE",
+    "results": {
+      "space.dur": {
+        "sites": {
+          "ON": {
+            "cell_means": {
+              "10": 3.0037920508333333,
+              "11": 1.9442085808333338,
+              "00": 6.983312414333333,
+              "01": 9.8493990215
+            },
+            "contrasts": {
+              "double": -5.039103833499999,
+              "urchin_only": -3.9795203634999994,
+              "chiton_only": 2.8660866071666673,
+              "interaction": -3.925670077166667
+            }
+          },
+          "PG": {
+            "cell_means": {
+              "10": 6.734799031666667,
+              "11": -8.303327733499998,
+              "00": 9.282208757166666,
+              "01": 8.236012475666666
+            },
+            "contrasts": {
+              "double": -17.585536490666662,
+              "urchin_only": -2.547409725499999,
+              "chiton_only": -1.0461962815000003,
+              "interaction": -13.991930483666666
+            }
+          },
+          "SC": {
+            "cell_means": {
+              "10": 2.0675774441666666,
+              "11": -9.343519052,
+              "00": 2.8736858175,
+              "01": 7.448826794666666
+            },
+            "contrasts": {
+              "double": -12.2172048695,
+              "urchin_only": -0.8061083733333336,
+              "chiton_only": 4.575140977166666,
+              "interaction": -15.986237473333333
+            }
+          }
+        },
+        "summary": {
+          "double": {
+            "n": 3,
+            "mean": -11.613948397888887,
+            "positive": 0,
+            "negative": 3,
+            "ties": 0,
+            "omission_range": [
+              -14.901370680083332,
+              -8.6281543515
+            ],
+            "by_group": {
+              "ON": -5.039103833499999,
+              "PG": -17.585536490666662,
+              "SC": -12.2172048695
+            }
+          },
+          "urchin_only": {
+            "n": 3,
+            "mean": -2.4443461541111104,
+            "positive": 0,
+            "negative": 3,
+            "ties": 0,
+            "omission_range": [
+              -3.2634650444999993,
+              -1.6767590494166662
+            ],
+            "by_group": {
+              "ON": -3.9795203634999994,
+              "PG": -2.547409725499999,
+              "SC": -0.8061083733333336
+            }
+          },
+          "chiton_only": {
+            "n": 3,
+            "mean": 2.131677100944444,
+            "positive": 2,
+            "negative": 1,
+            "ties": 0,
+            "omission_range": [
+              0.9099451628333335,
+              3.7206137921666667
+            ],
+            "by_group": {
+              "ON": 2.8660866071666673,
+              "PG": -1.0461962815000003,
+              "SC": 4.575140977166666
+            }
+          },
+          "interaction": {
+            "n": 3,
+            "mean": -11.301279344722222,
+            "positive": 0,
+            "negative": 3,
+            "ties": 0,
+            "omission_range": [
+              -14.989083978499998,
+              -8.958800280416666
+            ],
+            "by_group": {
+              "ON": -3.925670077166667,
+              "PG": -13.991930483666666,
+              "SC": -15.986237473333333
+            }
+          }
+        }
+      },
+      "space.aft": {
+        "sites": {
+          "ON": {
+            "cell_means": {
+              "10": 1.4736229014999997,
+              "11": 1.137554170666667,
+              "00": 2.7672619296666667,
+              "01": -0.3596113725000003
+            },
+            "contrasts": {
+              "double": -1.6297077589999998,
+              "urchin_only": -1.293639028166667,
+              "chiton_only": -3.126873302166667,
+              "interaction": 2.790804571333334
+            }
+          },
+          "PG": {
+            "cell_means": {
+              "10": 2.598068774833334,
+              "11": 6.212544902000001,
+              "00": -5.183687147500001,
+              "01": 2.6220325939999998
+            },
+            "contrasts": {
+              "double": 11.396232049500002,
+              "urchin_only": 7.781755922333335,
+              "chiton_only": 7.805719741500001,
+              "interaction": -4.191243614333333
+            }
+          },
+          "SC": {
+            "cell_means": {
+              "10": -0.6881205333333335,
+              "11": 12.956880725166668,
+              "00": 1.4020642205,
+              "01": -2.254163565
+            },
+            "contrasts": {
+              "double": 11.554816504666668,
+              "urchin_only": -2.0901847538333334,
+              "chiton_only": -3.6562277854999996,
+              "interaction": 17.301229044000003
+            }
+          }
+        },
+        "summary": {
+          "double": {
+            "n": 3,
+            "mean": 7.1071135983888905,
+            "positive": 2,
+            "negative": 1,
+            "ties": 0,
+            "omission_range": [
+              4.883262145250001,
+              11.475524277083334
+            ],
+            "by_group": {
+              "ON": -1.6297077589999998,
+              "PG": 11.396232049500002,
+              "SC": 11.554816504666668
+            }
+          },
+          "urchin_only": {
+            "n": 3,
+            "mean": 1.4659773801111113,
+            "positive": 1,
+            "negative": 2,
+            "ties": 0,
+            "omission_range": [
+              -1.6919118910000002,
+              3.244058447083334
+            ],
+            "by_group": {
+              "ON": -1.293639028166667,
+              "PG": 7.781755922333335,
+              "SC": -2.0901847538333334
+            }
+          },
+          "chiton_only": {
+            "n": 3,
+            "mean": 0.34087288461111137,
+            "positive": 1,
+            "negative": 2,
+            "ties": 0,
+            "omission_range": [
+              -3.3915505438333335,
+              2.339423219666667
+            ],
+            "by_group": {
+              "ON": -3.126873302166667,
+              "PG": 7.805719741500001,
+              "SC": -3.6562277854999996
+            }
+          },
+          "interaction": {
+            "n": 3,
+            "mean": 5.300263333666668,
+            "positive": 2,
+            "negative": 1,
+            "ties": 0,
+            "omission_range": [
+              -0.7002195214999993,
+              10.046016807666668
+            ],
+            "by_group": {
+              "ON": 2.790804571333334,
+              "PG": -4.191243614333333,
+              "SC": 17.301229044000003
+            }
+          }
+        }
+      },
+      "ascid.dur": {
+        "sites": {
+          "ON": {
+            "cell_means": {
+              "10": 3.322453619833333,
+              "11": 4.6933984695,
+              "00": -1.4776539781666667,
+              "01": -0.21695909633333332
+            },
+            "contrasts": {
+              "double": 6.171052447666667,
+              "urchin_only": 4.800107597999999,
+              "chiton_only": 1.2606948818333334,
+              "interaction": 0.11024996783333374
+            }
+          },
+          "PG": {
+            "cell_means": {
+              "10": 0.019440565833333385,
+              "11": 11.541558601833334,
+              "00": -0.6999734153333333,
+              "01": -0.9706439221666666
+            },
+            "contrasts": {
+              "double": 12.241532017166668,
+              "urchin_only": 0.7194139811666668,
+              "chiton_only": -0.27067050683333327,
+              "interaction": 11.792788542833334
+            }
+          },
+          "SC": {
+            "cell_means": {
+              "10": -2.585598527,
+              "11": 13.088606006833334,
+              "00": 4.330160332666667,
+              "01": -2.7980914429999997
+            },
+            "contrasts": {
+              "double": 8.758445674166667,
+              "urchin_only": -6.915758859666667,
+              "chiton_only": -7.128251775666667,
+              "interaction": 22.802456309500002
+            }
+          }
+        },
+        "summary": {
+          "double": {
+            "n": 3,
+            "mean": 9.057010046333334,
+            "positive": 3,
+            "negative": 0,
+            "ties": 0,
+            "omission_range": [
+              7.464749060916667,
+              10.499988845666667
+            ],
+            "by_group": {
+              "ON": 6.171052447666667,
+              "PG": 12.241532017166668,
+              "SC": 8.758445674166667
+            }
+          },
+          "urchin_only": {
+            "n": 3,
+            "mean": -0.4654124268333336,
+            "positive": 2,
+            "negative": 1,
+            "ties": 0,
+            "omission_range": [
+              -3.0981724392500003,
+              2.759760789583333
+            ],
+            "by_group": {
+              "ON": 4.800107597999999,
+              "PG": 0.7194139811666668,
+              "SC": -6.915758859666667
+            }
+          },
+          "chiton_only": {
+            "n": 3,
+            "mean": -2.046075800222222,
+            "positive": 1,
+            "negative": 2,
+            "ties": 0,
+            "omission_range": [
+              -3.69946114125,
+              0.4950121875000001
+            ],
+            "by_group": {
+              "ON": 1.2606948818333334,
+              "PG": -0.27067050683333327,
+              "SC": -7.128251775666667
+            }
+          },
+          "interaction": {
+            "n": 3,
+            "mean": 11.56849827338889,
+            "positive": 3,
+            "negative": 0,
+            "ties": 0,
+            "omission_range": [
+              5.951519255333333,
+              17.29762242616667
+            ],
+            "by_group": {
+              "ON": 0.11024996783333374,
+              "PG": 11.792788542833334,
+              "SC": 22.802456309500002
+            }
+          }
+        }
+      },
+      "ascid.aft": {
+        "sites": {
+          "ON": {
+            "cell_means": {
+              "10": -3.1617408958333333,
+              "11": -5.127231094333333,
+              "00": -1.2111118829999998,
+              "01": -0.7002557276666667
+            },
+            "contrasts": {
+              "double": -3.916119211333333,
+              "urchin_only": -1.9506290128333335,
+              "chiton_only": 0.5108561553333332,
+              "interaction": -2.476346353833333
+            }
+          },
+          "PG": {
+            "cell_means": {
+              "10": -5.826294576666667,
+              "11": -16.9099105335,
+              "00": -0.18039834900000004,
+              "01": -0.22357717383333334
+            },
+            "contrasts": {
+              "double": -16.7295121845,
+              "urchin_only": -5.645896227666667,
+              "chiton_only": -0.043178824833333296,
+              "interaction": -11.040437132
+            }
+          },
+          "SC": {
+            "cell_means": {
+              "10": 3.3494699503333334,
+              "11": -17.675163376833336,
+              "00": -8.379077221333334,
+              "01": -3.169849302
+            },
+            "contrasts": {
+              "double": -9.296086155500001,
+              "urchin_only": 11.728547171666667,
+              "chiton_only": 5.209227919333335,
+              "interaction": -26.233861246500005
+            }
+          }
+        },
+        "summary": {
+          "double": {
+            "n": 3,
+            "mean": -9.980572517111112,
+            "positive": 0,
+            "negative": 3,
+            "ties": 0,
+            "omission_range": [
+              -13.012799170000001,
+              -6.606102683416667
+            ],
+            "by_group": {
+              "ON": -3.916119211333333,
+              "PG": -16.7295121845,
+              "SC": -9.296086155500001
+            }
+          },
+          "urchin_only": {
+            "n": 3,
+            "mean": 1.3773406437222222,
+            "positive": 1,
+            "negative": 2,
+            "ties": 0,
+            "omission_range": [
+              -3.7982626202500005,
+              4.888959079416667
+            ],
+            "by_group": {
+              "ON": -1.9506290128333335,
+              "PG": -5.645896227666667,
+              "SC": 11.728547171666667
+            }
+          },
+          "chiton_only": {
+            "n": 3,
+            "mean": 1.892301749944445,
+            "positive": 2,
+            "negative": 1,
+            "ties": 0,
+            "omission_range": [
+              0.23383866524999994,
+              2.860042037333334
+            ],
+            "by_group": {
+              "ON": 0.5108561553333332,
+              "PG": -0.043178824833333296,
+              "SC": 5.209227919333335
+            }
+          },
+          "interaction": {
+            "n": 3,
+            "mean": -13.250214910777778,
+            "positive": 0,
+            "negative": 3,
+            "ties": 0,
+            "omission_range": [
+              -18.637149189250003,
+              -6.7583917429166664
+            ],
+            "by_group": {
+              "ON": -2.476346353833333,
+              "PG": -11.040437132,
+              "SC": -26.233861246500005
+            }
+          }
+        }
+      }
+    }
+  },
+  "consumer": {
+    "status": "COMPLETE",
+    "urchin": {
+      "dates": [
+        "2009-03-20",
+        "2010-03-07",
+        "2011-03-14"
+      ],
+      "serial": [
+        39892,
+        40244,
+        40616
+      ],
+      "periods": [
+        [
+          "Before"
+        ],
+        [
+          "During"
+        ],
+        [
+          "Recovery"
+        ]
+      ],
+      "sites": {
+        "ON": {
+          "means": {
+            "39892": {
+              "0": 0.5333333333333333,
+              "1": 1.2666666666666666
+            },
+            "40244": {
+              "0": 0.8666666666666667,
+              "1": 0.19999999999999998
+            },
+            "40616": {
+              "0": 0.13333333333333333,
+              "1": 0.5333333333333333
+            }
+          },
+          "contrast": [
+            0.7333333333333333,
+            -0.6666666666666667,
+            0.4
+          ],
+          "adjusted_end": -1.4,
+          "adjusted_recovery": -0.33333333333333326,
+          "recovery_shift": 1.0666666666666669
+        },
+        "PG": {
+          "means": {
+            "39892": {
+              "0": 0.26666666666666666,
+              "1": 0.6
+            },
+            "40244": {
+              "0": 0.06666666666666667,
+              "1": 0
+            },
+            "40616": {
+              "0": 0.06666666666666667,
+              "1": 0.13333333333333333
+            }
+          },
+          "contrast": [
+            0.3333333333333333,
+            -0.06666666666666667,
+            0.06666666666666667
+          ],
+          "adjusted_end": -0.39999999999999997,
+          "adjusted_recovery": -0.26666666666666666,
+          "recovery_shift": 0.13333333333333333
+        },
+        "SC": {
+          "means": {
+            "39892": {
+              "0": 0.06666666666666667,
+              "1": 0.26666666666666666
+            },
+            "40244": {
+              "0": 0.3333333333333333,
+              "1": 0.06666666666666667
+            },
+            "40616": {
+              "0": 0.06666666666666667,
+              "1": 0
+            }
+          },
+          "contrast": [
+            0.2,
+            -0.26666666666666666,
+            -0.06666666666666667
+          ],
+          "adjusted_end": -0.4666666666666667,
+          "adjusted_recovery": -0.26666666666666666,
+          "recovery_shift": 0.2
+        }
+      }
+    },
+    "chiton": {
+      "dates": [
+        "2009-03-20",
+        "2010-03-22",
+        "2011-03-14"
+      ],
+      "serial": [
+        39892,
+        40259,
+        40616
+      ],
+      "periods": [
+        [
+          "Before"
+        ],
+        [
+          "During"
+        ],
+        [
+          "Recovery"
+        ]
+      ],
+      "sites": {
+        "ON": {
+          "means": {
+            "39892": {
+              "0": 3.6999999999999997,
+              "1": 1.8499999999999999
+            },
+            "40259": {
+              "0": 1.8499999999999999,
+              "1": 0.9249999999999999
+            },
+            "40616": {
+              "0": 0.9249999999999999,
+              "1": 1.8499999999999999
+            }
+          },
+          "contrast": [
+            -1.8499999999999999,
+            -0.9249999999999999,
+            0.9249999999999999
+          ],
+          "adjusted_end": 0.9249999999999999,
+          "adjusted_recovery": 2.775,
+          "recovery_shift": 1.8499999999999999
+        },
+        "PG": {
+          "means": {
+            "39892": {
+              "0": 14.8,
+              "1": 11.099999999999998
+            },
+            "40259": {
+              "0": 22.2,
+              "1": 10.174999999999999
+            },
+            "40616": {
+              "0": 30.525,
+              "1": 24.049999999999997
+            }
+          },
+          "contrast": [
+            -3.700000000000003,
+            -12.025,
+            -6.475000000000001
+          ],
+          "adjusted_end": -8.324999999999998,
+          "adjusted_recovery": -2.7749999999999986,
+          "recovery_shift": 5.549999999999999
+        },
+        "SC": {
+          "means": {
+            "39892": {
+              "0": 0,
+              "1": 4.625
+            },
+            "40259": {
+              "0": 1.8499999999999999,
+              "1": 0.9249999999999999
+            },
+            "40616": {
+              "0": 6.475,
+              "1": 1.8499999999999999
+            }
+          },
+          "contrast": [
+            4.625,
+            -0.9249999999999999,
+            -4.625
+          ],
+          "adjusted_end": -5.55,
+          "adjusted_recovery": -9.25,
+          "recovery_shift": -3.7
+        }
+      }
+    }
+  },
+  "run": 47960572535,
+  "job": 147121589234,
+  "arithmetic_audit": {
+    "checked_cover": [
+      "invertebrate",
+      "macroalgae"
+    ],
+    "annual_net_contrasts": {
+      "space": {
+        "double": {
+          "mean": -4.506834799499996,
+          "by_site": {
+            "ON": -6.668811592499998,
+            "PG": -6.1893044411666605,
+            "SC": -0.6623883648333315
+          }
+        },
+        "interaction": {
+          "mean": -6.001016011055554,
+          "by_site": {
+            "ON": -1.134865505833333,
+            "PG": -18.183174098,
+            "SC": 1.3149915706666704
+          }
+        }
+      },
+      "ascid": {
+        "double": {
+          "mean": -0.9235624707777772,
+          "by_site": {
+            "ON": 2.2549332363333336,
+            "PG": -4.4879801673333315,
+            "SC": -0.5376404813333338
+          }
+        },
+        "interaction": {
+          "mean": -1.6817166373888892,
+          "by_site": {
+            "ON": -2.366096385999999,
+            "PG": 0.7523514108333345,
+            "SC": -3.4314049370000035
+          }
+        }
+      }
+    },
+    "consumer": {
+      "urchin": {
+        "mean_contrast": [
+          0.4222222222222222,
+          -0.3333333333333333,
+          0.13333333333333333
+        ],
+        "mean_adjusted_end": -0.7555555555555555,
+        "mean_adjusted_recovery": -0.2888888888888888,
+        "mean_recovery_shift": 0.46666666666666673,
+        "positive_recovery_shift": 3
+      },
+      "chiton": {
+        "mean_contrast": [
+          -0.3083333333333342,
+          -4.625000000000001,
+          -3.391666666666667
+        ],
+        "mean_adjusted_end": -4.3166666666666655,
+        "mean_adjusted_recovery": -3.0833333333333326,
+        "mean_recovery_shift": 1.2333333333333327,
+        "positive_recovery_shift": 2
+      }
+    },
+    "verified": "Independent arithmetic on saved cell means and endpoint contrasts; not refits."
+  }
+}

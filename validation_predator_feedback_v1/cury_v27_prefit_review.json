@@ -1,0 +1,88 @@
+{
+  "status": "PASS_PREFIT_NO_BIOLOGICAL_EFFECT_CALCULATION",
+  "review_date": "2026-12-06",
+  "timezone": "Asia/Tokyo",
+  "reviewer": "independent pike_v25_review agent",
+  "protocol_freeze_commit": "0ba25f725dc3525b0d8ab8fb838c421dc9037aa4",
+  "file_sha256": {
+    "CURY_V27_FREEZE.md": "45d3ac4684c0c05961ab70c8bada67be337e80c35d864323532a58cbf1ab0b37",
+    "cury_v27_admission_prefit.json": "28c786dec5a656c4b74944eaea9c1c738f6ed9c82bdc8619e82c7311bf6d19dd",
+    "cury_v27.py": "31227af361b08552f3e666997e5b5df80d62889665d607ce497f3e86b8bd7659",
+    "test_cury_v27.py": "1059720ea43d03f29ea2646e9fb7a81daa1f703e6cb370de1eb57f755adf4359",
+    "audit_cury_v27_outputs.py": "2504d3284d1a93d6fdfaba22f57650e2b694c4772580a0012a03f23c9d1e0ac1"
+  },
+  "implementation_review": {
+    "substantive_blockers": [],
+    "checked": [
+      "Strict source identity and sole annotation correction",
+      "Supplied-zero boundary and finite complete-pair membership",
+      "Equal source-series within ecosystem and equal ecosystem primary weighting",
+      "Five fish ecosystem primary scope; seven ecosystem context",
+      "Exact-token family exposures with incomplete response membership retained",
+      "Available bird means then equal exposure/family/ecosystem sensitivity weights",
+      "All arithmetic leave-one-ecosystem-out means and sign counts",
+      "Original source and reviewed committed-code hash gates; completed-output overwrite refusal"
+    ],
+    "synthetic_tests_independently_run": 13,
+    "synthetic_tests_passed": 13,
+    "run_seconds": 0.014,
+    "test_comment_update_after_run": "Two explanatory comment lines only; executable statements unchanged; final file hash recorded above"
+  },
+  "independent_auditor": {
+    "source_reader": "PyMuPDF 1.26.6 and strict lexical eight-field parser; independent of analysis pdftotext/CSV parsing",
+    "arithmetic": "50-digit Decimal; never imports analysis implementation during real audit",
+    "self_test": {
+      "status": "PASS",
+      "synthetic_checks": 8,
+      "biological_contrasts_computed": false
+    },
+    "synthetic_implementation_comparison": {
+      "saved_table_schemas": 7,
+      "checked_fields": 423,
+      "maximum_numeric_difference": 0.0,
+      "biological_source_opened": false
+    },
+    "post_execution_checks": [
+      "All source field strings via canonical hash",
+      "Every admission field and 488 record memberships",
+      "228 prey-present exposure groups and complete membership",
+      "Every series/family/ecosystem/scope/leave-one-out output",
+      "All source/protocol/analysis/test/admission/output hashes",
+      "Frozen settings and original software provenance"
+    ],
+    "portability": "Pinned content hashes are mandatory. Original git history is checked when objects exist and reported unavailable otherwise. Software version matches/differences/unavailability are reported; no numerical or hash check is relaxed."
+  },
+  "independent_source_admission": {
+    "source_pdf_sha256": "5c1f8840d3538a3034b660da3face5ab697ffb33597e24fef469b81bdaa031f1",
+    "source_pdf_bytes": 1045144,
+    "canonical_field_rows_sha256": "b91bfd067a7ce04515eb383d57a9bf99a26fbd764a723be0d23b0996230f478a",
+    "page_record_counts": {
+      "46": 69,
+      "47": 86,
+      "48": 86,
+      "49": 86,
+      "50": 86,
+      "51": 75
+    },
+    "records": 488,
+    "complete_pairs": 438,
+    "incomplete_records": 50,
+    "source_series": 19,
+    "ecosystems": 7,
+    "fish_records": 448,
+    "fish_complete_pairs": 401,
+    "fish_source_series": 17,
+    "fish_ecosystems": 5,
+    "prey_present_groups": 228,
+    "complete_response_groups": 226,
+    "fish_prey_present_groups": 191,
+    "fish_complete_response_groups": 189,
+    "annotation_corrections": 1,
+    "within_series_exposure_collisions": 0,
+    "numeric_equal_different_token_collisions": 0
+  },
+  "biological_effects_computed": false,
+  "biological_models_fitted": false,
+  "real_results_directory_existed_at_review": false,
+  "approval": "Ready for root to commit the reviewed implementation and execute the frozen original-source aggregation once; saved-output audit runs only afterward."
+}

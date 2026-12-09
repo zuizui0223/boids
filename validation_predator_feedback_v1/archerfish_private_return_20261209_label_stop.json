@@ -1,0 +1,24 @@
+{
+  "status": "SOURCE_STOP",
+  "no_fit": true,
+  "initial_run": 48308890081,
+  "repair_run": 48309003152,
+  "job": 148320845893,
+  "source_sha256": "7eb1da462ced0015306205cb45de90c4684d65e946afbe163841d1026ad8691b",
+  "header_count": 19,
+  "nonempty_rows": 3324,
+  "row_widths": {
+    "20": 3324
+  },
+  "last_field_blank_count": 0,
+  "reason": "All rows have one additional nonempty field beyond header. Position and meaning must be verified from original code/README and structural audit before parsing; no outcome label mapping or biological score attempted.",
+  "published_counts": {
+    "attempts": 3082,
+    "successes": 1870,
+    "consumer_model": 1244,
+    "success_to_consumer_model_gap": 626,
+    "gap_fraction_of_successes": 0.33475935828877007,
+    "gap_fraction_of_attempts": 0.20311486048020766,
+    "interpretation": "Conditional width only if all omitted successes have unresolved identity and samples nested; not a raw-data estimate."
+  }
+}

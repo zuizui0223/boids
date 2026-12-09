@@ -1,0 +1,401 @@
+{
+  "status": "METADATA_VERIFIED",
+  "no_fit": true,
+  "inventory": [
+    {
+      "name": "BATCH2018.csv",
+      "path": "/Data & Code/Data/Source Data/BATCH2018.csv",
+      "kind": "file",
+      "size": 4495,
+      "hashes": {
+        "md5": "cb5176b11ca362ba1cd2735a8189d39a",
+        "sha256": "916ad9ef7e852d12b7c0ba6d341fbbae783564d3acbaf512df27ea74f2debec6"
+      },
+      "download": "https://osf.io/download/6cfqk/",
+      "id": "5f7b4e381cfe69029eceff70"
+    },
+    {
+      "name": "INDIVIDUALS2018.csv",
+      "path": "/Data & Code/Data/Source Data/INDIVIDUALS2018.csv",
+      "kind": "file",
+      "size": 14888,
+      "hashes": {
+        "md5": "93ee889faa979e05664393f513abc2e2",
+        "sha256": "6c500405f85bc12ad6dec04131613b043162da4cecd14e5e9265875b45c25e34"
+      },
+      "download": "https://osf.io/download/x5863/",
+      "id": "5f7b4e39e64e7e0295aa6f1b"
+    },
+    {
+      "name": "TRIALS2018.csv",
+      "path": "/Data & Code/Data/Source Data/TRIALS2018.csv",
+      "kind": "file",
+      "size": 183168,
+      "hashes": {
+        "md5": "63a35a8b20b7dcc958408775817b4977",
+        "sha256": "ed08243ada444a6474aa70adee055df9e8c0b0104064575341c6934b7fbfaadf"
+      },
+      "download": "https://osf.io/download/x5ndk/",
+      "id": "5f7b4e3939d7e3027feb9931"
+    },
+    {
+      "name": "BORIS aggregated events",
+      "kind": "folder_stop"
+    },
+    {
+      "name": "BORIS IOR Events CO",
+      "kind": "folder_stop"
+    },
+    {
+      "name": "BORIS IOR Events SR",
+      "kind": "folder_stop"
+    },
+    {
+      "name": "Figures",
+      "kind": "folder_stop"
+    },
+    {
+      "name": "Snijdersetal_Guppy2018_Share.Rmd",
+      "path": "/Data & Code/Snijdersetal_Guppy2018_Share.Rmd",
+      "kind": "file",
+      "size": 141417,
+      "hashes": {
+        "md5": "b46312bf796b4cfb0920498d87309714",
+        "sha256": "d0474da537e95fe89aab0e3b00bddfee3e54323bbc2d5c6342b2dc30bf87c544"
+      },
+      "download": "https://osf.io/download/3vknx/",
+      "id": "5f7b6cb939d7e302b2eb4f87"
+    },
+    {
+      "name": "Snijdersetal_Guppy2018_Share.nb.html",
+      "path": "/Data & Code/Snijdersetal_Guppy2018_Share.nb.html",
+      "kind": "file",
+      "size": 5220209,
+      "hashes": {
+        "md5": "cbc29df122d2fe7a21ff88fd667d13d3",
+        "sha256": "bc11c534481782658dd578f9b970dfa7c4ebf79cbb91d3d85330048c8a359160"
+      },
+      "download": "https://osf.io/download/w5sdr/",
+      "id": "5f7b6ce839d7e302b1eb4c2b"
+    }
+  ],
+  "files": {
+    "/Data & Code/Data/Source Data/TRIALS2018.csv": {
+      "status": "HASH_VERIFIED",
+      "id": "5f7b4e3939d7e3027feb9931",
+      "bytes": 183168,
+      "md5": "63a35a8b20b7dcc958408775817b4977",
+      "sha256": "ed08243ada444a6474aa70adee055df9e8c0b0104064575341c6934b7fbfaadf",
+      "schema": {
+        "header": [
+          "Observation.id",
+          "Data",
+          "Inter.Obs",
+          "Date",
+          "Observer",
+          "Pool",
+          "Surface",
+          "BatchID",
+          "Treatment.batch",
+          "Treatment.indiv",
+          "Nr.Present",
+          "Trial",
+          "Zone",
+          "Video.Observer",
+          "RESPONSE",
+          "PROBLEMCODE",
+          "Start.trial.sec",
+          "First.fish.sec",
+          "Videofilename"
+        ],
+        "rows": 1765,
+        "widths": {
+          "19": 1765
+        },
+        "columns": {
+          "0:Observation.id": {
+            "nonmissing": 1765,
+            "distinct": 1765
+          },
+          "1:Data": {
+            "nonmissing": 1765,
+            "distinct": 2
+          },
+          "2:Inter.Obs": {
+            "nonmissing": 1765,
+            "distinct": 2
+          },
+          "3:Date": {
+            "nonmissing": 1765,
+            "distinct": 14
+          },
+          "4:Observer": {
+            "nonmissing": 1765,
+            "distinct": 4
+          },
+          "5:Pool": {
+            "nonmissing": 1765,
+            "distinct": 7
+          },
+          "6:Surface": {
+            "nonmissing": 1765,
+            "distinct": 7
+          },
+          "7:BatchID": {
+            "nonmissing": 1765,
+            "distinct": 84
+          },
+          "8:Treatment.batch": {
+            "nonmissing": 1765,
+            "distinct": 3
+          },
+          "9:Treatment.indiv": {
+            "nonmissing": 1765,
+            "distinct": 2
+          },
+          "10:Nr.Present": {
+            "nonmissing": 1765,
+            "distinct": 8
+          },
+          "11:Trial": {
+            "nonmissing": 1765,
+            "distinct": 25
+          },
+          "12:Zone": {
+            "nonmissing": 1765,
+            "distinct": 5
+          },
+          "13:Video.Observer": {
+            "nonmissing": 1765,
+            "distinct": 2
+          },
+          "14:RESPONSE": {
+            "nonmissing": 1765,
+            "distinct": 2
+          },
+          "15:PROBLEMCODE": {
+            "nonmissing": 1765,
+            "distinct": 5
+          },
+          "16:Start.trial.sec": {
+            "nonmissing": 871,
+            "distinct": 30
+          },
+          "17:First.fish.sec": {
+            "nonmissing": 871,
+            "distinct": 124
+          },
+          "18:Videofilename": {
+            "nonmissing": 1760,
+            "distinct": 1760
+          }
+        },
+        "separator": ","
+      }
+    },
+    "/Data & Code/Data/Source Data/BATCH2018.csv": {
+      "status": "HASH_VERIFIED",
+      "id": "5f7b4e381cfe69029eceff70",
+      "bytes": 4495,
+      "md5": "cb5176b11ca362ba1cd2735a8189d39a",
+      "sha256": "916ad9ef7e852d12b7c0ba6d341fbbae783564d3acbaf512df27ea74f2debec6",
+      "schema": {
+        "header": [
+          "BatchID",
+          "BatchID2",
+          "Date",
+          "Date2",
+          "Pool",
+          "Treatment",
+          "Nr.Present",
+          "Video.Observer"
+        ],
+        "rows": 84,
+        "widths": {
+          "8": 84
+        },
+        "columns": {
+          "0:BatchID": {
+            "nonmissing": 84,
+            "distinct": 84
+          },
+          "1:BatchID2": {
+            "nonmissing": 84,
+            "distinct": 84
+          },
+          "2:Date": {
+            "nonmissing": 84,
+            "distinct": 14
+          },
+          "3:Date2": {
+            "nonmissing": 84,
+            "distinct": 14
+          },
+          "4:Pool": {
+            "nonmissing": 84,
+            "distinct": 7
+          },
+          "5:Treatment": {
+            "nonmissing": 84,
+            "distinct": 3
+          },
+          "6:Nr.Present": {
+            "nonmissing": 84,
+            "distinct": 8
+          },
+          "7:Video.Observer": {
+            "nonmissing": 84,
+            "distinct": 2
+          }
+        },
+        "separator": ","
+      }
+    },
+    "/Data & Code/Data/Source Data/INDIVIDUALS2018.csv": {
+      "status": "HASH_VERIFIED",
+      "id": "5f7b4e39e64e7e0295aa6f1b",
+      "bytes": 14888,
+      "md5": "93ee889faa979e05664393f513abc2e2",
+      "sha256": "6c500405f85bc12ad6dec04131613b043162da4cecd14e5e9265875b45c25e34",
+      "schema": {
+        "header": [
+          "BatchID",
+          "ID",
+          "IndividualID",
+          "Sex",
+          "Size"
+        ],
+        "rows": 337,
+        "widths": {
+          "5": 337
+        },
+        "columns": {
+          "0:BatchID": {
+            "nonmissing": 337,
+            "distinct": 84
+          },
+          "1:ID": {
+            "nonmissing": 337,
+            "distinct": 16
+          },
+          "2:IndividualID": {
+            "nonmissing": 337,
+            "distinct": 337
+          },
+          "3:Sex": {
+            "nonmissing": 337,
+            "distinct": 2
+          },
+          "4:Size": {
+            "nonmissing": 337,
+            "distinct": 18
+          }
+        },
+        "separator": ","
+      }
+    }
+  },
+  "author_read_names": [
+    "BATCH2018.csv",
+    "BehaviourPA.csv",
+    "DF2018_complete.txt",
+    "EVENTS2018.csv",
+    "INDIVIDUALS2018.csv",
+    "IOR_TrialEvents2018.csv",
+    "Individual_PA_DF_2min.csv",
+    "Latencies_ALL.csv",
+    "TRIALS1.csv",
+    "TRIALS2018.csv",
+    "TrialEvents_R1P234.csv"
+  ],
+  "code_semantics": [
+    "- 1645 unique trials (1619 with PROBLEM CODE >= 3)",
+    "- 1\tOnly reliable that at some point fish were present, but not the first arrival time",
+    "- 2\tOnly the arrival time of the first fish is reliable (partial video, strong glare)\t",
+    "- 3\tThe first arrival time and the ID's of the fish present are reliable but not the specific behaviours and how long they stayed (glare, rain)",
+    "- 3.5\tThe ID's of the fish present are reliable and the arrival times of the first and second fish\t\t",
+    "- 4\tBehaviours of all the fish can be reliably determined\t\t",
+    "- Observation id = Unique observation identifier (one per trial)",
+    "- Subject = Colour ID of subjects in the trial (F = front, B = back; W = white, P = pink, R = red, G = green)",
+    "- Behavior = Behavior type or event type (\"Water\"\"Present\"\"Bite\"\"Harassment\"\"Displacement\"\"Display\")",
+    "  - Bite = subject taking a bite from the food item (point event)",
+    "  - Displacement = a guppy leaving the food item just before arrival of the subject (point event)",
+    "TRIALS2018<-read.csv(\"TRIALS2018.csv\") # Trial information",
+    "- Observation.id = Unique observation identifier (one per trial)",
+    "- BatchID = Unique batch identifier for subjects in the same pool on the same day ",
+    "- Treatment.batch = The sex composition of the batch (F = all females, M = all males, C = control treatment with one male and several females)",
+    "- Nr.Present = Number of subjects in the pool (1 to 8)",
+    "- RESPONSE = 1/0 to indicate trials in which at least one subject was within two body lengths of the food item",
+    "- PROBLEMCODE = A code to indicate the reliability of the observation",
+    "  - 1\tOnly reliable that at some point subjects were present, but the first arrival time is not reliable",
+    "  - 2\tOnly the arrival time of the first subject is reliable (partial video, strong glare)\t",
+    "  - 3\tThe first arrival time and the ID's of the subjects present are reliable but not the specific behaviours and how long they stayed (glare, rain)",
+    "  - 3.5\tThe ID's of the subject present are reliable and the arrival times of the first and second subjects\t\t",
+    "- First.fish.sec = Arrival latency of the first subject since the video started",
+    "# trials 2260, 2316, 2340 in which first fish > 120 sec were initially categorized as RESPONSE = 1; These should be set to RESPONSE = 0",
+    "TRIALS2018_1[TRIALS2018_1$Observation.id == \"2260\"| TRIALS2018_1$Observation.id == \"2316\"|TRIALS2018_1$Observation.id == \"2340\",]",
+    "TRIALS2018_1$RESPONSE[TRIALS2018_1$Observation.id == \"2260\"| TRIALS2018_1$Observation.id == \"2316\"|TRIALS2018_1$Observation.id == \"2340\"]<-0",
+    "TRIALS2018_1[TRIALS2018_1$Observation.id == \"2260\"| TRIALS2018_1$Observation.id == \"2316\"|TRIALS2018_1$Observation.id == \"2340\",]",
+    "EVENTS2018<-read.csv(\"EVENTS2018.csv\") #one Observation ID = one trial",
+    "# and cases of a response but Problemcode = \"1\" (n=2) ",
+    "length(unique(TRIAL.EVENTS_R1$Observation.id))# 807 (2 Problemcode = \"1\" trials were not analyzed by video)",
+    "# Check number of trials with a response, excluding Problemcode = \"1\" videos",
+    "TRIALS2018<-read.csv(\"TRIALS2018.csv\")",
+    "TrialsYN<-read.csv(\"TRIALS1.csv\")",
+    "- Variables of main interest (Sex composition & Number of fish) remain in the model irrespective of significance",
+    "TRIALS<-read.csv(\"TRIALS1.csv\")",
+    "EVENTS<-read.csv(\"TrialEvents_R1P234.csv\")# NOTE: only includes discovered trials",
+    "EVENTS0<-read.csv(\"EVENTS2018.csv\")",
+    "BATCHES<-read.csv(\"BATCH2018.csv\")",
+    "INDIVIDUALS<-read.csv(\"INDIVIDUALS2018.csv\")",
+    "- BatchID = Unique identifier for each batch (subjects in the same pool on the same day)",
+    "- IndividualID = Unique subject identifier based on date, pool ID, Sex composition, Number of fish in the batch and Colour code",
+    "- BatchID = Unique batch identifier composed of date, pool ID, sex composition and number of fish",
+    "- Nr.Present = Number of subjects in the batch (= same pool, same day)",
+    "  gr.sel <- subset(INDIVIDUALS, BatchID == gr)",
+    "  gr.sel2 <- subset(EVENTS.P3.ALL.2MIN.x, BatchID == gr)",
+    "          tr.sel <- subset(gr.sel2, Observation.id == tr & !is.na(IndividualID))",
+    "- Sex and Nr of fish always stay in the model as they are our variables of interest",
+    "IND.PA.DF<-read.csv(\"Individual_PA_DF_2min.csv\")",
+    "IND.PA.DF<-read.csv(\"Individual_PA_DF_2min.csv\")",
+    "summary(IND.PA.DF)# Presence = 1: 2163",
+    "n_distinct(IND.PA.DF$Observation.id[IND.PA.DF$RESPONSE == 1])# 793",
+    "IND.PA.DF4<-subset(IND.PA.DF, PROBLEMCODE == 4)",
+    "Latencies.df4.1<-subset(Latencies.df.1, PROBLEMCODE == 4)",
+    "n_distinct(IND.PA.DF4$Observation.id[IND.PA.DF4$RESPONSE == 1])# 743",
+    "IND.PA.DF4.R1<-subset(IND.PA.DF4, RESPONSE == 1)",
+    "## Combine presence/absence and latency datafiles so that individuals in Response = 0 trials can be set to latency 120+ (= censored)",
+    "- Select Rank.arrival == 1 for analysis of discovery latencies",
+    "- Select RESPONSE == 1 (convert to factor) for analysis of discovered patches only",
+    "- Select Presence == 1 for analysis of present individuals only.",
+    "Latencies.DF<-read.csv(\"Latencies_ALL.csv\")",
+    "Latencies.DF.FM.r1<-subset(Latencies.DF.FM, Rank.arrival==1)# Includes randomly assigned 1's for RESPONSE = 0 but these should always be 120+ seconds",
+    "- Only using RESPONSE = 1 trials would lead to a bias toward solitary fish batches because they are per definition always < 120s when RESPONSE = 1",
+    "- If no second fish, assign minimum possible value and censor",
+    "TRIALS<-read.csv(\"TRIALS1.csv\")",
+    "EVENTS<-read.csv(\"TrialEvents_R1P234.csv\")# Note: only includes discovered trials",
+    "BATCHES<-read.csv(\"BATCH2018.csv\")",
+    "INDIVIDUALS<-read.csv(\"INDIVIDUALS2018.csv\")",
+    "EVENTS0<-read.csv(\"EVENTS2018.csv\")",
+    "IND.PA.DF<-read.csv(\"Individual_PA_DF_2min.csv\")",
+    "Bite.DF<-read.csv('BehaviourPA.csv')",
+    "Bite.DF4<-subset(Bite.DF, PROBLEMCODE == '4')",
+    "- following significant number of fish*treatment interaction",
+    "- This measure is less sensitive to interference competition and perceived competition compared to bite rate",
+    "- following a significant interaction of number of fish and treatment (sex)",
+    "- Latency arrival every fish,",
+    "- Trials present per fish (keep in mind that this data mostly includes Response = 1, so the data are not equal to the results),",
+    "- Any bite per fish, ",
+    "- Total bites per fish",
+    "IRR<-read.csv(\"IOR_TrialEvents2018.csv\")",
+    "IRR4<-droplevels(subset(IRR, PROBLEMCODE == \"4\" & RESPONSE == \"1\"))",
+    "    mutate(first.bite = rank(Start..s.))"
+  ],
+  "execution": {
+    "run": 48063016732,
+    "job": 147465685603,
+    "amendment": "979a239fd73a04cddc857d8e9d44c9de52430d3d",
+    "workflow": "25f152ea1a5e46d5c7e7173a05f288f1a4f17204",
+    "no_fit": true
+  }
+}

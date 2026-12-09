@@ -1,0 +1,126 @@
+{
+  "dataset_doi": "10.17632/bszk9ztryp.1",
+  "license": "CC BY 4.0",
+  "paper_doi": "10.7554/eLife.76344",
+  "archive_sha256": "e8bed6e1c922477c3b41c59a623e84efaae307e44a439cefa925484a7297df54",
+  "archive_bytes": 547181,
+  "main_csv_sha256": "c4a63140e9b8634ede916bb2ec94f524e90b5ef15fa78b151d2b5225b4107e66",
+  "verified_source_files": [
+    {
+      "file": "data README.txt",
+      "bytes": 7885,
+      "sha256": "0f9068dc81e47e3d97e3418113b2ade26fd7103d7ffe95881de54d63b80db3a1"
+    },
+    {
+      "file": "final_fig1dat.csv",
+      "bytes": 30190,
+      "sha256": "5eea370c31110f7214928fb83454890b39e33fbb4e1a7d72154123993e2b4ae4"
+    },
+    {
+      "file": "final_fig3dat.csv",
+      "bytes": 3942,
+      "sha256": "90f8fd509aa809935f3374993da21bd3aa15f6aee259db0b6381e638baab3295"
+    },
+    {
+      "file": "final_movedat.csv",
+      "bytes": 1822452,
+      "sha256": "c4a63140e9b8634ede916bb2ec94f524e90b5ef15fa78b151d2b5225b4107e66"
+    },
+    {
+      "file": "final_reltoselfdat.csv",
+      "bytes": 24102,
+      "sha256": "8ff1a8e0ef9ceb99fd163f562ff4c4e0d80bdf0a1e2480ba87db6fdea69dda5f"
+    },
+    {
+      "file": "final_sizedat.csv",
+      "bytes": 158574,
+      "sha256": "b98769164e2259b6e55dc8563ce800a81485fbe4cd32536b43cc69dbf4a72fef"
+    }
+  ],
+  "denominators": {
+    "source_rows": 5201,
+    "PIKE_rows": 125,
+    "cnt_rows": 125,
+    "full_attacks": 125,
+    "full_trials": 68,
+    "full_pikes": 13,
+    "full_target_captures": 88,
+    "candidate_rows": 4487,
+    "attacks": 117,
+    "trials": 67,
+    "pikes": 13,
+    "captures": 83,
+    "escapes": 34,
+    "minimum_risk_set": 16,
+    "maximum_risk_set": 41,
+    "risk_sets_with_41_candidates": 6,
+    "excluded_attacks": 8,
+    "per_pike": [
+      {
+        "pike": "1",
+        "attacks": 12,
+        "captures": 7
+      },
+      {
+        "pike": "2",
+        "attacks": 14,
+        "captures": 7
+      },
+      {
+        "pike": "3",
+        "attacks": 16,
+        "captures": 10
+      },
+      {
+        "pike": "4",
+        "attacks": 7,
+        "captures": 5
+      },
+      {
+        "pike": "5",
+        "attacks": 14,
+        "captures": 11
+      },
+      {
+        "pike": "6",
+        "attacks": 10,
+        "captures": 7
+      },
+      {
+        "pike": "7",
+        "attacks": 5,
+        "captures": 4
+      },
+      {
+        "pike": "8",
+        "attacks": 6,
+        "captures": 6
+      },
+      {
+        "pike": "9",
+        "attacks": 9,
+        "captures": 7
+      },
+      {
+        "pike": "10",
+        "attacks": 8,
+        "captures": 8
+      },
+      {
+        "pike": "11",
+        "attacks": 3,
+        "captures": 3
+      },
+      {
+        "pike": "12",
+        "attacks": 6,
+        "captures": 4
+      },
+      {
+        "pike": "13",
+        "attacks": 7,
+        "captures": 4
+      }
+    ]
+  }
+}

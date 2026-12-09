@@ -1,0 +1,49 @@
+{
+  "status": "SUPPORT_STOP",
+  "source": {
+    "bytes": 66184,
+    "md5": "e35d59ce9c3423e942f7325ce803989c",
+    "sha256": "5615e83d2529b3c39159f04c9dc14ccab3948c26b874849d3c112c88552ad3ff"
+  },
+  "analysis": {
+    "raw_trait_rows": 76,
+    "admitted": 76,
+    "exclusions": {},
+    "reference_count": 6,
+    "varying_references": 1,
+    "reference_rows": {
+      "Bergman.1987": 8,
+      "Fuiman_and_Batty.1994": 36,
+      "Fuiman.1991": 4,
+      "Persson.1986": 16,
+      "Taylor_and_Collie.2003": 4,
+      "Yocom_and_Rdsall.1974": 8
+    },
+    "predator_labels": 7,
+    "prey_labels": 5,
+    "habitats": {
+      "freshwater": 32,
+      "marine": 44
+    },
+    "mass_ranges": {
+      "pred": [
+        0.0015122416000000007,
+        0.029100000000000004
+      ],
+      "prey": [
+        0.0000017763672275863883,
+        0.00014000000000000004
+      ]
+    },
+    "status": "SUPPORT_STOP"
+  },
+  "no_prior_refits": true,
+  "execution": {
+    "amendment": "84bff8504cc091e7c4b2cc722e24c784e6c41de5",
+    "implementation": "958afa5d00ef0d56ead55361d763f37eaa6a5e52",
+    "workflow": "3d9b877b9d929e07b84e694e61163c926b597960",
+    "run": 48057836524,
+    "job": 147447845543,
+    "no_fit": true
+  }
+}

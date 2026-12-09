@@ -1,0 +1,235 @@
+{
+  "status": "METADATA_VERIFIED",
+  "node": "7zb2c",
+  "title": "ARCHERFISH FORAGING SUCCESS VARIES WITH IMMEDIATE COMPETITION LEVEL BUT NOT GROUP SIZE",
+  "paginated_stop": false,
+  "inventory": [
+    {
+      "name": "Group Size Data.csv",
+      "path": "/Group Size Data.csv",
+      "kind": "file",
+      "size": 576374,
+      "hashes": {
+        "md5": "27721ac0b8e322596cf48ad093edb026",
+        "sha256": "7eb1da462ced0015306205cb45de90c4684d65e946afbe163841d1026ad8691b"
+      },
+      "download": "https://osf.io/download/v3yps/",
+      "id": "63d7b8ce25963002e5acb238"
+    },
+    {
+      "name": "Group Size Data Explanation.txt",
+      "path": "/Group Size Data Explanation.txt",
+      "kind": "file",
+      "size": 1553,
+      "hashes": {
+        "md5": "9ec9c91829f05382aa950d75cd9be5f1",
+        "sha256": "d6b8bced8ae2ac4b75d16090cc6eb0f6fccf1e3e478f0ae285fe074406709e02"
+      },
+      "download": "https://osf.io/download/us3h9/",
+      "id": "63d7ba952d46e902ddff0b73"
+    },
+    {
+      "name": "Group Size Experiment - Full Code.R",
+      "path": "/Group Size Experiment - Full Code.R",
+      "kind": "file",
+      "size": 22337,
+      "hashes": {
+        "md5": "5e292c125e2bb5fdadb8c61bcee58fd6",
+        "sha256": "0d677b65b5d9b7f30e67e79d1594a75e1ea775518efdcddcab8c00adf8922322"
+      },
+      "download": "https://osf.io/download/7qj6y/",
+      "id": "642415b25eb88200bab72579"
+    }
+  ],
+  "files": {
+    "/Group Size Data.csv": {
+      "status": "BYTES_VERIFIED",
+      "id": "63d7b8ce25963002e5acb238",
+      "bytes": 576374,
+      "sha256": "7eb1da462ced0015306205cb45de90c4684d65e946afbe163841d1026ad8691b",
+      "md5": "27721ac0b8e322596cf48ad093edb026",
+      "provider_hash_verified": true,
+      "schema": {
+        "header": [
+          "ID",
+          "Session",
+          "Time",
+          "NNDistance",
+          "ActivityOfNN",
+          "ShotHit",
+          "NNPosition",
+          "DirectionOfShot",
+          "WhoEats",
+          "Competition",
+          "TNumber",
+          "LatencyDuration",
+          "AimingDuration",
+          "IDTrial",
+          "TSNumber",
+          "NN",
+          "Shooter",
+          "IDSession",
+          "groupsize",
+          "coder"
+        ],
+        "rows": 3324,
+        "widths": {
+          "20": 3324
+        },
+        "columns": {
+          "0:ID": {
+            "nonmissing": 3324,
+            "distinct": 17
+          },
+          "1:Session": {
+            "nonmissing": 3324,
+            "distinct": 13
+          },
+          "2:Time": {
+            "nonmissing": 3324,
+            "distinct": 1826
+          },
+          "3:NNDistance": {
+            "nonmissing": 3093,
+            "distinct": 4
+          },
+          "4:ActivityOfNN": {
+            "nonmissing": 3093,
+            "distinct": 5
+          },
+          "5:ShotHit": {
+            "nonmissing": 3323,
+            "distinct": 2
+          },
+          "6:NNPosition": {
+            "nonmissing": 3093,
+            "distinct": 2
+          },
+          "7:DirectionOfShot": {
+            "nonmissing": 3089,
+            "distinct": 8
+          },
+          "8:WhoEats": {
+            "nonmissing": 2070,
+            "distinct": 4
+          },
+          "9:Competition": {
+            "nonmissing": 2069,
+            "distinct": 4
+          },
+          "10:TNumber": {
+            "nonmissing": 3324,
+            "distinct": 31
+          },
+          "11:LatencyDuration": {
+            "nonmissing": 3324,
+            "distinct": 559
+          },
+          "12:AimingDuration": {
+            "nonmissing": 3324,
+            "distinct": 31
+          },
+          "13:IDTrial": {
+            "nonmissing": 3324,
+            "distinct": 34
+          },
+          "14:TSNumber": {
+            "nonmissing": 3324,
+            "distinct": 234
+          },
+          "15:NN": {
+            "nonmissing": 3324,
+            "distinct": 80
+          },
+          "16:Shooter": {
+            "nonmissing": 3324,
+            "distinct": 74
+          },
+          "17:IDSession": {
+            "nonmissing": 3324,
+            "distinct": 166
+          },
+          "18:groupsize": {
+            "nonmissing": 3324,
+            "distinct": 2
+          },
+          "19:coder": {
+            "nonmissing": 3324,
+            "distinct": 2
+          }
+        },
+        "separator": ","
+      }
+    },
+    "/Group Size Data Explanation.txt": {
+      "status": "BYTES_VERIFIED",
+      "id": "63d7ba952d46e902ddff0b73",
+      "bytes": 1553,
+      "sha256": "d6b8bced8ae2ac4b75d16090cc6eb0f6fccf1e3e478f0ae285fe074406709e02",
+      "md5": "9ec9c91829f05382aa950d75cd9be5f1",
+      "provider_hash_verified": true,
+      "schema": {
+        "header": [
+          "ID: The group identity."
+        ],
+        "rows": 18,
+        "widths": {
+          "1": 14,
+          "2": 2,
+          "3": 1,
+          "4": 1
+        },
+        "columns": {
+          "0:ID: The group identity.": {
+            "nonmissing": 18,
+            "distinct": 18
+          }
+        },
+        "separator": ","
+      }
+    },
+    "/Group Size Experiment - Full Code.R": {
+      "status": "BYTES_VERIFIED",
+      "id": "642415b25eb88200bab72579",
+      "bytes": 22337,
+      "sha256": "0d677b65b5d9b7f30e67e79d1594a75e1ea775518efdcddcab8c00adf8922322",
+      "md5": "5e292c125e2bb5fdadb8c61bcee58fd6",
+      "provider_hash_verified": true,
+      "schema": {
+        "lines": 591,
+        "schema_lines": [
+          "fishdata <- read.csv(\"C:/Users/djdw/Dropbox/PhD/Data/Ch 1 Group Size/Group Size Data.csv\")",
+          "  group_by(TSNumber, groupsize, ShotHit)%>%",
+          "  group_by(NNDisPos, ShotHit)%>%",
+          "  group_by(NNDisPos)%>%",
+          "  group_by(ID, groupsize, NNDisPos, ShotHit)%>%",
+          "  group_by(groupsize)%>%",
+          "  group_by(groupsize)%>%",
+          "  group_by(ID)%>%",
+          "  group_by(ID, TSNumber)%>%",
+          "  group_by(ID, TSNumber) %>%",
+          "fishdata3 <- left_join(fishdata3, Shot.Count.df, by = c(\"ID\", \"TSNumber\"))",
+          "  group_by(groupsize)%>%",
+          "  group_by(groupsize)%>%",
+          "  group_by(ID)%>%",
+          "fishdata.comp <- subset(fishdata.comp, ShotHit == \"Yes\")",
+          "  group_by(Competition, WhoEats) %>%",
+          "  group_by(Competition) %>%",
+          "  group_by(ID, groupsize, Competition, WhoEats)%>%",
+          "  group_by(IDSession, Competition, groupsize, ID, Session) %>%",
+          "  group_by(Competition, ID, groupsize) %>%",
+          "  group_by(Competition) %>%"
+        ]
+      }
+    }
+  },
+  "no_fit": true,
+  "execution": {
+    "run": 48308683566,
+    "job": 148319728427,
+    "protocol": "1cf9070522f80c263b5f4ff081d5ed44a65a0345",
+    "implementation": "987fc257bf426fd228b6eafb55bcc99f95db3447",
+    "workflow": "39bae2f75b840d7be1f72618e5a42f95d31cc95e",
+    "no_fit": true
+  }
+}

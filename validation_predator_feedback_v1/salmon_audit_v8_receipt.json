@@ -1,0 +1,575 @@
+{
+  "run": 47616682366,
+  "job": 145978288119,
+  "status": "SOURCE_ONLY",
+  "metadata": [
+    [
+      "Filename: USA_FRI_Catch_1956-1991 (n=4765 records)",
+      ""
+    ],
+    [
+      "File content: This file contains salmon catch data collected during high seas salmon tagging research by the Fisheries Research Instutute (FRI), University of Washington, Seattle in 1956-1978, 1980, and 1982 and during cooperative US-USSR (TINRO-centre, Vladivostok) salmon tagging research in 1983-1991.  The work was contracted by the US government as a part of the US commitment to International North Pacific Fisheries Commission research in the North Pacific Ocean and Bering Sea. ",
+      ""
+    ],
+    [
+      "Data source: The original data source is the Fisheries Research Institute (FRI), College of Fisheries, University of Washington, Seattle, Washington.  See original data codes in FRI Circular No. 143.  This file was recoded from its original 2-records per fishing operation (fixed format of 80 columns total) .   The data in this file were compiled and formatted by the High Seas Salmon Research Program, School of Aquatic and Fishery Sciences, University of Washington, Seattle, Washington (K. Myers, Principal Investigator), in 2007-2010 with funding from award #NA04NMF4380162 from  from the National Oceanic and Atmospheric Administration, U.S. Department of Commerce, administered by the Alaska Department of Fish and Game for the Alaska Sustainable Salmon Initiative (AKSSF). This data file is a final product for AKSSF project nos. 45559 (Phase 1), 45667 (Phase 2), and 45788 (Phase 3), \"AYK:  Climate-Ocean Effects on Chinook Salmon (712)\" and the Arctic Yukon Kuskokwim Sustainable Salmon Initiative.. There are no restrictions on the use or publication of these data. In publications, please acknowledge the original data source.",
+      ""
+    ],
+    [
+      "Species: sockeye salmon (Oncorhynchus nerka), chum salmon (Oncorhynchus keta), pink salmon (Oncorhynchus gorbuscha), coho salmon (Oncorhynchus kisutch), Chinook salmon (Oncorhynchus tshawytscha), steelhead (Oncorhynchus mykiss)",
+      ""
+    ],
+    [
+      "Time period:  May 1956-June 1991",
+      ""
+    ],
+    [
+      "Geographic Location: Gulf of Alaska, Northeastern North Pacific Ocean, central North Pacific Ocean, western North Pacific Ocean, Bering Sea, Aleutian Islands",
+      ""
+    ],
+    [
+      "Geographic coordinate boundaries:",
+      ""
+    ],
+    [
+      "East: 121°21'W",
+      ""
+    ],
+    [
+      "West: 147°34'E",
+      ""
+    ],
+    [
+      "North: 60°35'N",
+      ""
+    ],
+    [
+      "South: 39°17'N",
+      ""
+    ],
+    [
+      "Worksheetname: FRICatchEffort1956_1991 (n=4765 records)",
+      ""
+    ],
+    [
+      "Variables",
+      "Description"
+    ],
+    [
+      "Order",
+      "Order of record in original data file"
+    ],
+    [
+      "ID_code",
+      "Concatenation of year, agency, and fishing gear set number"
+    ],
+    [
+      "Country",
+      "USA in 1956-1978, 1980, 1982 and USA-USSR in 1983-1991"
+    ],
+    [
+      "Agency",
+      "FRI = Fisheries Research Institute, USSR agency TINRO-centre, Vladivostok"
+    ],
+    [
+      "Gear",
+      "Purse seine, longline, or gillnet"
+    ],
+    [
+      "Area",
+      "INPFC statistical areas where sets were made: 5 degree longitude by 2 degree latitude , as described from the southwest corner (the first digit of longitude is omitted). The letter \"w\" indicates west longitude"
+    ],
+    [
+      "Long_deg",
+      "Longitude degrees "
+    ],
+    [
+      "Long_min",
+      "Longitude minutes"
+    ],
+    [
+      "Hemisphere",
+      "W - western hemisphere, E-eastern hemisphere"
+    ],
+    [
+      "Lat_deg",
+      "Latitude degrees North"
+    ],
+    [
+      "Lat_min",
+      "Latutude minutes North"
+    ],
+    [
+      "Set_no",
+      "Fishing gear set numbers, coded letter=vessel code: A=California Rose, C=Commander, H=Harmony, K=Kelez, o=Ocean Pride, F=Cape Flattery, M=Marine View, R=Renown, S=St. Michael, T=Karen T, U=Windward, X=Storm, W=Seawitch, L=Alaska, G=Kristen Gail, N=Nemirov, A=Zavitinsk, P=TINRO, sets numbered consecutively from 001-999"
+    ],
+    [
+      "Month",
+      "month"
+    ],
+    [
+      "Day",
+      "day"
+    ],
+    [
+      "Year",
+      "year"
+    ],
+    [
+      "Sockeye",
+      "total number of sockeye salmon in catch"
+    ],
+    [
+      "Chum",
+      "total number of chum salmon in catch"
+    ],
+    [
+      "Pink",
+      "total number of pink salmon in catch"
+    ],
+    [
+      "Coho",
+      "total number of coho salmon in catch"
+    ],
+    [
+      "Chinook",
+      "total number of chinook salmon in catch"
+    ],
+    [
+      "Steelhead",
+      "total number of steelhead in catch"
+    ],
+    [
+      "Effort",
+      "Longline fishing effort in skates (coded 1 for gillnet and purse seine)"
+    ],
+    [
+      "Sea_temp_C",
+      "Sea surface temperature in tenths of a degree centigrade"
+    ],
+    [
+      "Day_no",
+      "Refers to consecutive day of the year"
+    ],
+    [
+      "Set_time",
+      "Time when fishing gear first enters water, hours given as local standard time in 24 hour system"
+    ],
+    [
+      "Tow_time_minutes",
+      "Duration of tow from when net is fully out until start of closing"
+    ],
+    [
+      "Net_opening_direction",
+      "Direction the opening of the net is focused, ten categories coded: Northeast, East, Southeast, South, Southwest, West, Northwest, North, Unknown, Round_haul"
+    ],
+    [
+      "Haul_Effectivness",
+      "ten categories of haul effectiveness (blank = not coded): 1_Excellent, 2_Corks_sank, 3_Predators_near_net, 4_Predator_net_tear, 5_Mechanical_net_tear, 6_Skiff_failure, 7_Mechanical_or_vessel failure (no records with this code), 8_Opening_too_narrow, 9_Others, 10_Totally_ineffective"
+    ],
+    [
+      "Invert_types",
+      "ten categories of invertebrate types (blank = not coded): 1_Aurelia, 2_Cyanea (colored jellyfish) - no records with this code, 3_Combjelly_salps, 4_Mixed_jellyfish, 5_Mollusc_only, 6_Crustaceans_only, 7_Aurelia_other, 8_Cyanea_other, 9_Combjelly_salps_other, 10_Mixed_jellyfish_salps_other, "
+    ],
+    [
+      "Invert_quantity_liters",
+      "ten categories of quantity of invertebrates in the catch in liters (originally coded in gallons and barrels, where 1 barrel - 31.5 gallons, blank = not coded): 1_<4_liters, 2_4_to_8_liters, 3_8_to_42_liters, 4_50_to_83_liters, 5_92_to_166_liters, 6_175_to_250_liters, 7_258_to_333_liters, 8_41_to_50_liters - no records with this code, 9_>424_liters, no records with code 10 (up to 0.5 barrels or 1-15 gallons)"
+    ],
+    [
+      "Mammals",
+      "nine categories of mammals: 1_Whales, 2_Sea_lions, 3_Fur_seals, 4_Harbor_seals, 5_Porpoises, 6_Mixed, 7_SeaLion_FurSeal, 8_SeaLion_porpoises, 9_Mixed_noSeaLion"
+    ],
+    [
+      "Juv_sockeye",
+      "number of juvenile (ocean age .0) sockeye salmon in the catch"
+    ],
+    [
+      "Juv_chum",
+      "number of juvenile (ocean age .0) chum salmon in the catch"
+    ],
+    [
+      "Juv_pink",
+      "number of juvenile (ocean age .0) pink salmon in the catch"
+    ],
+    [
+      "Juv_coho",
+      "number of juvenile (ocean age .0) coho salmon in the catch"
+    ],
+    [
+      "Juv_chinook",
+      "number of juvenile (ocean age .0) chinook salmon in the catch"
+    ],
+    [
+      "Juv_steelhead",
+      "number of juvenile (ocean age .0) steelhead in the catch"
+    ],
+    [
+      "Other_Fish",
+      "ten categories of other (non-salmonid) species of fish in the catch: 1_Predators_sharks_etc, 2_Mixed_nonpredators, 3_Mixed_predators_other, 4_Atka_mackerel, 5_Pacfic_herring, 6_Smelt (no records with this code), 7_Sauries,  8_Sablefish, 9_Codlike_fishes (no records with this code), 10_Mackerels_tunas_etc"
+    ],
+    [
+      "Secchi_meters",
+      "Secchi disk readings - depth in meters when dist is just visible, originally coded in feet (01-99 feet), 0=not taken"
+    ],
+    [
+      "Air_temp_C",
+      "Air temperature in degrees centigrade taken in shade (originally coded in degrees Farenheit), 0=not taken"
+    ],
+    [
+      "Depth_fathoms",
+      "Fathometer reading 001-998 = in fathoms, if greater than 998 coded as >998"
+    ],
+    [
+      "Sea_meters",
+      "Sea in meters = small poorly formed waves originating from local conditions of wind, tide, and current, ten categories: <0.3, 0.5, 0.9, 1.5, 1.9, 2.4, 2.9, 3.4, 4.0, 4.3 meters"
+    ],
+    [
+      "Swell_meters",
+      "Swell = large well-formed waves originating from distant or prevailing winds, ten categories: <0.3, 0.5, 0.9, 1.5, 1.9, 2.4, 2.9, 3.4, 4.0, 4.3 meters"
+    ],
+    [
+      "Wind_dir_blowing_from",
+      "Direction wind is blowing from, nine categories coded: Northeast, East, Southeast, South, Southwest, West, Northwest, North, Unknown"
+    ],
+    [
+      "Wind_force_Beaufort",
+      "ten categories of wind force in knots, according to Beaufort scale: 0 = calm (0 knots), 1=light airs (1-3 knots), 2=light breeze (4-6 knots), 3 = gentle breeze (7-10 knots), 4 = moderate breeze (11-16 knots), 5 = fresh breeze (17-21 knots), 6 = strong breeze (22-27 knots), 7 = moderate gale (28-33 knots), 8 = fresh gale (34-40 knots), 9 = strong gale or more (over 40 knots)"
+    ],
+    [
+      "Clouds",
+      "seven categoires of clouds coded: 0_Cover<50%, 1_Cover>50%, 4_Fog, 5_Drizzle, 6_Rain, 7_Snow_rain_mixed, 9_Thunderstorm"
+    ],
+    [
+      "Tide_stage",
+      "nine categories coded: Low_slack, Early_flood, Mid_flood, Late_flood, High_slack, Early_ebb, Mid_evv, Late_ebb, Unknown"
+    ],
+    [
+      "Tide_flow_direction_toward",
+      "Directed toward which tide or current flows, nine categories coded: Northeast, East, Southeast, South, Southwest, West, Northwest, North, Unknown"
+    ],
+    [
+      "Tide_force_knots",
+      "Force of tide or current in tenths of a knot"
+    ],
+    [
+      "BT_slide",
+      "Bathythermograph slides, recorded consecutively from 001 to 999, slide number and set number do not necessarily correspond (slides in old FRI storage cage may no longer exist)"
+    ]
+  ],
+  "raw_rows": {
+    "catch": 4765,
+    "fish": 69422
+  },
+  "duplicate_ids_before": {
+    "1956FRIA018": 2,
+    "1956FRIA030": 2,
+    "1956FRIR052": 2,
+    "1956FRIR081": 2,
+    "1966FRIC064": 2,
+    "1966FRIC030": 2,
+    "1966FRIX066": 2
+  },
+  "documented_corrections": [
+    {
+      "row": 201,
+      "old": "1956FRIA018",
+      "new": "1957FRIA018",
+      "old_count": 2,
+      "new_count": 0
+    },
+    {
+      "row": 213,
+      "old": "1956FRIA030",
+      "new": "1957FRIA030",
+      "old_count": 2,
+      "new_count": 0
+    },
+    {
+      "row": 436,
+      "old": "1956FRIR052",
+      "new": "1957FRIR052",
+      "old_count": 2,
+      "new_count": 0
+    },
+    {
+      "row": 465,
+      "old": "1956FRIR081",
+      "new": "1957FRIR081",
+      "old_count": 2,
+      "new_count": 0
+    },
+    {
+      "row": 2355,
+      "old": "1966FRIC030",
+      "new": "1965FRIC030",
+      "old_count": 2,
+      "new_count": 0
+    },
+    {
+      "row": 2125,
+      "old": "1966FRIC064",
+      "new": "1964FRIC064",
+      "old_count": 2,
+      "new_count": 0
+    },
+    {
+      "row": 2512,
+      "old": "1966FRIX066",
+      "new": "1965FRIX066",
+      "old_count": 2,
+      "new_count": 0
+    }
+  ],
+  "duplicate_ids_after": {},
+  "unmatched_fish_ids": [],
+  "join_mismatch_rows": {
+    "Year": 24,
+    "Long_min": 187,
+    "Gear": 4569,
+    "Lat_min": 83,
+    "Long_deg": 443,
+    "Area": 137,
+    "Lat_deg": 139,
+    "Day": 6
+  },
+  "status_counts": {
+    "JOINED": 69422,
+    "PURSE_EXCELLENT": 46659,
+    "SECCHI_POSITIVE": 36360,
+    "SECCHI_AUTHOR_OUTCOME": 36298,
+    "SECCHI_EXPLICIT_OUTCOME": 287
+  },
+  "eligible_species": {
+    "Chinook": 631,
+    "Pink": 11812,
+    "Sockeye": 17165,
+    "Chum": 15014,
+    "Coho": 2012,
+    "Steelhead": 25
+  },
+  "injury_codes": {
+    "": 46269,
+    "Unknown_predator_wound": 323,
+    "Jaw_wound_from_hook": 39,
+    "Lamprey_wound": 1,
+    "Net_marks": 13,
+    "Fish_died_after_tagging": 14
+  },
+  "secchi_species": {
+    "Chinook": 527,
+    "Pink": 9378,
+    "Sockeye": 13161,
+    "Chum": 11905,
+    "Coho": 1374,
+    "Steelhead": 15
+  },
+  "secchi_year_counts": {
+    "1956": 476,
+    "1957": 203,
+    "1958": 75,
+    "1959": 394,
+    "1960": 167,
+    "1961": 322,
+    "1962": 281,
+    "1963": 486,
+    "1964": 1423,
+    "1965": 446,
+    "1966": 4633,
+    "1967": 8126,
+    "1968": 7906,
+    "1969": 2731,
+    "1970": 1462,
+    "1971": 305,
+    "1972": 1232,
+    "1973": 309,
+    "1974": 176,
+    "1975": 787,
+    "1976": 910,
+    "1977": 1569,
+    "1978": 1941
+  },
+  "secchi_area_counts": {
+    "W7052": 227,
+    "W5556": 118,
+    "W5056": 113,
+    "W3554": 3245,
+    "W8050": 17737,
+    "W8052": 60,
+    "W7550": 17,
+    "W8048": 5,
+    "W3048": 698,
+    "E7052": 239,
+    "W8054": 33,
+    "E7554": 25,
+    "E7550": 3,
+    "E7548": 1,
+    "W5554": 49,
+    "W6052": 13,
+    "W4056": 2937,
+    "W8056": 8,
+    "E7054": 4,
+    "E7552": 7,
+    "W4554": 32,
+    "W4058": 3361,
+    "W4558": 46,
+    "W5058": 21,
+    "W5558": 29,
+    "W5054": 2,
+    "W5552": 7,
+    "W4048": 8,
+    "W5546": 3,
+    "W7054": 3,
+    "W6556": 1895,
+    "W4556": 8,
+    "W5548": 15,
+    "W5550": 3,
+    "W4546": 2,
+    "W6550": 6,
+    "W3050": 1528,
+    "W2546": 95,
+    "W2548": 2211,
+    "W3552": 799,
+    "W3556": 155,
+    "W4050": 1,
+    "W6552": 2,
+    "W7558": 1,
+    "W7056": 1,
+    "W6554": 531,
+    "W6054": 42,
+    "W6056": 14
+  },
+  "eligible_sets": 1309,
+  "secchi_sets": 975,
+  "secchi_range": [
+    2.4384,
+    21.336000000000002
+  ],
+  "category_counts": {
+    "Sex": {
+      "": 39053,
+      "Female": 3492,
+      "Male": 3308,
+      "Examined_no_determination": 806
+    },
+    "Ocean_age": {
+      "0": 23329,
+      "1": 15845,
+      "2": 6132,
+      "3": 1261,
+      "4": 90,
+      "5": 2
+    },
+    "Maturity": {
+      "Immature": 41587,
+      "Mature": 3970,
+      "": 1102
+    },
+    "Exam_location": {
+      "": 30616,
+      "Vessel_fresh": 16043
+    },
+    "Set_time": {
+      "1030": 538,
+      "1112": 574,
+      "1212": 687,
+      "1218": 814,
+      "1236": 644,
+      "1330": 681,
+      "1336": 547,
+      "1348": 515,
+      "1418": 678,
+      "1424": 503,
+      "1512": 694,
+      "0754": 1422,
+      "0830": 1397,
+      "0848": 1391,
+      "0954": 1303,
+      "0824": 1196,
+      "0818": 1145,
+      "0836": 1112,
+      "0712": 1086,
+      "0806": 1058,
+      "0800": 1013,
+      "0912": 953,
+      "0842": 799,
+      "0742": 799,
+      "0918": 768,
+      "0942": 720,
+      "0724": 547,
+      "0812": 544,
+      "0748": 510,
+      "0924": 496
+    },
+    "Hemisphere": {
+      "W": 45701,
+      "E": 958
+    },
+    "Area": {
+      "W8050": 20166,
+      "W4056": 4925,
+      "W4058": 4245,
+      "W6556": 3661,
+      "W3554": 3511,
+      "W2548": 2872,
+      "W3050": 1588,
+      "W3048": 905,
+      "W3552": 836,
+      "E7052": 821,
+      "W6554": 611,
+      "W7052": 570,
+      "W3556": 318,
+      "W4558": 193,
+      "W5558": 172,
+      "W6054": 167,
+      "W5556": 148,
+      "W8052": 129,
+      "W5056": 115,
+      "W6056": 96,
+      "W2546": 95,
+      "E7550": 85,
+      "W5554": 55,
+      "W7550": 49,
+      "W8054": 37,
+      "W4554": 33,
+      "E7554": 25,
+      "W5058": 22,
+      "W6052": 19,
+      "W6552": 18
+    },
+    "Effort": {
+      "1.0": 46659
+    },
+    "Tow_time_minutes": {
+      "26_to_35": 44959,
+      "16_to_25": 801,
+      "36_to_45": 338,
+      "46_to_55": 262,
+      "0_to_5": 186,
+      "Round_haul": 45,
+      ">75": 26,
+      "56_to_65": 23,
+      "6_to_15": 15,
+      "66_to_75": 4
+    },
+    "Mammals": {
+      "": 39178,
+      "2_Sea_lions": 4313,
+      "3_Fur_seals": 996,
+      "5_Porpoises": 774,
+      "1_Whales": 736,
+      "7_SeaLion_FurSeal": 295,
+      "6_Mixed": 256,
+      "9_Mixed_noSeaLion": 54,
+      "4_Harbor_seals": 29,
+      "8_SeaLion_porpoises": 28
+    }
+  },
+  "secchi_missing_numeric": {
+    "Sea_surface_temp_C": 188,
+    "Set_time": 28
+  },
+  "secchi_catch_sample_ratio_rows": {
+    "SUBSAMPLED_LE_TOTAL": 36352,
+    "SUBSAMPLED_GT_TOTAL": 8
+  }
+}

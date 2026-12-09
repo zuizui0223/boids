@@ -1,0 +1,460 @@
+{
+  "status": "SOURCE_ONLY",
+  "no_fit": true,
+  "sampaio": {
+    "status": "METADATA_VERIFIED",
+    "article": 26214830,
+    "title": "Multidimensional influence drives leadership and composition-dependent success in octopus-fish hunting groups",
+    "doi": "10.6084/m9.figshare.26214830.v1",
+    "version": 1,
+    "metadata_sha256": "02cd8c90f3412359ce126f9438bddaa2250ab4051c96574defaf5dcdb994495a",
+    "inventory": [
+      {
+        "id": 47518082,
+        "name": "DataS1.csv",
+        "size": 25821,
+        "computed_md5": "a2c9bccba3cc0ba0691347db61ffd114",
+        "supplied_md5": "a2c9bccba3cc0ba0691347db61ffd114",
+        "downloadUrl": null
+      },
+      {
+        "id": 47518085,
+        "name": "DataS3.csv",
+        "size": 2537,
+        "computed_md5": "1a8088de60c602a245a81c0c880ad923",
+        "supplied_md5": "1a8088de60c602a245a81c0c880ad923",
+        "downloadUrl": null
+      },
+      {
+        "id": 47518088,
+        "name": "DataS2.csv",
+        "size": 15823683,
+        "computed_md5": "fabc6a0ecec03deb7436a33c787c2b34",
+        "supplied_md5": "fabc6a0ecec03deb7436a33c787c2b34",
+        "downloadUrl": null
+      },
+      {
+        "id": 47518091,
+        "name": "DataS5.csv",
+        "size": 26097,
+        "computed_md5": "a2411e2291b96e94f4f8fff87c4af9b3",
+        "supplied_md5": "a2411e2291b96e94f4f8fff87c4af9b3",
+        "downloadUrl": null
+      },
+      {
+        "id": 47518094,
+        "name": "DataS4.csv",
+        "size": 5294,
+        "computed_md5": "bbb61d5fc2e2b397c6e923de7395f99d",
+        "supplied_md5": "bbb61d5fc2e2b397c6e923de7395f99d",
+        "downloadUrl": null
+      },
+      {
+        "id": 47518202,
+        "name": "1.general.ipynb",
+        "size": 334673,
+        "computed_md5": "ba32fddcd80a2c1953494aa13b60e81a",
+        "supplied_md5": "ba32fddcd80a2c1953494aa13b60e81a",
+        "downloadUrl": null
+      },
+      {
+        "id": 47518199,
+        "name": "3.pull-anchor.R",
+        "size": 67344,
+        "computed_md5": "5cbef2a43647c2e9e6837300634b0fa6",
+        "supplied_md5": "5cbef2a43647c2e9e6837300634b0fa6",
+        "downloadUrl": null
+      },
+      {
+        "id": 47518205,
+        "name": "2.kinematics.R",
+        "size": 8097,
+        "computed_md5": "a62b77c3d0d3d79d9ead6cdc8e3cc09d",
+        "supplied_md5": "a62b77c3d0d3d79d9ead6cdc8e3cc09d",
+        "downloadUrl": null
+      },
+      {
+        "id": 47518208,
+        "name": "7.web-overs.R",
+        "size": 8568,
+        "computed_md5": "3e5eb0b2d94fd761fc5763e29ed278b5",
+        "supplied_md5": "3e5eb0b2d94fd761fc5763e29ed278b5",
+        "downloadUrl": null
+      },
+      {
+        "id": 47518211,
+        "name": "5.BG-BTG presence comparisons.R",
+        "size": 21763,
+        "computed_md5": "d07a93d7b56f6ba68e606cf44a0a8eeb",
+        "supplied_md5": "d07a93d7b56f6ba68e606cf44a0a8eeb",
+        "downloadUrl": null
+      },
+      {
+        "id": 47518214,
+        "name": "6.displacements.R",
+        "size": 9023,
+        "computed_md5": "6f4021147c744dba7182b859b1094ac3",
+        "supplied_md5": "6f4021147c744dba7182b859b1094ac3",
+        "downloadUrl": null
+      },
+      {
+        "id": 47518217,
+        "name": "4.networks.ipynb",
+        "size": 1259876,
+        "computed_md5": "131dc948a3f2a713c80184950dca1710",
+        "supplied_md5": "131dc948a3f2a713c80184950dca1710",
+        "downloadUrl": null
+      }
+    ],
+    "files": {
+      "DataS1.csv": {
+        "status": "HASH_VERIFIED",
+        "id": 47518082,
+        "bytes": 25821,
+        "md5": "a2c9bccba3cc0ba0691347db61ffd114",
+        "sha256": "efef70615c378313b63aff21af93511ced8e9805e2fb61b217eeb8b0267e8249",
+        "schema": {
+          "header": [
+            "Number of blocks (subgroups) per scene (groups)",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "rows": 523,
+          "widths": {
+            "6": 523
+          },
+          "nonmissing": [
+            523,
+            520,
+            520,
+            506,
+            4,
+            4
+          ]
+        }
+      },
+      "DataS3.csv": {
+        "status": "HASH_VERIFIED",
+        "id": 47518085,
+        "bytes": 2537,
+        "md5": "1a8088de60c602a245a81c0c880ad923",
+        "sha256": "8c999fe28de20849392602faedad0b7bd9a489acc39f3a3b8e04dbe1144c8249",
+        "schema": {
+          "header": [
+            "video",
+            "time",
+            "block",
+            "event",
+            "actor",
+            "receiver",
+            "btg",
+            "ygf"
+          ],
+          "rows": 50,
+          "widths": {
+            "8": 50
+          },
+          "nonmissing": [
+            50,
+            50,
+            50,
+            50,
+            50,
+            50,
+            50,
+            50
+          ]
+        }
+      },
+      "DataS5.csv": {
+        "status": "HASH_VERIFIED",
+        "id": 47518091,
+        "bytes": 26097,
+        "md5": "a2411e2291b96e94f4f8fff87c4af9b3",
+        "sha256": "d3fe3fba446398599de95e803759594526a3978d6bfa390239405c2c589faf03",
+        "schema": {
+          "header": [
+            "field",
+            "scene",
+            "block",
+            "webover_start",
+            "webover_end",
+            "webover_duration",
+            "ygf",
+            "btg",
+            "bi"
+          ],
+          "rows": 512,
+          "widths": {
+            "9": 512
+          },
+          "nonmissing": [
+            512,
+            512,
+            512,
+            512,
+            512,
+            512,
+            405,
+            405,
+            490
+          ]
+        }
+      },
+      "DataS4.csv": {
+        "status": "HASH_VERIFIED",
+        "id": 47518094,
+        "bytes": 5294,
+        "md5": "bbb61d5fc2e2b397c6e923de7395f99d",
+        "sha256": "55caa023a9107a5b45e811d37042e6ef720b7ce48b5ee243089307f0352fb125",
+        "schema": {
+          "header": [
+            "day_dive",
+            "status",
+            "octopus reaction",
+            "seconds on structure",
+            "fish_attack",
+            "individual"
+          ],
+          "rows": 113,
+          "widths": {
+            "6": 113
+          },
+          "nonmissing": [
+            113,
+            113,
+            113,
+            65,
+            113,
+            113
+          ]
+        }
+      },
+      "3.pull-anchor.R": {
+        "status": "HASH_VERIFIED",
+        "id": 47518199,
+        "bytes": 67344,
+        "md5": "5cbef2a43647c2e9e6837300634b0fa6",
+        "sha256": "424c29d8573e03715d38acc5bc0af69ad5c5fe54e23713da4c483687d683f750",
+        "schema": {
+          "lines": 1879,
+          "schema_lines": [
+            "#get successful ('pull') and failed ('anchor') dyadic interactions between individuals a and b.",
+            "#\txa: x coordinates for individual a (n.times x 1 vector or list)- must be continuous data (no NAs)",
+            "#\txb: x coordinates for individual b (n.times x 1 vector or list)- must be continuous data (no NAs)",
+            "#\tya: y coordinates for individual a (n.times x 1 vector or list)- must be continuous data (no NAs)",
+            "#\tyb: y coordinates for individual b (n.times x 1 vector or list)- must be continuous data (no NAs)",
+            "# za: z coordinates for individual a (n.times x 1 vector or list)- must be continuous data (no NAs)",
+            "# zb: z coordinates for individual a (n.times x 1 vector or list)- must be continuous data (no NAs)",
+            "#\ta: index of the first individual ",
+            "#\tb: index of the second individual",
+            "#\t\tContains columns: t1, t2, t3, leader, follower, event.type, disparity, strength",
+            "  if(any(is.na(c(xa,xb,ya,yb,za,zb)))){stop('ERROR: x and/or y data contain NAs for the specified individuals')}",
+            "  #get displacements for each individual during t1 to t2 (1) and t2 to t3 (2)",
+            "  #remove un-needed columns",
+            "#this parameter controls how much one individual has to move more than another in order to differentiate it as the puller (or pullee)",
+            "#it ranges from 0 to 1, where 0 lets in all events, and 1 requires that one individual do all the moving in each time segment of the event",
+            "b <- read_csv(\"20181027-AM.csv\")",
+            "ta = df_tb %>% group_by(sceneblock,leader, type) %>%",
+            "write.table(ta, file = \"timeblock_leader.csv\") #clean table manually, and insert missing '0' individuals for every scene",
+            "ltable_tb = read_csv(\"timeblock_leader.csv\")",
+            "ltable_tb$lead_spe <- substr(ltable_tb$individual,1,nchar(ltable_tb$individual)-2)",
+            "ltable_tb = subset(ltable_tb, lead_spe == \"yellowgoatfish\" | ",
+            "  group_by(timeblock) %>%",
+            "ltable_tb = merge(ltable_tb, n_scen, by.x = 'block', by.y = 'timeblock', all.x = TRUE)",
+            "ltable_tb # now we have the number of individuals per group to normalize!! (for group parameters)",
+            "all_scenes_n = subset(all_scenes, species == \"yellowgoatfish\" | ",
+            "  group_by(timeblock) %>%",
+            "ltable_tb = merge(ltable_tb, n_species, by.x = 'block', by.y = 'timeblock', all.x = TRUE)",
+            "ltable_tb # now we have the number of individuals per group to normalize!!",
+            "tableS1 = as.data.frame(cbind(ltable_tb$scene,ltable_tb$block,ltable_tb$individual,ltable_tb$lead_spe))",
+            "colnames(tableS1) = c('scene','block','individuals','species')",
+            "ltable_tb = subset(ltable_tb, lead_spe == \"yellowgoatfish\" | ",
+            "ta = df_tb %>% group_by(sceneblock,follower, type) %>% ",
+            "write.table(ta, file = \"timeblock_follower.csv\") #clean table manually, and insert missing '0' individuals for every scene",
+            "ftable_tb = read_csv(\"timeblock_follower.csv\")",
+            "ftable_tb$fol_spe <- substr(ftable_tb$individual,1,nchar(ftable_tb$individual)-2)",
+            "ftable_tb = subset(ftable_tb, fol_spe == \"yellowgoatfish\" | ",
+            "table_tb <- merge(ltable_tb, ftable_tb,by=c('scene' = 'scene','block' = 'block', ",
+            "                                            'individual'='individual'))",
+            "what_is_missing <- anti_join(table_tb,ltable_tb, by = c(\"scene\", \"block\", \"individual\"))",
+            "model<- glmmTMB(pull~ lead_spe + (1|scene/individual/block) + offset(log(1.66*(n.y-1))),",
+            "model<- glmmTMB(anchor ~ lead_spe + (1|scene/individual/block) + offset(log((1.66)*(n.y-1))),ziformula=~1,",
+            "model<- glmmTMB((pull+anchor) ~ lead_spe + (1|scene/individual/block) + offset(log(((1.66)*(n.y-1)))), ",
+            "model<- glmmTMB(cbind(pull,anchor) ~ lead_spe +  (1|scene/individual/block)",
+            "model<- glmmTMB(fol ~ fol_spe +  (1|scene/individual/block) + offset(log((1.66)*(n.y-1))), family=poisson, data=table_tb)",
+            "model<- glmmTMB(no_go~ fol_spe + (1|scene/individual/block) + offset(log((1.66)*(n.y-1))),",
+            "model<- glmmTMB(cbind(no_go,fol) ~ fol_spe +  ar1(block + 0|scene/individual) ",
+            "model<- glmmTMB(cbind(no_go,fol) ~ fol_spe +   ar1(block + 0|scene/individual) ",
+            "model<- glmmTMB(pull+no_go ~ lead_spe + ar1(block + 0|scene/individual) + offset(log(((1.66)*(n.y-1)))),",
+            "model<- glmmTMB(pull ~ lead_spe +  (1|scene/individual/block) ",
+            "model<- glmmTMB(attempts ~ lead_spe +  ar1(block + 0|scene/individual) ",
+            "model<- glmmTMB(attempts ~ lead_spe +   ar1(block + 0|scene/individual) ",
+            "model<- glmmTMB(pull ~ lead_spe +  ar1(block + 0|scene/individual) ",
+            "tbf = subset(tbf, species == \"yellowgoatfish\" | ",
+            "tbl = subset(tbl, species == \"yellowgoatfish\" | ",
+            "tlf = subset(tlf, species == \"yellowgoatfish\" | ",
+            "tll = subset(tll, species == \"yellowgoatfish\" | ",
+            "tyf = subset(tyf, species == \"yellowgoatfish\" | ",
+            "tyl = subset(tyl, species == \"yellowgoatfish\" | ",
+            "tyfj = subset(tyfj, species == \"yellowgoatfish\" | ",
+            "tylj = subset(tylj, species == \"yellowgoatfish\" | "
+          ]
+        }
+      },
+      "2.kinematics.R": {
+        "status": "HASH_VERIFIED",
+        "id": 47518205,
+        "bytes": 8097,
+        "md5": "a62b77c3d0d3d79d9ead6cdc8e3cc09d",
+        "sha256": "5b84374f6a98c8c7ab330ceece9a899c2eae332dcd49a1097bd8917eae3a9469",
+        "schema": {
+          "lines": 244,
+          "schema_lines": [
+            "### INDIVIDUAL KINEMATICS ####",
+            "df = read_csv(\"average_individual_characteristics.csv\") #from general.ipynb",
+            "df = subset(df, lead_spe == \"yellowgoatfish\" | ",
+            "t_model<- glmmTMB(tortuosity ~ lead_spe + (1|scene/individual/block), family=gaussian, data=df)",
+            "s_model<- glmmTMB(speed ~ lead_spe + (1|scene/individual/block), family=Gamma(link=log), data=df)",
+            "dc_model<- glmmTMB(dist_cent ~ lead_spe + (1|scene/individual/block), family=Gamma(link=log), data=df)",
+            "ipol_model<- glmmTMB(theta_centroid ~ lead_spe + (1|scene/individual/block), family=gaussian, data=df)",
+            "df <- read_csv(\"kine_pa.csv\")",
+            "df = subset(df, lead_species == \"yellowgoatfish\" | ",
+            "df = subset(df, follow_species == \"yellowgoatfish\" | ",
+            "all_scenes <-read.csv(\"DataS2.csv\")",
+            "all_scenes = subset(all_scenes, species == \"yellowgoatfish\" | ",
+            "zeros = subset(all_scenes, speed <= 0.01 | is.na(speed))",
+            "counts = subset(counts, Freq <301)",
+            "counts = merge(table_tb, counts, by.x = c('scene','block','individual','lead_spe'), ",
+            "model<- glmmTMB(zeros_trans ~ lead_spe +  ar1(factor(block) + 0|scene/individual)"
+          ]
+        }
+      },
+      "7.web-overs.R": {
+        "status": "HASH_VERIFIED",
+        "id": 47518208,
+        "bytes": 8568,
+        "md5": "3e5eb0b2d94fd761fc5763e29ed278b5",
+        "sha256": "d19af793d0a5ed8ff3033bc68dad598f11a3c78352e46bb566dbc982309c57af",
+        "schema": {
+          "lines": 223,
+          "schema_lines": [
+            "### structure experiment ####",
+            "df = read.csv('DataS4.csv')",
+            "df_time = subset(df, seconds.on.structure < 300) # remove trials where octopus took the structure to its den for webover duration analyses.",
+            "  theme_classic(base_size=30) + xlab(NULL) + ylab(\"Web-over duration\") +",
+            "model<- glmmTMB(seconds.on.structure ~ status + (1|individual), ",
+            "model <- glmmTMB(octopus.reaction ~ fish_attack * status + (1|individual),",
+            "model<- glmmTMB(seconds.on.structure ~ fish_attack * status + (1|individual), ",
+            "                family=gaussian, data=subset(df_time)) ",
+            "#   labs(y = \"Web-over duration\", fill = \"Fish Attack\", color = \"Fish Attack\") +",
+            "  theme_classic(base_size=30) + xlab(NULL) + ylab(\"Web-over duration\") +",
+            "### web-over observations data ####",
+            "web_df = read.csv('DataS5.csv', header=T)",
+            "web_bi = subset(web_df, bi != \"\")",
+            "web_no0 = subset(web_bi, webover_duration > 0)",
+            "freq = web_bi %>% group_by(scene,block) %>%",
+            "freq_df = merge(freq, web_bi[!duplicated(web_bi$block),], by.x = c('scene','block'), by.y = c('scene','block'), all.y = TRUE)",
+            "                family=poisson(link=identity), data = subset(freq_df, bi == 'oct')) ",
+            "                family=gaussian, data = subset(web_no0, bi == 'oct')) ",
+            "duration = web_no0 %>% group_by(scene,block) %>%",
+            "block_avg = merge(freq_df, duration, by.y = c('scene','block'), all.x = TRUE)",
+            "  subset(block_avg, duration < 600), x = \"freq\", y = \"duration\",",
+            "yplot <- ggboxplot(subset(block_avg, duration < 60), x = \"bi\", y = \"duration\","
+          ]
+        }
+      },
+      "5.BG-BTG presence comparisons.R": {
+        "status": "HASH_VERIFIED",
+        "id": 47518211,
+        "bytes": 21763,
+        "md5": "d07a93d7b56f6ba68e606cf44a0a8eeb",
+        "sha256": "0bd25cf5b56e79d7cd12837386303743163266fcf104b7825f548e08eea93963",
+        "schema": {
+          "lines": 637,
+          "schema_lines": [
+            "table_new <- subset(table_tb, lead_spe == \"blacktipgrouper\" | lead_spe == \"octopus\"",
+            "model = glmmTMB(attempts ~ ygf * lead_spe +  (1|scene/individual/block) + offset(log(1.66*(n.y-1))), ",
+            "aggregate((attempts/1.66)/(n.y-1)~lead_spe,FUN=mean,data=subset(table_new, ygf == 'no'))",
+            "aggregate((attempts/1.66)/(n.y-1)~lead_spe,FUN=std.error,data=subset(table_new, ygf == 'no'))",
+            "model = glmmTMB(anchor ~ ygf *lead_spe +  (1|scene/individual/block) + offset(log(1.66*(n.y-1))), ",
+            "model = glmmTMB(cbind(pull,anchor) ~ ygf * lead_spe +  ar1(block + 0|scene/individual),",
+            "aggregate((pull/(pull+anchor))~lead_spe,FUN=mean,data=subset(table_new, ygf == 'no'))",
+            "aggregate((pull/(pull+anchor))~lead_spe,FUN=std.error,data=subset(table_new, ygf == 'no'))",
+            "table_new_btg <- subset(table_tb, lead_spe != \"blacktipgrouper\")",
+            "model = glmmTMB(pull + anchor ~ btg * lead_spe +  (1|scene/individual/block) + offset(log(1.66*(n.y-1))), ",
+            "aggregate((pull/(pull+anchor))~lead_spe,FUN=mean,data=subset(table_new_btg, btg == 'no'))",
+            "aggregate((pull/(pull+anchor))~lead_spe,FUN=std.error,data=subset(table_new_btg, btg == 'no'))",
+            "model = glmmTMB(anchor ~ btg *lead_spe +  (1|scene/individual/block) + offset(log(1.66*(n.y-1))), ",
+            "model = glmmTMB(cbind(pull,anchor) ~ btg * lead_spe +  (1|scene/individual/block), ",
+            "aggregate(pull/attempts~lead_spe,FUN=mean,data=subset(table_new_btg, btg == 'no'))",
+            "aggregate(pull/attempts~lead_spe,FUN=std.error,data=subset(table_new_btg, btg == 'no'))",
+            "kine_group = read.csv('timeblock_speed_radius_centroid_pol_analysis_.csv') #from general.ipynb",
+            "kine = subset(kine_group, bi != \"0\")",
+            "ltable_nobtg = subset(ltable_tb, btg == \"no\")",
+            "ltable_noygf = subset(ltable_tb, ygf == \"no\")",
+            "df_tb = subset(df_tb, lead_species == \"yellowgoatfish\" | ",
+            "df_tb = subset(df_tb, follow_species == \"yellowgoatfish\" | ",
+            "df_noygf = subset(df_tb, ygf == \"no\")",
+            "df_noygf = subset(df_noygf, follow_species != \"lyretailgrouper\" & lead_species != \"lyretailgrouper\" ) ",
+            "df_nobtg = subset(df_tb, btg == \"no\")"
+          ]
+        }
+      },
+      "6.displacements.R": {
+        "status": "HASH_VERIFIED",
+        "id": 47518214,
+        "bytes": 9023,
+        "md5": "6f4021147c744dba7182b859b1094ac3",
+        "sha256": "94af87a2e9a587adff9be94512079fc6a97530a5256d431a4e1eddc177531749",
+        "schema": {
+          "lines": 282,
+          "schema_lines": [
+            "nega_disp <- read.csv(\"DataS3.csv\")",
+            "res <- prop.test(x = c(0, 32), n = c(107, 132)) #using total individuals summed from blocks",
+            "res <- prop.test(x = c(0, 7), n = c(107, 95)) #using total individuals summed from blocks",
+            "res <- prop.test(x = c(0, 3), n = c(107, 42)) #using total individuals summed from blocks",
+            "res <- prop.test(x = c(0, 7), n = c(107, 102)) #using total individuals summed from blocks",
+            "res <- prop.test(x = c(0, 1), n = c(107, 23)) #using total individuals summed from blocks",
+            "res <- prop.test(x = c(32, 7), n = c(132, 95)) #using total individuals summed from blocks",
+            "punch = subset(nega_disp, event == 'punch')"
+          ]
+        }
+      }
+    }
+  },
+  "hansen2022": {
+    "doi": "10.5061/dryad.b2rbnzshx",
+    "status": "SOURCE_STOP",
+    "error": "KeyError: '_links'"
+  },
+  "herbert_read": {
+    "doi": "10.5061/dryad.t9m6c",
+    "status": "SOURCE_STOP",
+    "title": "Data from: Proto-cooperation: group hunting sailfish improve hunting success by alternating attacks on grouping prey",
+    "version": "/api/v2/versions/7149",
+    "inventory": [
+      {
+        "path": "Data.xlsx",
+        "size": 219247,
+        "digest": "5d39daa513b726364975a9781d67a778",
+        "download": "/api/v2/files/34326/download"
+      }
+    ],
+    "attempted": "Data.xlsx",
+    "error": "HTTPError: HTTP Error 401: Unauthorized"
+  },
+  "preserved_dryad_without_retry": true,
+  "execution": {
+    "initial_run": 48059678267,
+    "run": 48059837763,
+    "job": 147454754413,
+    "protocol_commit": "eafc18758c276eb38b751cffcf543ed73ed15fbd",
+    "repair": "a2341d5fce02deaabe10253313f80c2ac2ef8ecc",
+    "workflow": "a9b93cf55dcc4390379d3355e84e650c9e701aee",
+    "no_fit": true
+  }
+}
