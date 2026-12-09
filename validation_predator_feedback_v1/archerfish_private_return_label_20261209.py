@@ -8,7 +8,8 @@ def source(k):
     u,n,h=FILES[k];b=get(u,1024**2);assert len(b)==n and hashlib.sha256(b).hexdigest()==h
     return b.decode("utf-8-sig")
 def load():
-    r=csv.reader(io.StringIO(source("data"),newline=""));h=next(r);a=list(r)
+    r=csv.reader(io.StringIO(source("data"),newline=""));h=next(r);a=[v for v in r if any(x.strip() for x in v)]
+    print("CSV_STRUCTURE "+json.dumps(dict(header=h,rows=len(a),widths=dict(Counter(map(len,a))),last_blank=sum(not v[-1].strip() for v in a))),flush=True)
     assert len(h)==19 and len(set(h))==19 and len(a)==3324
     assert all(len(v)==20 and not v[-1].strip() for v in a),"extra nonempty or irregular fields"
     return [dict(zip(h,v[:-1])) for v in a]
