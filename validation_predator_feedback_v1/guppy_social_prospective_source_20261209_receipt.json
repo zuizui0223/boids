@@ -1,0 +1,254 @@
+{
+  "status": "SOURCE_ONLY",
+  "social_rows": 840,
+  "individuals": 140,
+  "matching_individual_ids": 140,
+  "key_disagreements": 0,
+  "social_unique_key": 840,
+  "network_treatment_counts": {
+    "1|Food": 71,
+    "2|Food": 71,
+    "3|Food": 71,
+    "4|Control": 71,
+    "5|Control": 71,
+    "6|Control": 71,
+    "4|Food": 69,
+    "5|Food": 69,
+    "6|Food": 69,
+    "1|Control": 69,
+    "2|Control": 69,
+    "3|Control": 69
+  },
+  "labels": {
+    "Network": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "Treatment": [
+      "Control",
+      "Food"
+    ],
+    "Sex": [
+      "Female",
+      "Male"
+    ]
+  },
+  "invalid_fraction_values": 0,
+  "per_individual_row_counts": {
+    "6": 140
+  },
+  "code_semantics": [
+    {
+      "line": 256,
+      "text": "# load individual-level social data"
+    },
+    {
+      "line": 257,
+      "text": "SNdata_2019_ind <- read.csv(\"Data_2019_SNindiv.csv\")"
+    },
+    {
+      "line": 258,
+      "text": ""
+    },
+    {
+      "line": 260,
+      "text": ""
+    },
+    {
+      "line": 261,
+      "text": "# Social_id             : Unique code for the combination of an individual fish and one of the six observation sessions"
+    },
+    {
+      "line": 262,
+      "text": "# Individual.ID         : Unique identity code for each individual fish (e.g. \"JK1.bw\")"
+    },
+    {
+      "line": 268,
+      "text": "# Size.mm               : Length of the subject fish in mm"
+    },
+    {
+      "line": 269,
+      "text": "# Individual_social_time: Proportion of time the (unique) subject fish spent social based on its transition probabilities from social to alone and alone to social"
+    },
+    {
+      "line": 270,
+      "text": "# agg_performed         : Number of aggressive events performed by the individual subject"
+    },
+    {
+      "line": 277,
+      "text": "# restructure"
+    },
+    {
+      "line": 278,
+      "text": "SNdata_2019_ind$Social_id <- as.factor(SNdata_2019_ind$Social_id)"
+    },
+    {
+      "line": 279,
+      "text": "SNdata_2019_ind$Individual.ID <- as.factor(SNdata_2019_ind$Individual.ID)"
+    },
+    {
+      "line": 756,
+      "text": "    Treatment,"
+    },
+    {
+      "line": 757,
+      "text": "  data = subset(SNdata_2019_grp2, Session_soc == \"S0\" & Day == \"2\")"
+    },
+    {
+      "line": 758,
+      "text": ")"
+    },
+    {
+      "line": 773,
+      "text": "    Treatment,"
+    },
+    {
+      "line": 774,
+      "text": "  data = subset(SNdata_2019_grp2, Session_soc == \"S0\" & Day == \"2\")"
+    },
+    {
+      "line": 775,
+      "text": ")"
+    },
+    {
+      "line": 786,
+      "text": "    Treatment,"
+    },
+    {
+      "line": 787,
+      "text": "  data = subset(SNdata_2019_grp2, Session_soc == \"S0\" & Day == \"2\")"
+    },
+    {
+      "line": 788,
+      "text": ")"
+    },
+    {
+      "line": 802,
+      "text": "    Treatment,"
+    },
+    {
+      "line": 803,
+      "text": "  data = subset(SNdata_2019_grp, Session_soc == \"S0\" & Day == \"2\"), family = poisson"
+    },
+    {
+      "line": 804,
+      "text": ")"
+    },
+    {
+      "line": 811,
+      "text": "    (1 | Batch.Network), #Observation-level random effect"
+    },
+    {
+      "line": 812,
+      "text": "  data = subset(SNdata_2019_grp, Session_soc == \"S0\" & Day == \"2\"),"
+    },
+    {
+      "line": 813,
+      "text": "  family = poisson,"
+    },
+    {
+      "line": 824,
+      "text": "# plot - Note that 'control' here means they had food the day before"
+    },
+    {
+      "line": 825,
+      "text": "ggplot(subset(SNdata_2019_grp, Session_soc == \"S0\" & Day == \"2\")) +"
+    },
+    {
+      "line": 826,
+      "text": "  aes(x = Treatment, y = Total_disp_harass) +"
+    },
+    {
+      "line": 830,
+      "text": "# extra test"
+    },
+    {
+      "line": 831,
+      "text": "kruskal.test(Total_disp_harass ~ Treatment, data = subset(SNdata_2019_grp, Session_soc == \"S0\" & Day == \"2\")) # P = 0.056"
+    },
+    {
+      "line": 832,
+      "text": ""
+    },
+    {
+      "line": 1118,
+      "text": "# Correcting a coding mistake in the data"
+    },
+    {
+      "line": 1119,
+      "text": "same_diff_probs_wide$Network[which(same_diff_probs_wide$Batch.ID == \"RK1\" & same_diff_probs_wide$treatment == \"c\" & same_diff_probs_wide$Network == 1)] <- \"4\""
+    },
+    {
+      "line": 1120,
+      "text": "same_diff_probs_wide$Network[which(same_diff_probs_wide$Batch.ID == \"RK1\" & same_diff_probs_wide$treatment == \"c\" & same_diff_probs_wide$Network == 2)] <- \"5\""
+    },
+    {
+      "line": 1121,
+      "text": "same_diff_probs_wide$Network[which(same_diff_probs_wide$Batch.ID == \"RK1\" & same_diff_probs_wide$treatment == \"c\" & same_diff_probs_wide$Network == 3)] <- \"6\""
+    },
+    {
+      "line": 1122,
+      "text": ""
+    },
+    {
+      "line": 1169,
+      "text": "#summary(model_zoneb)"
+    },
+    {
+      "line": 1170,
+      "text": "Anova(model_zone, type = \"3\") # treatment:Session_soc = significant, treatment:scale(Forag.Motiv) = significant, treatment:sequence = NS"
+    },
+    {
+      "line": 1171,
+      "text": "#Anova(model_zoneb, type = \"3\") # Identical"
+    },
+    {
+      "line": 1186,
+      "text": "summary(model_zoneTMB)"
+    },
+    {
+      "line": 1187,
+      "text": "Anova(model_zoneTMB, type = \"3\")# Qualitatively the same outcome: treatment:Session_soc = significant, treatment:scale(Forag.Motiv) = significant; treatment:Sequence = NS "
+    },
+    {
+      "line": 1188,
+      "text": ""
+    },
+    {
+      "line": 1404,
+      "text": ""
+    },
+    {
+      "line": 1405,
+      "text": "S0_food <- subset(SNdata_2019_grp, Treatment == \"Food\" & Session_soc == \"S0\")"
+    },
+    {
+      "line": 1406,
+      "text": "summary(S0_food)"
+    },
+    {
+      "line": 1410,
+      "text": ""
+    },
+    {
+      "line": 1411,
+      "text": "S1_food <- subset(SNdata_2019_grp, Treatment == \"Food\" & Session_soc == \"S1\")"
+    },
+    {
+      "line": 1412,
+      "text": "summary(S1_food)"
+    }
+  ],
+  "no_fit": true,
+  "execution": {
+    "run": 48305817279,
+    "job": 148309819786,
+    "protocol": "9615707532601191a19e128cc352b08457024465",
+    "implementation": "33ff1f55fd5b3c3bf1d35c4c4cbbbb0920592079",
+    "workflow": "293edb31b9f52c65f917addb2bb6ce696b1ca1cf"
+  }
+}
